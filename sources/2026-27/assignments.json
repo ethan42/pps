@@ -1,0 +1,1850 @@
+{
+ "academic_year": "2026-2027",
+ "source": "Teaching assignment spreadsheets of divisions Α (v1), Β (v4) and Γ (v15), approved by the division heads",
+ "rows": [
+  {
+   "division": "Α",
+   "row": 7,
+   "code_as_written": "ΘΠ01",
+   "code": "ΘΠ01",
+   "title": "Αρχές Γλωσσών Προγραμματισμού",
+   "semester": 5,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΡΟΝΤΟΓΙΑΝΝΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 8,
+   "code_as_written": "ΘΠ02",
+   "code": "ΘΠ02",
+   "title": "Γραφικά",
+   "semester": 5,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΘΕΟΧΑΡΗΣ",
+    "ΚΥΡΙΑΚΑΚΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 9,
+   "code_as_written": "ΘΠ03",
+   "code": "ΘΠ03",
+   "title": "Επιστημονικοί Υπολογισμοί (Αριθμητική Γραμμική Άλγεβρα)",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΛΟΥΚΑ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 10,
+   "code_as_written": "ΘΠ04",
+   "code": "ΘΠ04",
+   "title": "Παράλληλα Συστήματα",
+   "semester": 5,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Α",
+   "row": 11,
+   "code_as_written": "ΘΠ05",
+   "code": "ΘΠ05",
+   "title": "Κρυπτογραφία",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΧΑΪΔΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 12,
+   "code_as_written": "ΘΠ07",
+   "code": "ΘΠ07",
+   "title": "Γραφικά ΙΙ",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "not_offered"
+  },
+  {
+   "division": "Α",
+   "row": 13,
+   "code_as_written": "ΘΠ08",
+   "code": "ΘΠ08",
+   "title": "Θεωρία Αριθμών",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Α",
+   "row": 14,
+   "code_as_written": "ΘΠ09",
+   "code": "ΘΠ09",
+   "title": "Αλγοριθμική Επιχειρησιακή Έρευνα",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΦΟΥΡΤΟΥΝΕΛΛΗ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 15,
+   "code_as_written": "ΘΠ10",
+   "code": "ΘΠ10",
+   "title": "Θεωρία Γραφημάτων",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΚΟΛΛΙΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 16,
+   "code_as_written": "ΘΠ11",
+   "code": "ΘΠ11",
+   "title": "Υπολογιστική Γεωμετρία",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Α",
+   "row": 17,
+   "code_as_written": "ΘΠ12",
+   "code": "ΘΠ12",
+   "title": "Προηγμένα Θέματα Αλγορίθμων",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΝΑΚΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 18,
+   "code_as_written": "ΘΠ14",
+   "code": "ΘΠ14",
+   "title": "Γραμμική και Μη-Γραμμική Βελτιστοποίηση",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "not_offered"
+  },
+  {
+   "division": "Α",
+   "row": 19,
+   "code_as_written": "ΘΠ16α",
+   "code": "ΘΠ21",
+   "title": "Σημασιολογία Γλωσσών Προγραμματισμού",
+   "semester": 8,
+   "hours": {
+    "theory": 4,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [
+    "ΡΟΝΤΟΓΙΑΝΝΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 20,
+   "code_as_written": "ΘΠ16β",
+   "code": "ΘΠ16β",
+   "title": "Αλγόριθμοι – Θεμελιώσεις Μηχανικής Μάθησης",
+   "semester": 6,
+   "hours": {
+    "theory": 4,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [
+    "ΑΧΛΙΟΠΤΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 21,
+   "code_as_written": "ΘΠ17",
+   "code": "ΘΠ17",
+   "title": "Αλγόριθμοι Βιοπληροφορικής",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "not_offered"
+  },
+  {
+   "division": "Α",
+   "row": 22,
+   "code_as_written": "ΘΠ18",
+   "code": "ΘΠ18",
+   "title": "Προηγμένοι Επιστημονικοί Υπολογισμοί",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΜΙΣΥΡΛΗΣ",
+    "ΤΖΑΦΕΡΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 23,
+   "code_as_written": "ΘΠ19",
+   "code": "ΘΠ19",
+   "title": "Παράλληλοι Αλγόριθμοι",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΛΟΥΚΑ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 24,
+   "code_as_written": "ΘΠ20",
+   "code": "ΘΠ20",
+   "title": "Υπολογιστική Πολυπλοκότητα",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΓΙΑΝΝΟΠΟΥΛΟΥ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 25,
+   "code_as_written": "ΘΠ23",
+   "code": "ΘΠ23",
+   "title": "Υπολογιστική Θεωρία Μηχανικής Μάθησης",
+   "semester": 8,
+   "hours": {
+    "theory": 4,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Α",
+   "row": 26,
+   "code_as_written": "ΘΠ24",
+   "code": "ΘΠ24",
+   "title": "Αλγοριθμική Επίλυση Προβλημάτων",
+   "semester": 8,
+   "hours": {
+    "theory": 4,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Α",
+   "row": 27,
+   "code_as_written": "Κ01",
+   "code": "Κ01",
+   "title": "Ανάλυση Ι",
+   "semester": 2,
+   "hours": {
+    "theory": 4,
+    "tutorial": 2,
+    "lab": 0
+   },
+   "instructors": [
+    "ΧΕΛΙΩΤΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 28,
+   "code_as_written": "Κ03",
+   "code": "Κ03",
+   "title": "Γραμμική Άλγεβρα",
+   "semester": 1,
+   "hours": {
+    "theory": 3,
+    "tutorial": 2,
+    "lab": 0
+   },
+   "instructors": [
+    "ΝΑΚΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 29,
+   "code_as_written": "Κ06",
+   "code": "Κ06",
+   "title": "Ανάλυση ΙΙ",
+   "semester": 3,
+   "hours": {
+    "theory": 4,
+    "tutorial": 2,
+    "lab": 0
+   },
+   "instructors": [
+    "ΧΑΛΙΚΙΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 30,
+   "code_as_written": "Κ09",
+   "code": "Κ09",
+   "title": "Διακριτά Μαθηματικά",
+   "semester": 1,
+   "hours": {
+    "theory": 4,
+    "tutorial": 2,
+    "lab": 0
+   },
+   "instructors": [
+    "ΧΑΜΟΔΡΑΚΑΣ",
+    "ΧΑΪΔΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 31,
+   "code_as_written": "Κ13",
+   "code": "Κ13",
+   "title": "Πιθανότητες και στοιχεία Στατιστικής",
+   "semester": 3,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΑΧΛΙΟΠΤΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 32,
+   "code_as_written": "Κ15",
+   "code": "Κ15",
+   "title": "Αριθμητική Ανάλυση",
+   "semester": 5,
+   "hours": {
+    "theory": 4,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΛΟΥΚΑ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 33,
+   "code_as_written": "Κ17",
+   "code": "Κ17",
+   "title": "Αλγόριθμοι και Πολυπλοκότητα",
+   "semester": 4,
+   "hours": {
+    "theory": 4,
+    "tutorial": 2,
+    "lab": 0
+   },
+   "instructors": [
+    "ΓΙΑΝΝΟΠΟΥΛΟΥ",
+    "ΦΟΥΡΤΟΥΝΕΛΛΗ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 34,
+   "code_as_written": "Κ20Α",
+   "code": "Κ20α",
+   "title": "Μαθηματικά Πληροφορικής",
+   "semester": 6,
+   "hours": {
+    "theory": 4,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΚΟΛΛΙΟΠΟΥΛΟΣ",
+    "ΦΟΥΡΤΟΥΝΕΛΛΗ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 35,
+   "code_as_written": "Κ20Β",
+   "code": "Κ20β",
+   "title": "Εφαρμοσμένα Μαθηματικά",
+   "semester": 2,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΛΟΥΚΑ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 36,
+   "code_as_written": "Κ23γ",
+   "code": "Κ23γ",
+   "title": "Ανάπτυξη Λογισμικού για Αλγοριθμικά Προβλήματα",
+   "semester": 7,
+   "hours": {
+    "theory": 1,
+    "tutorial": 2,
+    "lab": 1
+   },
+   "instructors": [
+    "ΕΜΙΡΗΣ",
+    "ΧΑΜΟΔΡΑΚΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Α",
+   "row": 37,
+   "code_as_written": "Κ25",
+   "code": "Κ25",
+   "title": "Θεωρία Υπολογισμού",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΡΟΝΤΟΓΙΑΝΝΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 7,
+   "code_as_written": "ΓΠ07",
+   "code": "ΓΠ07",
+   "title": "Εισαγωγή στην Πληροφορική και στις Τηλεπικοινωνίες",
+   "semester": 1,
+   "hours": {
+    "theory": 2,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [
+    "ΤΣΑΛΓΑΤΙΔΟΥ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 8,
+   "code_as_written": "ΘΠ04",
+   "code": "ΘΠ04",
+   "title": "Παράλληλα Συστήματα",
+   "semester": 5,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΚΑΡΑΚΩΣΤΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 9,
+   "code_as_written": "Κ02",
+   "code": "Κ02",
+   "title": "Λογική Σχεδίαση",
+   "semester": 1,
+   "hours": {
+    "theory": 4,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [
+    "ΠΑΣΧΑΛΗΣ",
+    "ΒΑΣΙΛΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 10,
+   "code_as_written": "Κ02ε",
+   "code": "Κ02ε",
+   "title": "Εργαστήριο Λογικής Σχεδίασης",
+   "semester": 1,
+   "hours": {
+    "theory": 0,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [
+    "ΠΑΣΧΑΛΗΣ",
+    "ΒΑΣΙΛΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 11,
+   "code_as_written": "Κ04",
+   "code": "Κ04",
+   "title": "Εισαγωγή στον Προγραμματισμό",
+   "semester": 1,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 2
+   },
+   "instructors": [
+    "ΑΥΓΕΡΙΝΟΣ",
+    "ΣΤΑΜΑΤΟΠΟΥΛΟΣ",
+    "ΒΑΣΙΛΟΠΟΥΛΟΣ",
+    "ΚΥΡΙΑΚΑΚΟΣ",
+    "ΠΕΡΔΙΚΟΠΑΝΗΣ",
+    "ΠΑΝΑΓΙΔΗ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 12,
+   "code_as_written": "Κ08",
+   "code": "Κ08",
+   "title": "Δομές Δεδομένων και Τεχνικές Προγραμματισμού",
+   "semester": 2,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 1
+   },
+   "instructors": [
+    "ΚΟΥΜΠΑΡΑΚΗΣ",
+    "ΧΑΤΖΗΚΟΚΚΟΛΑΚΗΣ",
+    "ΚΥΡΙΑΚΑΚΟΣ",
+    "ΠΑΣΚΑΛΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 13,
+   "code_as_written": "Κ10",
+   "code": "Κ10",
+   "title": "Αντικειμενοστραφής Προγραμματισμός",
+   "semester": 3,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 2
+   },
+   "instructors": [
+    "ΚΑΡΑΛΗ",
+    "ΚΟΛΟΒΟΥ",
+    "ΠΕΡΔΙΚΟΠΑΝΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 14,
+   "code_as_written": "Κ14",
+   "code": "Κ14",
+   "title": "Αρχιτεκτονική Υπολογιστών Ι",
+   "semester": 2,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 1
+   },
+   "instructors": [
+    "ΓΚΙΖΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 15,
+   "code_as_written": "Κ18",
+   "code": "Κ18",
+   "title": "Υλοποίηση Συστημάτων Βάσεων Δεδομένων",
+   "semester": 5,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 1
+   },
+   "instructors": [
+    "ΔΕΛΗΣ",
+    "ΠΑΝΑΓΙΔΗ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 16,
+   "code_as_written": "Κ22",
+   "code": "Κ22",
+   "title": "Λειτουργικά Συστήματα",
+   "semester": 5,
+   "hours": {
+    "theory": 4,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [
+    "ΑΤΛΙΔΑΚΗΣ",
+    "ΧΑΤΖΗΕΥΘΥΜΙΑΔΗΣ",
+    "ΠΑΣΚΑΛΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 17,
+   "code_as_written": "Κ23α",
+   "code": "Κ23α",
+   "title": "Ανάπτυξη Λογισμικού για Πληροφοριακά Συστήματα",
+   "semester": 7,
+   "hours": {
+    "theory": 4,
+    "tutorial": 0,
+    "lab": 3
+   },
+   "instructors": [
+    "ΑΤΛΙΔΑΚΗΣ",
+    "ΙΩΑΝΝΙΔΗΣ",
+    "ΠΑΣΚΑΛΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 18,
+   "code_as_written": "Κ24",
+   "code": "Κ24",
+   "title": "Προγραμματισμός Συστήματος",
+   "semester": 6,
+   "hours": {
+    "theory": 4,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΝΤΟΥΛΑΣ",
+    "ΡΟΥΣΣΟΠΟΥΛΟΥ",
+    "ΠΕΡΔΙΚΟΠΑΝΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 19,
+   "code_as_written": "Κ29",
+   "code": "Κ29",
+   "title": "Σχεδίαση και Χρήση Βάσεων Δεδομένων",
+   "semester": 4,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 1
+   },
+   "instructors": [
+    "ΔΕΛΗΣ",
+    "ΙΩΑΝΝΙΔΗΣ",
+    "ΚΟΛΟΒΟΥ",
+    "ΚΥΡΙΑΚΑΚΟΣ",
+    "ΠΑΝΑΓΙΔΗ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 20,
+   "code_as_written": "Κ30",
+   "code": "Κ30",
+   "title": "Αρχιτεκτονική Υπολογιστών ΙΙ",
+   "semester": 5,
+   "hours": {
+    "theory": 4,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [
+    "ΓΚΙΖΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 21,
+   "code_as_written": "Κ31",
+   "code": "Κ31",
+   "title": "Μεταγλωττιστές",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΣΜΑΡΑΓΔΑΚΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 22,
+   "code_as_written": "ΥΣ02",
+   "code": "ΥΣ02",
+   "title": "Τεχνητή Νοημοσύνη Ι",
+   "semester": 5,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΚΟΥΜΠΑΡΑΚΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 23,
+   "code_as_written": "ΥΣ03",
+   "code": "ΥΣ03",
+   "title": "Σχεδίαση Ψηφιακών Συστημάτων -VHDL",
+   "semester": 5,
+   "hours": {
+    "theory": 2,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [
+    "ΠΑΣΧΑΛΗΣ",
+    "ΒΑΣΙΛΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 24,
+   "code_as_written": "ΥΣ04",
+   "code": "ΥΣ04",
+   "title": "Ανάλυση / Σχεδίαση Συστημάτων Λογισμικού",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΤΣΑΛΓΑΤΙΔΟΥ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 25,
+   "code_as_written": "ΥΣ05",
+   "code": "ΥΣ05",
+   "title": "Λογικός Προγραμματισμός",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΣΤΑΜΑΤΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 26,
+   "code_as_written": "ΥΣ07",
+   "code": "ΥΣ07",
+   "title": "Πληροφοριακά Συστήματα",
+   "semester": 7,
+   "hours": {
+    "theory": 2,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Β",
+   "row": 27,
+   "code_as_written": "ΥΣ08",
+   "code": "ΥΣ08",
+   "title": "Επικοινωνία Ανθρώπου Μηχανής",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 1
+   },
+   "instructors": [
+    "ΡΟΥΣΣΟΥ",
+    "ΚΟΛΟΒΟΥ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 28,
+   "code_as_written": "ΥΣ09",
+   "code": "ΥΣ09",
+   "title": "Τεχνολογία Λογισμικού",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΑΤΛΙΔΑΚΗΣ",
+    "ΑΥΓΕΡΙΝΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 29,
+   "code_as_written": "ΥΣ10",
+   "code": "ΥΣ10",
+   "title": "Διδακτική της Πληροφορικής",
+   "semester": 7,
+   "hours": {
+    "theory": 2,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [
+    "ΓΟΓΟΥΛΟΥ",
+    "ΧΑΛΑΤΣΗ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 30,
+   "code_as_written": "ΥΣ11",
+   "code": "ΥΣ11",
+   "title": "Τεχνικές Εξόρυξης Δεδομένων",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 1
+   },
+   "instructors": [
+    "ΓΟΥΝΟΠΟΥΛΟΣ",
+    "ΚΟΛΟΒΟΥ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 31,
+   "code_as_written": "ΥΣ12",
+   "code": "ΥΣ12",
+   "title": "Καινοτομία και Επιχειρηματικότητα",
+   "semester": 8,
+   "hours": {
+    "theory": 2,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Β",
+   "row": 32,
+   "code_as_written": "ΥΣ13",
+   "code": "ΥΣ13",
+   "title": "Προστασία και Ασφάλεια Υπολογιστικών Συστημάτων",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΑΥΓΕΡΙΝΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 33,
+   "code_as_written": "ΥΣ14",
+   "code": "ΥΣ14",
+   "title": "Τεχνολογίες Εφαρμογών Διαδικτύου",
+   "semester": 6,
+   "hours": {
+    "theory": 2,
+    "tutorial": 1,
+    "lab": 1
+   },
+   "instructors": [
+    "ΧΑΜΟΔΡΑΚΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 34,
+   "code_as_written": "ΥΣ15",
+   "code": "ΥΣ15",
+   "title": "ΤΠΕ στη Μάθηση (Πληροφορική κ Εκ/ση)",
+   "semester": 7,
+   "hours": {
+    "theory": 2,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [
+    "ΓΟΓΟΥΛΟΥ",
+    "ΧΑΛΑΤΣΗ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 35,
+   "code_as_written": "ΥΣ16",
+   "code": "ΥΣ16α",
+   "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Υπολογιστικά Συστήματα Μεγάλης Κλίμακας",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΓΚΙΖΟΠΟΥΛΟΣ",
+    "ΚΑΡΑΚΩΣΤΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 36,
+   "code_as_written": "ΥΣ16",
+   "code": null,
+   "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Τεχνολογίες Γνώσεων",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [],
+   "status": "not_offered"
+  },
+  {
+   "division": "Β",
+   "row": 37,
+   "code_as_written": null,
+   "code": null,
+   "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Αναπαράσταση Γνώσης και Συλλογιστική",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [],
+   "status": "not_offered"
+  },
+  {
+   "division": "Β",
+   "row": 38,
+   "code_as_written": null,
+   "code": "ΥΣ16γ",
+   "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Βιοπληροφορική και Υπολογιστική Γονιδιωματική",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΠΕΡΔΙΚΟΠΑΝΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 39,
+   "code_as_written": "ΥΣ17",
+   "code": "ΥΣ17",
+   "title": "Ηλεκτρονική Διακυβέρνηση",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "not_offered"
+  },
+  {
+   "division": "Β",
+   "row": 40,
+   "code_as_written": "ΥΣ19",
+   "code": "ΥΣ19",
+   "title": "Τεχνητή Νοημοσύνη ΙΙ",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΚΟΥΜΠΑΡΑΚΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 41,
+   "code_as_written": "ΥΣ18",
+   "code": "ΥΣ18",
+   "title": "Ασύρματα Δίκτυα Αισθητήρων",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΧΑΤΖΗΕΥΘΥΜΙΑΔΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 42,
+   "code_as_written": "ΥΣ20",
+   "code": "ΥΣ20",
+   "title": "Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [
+    "ΤΥΜΠΑΣ(ΜΥΘΕ)"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Β",
+   "row": 43,
+   "code_as_written": "ΥΣ21",
+   "code": "ΥΣ21",
+   "title": "Σχολική Τάξη & Μικροδιδασκαλία",
+   "semester": 8,
+   "hours": {
+    "theory": 2,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [
+    "ΓΟΓΟΥΛΟΥ",
+    "ΧΑΛΑΤΣΗ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 7,
+   "code_as_written": "ΓΠ03",
+   "code": "ΓΠ03",
+   "title": "Δομή και Θεσμοί της Ευρωπαϊκής Ένωσης",
+   "semester": 7,
+   "hours": {
+    "theory": 2,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [
+    "ΤΟΛΙΔΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 8,
+   "code_as_written": "ΓΠ05",
+   "code": "ΓΠ05",
+   "title": "Διοίκηση Έργων και Τεχνικές Παρουσίασης και Συγγραφής Επιστημονικών Εκθέσεων",
+   "semester": 8,
+   "hours": {
+    "theory": 2,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [
+    "ΤΟΛΙΔΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 9,
+   "code_as_written": "ΕΠ01",
+   "code": "ΕΠ01",
+   "title": "Σχεδίαση VLSI Κυκλωμάτων",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "Νίκας"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 10,
+   "code_as_written": "ΕΠ04",
+   "code": "ΕΠ04",
+   "title": "Ψηφιακές Επικοινωνίες",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "Tσίνος"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 11,
+   "code_as_written": "ΕΠ05",
+   "code": "ΕΠ05",
+   "title": "Κύματα - Κυματοδηγοί - Κεραίες",
+   "semester": 5,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΤΣΙΠΟΥΡΑΣ Α"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 12,
+   "code_as_written": "ΕΠ07",
+   "code": "ΕΠ07",
+   "title": "Επεξεργασία Στοχαστικών Σημάτων",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "Tσίνος"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 13,
+   "code_as_written": "ΕΠ08",
+   "code": "ΕΠ08",
+   "title": "Αναγνώριση Προτύπων - Μηχανική Μάθηση",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΠΑΝΑΓΑΚΗΣ",
+    "ΠΕΡΔΙΚΟΠΆΝΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 14,
+   "code_as_written": "ΕΠ10",
+   "code": "ΕΠ10",
+   "title": "Επεξεργασία Εικόνας",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Γ",
+   "row": 15,
+   "code_as_written": "ΕΠ11",
+   "code": "ΕΠ11",
+   "title": "Ανάπτυξη Εικονικών Οργάνων για Λήψη και Επεξεργασία Σημάτων (Συστήματα Ψηφιακής Επεξεργασίας Σήματος σε Πραγματικό Χρόνο)",
+   "semester": 7,
+   "hours": {
+    "theory": 1,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [],
+   "status": "not_offered"
+  },
+  {
+   "division": "Γ",
+   "row": 16,
+   "code_as_written": "ΕΠ12",
+   "code": "ΕΠ12",
+   "title": "Φωτονική",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΚΑΝΕΛΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 17,
+   "code_as_written": "ΕΠ13",
+   "code": "ΕΠ13",
+   "title": "Ασύρματες Επικοινωνίες και Συστήματα (Ασύρματες Ζεύξεις)",
+   "semester": 5,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΑΛΕΞΑΝΔΡΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 18,
+   "code_as_written": "ΕΠ16",
+   "code": "ΕΠ16",
+   "title": "Οπτικές Επικοινωνίες και Οπτικά Δίκτυα",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΚΑΝΕΛΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 19,
+   "code_as_written": "ΕΠ18",
+   "code": "ΕΠ18",
+   "title": "Συστήματα Κινητών και Προσωπικών Επικοινωνιών",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΠΑΣΣΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 20,
+   "code_as_written": "ΕΠ19",
+   "code": "ΕΠ19",
+   "title": "Επεξεργασία Ομιλίας και Φυσικής Γλώσσας",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Γ",
+   "row": 21,
+   "code_as_written": "ΕΠ20",
+   "code": "ΕΠ20",
+   "title": "Τηλεπικοινωνιακά Δίκτυα",
+   "semester": 6,
+   "hours": {
+    "theory": 2,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΧΡΙΣΤΟΔΟΥΛΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 22,
+   "code_as_written": "ΕΠ21",
+   "code": "ΕΠ21",
+   "title": "Μουσική Πληροφορική",
+   "semester": 8,
+   "hours": {
+    "theory": 2,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Γ",
+   "row": 23,
+   "code_as_written": "ΕΠ22δ",
+   "code": "ΕΠ22β",
+   "title": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος - Πολυμέσα και Ασύρματη Δικτύωση",
+   "semester": 6,
+   "hours": {
+    "theory": 0,
+    "tutorial": 0,
+    "lab": 3
+   },
+   "instructors": [
+    "ΠΑΣΣΑΣ",
+    "ΜΠΑΛΑΟΥΡΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 24,
+   "code_as_written": "ΕΠ22β",
+   "code": "ΕΠ25",
+   "title": "ΕΝΙΣΧΥΤΙΚΉ ΜΗΧΑΝΙΚΗ ΜΑΘΗΣΗ ΚΑΙ ΣΤΟΧΑΣΤΙΚΑ ΠΑΙΓΝΙΑ",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [
+    "ΑΛΕΞΑΝΔΡΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 25,
+   "code_as_written": "ΕΠ22γ",
+   "code": "ΕΠ22γ",
+   "title": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος - Κυματοδηγοί, Γραμμές μεταφοράς και οπτικές ίνες",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [
+    "ΤΣΙΠΟΥΡΑΣ Α"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 26,
+   "code_as_written": "ΕΠ22δ",
+   "code": "ΕΠ22δ",
+   "title": "Ειδικά Θέματα Κβαντικής Πληροφορίας και Υπολογιστικής",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "Μανδηλαρά"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 27,
+   "code_as_written": "ΕΠ22στ",
+   "code": "ΕΠ22στ",
+   "title": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Βαθιά Μάθηση",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [
+    "ΠΑΝΑΓΑΚΗΣ",
+    "ΠΕΡΔΙΚΟΠΆΝΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 28,
+   "code_as_written": "ΕΠ22ε",
+   "code": "ΕΠ22ε",
+   "title": "Ειδικά Θέματα:Κβαντική Μηχανική μάθηση",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "Μανδηλαρά"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 29,
+   "code_as_written": "ΕΠ23",
+   "code": "ΕΠ23",
+   "title": "Ανάλυση Εικόνας-Τεχνητή Όραση",
+   "semester": 7,
+   "hours": {
+    "theory": 2,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "nobody_named"
+  },
+  {
+   "division": "Γ",
+   "row": 30,
+   "code_as_written": "ΕΠ24",
+   "code": "ΕΠ24",
+   "title": "Μικροοικονομική Ανάλυση",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+   },
+   "instructors": [],
+   "status": "not_offered"
+  },
+  {
+   "division": "Γ",
+   "row": 31,
+   "code_as_written": "Κ11",
+   "code": "Κ11",
+   "title": "Σήματα και Συστήματα",
+   "semester": 3,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΜΑΡΓΕΛΟΣ",
+    "ΛΥΓΙΖΟΥ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 32,
+   "code_as_written": "Κ11ε",
+   "code": "Κ11ε",
+   "title": "Εργαστήριο Κυκλωμάτων και Συστημάτων",
+   "semester": 3,
+   "hours": {
+    "theory": 0,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [
+    "ΦΛΩΡΙΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 33,
+   "code_as_written": "Κ12",
+   "code": "Κ12",
+   "title": "Ηλεκτρομαγνητισμός, Οπτική, Σύγχρονη Φυσική",
+   "semester": 2,
+   "hours": {
+    "theory": 6,
+    "tutorial": 2,
+    "lab": 0
+   },
+   "instructors": [
+    "ΣΥΒΡΙΔΗΣ",
+    "ΤΣΙΠΟΥΡΑΣ Α"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 34,
+   "code_as_written": "Κ16",
+   "code": "Κ16",
+   "title": "Δίκτυα Επικοινωνιών Ι",
+   "semester": 4,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΣΤΑΥΡΑΚΑΚΗΣ",
+    "ΒΑΙΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 35,
+   "code_as_written": "Κ16ε",
+   "code": "Κ16ε",
+   "title": "Εργαστήριο Δικτύων Επικοινωνιών Ι",
+   "semester": 4,
+   "hours": {
+    "theory": 0,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [
+    "ΣΤΑΥΡΑΚΑΚΗΣ",
+    "ΒΑΙΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 36,
+   "code_as_written": "Κ19",
+   "code": "Κ19",
+   "title": "Ηλεκτρονική",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΣΥΒΡΙΔΗΣ",
+    "Νίκας"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 37,
+   "code_as_written": "Κ19ε",
+   "code": "Κ19ε",
+   "title": "Εργαστήριο Ηλεκτρονικής",
+   "semester": 6,
+   "hours": {
+    "theory": 0,
+    "tutorial": 1,
+    "lab": 3
+   },
+   "instructors": [
+    "Νίκας"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 38,
+   "code_as_written": "Κ21",
+   "code": "Κ21",
+   "title": "Συστήματα Επικοινωνιών",
+   "semester": 4,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 1
+   },
+   "instructors": [
+    "Tσίνος",
+    "ΛΥΓΙΖΟΥ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 39,
+   "code_as_written": "Κ23β",
+   "code": "Κ23β",
+   "title": "Ανάπτυξη Λογισμικού για Συστήματα Δικτύων και Τηλεπικοινωνιών",
+   "semester": 7,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 3
+   },
+   "instructors": [
+    "ΑΛΩΝΙΣΤΙΩΤΗ",
+    "ΜΠΑΛΑΟΥΡΑΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 40,
+   "code_as_written": "Κ23δ",
+   "code": "Κ23δ",
+   "title": "Ανάπτυξη Υλικού - Λογισμικού για Ενσωματωμένα Συστήματα",
+   "semester": 8,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 3
+   },
+   "instructors": [
+    "ΜΑΝΩΛΑΚΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 41,
+   "code_as_written": "Κ32",
+   "code": "Κ32",
+   "title": "Ψηφιακή Επεξεργασία Σήματος",
+   "semester": 5,
+   "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 2
+   },
+   "instructors": [
+    "ΜΑΡΓΕΛΟΣ",
+    "ΛΥΓΙΖΟΥ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 42,
+   "code_as_written": "Κ33",
+   "code": "Κ33",
+   "title": "Δίκτυα Επικοινωνιών ΙΙ",
+   "semester": 5,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 1
+   },
+   "instructors": [
+    "ΧΡΙΣΤΟΔΟΥΛΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 43,
+   "code_as_written": "Κ34",
+   "code": "Κ34",
+   "title": "Διαχείριση Δικτύων",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΑΛΩΝΙΣΤΙΩΤΗ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 44,
+   "code_as_written": "Κ35",
+   "code": "Κ35",
+   "title": "Θεωρία Πληροφορίας",
+   "semester": 6,
+   "hours": {
+    "theory": 3,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΑΛΕΞΑΝΔΡΟΠΟΥΛΟΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 45,
+   "code_as_written": "ΥΣ12",
+   "code": "ΥΣ12",
+   "title": "Καινοτομία και Επιχειρηματικότητα",
+   "semester": 8,
+   "hours": {
+    "theory": 2,
+    "tutorial": 1,
+    "lab": 0
+   },
+   "instructors": [
+    "ΤΟΛΙΔΗΣ"
+   ],
+   "status": "assigned"
+  },
+  {
+   "division": "Γ",
+   "row": 46,
+   "code_as_written": "ΥΣ22",
+   "code": "ΥΣ22",
+   "title": "ΨΗΦΙΑΚΗ ΠΡΟΣΒΑΣΙΜΟΤΗΤΑ ΚΑΙ ΥΠΟΣΤΗΡΙΚΤΙΚΕΣ ΤΕΧΝΟΛΟΓΙΕΣ ΠΛΗΡΟΦΟΡΙΚΗΣ",
+   "semester": 7,
+   "hours": {
+    "theory": 2,
+    "tutorial": 0,
+    "lab": 1
+   },
+   "instructors": [],
+   "status": "not_offered"
+  }
+ ]
+}

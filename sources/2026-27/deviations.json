@@ -1,0 +1,3148 @@
+{
+ "courses_compared": 110,
+ "courses": [
+  {
+   "code": "ΓΠ03",
+   "title": "Δομή και Θεσμοί της Ευρωπαϊκής Ένωσης",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/gp03",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "tolidis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΓΠ05",
+   "title": "Διοίκηση Έργων και Τεχνολογίες Παρουσίασης και Συγγραφής Επιστημονικών Εκθέσεων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/gp05",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "tolidis"
+      ]
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Διοίκηση Έργων και Τεχνολογίες Παρουσίασης και Συγγραφής Επιστημονικών Εκθέσεων",
+      "website": "Διοίκηση Έργων και Τεχνικές Παρουσίασης και Συγγραφής Επιστημονικών Εκθέσεων"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ01",
+   "title": "Σχεδίαση VLSI Κυκλωμάτων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep01",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "tnikas"
+      ]
+     }
+    },
+    {
+     "field": "english",
+     "note": "No English version of the page.",
+     "values": {
+      "website": "missing"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ04",
+   "title": "Ψηφιακές Επικοινωνίες",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep04",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "mathio"
+      ],
+      "assignments_or_guide": [
+       "ctsinos"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "mathio"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "semester",
+     "values": {
+      "guide": [
+       8
+      ],
+      "website": [
+       7
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-1-0",
+      "website": "3-1-0",
+      "assignments": [
+       "3-0-1"
+      ]
+     }
+    },
+    {
+     "field": "semester_assignments",
+     "values": {
+      "guide": [
+       8
+      ],
+      "assignments": [
+       7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ05",
+   "title": "Κύματα, Κυματοδηγοί, Κεραίες",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep05",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "arischip"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ07",
+   "title": "Επεξεργασία Στοχαστικών Σημάτων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep07",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "ctsinos"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ08",
+   "title": "Αναγνώριση Προτύπων –Μηχανική Μάθηση",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep08",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "yannisp"
+      ],
+      "assignments_or_guide": [
+       "nikosp",
+       "yannisp"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "yannisp"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ10",
+   "title": "Επεξεργασία Εικόνας",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep10",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": "nobody_named",
+      "guide": [
+       "imademlis"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "imademlis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ11",
+   "title": "Ανάπτυξη Εικονικών Οργάνων για Λήψη και Επεξεργασία Σημάτων (Συστήματα Ψηφιακής Επεξεργασίας Σήματος σε Πραγματικό Χρόνο)",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep11",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "koupe"
+      ],
+      "assignments_or_guide": []
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "koupe"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Ανάπτυξη Εικονικών Οργάνων για Λήψη και Επεξεργασία Σημάτων (Συστήματα Ψηφιακής Επεξεργασίας Σήματος σε Πραγματικό Χρόνο)",
+      "website": "Ανάπτυξη Εικονικών Οργάνων για Λήψη και Επεξεργασία Σημάτων"
+     }
+    },
+    {
+     "field": "prerequisites_recommended",
+     "values": {
+      "guide": [],
+      "website": [
+       "Κ32"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "2-0-2",
+      "website": "2-0-2",
+      "assignments": [
+       "1-0-2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ12",
+   "title": "Φωτονική",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep12",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "gtkanellos"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ13",
+   "title": "Ασύρματες Επικοινωνίες και Συστήματα (Ασύρματες Ζεύξεις)",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep13",
+   "deviations": [
+    {
+     "field": "title",
+     "values": {
+      "guide": "Ασύρματες Επικοινωνίες και Συστήματα (Ασύρματες Ζεύξεις)",
+      "website": "Ασύρματες Επικοινωνίες και Συστήματα"
+     }
+    },
+    {
+     "field": "prerequisites_required",
+     "values": {
+      "guide": [
+       "Κ12"
+      ],
+      "website": [
+       "Κ11",
+       "Κ21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ16",
+   "title": "Οπτικές Επικοινωνίες και Οπτικά Δίκτυα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep16",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "dsyvridi"
+      ],
+      "assignments_or_guide": [
+       "gtkanellos"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "dsyvridi"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "prerequisites_recommended",
+     "values": {
+      "guide": [],
+      "website": [
+       "ΕΠ05"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-1-0",
+      "website": "3-1-0",
+      "assignments": [
+       "3-0-1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ18",
+   "title": "Συστήματα Κινητών και Προσωπικών Επικοινωνιών",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep18",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "passas"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ19",
+   "title": "Επεξεργασία Ομιλίας και Φυσικής Γλώσσας",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep19",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "koupe"
+      ],
+      "assignments_or_guide": []
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "koupe"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "specialisations",
+     "values": {
+      "guide": {},
+      "website": {
+       "S6": "basic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ20",
+   "title": "Τηλεπικοινωνιακά Δίκτυα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep20",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "dkats"
+      ],
+      "assignments_or_guide": [
+       "kchristodou"
+      ]
+     }
+    },
+    {
+     "field": "offered",
+     "note": "The guide's tables and its schedule disagree.",
+     "values": {
+      "guide_tables": "not_offered",
+      "guide_schedule": "offered",
+      "assignments": "assigned"
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "dkats"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-0-1",
+      "website": "3-0-1",
+      "assignments": [
+       "2-0-1"
+      ]
+     }
+    },
+    {
+     "field": "semester_assignments",
+     "values": {
+      "guide": [
+       5
+      ],
+      "assignments": [
+       6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ22β",
+   "title": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Πολυμέσα και Ασύρματη Δικτύωση",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep22b",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "passas"
+      ],
+      "assignments_or_guide": [
+       "balaoura",
+       "passas"
+      ]
+     }
+    },
+    {
+     "field": "code",
+     "note": "The spreadsheet uses another code for this title.",
+     "values": {
+      "assignments": [
+       "ΕΠ22δ"
+      ],
+      "guide": "ΕΠ22β"
+     }
+    },
+    {
+     "field": "english",
+     "note": "No English version of the page.",
+     "values": {
+      "website": "missing"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ22γ",
+   "title": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κυματοδηγοί, Γραμμές Μεταφοράς και Οπτικές Ίνες",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep22g",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "arischip"
+      ]
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κυματοδηγοί, Γραμμές Μεταφοράς και Οπτικές Ίνες",
+      "website": "Ειδικά Θέματα Επικοινωνιών και Επεξεργασίας Σήματος: Γραμμές μεταφοράς, κυματοδηγοί και οπτικές ίνες"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ22δ",
+   "title": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κβαντικής Πληροφορίας και Υπολογιστική",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep22d",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "mandilara"
+      ]
+     }
+    },
+    {
+     "field": "english",
+     "note": "No English version of the page.",
+     "values": {
+      "website": "missing"
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κβαντικής Πληροφορίας και Υπολογιστική",
+      "website": "Ειδικά Θέματα Επικοινωνιών και Επεξεργασίας Σήματος: Ειδικά Θέματα Κβαντικής Πληροφορίας και Υπολογιστικής"
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": null,
+      "website": "4-0-0",
+      "assignments": [
+       "3-1-0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ22ε",
+   "title": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κβαντικής Μηχανικής Μάθησης",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/2308",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "mandilara"
+      ],
+      "guide": [
+       "dsyvridi"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "mandilara"
+      ]
+     }
+    },
+    {
+     "field": "english",
+     "note": "No English version of the page.",
+     "values": {
+      "website": "missing"
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κβαντικής Μηχανικής Μάθησης",
+      "website": "Ειδικά Θέματα Επικοινωνιών και Επεξεργασίας Σήματος: Ειδικά Θέματα Κβαντικής Μηχανικής Μάθησης"
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": null,
+      "website": "4-0-0",
+      "assignments": [
+       "3-1-0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ22στ",
+   "title": "Ειδικά Θέµατα Επικοινωνιών & Επεξεργασίας Σήματος: Βαθιά Μάθηση",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/2814",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "nikosp",
+       "yannisp"
+      ],
+      "guide": [
+       "yannisp"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "nikosp",
+       "yannisp"
+      ]
+     }
+    },
+    {
+     "field": "prerequisites_recommended",
+     "values": {
+      "guide": [],
+      "website": [
+       "ΕΠ08"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": null,
+      "website": "3-1-0",
+      "assignments": [
+       "3-0-1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ23",
+   "title": "Ανάλυση Εικόνας και Τεχνητή Όραση",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep23",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": "nobody_named",
+      "guide": [
+       "imademlis"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "imademlis"
+      ]
+     }
+    },
+    {
+     "field": "prerequisites_recommended",
+     "values": {
+      "guide": [
+       "Κ32"
+      ],
+      "website": []
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-0-1",
+      "website": "4-0-0",
+      "assignments": [
+       "2-1-0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ24",
+   "title": "Μικροοικονομική Ανάλυση",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep24",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "dkats"
+      ],
+      "assignments_or_guide": []
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "dkats"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΕΠ25",
+   "title": "Ενισχυτική Μηχανική Μάθηση και Στοχαστικά Παίγνια",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ep25",
+   "deviations": [
+    {
+     "field": "code",
+     "note": "The spreadsheet uses another code for this title.",
+     "values": {
+      "assignments": [
+       "ΕΠ22β"
+      ],
+      "guide": "ΕΠ25"
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "4-0-0",
+      "website": "4-0-0",
+      "assignments": [
+       "3-0-0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ02",
+   "title": "Γραφικά",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp02",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "theotheo"
+      ],
+      "assignments_or_guide": [
+       "miltos",
+       "theotheo"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "theotheo"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Γραφικά",
+      "website": "Γραφικά Ι"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ03",
+   "title": "Επιστημονικοί Υπολογισμοί (Αριθμητική Γραμμική Άλγεβρα)",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp03",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "ftzaf"
+      ],
+      "assignments_or_guide": [
+       "malouka"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "ftzaf"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Επιστημονικοί Υπολογισμοί (Αριθμητική Γραμμική Άλγεβρα)",
+      "website": "Επιστημονικοί Υπολογισμοί"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ04",
+   "title": "Παράλληλα Συστήματα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp04",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "cotronis"
+      ],
+      "assignments_or_guide": [
+       "vkarakos"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "cotronis"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ05",
+   "title": "Κρυπτογραφία",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp05",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "pchaidos"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ08",
+   "title": "Θεωρία Αριθμών",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp08",
+   "deviations": [
+    {
+     "field": "offered",
+     "note": "The guide's tables and its schedule disagree.",
+     "values": {
+      "guide_tables": "not_offered",
+      "guide_schedule": "offered",
+      "assignments": "nobody_named"
+     }
+    },
+    {
+     "field": "semester_assignments",
+     "values": {
+      "guide": [
+       8
+      ],
+      "assignments": [
+       7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ09",
+   "title": "Αλγοριθμική Επιχειρησιακή Έρευνα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp09",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "vassilis"
+      ],
+      "assignments_or_guide": [
+       "folga"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "vassilis"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ10",
+   "title": "Θεωρία Γραφημάτων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp10",
+   "deviations": [
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "sgk"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ11",
+   "title": "Υπολογιστική Γεωμετρία",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp11",
+   "deviations": [
+    {
+     "field": "offered",
+     "note": "The guide's tables and its schedule disagree.",
+     "values": {
+      "guide_tables": "not_offered",
+      "guide_schedule": "offered",
+      "assignments": "nobody_named"
+     }
+    },
+    {
+     "field": "prerequisites_required",
+     "values": {
+      "guide": [],
+      "website": [
+       "Κ17"
+      ]
+     }
+    },
+    {
+     "field": "prerequisites_recommended",
+     "values": {
+      "guide": [
+       "Κ17"
+      ],
+      "website": []
+     }
+    },
+    {
+     "field": "semester_assignments",
+     "values": {
+      "guide": [
+       8
+      ],
+      "assignments": [
+       7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ12",
+   "title": "Προηγμένα Θέματα Αλγορίθμων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp12",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "vasilisnak"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ14",
+   "title": "Γραμμική και μη Γραμμική Βελτιστοποίηση",
+   "page": null,
+   "deviations": [
+    {
+     "field": "semester_assignments",
+     "values": {
+      "guide": [
+       8
+      ],
+      "assignments": [
+       7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ16β",
+   "title": "Αλγόριθμοι- Θεμελιώσεις Μηχανικής Μάθησης",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/2521",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "optas"
+      ]
+     }
+    },
+    {
+     "field": "english",
+     "note": "No English version of the page.",
+     "values": {
+      "website": "missing"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ16δ",
+   "title": "Ειδικά Θέματα Θεωρητικής Πληροφορικής: Αλγόριθμοι Δομικής Βιοπληροφορικής",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp16d",
+   "deviations": [
+    {
+     "field": "pages",
+     "note": "On the website, not in the guide.",
+     "values": {
+      "website": "Ειδικά Θέματα Θεωρητικής Πληροφορικής: Αλγόριθμοι Δομικής Βιοπληροφορικής"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ18",
+   "title": "Προηγμένοι Επιστημονικοί Υπολογισμοί",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp18",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "ftzaf"
+      ],
+      "assignments_or_guide": [
+       "ftzaf",
+       "nmis"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "ftzaf"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ19",
+   "title": "Παράλληλοι Αλγόριθμοι",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp19",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "ftzaf"
+      ],
+      "assignments_or_guide": [
+       "malouka"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "ftzaf"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "prerequisites_recommended",
+     "values": {
+      "guide": [
+       "Κ17"
+      ],
+      "website": [
+       "ΘΠ04",
+       "Κ17"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ20",
+   "title": "Υπολογιστική Πολυπλοκότητα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp20",
+   "deviations": [
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "arcgian"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ21",
+   "title": "Σημασιολογία Γλωσσών Προγραμματισμού",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp16a",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "optas"
+      ],
+      "assignments_or_guide": [
+       "prondo"
+      ]
+     }
+    },
+    {
+     "field": "code",
+     "note": "The spreadsheet uses another code for this title.",
+     "values": {
+      "assignments": [
+       "ΘΠ16α"
+      ],
+      "guide": "ΘΠ21"
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "optas"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ23",
+   "title": "Υπολογιστική Θεωρία Μηχανικής Μάθησης",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/thp23",
+   "deviations": [
+    {
+     "field": "english",
+     "note": "No English version of the page.",
+     "values": {
+      "website": "missing"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΘΠ24",
+   "title": "Αλγοριθμική Επίλυση Προβλημάτων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/2304",
+   "deviations": [
+    {
+     "field": "english",
+     "note": "No English version of the page.",
+     "values": {
+      "website": "missing"
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ01",
+   "title": "Ανάλυση Ι",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k01",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "cheliotis"
+      ],
+      "guide": [
+       "trevezas"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "cheliotis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ02",
+   "title": "Λογική Σχεδίαση",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k02",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "paschalis"
+      ],
+      "assignments_or_guide": [
+       "denis",
+       "paschalis"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-1-0",
+      "website": "3-1-0",
+      "assignments": [
+       "4-0-0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ02ε",
+   "title": "Εργαστήριο Λογικής Σχεδίασης",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k02e",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "paschalis"
+      ],
+      "assignments_or_guide": [
+       "denis",
+       "paschalis"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "paschalis"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ03",
+   "title": "Γραμμική Άλγεβρα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k03",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "vasilisnak"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-2-0",
+      "website": "4-0-0",
+      "assignments": [
+       "3-2-0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ04",
+   "title": "Εισαγωγή στον Προγραμματισμό",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k04",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "denis",
+       "kakiap",
+       "miltos",
+       "nikosp",
+       "takis",
+       "thanassis"
+      ],
+      "guide": [
+       "miltos",
+       "nikosp",
+       "takis",
+       "thanassis"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "takis",
+       "thanassis"
+      ],
+      "assignments_or_guide": [
+       "denis",
+       "kakiap",
+       "miltos",
+       "nikosp",
+       "takis",
+       "thanassis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ06",
+   "title": "Ανάλυση ΙΙ",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k06",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "chalikias"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ08",
+   "title": "Δομές Δεδομένων και Τεχν. Προγραμματισμού",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k08",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "cotronis",
+       "kostasc",
+       "koubarak"
+      ],
+      "assignments_or_guide": [
+       "kostasc",
+       "koubarak",
+       "miltos",
+       "paskalis"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "kostasc",
+       "koubarak"
+      ],
+      "website_en": [
+       "cotronis",
+       "kostasc",
+       "koubarak"
+      ]
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Δομές Δεδομένων και Τεχν. Προγραμματισμού",
+      "website": "Δομές Δεδομένων και Τεχνικές Προγραμματισμού"
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ09",
+   "title": "Διακριτά Μαθηματικά",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k09",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "arcgian",
+       "ihamod",
+       "optas"
+      ],
+      "assignments_or_guide": [
+       "ihamod",
+       "pchaidos"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "arcgian",
+       "ihamod",
+       "optas"
+      ],
+      "website_en": [
+       "ihamod"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ10",
+   "title": "Αντικειμενοστραφής Προγραμματισμός",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k10",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "akolovou",
+       "izambo"
+      ],
+      "assignments_or_guide": [
+       "akolovou",
+       "izambo",
+       "nikosp"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ11",
+   "title": "Σήματα και Συστήματα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k11",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "d-varoutas",
+       "mathio",
+       "yannisp"
+      ],
+      "assignments_or_guide": [
+       "kmargellos",
+       "lygizou"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "d-varoutas",
+       "yannisp"
+      ],
+      "website_en": [
+       "d-varoutas",
+       "mathio"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ11ε",
+   "title": "Εργαστήριο Κυκλωμάτων και Συστημάτων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k11e",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "florias"
+      ]
+     }
+    },
+    {
+     "field": "prerequisites_recommended",
+     "values": {
+      "guide": [],
+      "website": [
+       "Κ12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ12",
+   "title": "Ηλεκτρομαγνητισμός, Οπτική, Σύγχρονη Φυσική",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k12",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "d-varoutas"
+      ],
+      "assignments_or_guide": [
+       "arischip",
+       "dsyvridi"
+      ]
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Ηλεκτρομαγνητισμός, Οπτική, Σύγχρονη Φυσική",
+      "website": "Ηλεκτρομαγνητισμός – Οπτική και Σύγχρονη Φυσική"
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "4-4-0",
+      "website": "6-2-0",
+      "assignments": [
+       "6-2-0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ13",
+   "title": "Πιθανότητες και Στατιστική",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k13",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "optas"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ14",
+   "title": "Αρχιτεκτονική Υπολογιστών Ι",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k14",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "dgizop",
+       "paschalis"
+      ],
+      "assignments_or_guide": [
+       "dgizop"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "dgizop"
+      ],
+      "website_en": [
+       "paschalis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ15",
+   "title": "Αριθμητική Ανάλυση",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k15",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "ftzaf",
+       "nmis"
+      ],
+      "assignments_or_guide": [
+       "malouka"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-1-1",
+      "website": "3-1-1",
+      "assignments": [
+       "4-1-0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ16",
+   "title": "Δίκτυα Επικοινωνιών Ι",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k16",
+   "deviations": [
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "avaios",
+       "ioannis"
+      ],
+      "website_en": [
+       "avaios"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ16ε",
+   "title": "Εργαστήριο Δικτύων Επικοινωνιών Ι",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k16e",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "avaios"
+      ],
+      "assignments_or_guide": [
+       "avaios",
+       "ioannis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ17",
+   "title": "Αλγόριθμοι και Πολυπλοκότητα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k17",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "emiris",
+       "nmis",
+       "vassilis"
+      ],
+      "assignments_or_guide": [
+       "arcgian",
+       "folga"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "emiris",
+       "nmis",
+       "vassilis"
+      ],
+      "website_en": [
+       "nmis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ18",
+   "title": "Υλοποίηση Συστημάτων Βάσεων Δεδομένων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k18",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "ad",
+       "kakiap"
+      ],
+      "guide": [
+       "ad"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "dg",
+       "yannis"
+      ],
+      "assignments_or_guide": [
+       "ad",
+       "kakiap"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "dg"
+      ],
+      "website_en": [
+       "yannis"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-1-0",
+      "website": "3-1-0",
+      "assignments": [
+       "3-1-1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ19",
+   "title": "Ηλεκτρονική",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k19",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "dsyvridi"
+      ],
+      "assignments_or_guide": [
+       "dsyvridi",
+       "tnikas"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "dsyvridi"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ19ε",
+   "title": "Εργαστήριο Ηλεκτρονικής",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k19e",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "tnikas"
+      ]
+     }
+    },
+    {
+     "field": "prerequisites_required",
+     "values": {
+      "guide": [],
+      "website": [
+       "Κ11ε"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ20α",
+   "title": "Μαθηματικά Πληροφορικής",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k20a",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "folga",
+       "sgk"
+      ],
+      "guide": [
+       "sgk"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "sgk"
+      ],
+      "assignments_or_guide": [
+       "folga",
+       "sgk"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "sgk"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ20β",
+   "title": "Εφαρμοσμένα Μαθηματικά",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k20b",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "malouka"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ21",
+   "title": "Συστήματα Επικοινωνιών",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k21",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "mathio"
+      ],
+      "assignments_or_guide": [
+       "ctsinos",
+       "lygizou"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ22",
+   "title": "Λειτουργικά Συστήματα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k22",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "ad",
+       "shadj"
+      ],
+      "assignments_or_guide": [
+       "paskalis",
+       "shadj",
+       "vatlidak"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "ad",
+       "shadj"
+      ],
+      "website_en": [
+       "shadj"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "4-0-2",
+      "website": "4-0-1",
+      "assignments": [
+       "4-0-2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ23α",
+   "title": "Ανάπτυξη Λογισμικού για Πληροφοριακά Συστήματα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k23a",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "paskalis",
+       "vatlidak",
+       "yannis"
+      ],
+      "guide": [
+       "nikosp",
+       "vatlidak"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "yannis"
+      ],
+      "assignments_or_guide": [
+       "paskalis",
+       "vatlidak",
+       "yannis"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "yannis"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "1-0-5",
+      "website": "1-4-1",
+      "assignments": [
+       "4-0-3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ23β",
+   "title": "Ανάπτυξη Λογισμικού για Συστήματα Δικτύων και Τηλεπικοινωνιών",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k23b",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "nancy"
+      ],
+      "assignments_or_guide": [
+       "balaoura",
+       "nancy"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "nancy"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-0-3",
+      "website": "1-4-1",
+      "assignments": [
+       "3-0-3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ23γ",
+   "title": "Ανάπτυξη Λογισμικού για Αλγοριθμικά Προβλήματα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k23g",
+   "deviations": [
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "emiris",
+       "ihamod"
+      ],
+      "website_en": [
+       "ihamod"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "1-2-1",
+      "website": "1-0-3",
+      "assignments": [
+       "1-2-1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ23δ",
+   "title": "Ανάπτυξη Υλικού- Λογισμικού για Ενσωματωμένα Συστήματα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k23d",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "eliasm"
+      ],
+      "guide": "not_in_schedule"
+     }
+    },
+    {
+     "field": "offered",
+     "values": {
+      "guide_schedule": "missing",
+      "assignments": "offered"
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "eliasm"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ24",
+   "title": "Προγραμματισμός Συστήματος",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k24",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "antoulas",
+       "mema"
+      ],
+      "assignments_or_guide": [
+       "antoulas",
+       "mema",
+       "nikosp"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "antoulas",
+       "mema"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "4-0-1",
+      "website": "4-0-0",
+      "assignments": [
+       "4-0-1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ25",
+   "title": "Θεωρία Υπολογισμού",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k25",
+   "deviations": [
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "prondo"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ29",
+   "title": "Σχεδίαση και Χρήση Βάσεων Δεδομένων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k29",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "ad",
+       "akolovou",
+       "kakiap",
+       "miltos",
+       "yannis"
+      ],
+      "guide": [
+       "ad",
+       "akolovou",
+       "miltos",
+       "yannis"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "akolovou",
+       "mroussou",
+       "yannis"
+      ],
+      "assignments_or_guide": [
+       "ad",
+       "akolovou",
+       "kakiap",
+       "miltos",
+       "yannis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ30",
+   "title": "Αρχιτεκτονική Υπολογιστών ΙΙ",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k30",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "dgizop",
+       "paschalis"
+      ],
+      "assignments_or_guide": [
+       "dgizop"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "dgizop"
+      ],
+      "website_en": [
+       "paschalis"
+      ]
+     }
+    },
+    {
+     "field": "specialisations",
+     "values": {
+      "guide": {
+       "S4": "mandatory"
+      },
+      "website": {
+       "S3": "basic",
+       "S4": "mandatory"
+      }
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-1-1",
+      "website": "3-1-1",
+      "assignments": [
+       "4-0-2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ31",
+   "title": "Μεταγλωττιστές",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k31",
+   "deviations": [
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "smaragd"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "specialisations",
+     "values": {
+      "guide": {
+       "S3": "mandatory"
+      },
+      "website": {
+       "S3": "mandatory",
+       "S4": "basic"
+      }
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "4-1-0",
+      "website": "4-1-0",
+      "assignments": [
+       "3-1-0"
+      ]
+     }
+    },
+    {
+     "field": "semester_assignments",
+     "values": {
+      "guide": [
+       6
+      ],
+      "assignments": [
+       8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ32",
+   "title": "Ψηφιακή Επεξεργασία Σήματος",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k32",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "kmargellos",
+       "lygizou"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "4-0-1",
+      "website": "4-0-1",
+      "assignments": [
+       "3-0-2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ33",
+   "title": "Δίκτυα Επικοινωνιών ΙΙ",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k33",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "merakos"
+      ],
+      "assignments_or_guide": [
+       "kchristodou"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "merakos"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ34",
+   "title": "Διαχείριση Δικτύων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k34",
+   "deviations": [
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "nancy"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "Κ35",
+   "title": "Θεωρία Πληροφορίας (Θεωρία Πληροφορίας και Κωδίκων)",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/k35",
+   "deviations": [
+    {
+     "field": "title",
+     "values": {
+      "guide": "Θεωρία Πληροφορίας (Θεωρία Πληροφορίας και Κωδίκων)",
+      "website": "Θεωρία Πληροφορίας"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ02",
+   "title": "Τεχνητή Νοημοσύνη Ι",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys02",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "koubarak",
+       "takis"
+      ],
+      "assignments_or_guide": [
+       "koubarak"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "koubarak"
+      ],
+      "website_en": [
+       "koubarak",
+       "takis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ03",
+   "title": "Σχεδίαση Ψηφιακών Συστημάτων VHDL",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys03",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "paschalis"
+      ],
+      "assignments_or_guide": [
+       "denis",
+       "paschalis"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "paschalis"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-0-1",
+      "website": "3-0-1",
+      "assignments": [
+       "2-0-2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ04",
+   "title": "Ανάλυση/Σχεδίαση Συστημάτων Λογισμικού",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys04",
+   "deviations": [
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "atsalga"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "prerequisites_required",
+     "values": {
+      "guide": [],
+      "website": [
+       "Κ10"
+      ]
+     }
+    },
+    {
+     "field": "prerequisites_recommended",
+     "values": {
+      "guide": [
+       "Κ10"
+      ],
+      "website": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ05",
+   "title": "Λογικός Προγραμματισμός",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys05",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "takis"
+      ],
+      "guide": [
+       "izambo",
+       "takis"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "izambo",
+       "takis"
+      ],
+      "assignments_or_guide": [
+       "takis"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "izambo",
+       "takis"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ07",
+   "title": "Πληροφοριακά Συστήματα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys07",
+   "deviations": [
+    {
+     "field": "specialisations",
+     "values": {
+      "guide": {
+       "S3": "basic"
+      },
+      "website": {}
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "2-1-0",
+      "website": "3-1-0",
+      "assignments": [
+       "2-1-0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ08",
+   "title": "Επικοινωνία Ανθρώπου Μηχανής",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys08",
+   "deviations": [
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-1-1",
+      "website": "3-1-0",
+      "assignments": [
+       "3-1-1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ09",
+   "title": "Τεχνολογία Λογισμικού",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys09",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "thanassis",
+       "vatlidak"
+      ],
+      "guide": "not_in_schedule"
+     }
+    },
+    {
+     "field": "offered",
+     "values": {
+      "guide_schedule": "missing",
+      "assignments": "offered"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ10",
+   "title": "Διδακτική της Πληροφορικής",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys10",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "rgog"
+      ],
+      "assignments_or_guide": [
+       "leda",
+       "rgog"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "rgog"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "2-0-1",
+      "website": "2-0-2",
+      "assignments": [
+       "2-0-2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ11",
+   "title": "Τεχνικές Εξόρυξης Δεδομένων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys11",
+   "deviations": [
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "akolovou",
+       "dg"
+      ],
+      "website_en": [
+       "akolovou"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "3-1-1",
+      "website": "3-1-0",
+      "assignments": [
+       "3-1-1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ12",
+   "title": "Καινοτομία και Επιχειρηματικότητα",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys12",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "tolidis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ15",
+   "title": "Τεχνολογίες της Πληροφορίας και των Επικοινωνιών στη Μάθηση (Πληροφορική & Εκπαίδευση)",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys15",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "rgog"
+      ],
+      "assignments_or_guide": [
+       "leda",
+       "rgog"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "rgog"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Τεχνολογίες της Πληροφορίας και των Επικοινωνιών στη Μάθηση (Πληροφορική & Εκπαίδευση)",
+      "website": "Τεχνολογίες της Πληροφορίας και των Επικοινωνιών (ΤΠΕ) στη Μάθηση"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ16α",
+   "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Υπολογιστικά Συστήματα Μεγάλης Κλίμακας",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys16a",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "dgizop",
+       "vkarakos"
+      ]
+     }
+    },
+    {
+     "field": "code",
+     "note": "The spreadsheet uses another code for this title.",
+     "values": {
+      "assignments": [
+       "ΥΣ16"
+      ],
+      "guide": "ΥΣ16α"
+     }
+    },
+    {
+     "field": "english",
+     "note": "No English version of the page.",
+     "values": {
+      "website": "missing"
+     }
+    },
+    {
+     "field": "prerequisites_recommended",
+     "values": {
+      "guide": [],
+      "website": [
+       "Κ22",
+       "Κ30"
+      ]
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": null,
+      "website": "3-1-0",
+      "assignments": [
+       "3-0-1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ16β",
+   "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Αξιόπιστα Συστήματα Λογισμικού",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/3230",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": "no_row",
+      "guide": [
+       "vatlidak"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "vatlidak"
+      ]
+     }
+    },
+    {
+     "field": "pages",
+     "note": "More than one published page has this code.",
+     "values": {
+      "website": [
+       "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών – Τεχνολογίες Γνώσεων (/studies/undergraduate/courses/ys16b)",
+       "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Αξιόπιστα Συστήματα Λογισμικού (/studies/undergraduate/courses/3230)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ16γ",
+   "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Βιοπληροφορική και Υπολογιστική Γονιδιωματική",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys16g",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "nikosp"
+      ]
+     }
+    },
+    {
+     "field": "code",
+     "note": "The spreadsheet uses another code for this title.",
+     "values": {
+      "assignments": [
+       "no code"
+      ],
+      "guide": "ΥΣ16γ"
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": null,
+      "website": "3-1-0",
+      "assignments": [
+       "3-0-1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ17",
+   "title": "Ηλεκτρονική Διακυβέρνηση",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys17",
+   "deviations": [
+    {
+     "field": "prerequisites_required",
+     "values": {
+      "guide": [
+       "Κ10"
+      ],
+      "website": []
+     }
+    },
+    {
+     "field": "prerequisites_recommended",
+     "values": {
+      "guide": [],
+      "website": [
+       "Κ29"
+      ]
+     }
+    },
+    {
+     "field": "semester_assignments",
+     "values": {
+      "guide": [
+       7
+      ],
+      "assignments": [
+       8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ18",
+   "title": "Ασύρματα Δίκτυα Αισθητήρων",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys18",
+   "deviations": [
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "shadj"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ19",
+   "title": "Τεχνητή Νοημοσύνη ΙΙ",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys19",
+   "deviations": [
+    {
+     "field": "offered",
+     "note": "The guide's tables and its schedule disagree.",
+     "values": {
+      "guide_tables": "not_offered",
+      "guide_schedule": "offered",
+      "assignments": "assigned"
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "koubarak"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "title",
+     "values": {
+      "guide": "Τεχνητή Νοημοσύνη ΙΙ",
+      "website": "Τεχνητή Νοημοσύνη ΙΙ (Βαθιά Μηχανική Μάθηση για την Επεξεργασία Φυσικής Γλώσσας)"
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ20",
+   "title": "Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys20",
+   "deviations": [
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "tympas"
+      ]
+     }
+    },
+    {
+     "field": "semester_assignments",
+     "values": {
+      "guide": [
+       8
+      ],
+      "assignments": [
+       6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ21",
+   "title": "Σχολική Τάξη και Μικροδιδασκαλία",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys21",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": [
+       "leda",
+       "rgog"
+      ],
+      "guide": [
+       "rgog"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "rgog"
+      ],
+      "assignments_or_guide": [
+       "leda",
+       "rgog"
+      ]
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "rgog"
+      ],
+      "website_en": []
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ22",
+   "title": "Ψηφιακή Προσβασιμότητα & Υποστηρικτικές Τεχνολογίες Πληροφορικής",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/ys22",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": "not_offered",
+      "guide": [
+       "koupe",
+       "pino"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [
+       "koupe"
+      ],
+      "assignments_or_guide": []
+     }
+    },
+    {
+     "field": "offered",
+     "values": {
+      "guide_schedule": "offered",
+      "assignments": "not_offered"
+     }
+    },
+    {
+     "field": "language",
+     "note": "Greek and English profiles list different staff.",
+     "values": {
+      "website_el": [
+       "koupe"
+      ],
+      "website_en": []
+     }
+    },
+    {
+     "field": "hours",
+     "note": "Theory-tutorial-lab.",
+     "values": {
+      "guide": "2-0-2",
+      "website": "2-0-2",
+      "assignments": [
+       "2-0-1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "ΥΣ24",
+   "title": "Σχεδίαση & Χρήση Περιβαλλόντων η- Μάθησης",
+   "page": "https://di.uoa.gr/studies/undergraduate/courses/2830",
+   "deviations": [
+    {
+     "field": "instructors",
+     "values": {
+      "assignments": "no_row",
+      "guide": [
+       "rgog"
+      ]
+     }
+    },
+    {
+     "field": "website_instructors",
+     "values": {
+      "website": [],
+      "assignments_or_guide": [
+       "rgog"
+      ]
+     }
+    },
+    {
+     "field": "english",
+     "note": "No English version of the page.",
+     "values": {
+      "website": "missing"
+     }
+    }
+   ]
+  }
+ ],
+ "spreadsheet_rows_without_a_course": [
+  {
+   "division": "Β",
+   "row": 36,
+   "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Τεχνολογίες Γνώσεων",
+   "status": "not_offered"
+  },
+  {
+   "division": "Β",
+   "row": 37,
+   "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Αναπαράσταση Γνώσης και Συλλογιστική",
+   "status": "not_offered"
+  }
+ ]
+}

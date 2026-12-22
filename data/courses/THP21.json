@@ -17,5 +17,8 @@
   "specialization_roles": {
     "S1": "basic",
     "S2": "basic"
-  }
+  },
+  "instructors": [
+    "Π. Ροντογιάννης"
+  ]
 }

@@ -23,5 +23,8 @@
   "specialization_roles": {
     "S3": "basic"
   },
-  "offered_this_year": false
+  "instructors": [
+    "Ε. Ατλιδάκης",
+    "Α. Αυγερινός"
+  ]
 }

@@ -1,0 +1,33 @@
+{
+  "decided": "2026-12-22",
+  "rules": {
+    "instructors": "The division spreadsheets win. If one source names nobody, use the other.",
+    "semester": "The guide wins, except where listed below.",
+    "hours": "The guide wins.",
+    "code": "The guide wins.",
+    "not_offered": "A course that is not offered this year is never removed."
+  },
+  "courses": {
+    "ΓΠ05": {
+      "title": "Διοίκηση Έργων και Τεχνικές Παρουσίασης και Συγγραφής Επιστημονικών Εκθέσεων"
+    },
+    "ΕΠ20": {
+      "offered_this_year": true,
+      "semester": [
+        6
+      ]
+    },
+    "ΘΠ08": {
+      "offered_this_year": false
+    },
+    "ΘΠ11": {
+      "offered_this_year": false
+    },
+    "ΥΣ19": {
+      "offered_this_year": true
+    },
+    "ΥΣ22": {
+      "offered_this_year": false
+    }
+  }
+}

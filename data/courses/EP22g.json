@@ -1,0 +1,21 @@
+{
+  "code": "ΕΠ22γ",
+  "title": {
+    "el": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κυματοδηγοί, Γραμμές Μεταφοράς και Οπτικές Ίνες"
+  },
+  "category": "optional",
+  "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "ects": 4.0,
+  "semester": [
+    8
+  ],
+  "direction": null,
+  "notes": "Special-topics course: the guide gives hours only for the ΕΠ22 family, and ECTS as 4/6.",
+  "instructors": [
+    "Α. Τσίπουρας"
+  ]
+}

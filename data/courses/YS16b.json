@@ -1,0 +1,21 @@
+{
+  "code": "ΥΣ16β",
+  "title": {
+    "el": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Αξιόπιστα Συστήματα Λογισμικού"
+  },
+  "category": "optional",
+  "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "ects": 4.0,
+  "semester": [
+    8
+  ],
+  "direction": null,
+  "notes": "Special-topics course: the guide gives hours only for the ΥΣ16 family, and ECTS as 4/6.",
+  "instructors": [
+    "Ε. Ατλιδάκης"
+  ]
+}

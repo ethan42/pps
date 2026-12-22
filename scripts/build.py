@@ -23,6 +23,7 @@ def load(path: Path) -> dict:
 
 def main() -> None:
     bundle = {
+        "people": load(DATA / "people.json"),
         "program": load(DATA / "program.json"),
         "specializations": [load(p) for p in sorted((DATA / "specializations").glob("*.json"))],
         "courses": [load(p) for p in sorted((DATA / "courses").glob("*.json"))],

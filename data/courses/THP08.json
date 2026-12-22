@@ -11,7 +11,7 @@
   },
   "ects": 6.0,
   "semester": [
-    7
+    8
   ],
   "direction": null,
   "prerequisites": [
@@ -20,7 +20,5 @@
       "type": "required"
     }
   ],
-  "instructors": [
-    "Π. Ρούπα"
-  ]
+  "offered_this_year": false
 }
