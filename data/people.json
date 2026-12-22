@@ -1,0 +1,888 @@
+[
+  {
+    "id": "ad",
+    "name": {
+      "el": "Δελής Αλέξης",
+      "en": "Delis Alex"
+    },
+    "named_as": [
+      "Α. Δελής",
+      "ΔΕΛΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/ad",
+    "website_id": 204
+  },
+  {
+    "id": "akolovou",
+    "name": {
+      "el": "Κολοβού Αθανασία",
+      "en": "Kolovou Athanasia"
+    },
+    "named_as": [
+      "Α. Κολοβού",
+      "ΚΟΛΟΒΟΥ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/akolovou",
+    "website_id": 207
+  },
+  {
+    "id": "alexandg",
+    "name": {
+      "el": "Αλεξανδρόπουλος Γεώργιος",
+      "en": "Alexandropoulos George"
+    },
+    "named_as": [
+      "ΑΛΕΞΑΝΔΡΟΠΟΥΛΟΣ",
+      "Γ. Αλεξανδρόπουλος"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/alexandg",
+    "website_id": 188
+  },
+  {
+    "id": "antoulas",
+    "name": {
+      "el": "Ντούλας Αλέξανδρος",
+      "en": "Ntoulas Alexandros"
+    },
+    "named_as": [
+      "Α. Ντούλας",
+      "ΝΤΟΥΛΑΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/antoulas",
+    "website_id": 173
+  },
+  {
+    "id": "arcgian",
+    "name": {
+      "el": "Γιαννοπούλου Αρχοντία",
+      "en": "Giannopoulou Archontia"
+    },
+    "named_as": [
+      "Α. Γιαννοπούλου",
+      "ΓΙΑΝΝΟΠΟΥΛΟΥ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/arcgian",
+    "website_id": 328
+  },
+  {
+    "id": "arischip",
+    "name": {
+      "el": "Τσίπουρας Αριστείδης",
+      "en": "Tsipouras Aris"
+    },
+    "named_as": [
+      "Α. Τσίπουρας",
+      "ΤΣΙΠΟΥΡΑΣ Α"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/arischip",
+    "website_id": 219
+  },
+  {
+    "id": "atsalga",
+    "name": {
+      "el": "Τσαλγατίδου Αφροδίτη",
+      "en": "Tsalgatidou Aphrodite"
+    },
+    "named_as": [
+      "Α. Τσαλγατίδου",
+      "ΤΣΑΛΓΑΤΙΔΟΥ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/atsalga",
+    "website_id": 182
+  },
+  {
+    "id": "avaios",
+    "name": {
+      "el": "Βάιος Νάσος",
+      "en": "Vaios Athanasios (Nasos)"
+    },
+    "named_as": [
+      "Α. Βάιος",
+      "ΒΑΙΟΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/avaios",
+    "website_id": 47
+  },
+  {
+    "id": "balaoura",
+    "name": {
+      "el": "Μπαλαούρας Παντελής",
+      "en": "Mpalaouras Pantelis"
+    },
+    "named_as": [
+      "ΜΠΑΛΑΟΥΡΑΣ",
+      "Π. Μπαλαούρας"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/balaoura",
+    "website_id": 212
+  },
+  {
+    "id": "chalikias",
+    "name": {
+      "el": "Χαλικιάς Γ."
+    },
+    "named_as": [
+      "Γ. Χαλικιάς",
+      "ΧΑΛΙΚΙΑΣ"
+    ],
+    "profile_url": null
+  },
+  {
+    "id": "cheliotis",
+    "name": {
+      "el": "Χελιώτης"
+    },
+    "named_as": [
+      "ΧΕΛΙΩΤΗΣ",
+      "Χελιώτης"
+    ],
+    "profile_url": null
+  },
+  {
+    "id": "cotronis",
+    "name": {
+      "el": "Κοτρώνης Ιωάννης",
+      "en": "Cotronis Yiannis"
+    },
+    "profile_url": "https://di.uoa.gr/staff/cotronis",
+    "website_id": 232
+  },
+  {
+    "id": "ctsinos",
+    "name": {
+      "el": "Τσίνος Χρήστος",
+      "en": "Tsinos Christos"
+    },
+    "named_as": [
+      "Tσίνος",
+      "Χρ. Τσίνος"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/ctsinos",
+    "website_id": 3159
+  },
+  {
+    "id": "d-varoutas",
+    "name": {
+      "el": "Βαρουτάς Δημήτρης (αποβιώσας)",
+      "en": "Varoutas Dimitris (deceased)"
+    },
+    "profile_url": "https://di.uoa.gr/staff/d-varoutas",
+    "website_id": 119
+  },
+  {
+    "id": "denis",
+    "name": {
+      "el": "Βασιλόπουλος Διονύσης",
+      "en": "Vasilopoulos Dionisis"
+    },
+    "named_as": [
+      "ΒΑΣΙΛΟΠΟΥΛΟΣ",
+      "Δ. Βασιλόπουλος"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/denis",
+    "website_id": 270
+  },
+  {
+    "id": "dg",
+    "name": {
+      "el": "Γουνόπουλος Δημήτριος",
+      "en": "Gunopulos Dimitrios"
+    },
+    "named_as": [
+      "ΓΟΥΝΟΠΟΥΛΟΣ",
+      "Δ. Γουνόπουλος"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/dg",
+    "website_id": 46
+  },
+  {
+    "id": "dgizop",
+    "name": {
+      "el": "Γκιζόπουλος Δημήτριος",
+      "en": "Gizopoulos Dimitris"
+    },
+    "named_as": [
+      "ΓΚΙΖΟΠΟΥΛΟΣ",
+      "Δ. Γκιζόπουλος"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/dgizop",
+    "website_id": 197
+  },
+  {
+    "id": "dkats",
+    "name": {
+      "el": "Κατσιάνης Δημήτριος",
+      "en": "Katsianis Dimitrios"
+    },
+    "profile_url": "https://di.uoa.gr/staff/dkats",
+    "website_id": 206
+  },
+  {
+    "id": "dsyvridi",
+    "name": {
+      "el": "Συβρίδης Δημήτριος",
+      "en": "Syvridis Dimitris"
+    },
+    "named_as": [
+      "Δ. Συβρίδης",
+      "ΣΥΒΡΙΔΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/dsyvridi",
+    "website_id": 179
+  },
+  {
+    "id": "eliasm",
+    "name": {
+      "el": "Μανωλάκος Ηλίας",
+      "en": "Manolakos Elias"
+    },
+    "named_as": [
+      "ΜΑΝΩΛΑΚΟΣ",
+      "Η. Μανωλάκος"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/eliasm",
+    "website_id": 169
+  },
+  {
+    "id": "emiris",
+    "name": {
+      "el": "Εμίρης Ιωάννης",
+      "en": "Emiris Ioannis"
+    },
+    "named_as": [
+      "ΕΜΙΡΗΣ",
+      "Ι. Εμίρης"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/emiris",
+    "website_id": 199
+  },
+  {
+    "id": "florias",
+    "name": {
+      "el": "Φλωριάς Ευάγγελος",
+      "en": "Florias Evangelos"
+    },
+    "named_as": [
+      "Ε. Φλωριάς",
+      "ΦΛΩΡΙΑΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/florias",
+    "website_id": 273
+  },
+  {
+    "id": "folga",
+    "name": {
+      "el": "Φουρτουνέλλη Όλγα",
+      "en": "Fourtounelli Olga"
+    },
+    "named_as": [
+      "Ο. Φουρτουνέλλη",
+      "ΦΟΥΡΤΟΥΝΕΛΛΗ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/folga",
+    "website_id": 220
+  },
+  {
+    "id": "ftzaf",
+    "name": {
+      "el": "Τζαφέρης Φίλιππος",
+      "en": "Tzaferis Filippos"
+    },
+    "named_as": [
+      "ΤΖΑΦΕΡΗΣ",
+      "Φ. Τζαφέρης"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/ftzaf",
+    "website_id": 181
+  },
+  {
+    "id": "gtkanellos",
+    "name": {
+      "el": "Κανέλλος Γεώργιος",
+      "en": "Kanellos George"
+    },
+    "named_as": [
+      "Γ. Κανέλλος",
+      "ΚΑΝΕΛΛΟΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/gtkanellos",
+    "website_id": 1745
+  },
+  {
+    "id": "ihamod",
+    "name": {
+      "el": "Χαμόδρακας Ιωάννης",
+      "en": "Chamodrakas Ioannis"
+    },
+    "named_as": [
+      "Ι. Χαμόδρακας",
+      "ΧΑΜΟΔΡΑΚΑΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/ihamod",
+    "website_id": 221
+  },
+  {
+    "id": "imademlis",
+    "name": {
+      "el": "Μαδεμλής Ιωάννης",
+      "en": "Mademlis Ioannis"
+    },
+    "named_as": [
+      "Ι. Μαδεμλής"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/imademlis",
+    "website_id": 2848
+  },
+  {
+    "id": "ioannis",
+    "name": {
+      "el": "Σταυρακάκης Ιωάννης",
+      "en": "Stavrakakis Ioannis"
+    },
+    "named_as": [
+      "Ι. Σταυρακάκης",
+      "ΣΤΑΥΡΑΚΑΚΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/ioannis",
+    "website_id": 178
+  },
+  {
+    "id": "izambo",
+    "name": {
+      "el": "Καράλη Ιζαμπώ",
+      "en": "Karali Isambo"
+    },
+    "named_as": [
+      "Ι. Καράλη",
+      "ΚΑΡΑΛΗ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/izambo",
+    "website_id": 124
+  },
+  {
+    "id": "kakiap",
+    "name": {
+      "el": "Παναγίδη Κάκια",
+      "en": "Panagidi Kakia"
+    },
+    "named_as": [
+      "ΠΑΝΑΓΙΔΗ",
+      "Κ. Παναγίδη"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/kakiap",
+    "website_id": 2828
+  },
+  {
+    "id": "kchristodou",
+    "name": {
+      "el": "Χριστοδουλόπουλος Κωνσταντίνος",
+      "en": "Christodoulopoulos Konstantinos"
+    },
+    "named_as": [
+      "Κ. Χριστοδουλόπουλος",
+      "ΧΡΙΣΤΟΔΟΥΛΟΠΟΥΛΟΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/kchristodou",
+    "website_id": 1746
+  },
+  {
+    "id": "kmargellos",
+    "name": {
+      "el": "Μαργέλλος Κωνσταντίνος",
+      "en": "Margellos Konstantinos"
+    },
+    "named_as": [
+      "Κ. Μαργέλλος",
+      "ΜΑΡΓΕΛΟΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/kmargellos",
+    "website_id": 2915
+  },
+  {
+    "id": "kostasc",
+    "name": {
+      "el": "Χατζηκοκολάκης Κωνσταντίνος",
+      "en": "Chatzikokolakis Kostas"
+    },
+    "named_as": [
+      "Κ. Χατζηκοκολάκης",
+      "ΧΑΤΖΗΚΟΚΚΟΛΑΚΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/kostasc",
+    "website_id": 186
+  },
+  {
+    "id": "koubarak",
+    "name": {
+      "el": "Κουμπαράκης Μανόλης",
+      "en": "Koubarakis Manolis"
+    },
+    "named_as": [
+      "Ε. Κουμπαράκης",
+      "ΚΟΥΜΠΑΡΑΚΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/koubarak",
+    "website_id": 122
+  },
+  {
+    "id": "koupe",
+    "name": {
+      "el": "Κουρουπέτρογλου Γεώργιος",
+      "en": "Kouroupetroglou Georgios"
+    },
+    "named_as": [
+      "Γ. Κουρουπέτρογλου"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/koupe",
+    "website_id": 233
+  },
+  {
+    "id": "leda",
+    "name": {
+      "el": "Χαλάτση Λήδα",
+      "en": "Halatsi Leda"
+    },
+    "named_as": [
+      "Λ. Χαλάτση",
+      "ΧΑΛΑΤΣΗ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/leda",
+    "website_id": 274
+  },
+  {
+    "id": "lygizou",
+    "name": {
+      "el": "Λυγίζου Αναστασία",
+      "en": "Lygizou Anastasia"
+    },
+    "named_as": [
+      "Α. Λυγίζου",
+      "ΛΥΓΙΖΟΥ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/lygizou",
+    "website_id": 211
+  },
+  {
+    "id": "malouka",
+    "name": {
+      "el": "Λουκά Μαρία",
+      "en": "Louka Maria"
+    },
+    "named_as": [
+      "ΛΟΥΚΑ",
+      "Μ. Λουκά"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/malouka",
+    "website_id": 210
+  },
+  {
+    "id": "mandilara",
+    "name": {
+      "el": "Μανδηλαρά Α."
+    },
+    "named_as": [
+      "Α. Μανδηλαρά",
+      "Μανδηλαρά"
+    ],
+    "profile_url": null
+  },
+  {
+    "id": "mathio",
+    "name": {
+      "el": "Μαθιόπουλος Παναγιώτης",
+      "en": "Mathiopoulos Takis"
+    },
+    "profile_url": "https://di.uoa.gr/staff/mathio",
+    "website_id": 168
+  },
+  {
+    "id": "mema",
+    "name": {
+      "el": "Ρουσσοπούλου Μέμα",
+      "en": "Roussopoulos Mema"
+    },
+    "named_as": [
+      "Ι. Ρουσσοπούλου",
+      "ΡΟΥΣΣΟΠΟΥΛΟΥ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/mema",
+    "website_id": 175
+  },
+  {
+    "id": "merakos",
+    "name": {
+      "el": "Μεράκος Λάζαρος",
+      "en": "Merakos Lazaros"
+    },
+    "profile_url": "https://di.uoa.gr/staff/merakos",
+    "website_id": 171
+  },
+  {
+    "id": "miltos",
+    "name": {
+      "el": "Κυριακάκος Μιλτιάδης",
+      "en": "Kiriakakos Miltiadis"
+    },
+    "named_as": [
+      "ΚΥΡΙΑΚΑΚΟΣ",
+      "Μ. Κυριακάκος"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/miltos",
+    "website_id": 209
+  },
+  {
+    "id": "mroussou",
+    "name": {
+      "el": "Ρούσσου Μαρία",
+      "en": "Roussou Maria"
+    },
+    "named_as": [
+      "Μ. Ρούσσου",
+      "ΡΟΥΣΣΟΥ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/mroussou",
+    "website_id": 45
+  },
+  {
+    "id": "nancy",
+    "name": {
+      "el": "Αλωνιστιώτη Αθανασία",
+      "en": "Alonistioti Nancy"
+    },
+    "named_as": [
+      "Α. Αλωνιστιώτη",
+      "ΑΛΩΝΙΣΤΙΩΤΗ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/nancy",
+    "website_id": 189
+  },
+  {
+    "id": "nikosp",
+    "name": {
+      "el": "Περδικοπάνης Νίκος",
+      "en": "Perdikopanis Nikos"
+    },
+    "named_as": [
+      "Ν. Περδικοπάνης",
+      "ΠΕΡΔΙΚΟΠΆΝΗΣ",
+      "ΠΕΡΔΙΚΟΠΑΝΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/nikosp",
+    "website_id": 272
+  },
+  {
+    "id": "nmis",
+    "name": {
+      "el": "Μισυρλής Νικόλαος",
+      "en": "Missirlis Nikolaos"
+    },
+    "named_as": [
+      "ΜΙΣΥΡΛΗΣ",
+      "Ν. Μισυρλής"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/nmis",
+    "website_id": 172
+  },
+  {
+    "id": "optas",
+    "name": {
+      "el": "Αχλιόπτας Δημήτρης",
+      "en": "Achlioptas Dimitris"
+    },
+    "named_as": [
+      "ΑΧΛΙΟΠΤΑΣ",
+      "Δ. Αχλιόπτας"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/optas",
+    "website_id": 228
+  },
+  {
+    "id": "paschalis",
+    "name": {
+      "el": "Πασχάλης Αντώνης",
+      "en": "Paschalis Antonis"
+    },
+    "named_as": [
+      "Α. Πασχάλης",
+      "ΠΑΣΧΑΛΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/paschalis",
+    "website_id": 174
+  },
+  {
+    "id": "paskalis",
+    "name": {
+      "el": "Πασκαλής Σαράντης",
+      "en": "Paskalis Sarantis"
+    },
+    "named_as": [
+      "ΠΑΣΚΑΛΗΣ",
+      "Σ. Πασκαλής"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/paskalis",
+    "website_id": 214
+  },
+  {
+    "id": "passas",
+    "name": {
+      "el": "Πασσάς Νίκος",
+      "en": "Passas Nikos"
+    },
+    "named_as": [
+      "Ν. Πασσάς",
+      "ΠΑΣΣΑΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/passas",
+    "website_id": 215
+  },
+  {
+    "id": "pchaidos",
+    "name": {
+      "el": "Χάιδος Παύλος Ιωάννης Πύρρος",
+      "en": "Chaidos Pavlos Ioannis Pyrros"
+    },
+    "named_as": [
+      "Π. Χάιδος",
+      "ΧΑΪΔΟΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/pchaidos",
+    "website_id": 3158
+  },
+  {
+    "id": "pino",
+    "name": {
+      "el": "Πίνο Αλέξανδρος",
+      "en": "Pino Alexandros"
+    },
+    "named_as": [
+      "Α. Πίνο"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/pino",
+    "website_id": 216
+  },
+  {
+    "id": "prondo",
+    "name": {
+      "el": "Ροντογιάννης Παναγιώτης",
+      "en": "Rondogiannis Panos"
+    },
+    "named_as": [
+      "Π. Ροντογιάννης",
+      "ΡΟΝΤΟΓΙΑΝΝΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/prondo",
+    "website_id": 120
+  },
+  {
+    "id": "rgog",
+    "name": {
+      "el": "Γόγουλου Αγορίτσα",
+      "en": "Gogoulou Agoritsa"
+    },
+    "named_as": [
+      "Α. Γόγουλου",
+      "ΓΟΓΟΥΛΟΥ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/rgog",
+    "website_id": 48
+  },
+  {
+    "id": "sgk",
+    "name": {
+      "el": "Κολλιόπουλος Σταύρος",
+      "en": "Kolliopoulos Stavros"
+    },
+    "named_as": [
+      "ΚΟΛΛΙΟΠΟΥΛΟΣ",
+      "Σ. Κολλιόπουλος"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/sgk",
+    "website_id": 226
+  },
+  {
+    "id": "shadj",
+    "name": {
+      "el": "Χατζηευθυμιάδης Ευστάθιος",
+      "en": "Hadjiefthymiades Stathes"
+    },
+    "named_as": [
+      "Ε. Χατζηευθυμιάδης",
+      "ΧΑΤΖΗΕΥΘΥΜΙΑΔΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/shadj",
+    "website_id": 185
+  },
+  {
+    "id": "smaragd",
+    "name": {
+      "el": "Σμαραγδάκης Γιάννης",
+      "en": "Smaragdakis Yannis"
+    },
+    "named_as": [
+      "Ι. Σμαραγδάκης",
+      "ΣΜΑΡΑΓΔΑΚΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/smaragd",
+    "website_id": 176
+  },
+  {
+    "id": "takis",
+    "name": {
+      "el": "Σταματόπουλος Παναγιώτης",
+      "en": "Stamatopoulos Panagiotis"
+    },
+    "named_as": [
+      "Π. Σταματόπουλος",
+      "ΣΤΑΜΑΤΟΠΟΥΛΟΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/takis",
+    "website_id": 177
+  },
+  {
+    "id": "thanassis",
+    "name": {
+      "el": "Αυγερινός Θανάσης",
+      "en": "Avgerinos Thanassis"
+    },
+    "named_as": [
+      "Α. Αυγερινός",
+      "ΑΥΓΕΡΙΝΟΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/thanassis",
+    "website_id": 2044
+  },
+  {
+    "id": "theotheo",
+    "name": {
+      "el": "Θεοχάρης Θεοχάρης",
+      "en": "Theoharis Theoharis"
+    },
+    "named_as": [
+      "Θ. Θεοχάρης",
+      "ΘΕΟΧΑΡΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/theotheo",
+    "website_id": 203
+  },
+  {
+    "id": "tnikas",
+    "name": {
+      "el": "Νίκας Θωμάς",
+      "en": "Nikas Thomas"
+    },
+    "named_as": [
+      "Θ. Νίκας",
+      "Νίκας"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/tnikas",
+    "website_id": 2159
+  },
+  {
+    "id": "tolidis",
+    "name": {
+      "el": "Τολίδης Ιωάννης",
+      "en": "Tolidis Ioannis"
+    },
+    "named_as": [
+      "Ι. Τολίδης",
+      "ΤΟΛΙΔΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/tolidis",
+    "website_id": 218
+  },
+  {
+    "id": "trevezas",
+    "name": {
+      "el": "Τρεβέζας Σ."
+    },
+    "named_as": [
+      "Σ. Τρεβέζας"
+    ],
+    "profile_url": null
+  },
+  {
+    "id": "tympas",
+    "name": {
+      "el": "Τύμπας Α."
+    },
+    "named_as": [
+      "Α. Τύμπας",
+      "ΤΥΜΠΑΣ(ΜΥΘΕ)"
+    ],
+    "profile_url": null
+  },
+  {
+    "id": "vasilisnak",
+    "name": {
+      "el": "Νάκος Βασίλειος",
+      "en": "Nakos Vassilios"
+    },
+    "named_as": [
+      "Β. Νάκος",
+      "ΝΑΚΟΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/vasilisnak",
+    "website_id": 2108
+  },
+  {
+    "id": "vassilis",
+    "name": {
+      "el": "Ζησιμόπουλος Βασίλειος",
+      "en": "Zissimopoulos Vassilis"
+    },
+    "profile_url": "https://di.uoa.gr/staff/vassilis",
+    "website_id": 200
+  },
+  {
+    "id": "vatlidak",
+    "name": {
+      "el": "Ατλιδάκης Ευάγγελος",
+      "en": "Atlidakis Evaggelos"
+    },
+    "named_as": [
+      "ΑΤΛΙΔΑΚΗΣ",
+      "Ε. Ατλιδάκης"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/vatlidak",
+    "website_id": 2810
+  },
+  {
+    "id": "vkarakos",
+    "name": {
+      "el": "Καρακώστας Βασίλειος",
+      "en": "Karakostas Vasileios"
+    },
+    "named_as": [
+      "Β. Καρακώστας",
+      "ΚΑΡΑΚΩΣΤΑΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/vkarakos",
+    "website_id": 1584
+  },
+  {
+    "id": "yannis",
+    "name": {
+      "el": "Ιωαννίδης Γιάννης",
+      "en": "Ioannidis Yannis"
+    },
+    "named_as": [
+      "Ι. Ιωαννίδης",
+      "ΙΩΑΝΝΙΔΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/yannis",
+    "website_id": 205
+  },
+  {
+    "id": "yannisp",
+    "name": {
+      "el": "Παναγάκης Ιωάννης",
+      "en": "Panagakis Ioannis"
+    },
+    "named_as": [
+      "Ι. Παναγάκης",
+      "ΠΑΝΑΓΑΚΗΣ"
+    ],
+    "profile_url": "https://di.uoa.gr/staff/yannisp",
+    "website_id": 324
+  }
+]

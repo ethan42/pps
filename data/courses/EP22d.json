@@ -1,0 +1,21 @@
+{
+  "code": "ΕΠ22δ",
+  "title": {
+    "el": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κβαντικής Πληροφορίας και Υπολογιστική"
+  },
+  "category": "optional",
+  "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "ects": 4.0,
+  "semester": [
+    7
+  ],
+  "direction": null,
+  "notes": "Special-topics course: the guide gives hours only for the ΕΠ22 family, and ECTS as 4/6.",
+  "instructors": [
+    "Α. Μανδηλαρά"
+  ]
+}

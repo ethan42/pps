@@ -450,6 +450,11 @@ $$("#courseTable thead th").forEach((th) => th.onclick = () => {
 });
 
 /* ----------------------------------------------------------- instructors */
+// Link a printed name ("Α. Δελής") to its di.uoa.gr profile, when there is one.
+function personLink(name) {
+  const p = (DATA.people || []).find((x) => (x.named_as || []).includes(name));
+  return p?.profile_url ? `<a class="d-link" href="${p.profile_url}" target="_blank" rel="noopener">${name}</a>` : name;
+}
 function renderTopInstructors() {
   const counts = {};
   DATA.courses.forEach((c) => (c.instructors || []).forEach((n) => (counts[n] = (counts[n] || 0) + 1)));
@@ -511,7 +516,7 @@ function openDrawer(code) {
       return `<span class="d-chip"><span class="spec-pill ${r === "basic" ? "b" : ""}" style="background:${SPEC_COLORS[i]};color:#0a0e1a">${s.slice(1)}</span> ${sp?.name?.[LANG] || sp?.name?.el} <small>${roleName(r)}</small></span>`;
     }).join("")}</div></div>`);
   if ((c.instructors || []).length)
-    sections.push(`<div class="d-sec"><h4>${T("Διδάσκοντες", "Instructors")} <span class="muted">· ${c.instructors.length}</span></h4><div class="d-people">${c.instructors.join(" · ")}</div></div>`);
+    sections.push(`<div class="d-sec"><h4>${T("Διδάσκοντες", "Instructors")} <span class="muted">· ${c.instructors.length}</span></h4><div class="d-people">${c.instructors.map(personLink).join(" · ")}</div></div>`);
   if (c.department)
     sections.push(`<div class="d-sec"><h4>${T("Τμήμα", "Department")}</h4><div class="d-people">${c.department?.[LANG] || c.department?.el}</div></div>`);
   if (c.description_url)

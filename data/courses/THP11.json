@@ -11,7 +11,7 @@
   },
   "ects": 6.0,
   "semester": [
-    7
+    8
   ],
   "direction": null,
   "prerequisites": [
@@ -23,7 +23,5 @@
   "specialization_roles": {
     "S1": "basic"
   },
-  "instructors": [
-    "Π. Ρούπα"
-  ]
+  "offered_this_year": false
 }

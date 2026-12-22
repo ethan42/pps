@@ -97,7 +97,7 @@
     },
     "instructors": {
       "type": "array",
-      "description": "Teaching staff, as printed in the per-semester schedule.",
+      "description": "Teaching staff, written as in the guide and joined to people.json. Settled from the guide and the division spreadsheets.",
       "items": { "type": "string", "minLength": 1 }
     },
     "description_url": {

@@ -23,5 +23,6 @@
   "specialization_roles": {
     "S4": "basic",
     "S6": "basic"
-  }
+  },
+  "offered_this_year": false
 }

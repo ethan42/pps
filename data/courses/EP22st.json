@@ -1,0 +1,22 @@
+{
+  "code": "ΕΠ22στ",
+  "title": {
+    "el": "Ειδικά Θέµατα Επικοινωνιών & Επεξεργασίας Σήματος: Βαθιά Μάθηση"
+  },
+  "category": "optional",
+  "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "ects": 4.0,
+  "semester": [
+    7
+  ],
+  "direction": null,
+  "notes": "Special-topics course: the guide gives hours only for the ΕΠ22 family, and ECTS as 4/6.",
+  "instructors": [
+    "Ι. Παναγάκης",
+    "Ν. Περδικοπάνης"
+  ]
+}

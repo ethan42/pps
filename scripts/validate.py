@@ -85,6 +85,25 @@ def main() -> int:
             if "hours" not in course:
                 errors.append(f"{code}: category '{course['category']}' requires hours")
 
+    # --- people: every instructor of our own courses must resolve to one person ---
+    people_validator = Draft202012Validator(load(SCHEMA / "people.schema.json"))
+    people = load(DATA / "people.json")
+    validate_against(people_validator, people, "people.json", errors)
+    ids = [p["id"] for p in people]
+    errors.extend(f"people.json: duplicate id {i}" for i in sorted({i for i in ids if ids.count(i) > 1}))
+    named: dict[str, str] = {}
+    for person in people:
+        for name in person.get("named_as", []):
+            if name in named:
+                errors.append(f"people.json: '{name}' belongs to both {named[name]} and {person['id']}")
+            named[name] = person["id"]
+    for code, course in courses.items():
+        if course["category"] == "free":
+            continue  # taught by other departments
+        for name in course.get("instructors", []):
+            if name not in named and name != "Εντεταλμένος Διδάσκων":
+                errors.append(f"{code}: instructor '{name}' is not in people.json")
+
     # --- report ---
     for w in warnings:
         print(f"WARN  {w}")

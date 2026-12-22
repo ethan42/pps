@@ -3,7 +3,7 @@
 Structured, schema-validated representation of the undergraduate curriculum of the
 Department of Informatics and Telecommunications, National and Kapodistrian
 University of Athens (EKPA). The source is the official study guide
-(`ODIGOS_SPOYDWN_DIT_EKPA_2025-26.pdf`); this repo turns it into machine-readable
+(`ODIGOS_SPOYDWN_DIT_EKPA_2026-27.pdf`); this repo turns it into machine-readable
 data so it can be consumed by tools, drive UIs, and be reviewed change-by-change
 through Git.
 
@@ -14,13 +14,22 @@ schema/                     JSON Schema (Draft 2020-12), one per entity type
   course.schema.json
   program.schema.json
   specialization.schema.json
+  people.schema.json
 data/                       Source of truth — hand-editable JSON
   program.json              Academic year, institution, directions, graduation rules
   specializations/S1..S6.json
   courses/<CODE>.json       One file per course → clean, line-level diffs
+  people.json               Teaching staff, each linked to a di.uoa.gr profile
+sources/2026-27/            What each source says today, unedited
+  assignments.json          Division spreadsheets: who teaches what (no workloads)
+  website.json              Export of the course pages on di.uoa.gr
+  deviations.json           Generated: where the sources disagree
+  decisions.json            How each disagreement was settled
 scripts/
   validate.py               Schema validation + cross-file referential integrity
   build.py                  Bundle data/ → dist/curriculum.json
+  compare.py                Guide vs spreadsheets vs website → deviations.json
+  apply_decisions.py        Apply decisions.json; run it after every extract.py
 dist/
   curriculum.json           Generated single-file bundle for consumers
 site/                       Static dashboard (Curriculum Atlas) — reads the bundle
@@ -89,27 +98,29 @@ All courses were extracted from the PDF with `scripts/extract.py` (uses
 ./venv/bin/python scripts/extract.py             # (re)write data/courses/*.json
 ```
 
-It parses the course tables (pp. 76–83), the per-semester instructor schedule
-(winter pp. 88–89, spring pp. 91–93), and the free-elective lists (pp. 90 & 94),
+It parses the course tables (pp. 82–90), the per-semester instructor schedule
+(winter pp. 94–96, spring pp. 98–100), and the free-elective lists (pp. 97 & 101),
 and adds thesis/internship from the prose. Specialization S1–S6 markers are read
 by x-position; codes are canonicalised to Greek; `(ΔΠ)` titles are flagged
 `offered_this_year: false`. Prerequisite **type** is read from character font/colour
 — bold-black → `required` (focused cycle), italic-blue → `recommended` (basic cycle),
-per the guide's own legend (p. 76).
+per the guide's own legend (p. 83).
 
 ## Status
 
-All **138 courses** are extracted and validated (0 errors): 18 compulsory,
+All **148 courses** are extracted and validated (0 errors): 18 compulsory,
 3 standalone labs, 11 direction electives, 4 projects, 3 general-education,
-62 optional, 33 free electives, 2 thesis, 2 internship.
+70 optional (8 are special topics), 35 free electives, 2 thesis, 2 internship.
 
 Prerequisite type is auto-detected from the PDF's bold-black / italic-blue
-formatting (48 required, 33 recommended).
+formatting (47 required, 34 recommended).
 
 ### Known caveats (worth a visual pass against the PDF)
 
-- **Instructors** are filled where the schedule could be parsed (~86 courses);
-  a few first-year/wrapped entries may be missing or partial.
+- **Instructors** come from the guide's 2026-27 schedule: all 97 courses in it.
+  Where the division spreadsheets disagree, see `sources/2026-27/deviations.json`.
+- **Special topics** (`ΕΠ22β`, `ΥΣ16α`…) have no hours of their own in the guide, and
+  their ECTS are printed as "4/6"; the files carry the family's hours and 4 ECTS.
 - **Codes for thesis/internship** (`ΠΕ1`, `ΠΕ2`, `ΠΑ1`, `ΠΑ2`) are assigned by
   this dataset — the guide describes them in prose without codes.
 - Full per-course descriptions (content, learning outcomes, assessment,

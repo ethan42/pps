@@ -17,7 +17,7 @@
   "prerequisites": [
     {
       "code": "Κ32",
-      "type": "required"
+      "type": "recommended"
     }
   ],
   "instructors": [

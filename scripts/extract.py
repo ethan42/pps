@@ -9,11 +9,11 @@ Usage:
     python scripts/extract.py             # write data/courses/*.json
 
 What it parses:
-  * Course tables (pp. 76-83): compulsory, standalone_lab, direction_elective,
+  * Course tables (pp. 82-90): compulsory, standalone_lab, direction_elective,
     project, general_education, optional. Specialization S1-S6 markers (Υ/Β) are
     read from their own table columns by header position.
-  * Instructor schedule (winter pp. 88-89, spring pp. 92-93) -> instructors[].
-  * Free-course lists (ΕΛ, pp. 90 & 94) -> category "free".
+  * Instructor schedule (winter pp. 94-96, spring pp. 98-100) -> instructors[].
+  * Free-course lists (ΕΛ, pp. 97 & 101) -> category "free".
   * Thesis (ΠΕ) and internship (ΠΑ) are added from the prose description.
 """
 from __future__ import annotations
@@ -27,7 +27,12 @@ from pathlib import Path
 import pdfplumber
 
 ROOT = Path(__file__).resolve().parent.parent
-PDF = ROOT / "ODIGOS_SPOYDWN_DIT_EKPA_2025-26.pdf"
+# Download from https://di.uoa.gr/studies/undergraduate/student-guide (not kept in Git).
+PDF = ROOT / "ODIGOS_SPOYDWN_DIT_EKPA_2026-27.pdf"
+# Page numbers (1-based) in the 2026-27 guide. Check these first when the guide changes.
+TABLE_PAGES = range(82, 91)
+SCHEDULE_PAGES = [94, 95, 96, 98, 99, 100]
+FREE_PAGES = {97: "winter", 101: "spring"}
 COURSES_DIR = ROOT / "data" / "courses"
 
 # --- Greek -> Latin transliteration for ASCII filenames (code stays Greek inside JSON) ---
@@ -36,7 +41,7 @@ TRANSLIT = {
     "Θ": "TH", "Ι": "I", "Κ": "K", "Λ": "L", "Μ": "M", "Ν": "N", "Ξ": "X",
     "Ο": "O", "Π": "P", "Ρ": "R", "Σ": "S", "Τ": "T", "Υ": "Y", "Φ": "F",
     "Χ": "CH", "Ψ": "PS", "Ω": "O",
-    "α": "a", "β": "b", "γ": "g", "δ": "d", "ε": "e",
+    "α": "a", "β": "b", "γ": "g", "δ": "d", "ε": "e", "σ": "s", "τ": "t",
 }
 
 
@@ -229,7 +234,7 @@ def word_font(pchars, w):
 
 
 def prereq_type(font):
-    # PDF legend (p.76): bold black = compulsory ("required"); italic blue = recommended.
+    # PDF legend (p.83): bold black = compulsory ("required"); italic blue = recommended.
     return "recommended" if "Italic" in font else "required"
 
 
@@ -364,8 +369,8 @@ def finalize(raw):
 def extract_table_courses(pdf):
     courses = []
     category = None
-    for pg in range(75, 83):  # pages 76-83
-        page = pdf.pages[pg]
+    for pg in TABLE_PAGES:
+        page = pdf.pages[pg - 1]
         lines = page_lines(page)
         tables = page.find_tables()
         # events sorted by vertical position: headings and tables
@@ -389,43 +394,77 @@ def extract_table_courses(pdf):
 # --------------------------------------------------------------------------- #
 # Instructors (per-semester schedule)
 # --------------------------------------------------------------------------- #
-def extract_instructors(pdf):
-    instr: dict[str, list[str]] = {}
-    for pg in [87, 88, 90, 91, 92]:  # winter (pp.88-89) + spring (pp.91-93), 0-based
-        page = pdf.pages[pg]
-        pending = None
-        for _, text in page_lines(page):
-            m = re.match(r"^([A-Za-zΑ-Ωα-ω]{1,3}\d{1,3}[α-ωΑ-Ω]?)\s+(.*)$", text)
-            if m and "ΕΞΑΜΗΝΟ" not in text:
-                code, rest = m.group(1), m.group(2)
-                names = split_instructors(rest)
-                instr.setdefault(code, [])
-                for n in names:
-                    if n not in instr[code]:
-                        instr[code].append(n)
-                pending = code
-            elif pending and ("," in text or re.search(r"[Α-Ω]\.", text)):
-                # wrapped instructor continuation line
-                for n in split_instructors(text):
-                    if n and n not in instr[pending]:
-                        instr[pending].append(n)
-            else:
-                pending = None
-    return instr
+SCHEDULE_CODE = re.compile(r"^((?:ΘΠ|ΕΠ|ΥΣ|ΓΠ|Κ)\d{2}(?:στ|[α-ε])?)\s+(.*)$")
+# "Α. Αυγερινός", "Χρ. Τσίνος": an initial, a dot, a surname.
+PERSON = re.compile(r"(?<![Α-ΩA-Zα-ωά-ώ])[Α-ΩA-Z][α-ω]?\.\s*[Α-ΩA-ZΆ-Ώ][α-ωά-ώΐΰ]+")
+PLACEHOLDER = "Εντεταλμένος Διδάσκων"
+
+# Lines the PDF prints out of reading order, checked by eye on pages 95 and 96.
+SCHEDULE_OVERRIDES = {
+    "Κ23α": ["Ε. Ατλιδάκης", "Ν. Περδικοπάνης"],
+    "Κ23β": ["Α. Αλωνιστιώτη", "Π. Μπαλαούρας"],
+    "ΥΣ10": ["Α. Γόγουλου", "Λ. Χαλάτση"],
+}
 
 
-def split_instructors(rest: str):
-    # text after the last dash is the instructor list
-    parts = re.split(r"\s[-–]\s", rest)
-    if len(parts) < 2:
-        return []
-    names = parts[-1]
-    out = []
-    for n in re.split(r",|\band\b", names):
-        n = clean(n)
-        if n and not n.isdigit():
-            out.append(n)
+def extract_schedule(pdf):
+    """Course code -> {"title", "semester", "instructors"} from the schedule pages."""
+    out: dict[str, dict] = {}
+    semester, current = None, None
+    for pg in SCHEDULE_PAGES:
+        for line in (pdf.pages[pg - 1].extract_text() or "").splitlines():
+            line = clean(line)
+            head = re.match(r"^(\d)ο ΕΞΑΜΗΝΟ", line)
+            if head:
+                semester, current = int(head.group(1)), None
+                continue
+            if line.startswith(("ΤΜΗΜΑ ", "Πτυχιακή Εργασία", "Πρακτική Άσκηση", "Οι πρωτοετείς")):
+                current = None
+                continue
+            m = SCHEDULE_CODE.match(re.sub(r"^\S+", lambda c: canon_code(c.group()), line))
+            if m:
+                current = out.setdefault(m.group(1), {"text": "", "semester": []})
+                if semester and semester not in current["semester"]:
+                    current["semester"].append(semester)
+                current["text"] += " " + m.group(2)
+            elif current is not None:
+                current["text"] += " " + line
+    for code, row in out.items():
+        text = clean(re.sub(r"\((?:μάθημα|απόκτηση)[^)]*\)?", "", row.pop("text")))
+        names = [re.sub(r"\.\s*", ". ", n) for n in PERSON.findall(text)]
+        if PLACEHOLDER in text:
+            names.append(PLACEHOLDER)
+        row["instructors"] = SCHEDULE_OVERRIDES.get(code, list(dict.fromkeys(names)))
+        first = PERSON.search(text) or re.search(PLACEHOLDER, text)
+        row["title"] = clean(text[: first.start()] if first else text).rstrip(" -–")
     return out
+
+
+# Table rows whose code is printed as a family ("ΕΠ22x") or with a typo.
+CODE_FIXES = {"ΕΠ22x": "ΕΠ22", "ΘΠ16x": "ΘΠ16", "ΥΣ16x": "ΥΣ16", "Κ5": "Κ35"}
+FAMILIES = {"ΕΠ22", "ΘΠ16", "ΥΣ16"}
+
+
+def add_special_topics(courses, schedule):
+    """Special-topics courses (ΕΠ22β, ΥΣ16α...) are named only in the schedule.
+
+    Hours and ECTS come from the family row in the tables.
+    """
+    by_code = {c["code"]: c for c in courses}
+    for code, row in schedule.items():
+        family = by_code.get(code[:4])
+        if code in by_code or family is None or code == code[:4]:
+            continue
+        courses.append({
+            "code": code,
+            "title": {"el": row["title"]},
+            "category": family["category"],
+            "hours": dict(family["hours"]),
+            "ects": family["ects"],
+            "semester": row["semester"],
+            "direction": None,
+            "notes": f"Special-topics course: the guide gives hours only for the {family['code']} family, and ECTS as 4/6.",
+        })
 
 
 # --------------------------------------------------------------------------- #
@@ -433,8 +472,7 @@ def split_instructors(rest: str):
 # --------------------------------------------------------------------------- #
 def extract_free_courses(pdf):
     courses = []
-    specs = {90: "winter", 94: "spring"}  # page numbers (1-based)
-    for pg1, term in specs.items():
+    for pg1, term in FREE_PAGES.items():
         page = pdf.pages[pg1 - 1]
         department = None
         for _, text in page_lines(page):
@@ -476,7 +514,7 @@ def manual_courses():
             "ects": 8,
             "semester": [7, 8],
             "direction": None,
-            "notes": "Annual course described in prose (guide p. 83); code assigned for this dataset.",
+            "notes": "Annual course described in prose (guide pp. 90-91); code assigned for this dataset.",
         }
 
     return [
@@ -491,18 +529,27 @@ def manual_courses():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--pdf", type=Path, default=PDF, help="study guide PDF")
     args = ap.parse_args()
 
-    with pdfplumber.open(PDF) as pdf:
+    with pdfplumber.open(args.pdf) as pdf:
         courses = extract_table_courses(pdf)
-        instructors = extract_instructors(pdf)
+        schedule = extract_schedule(pdf)
         free = extract_free_courses(pdf)
 
     # merge instructors
     for c in courses:
-        names = instructors.get(c["code"])
-        if names:
-            c["instructors"] = names
+        c["code"] = CODE_FIXES.get(c["code"], c["code"])
+    add_special_topics(courses, schedule)
+    for c in courses:
+        row = schedule.get(c["code"])
+        if row and row["instructors"]:
+            c["instructors"] = row["instructors"]
+        # The guide can contradict itself: keep the schedule's answer and note the conflict.
+        if row and c.pop("offered_this_year", True) is False:
+            c["notes"] = "Marked (ΔΠ), not offered, in the guide's tables but listed in its schedule."
+        elif not row and c.get("offered_this_year", True) and c["code"] not in FAMILIES:
+            c["notes"] = "In the guide's tables without (ΔΠ), but missing from its schedule."
 
     all_courses = courses + free + manual_courses()
 

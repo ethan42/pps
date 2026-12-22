@@ -1,0 +1,6790 @@
+{
+ "source": "https://di.uoa.gr",
+ "exported": "2026-12-22",
+ "courses": [
+  {
+   "nid": 282,
+   "code": "ΓΠ03",
+   "el": {
+    "title": "Δομή και Θεσμοί της Ευρωπαϊκής Ένωσης",
+    "status": true,
+    "path": "/studies/undergraduate/courses/gp03",
+    "code": "ΓΠ03",
+    "ects": "2",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Γενικής Παιδείας (ΓΠ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Structure and Institutions of the European Union",
+    "status": true,
+    "path": "/studies/undergraduate/282",
+    "code": "ΓΠ03",
+    "ects": "2",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Γενικής Παιδείας (ΓΠ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 283,
+   "code": "ΓΠ05",
+   "el": {
+    "title": "Διοίκηση Έργων και Τεχνικές Παρουσίασης και Συγγραφής Επιστημονικών Εκθέσεων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/gp05",
+    "code": "ΓΠ05",
+    "ects": "2",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Γενικής Παιδείας (ΓΠ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Project Management and Techniques for Presenting and Writing Scientific Reports",
+    "status": true,
+    "path": "/studies/undergraduate/283",
+    "code": "ΓΠ05",
+    "ects": "2",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Γενικής Παιδείας (ΓΠ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 29,
+   "code": "ΓΠ07",
+   "el": {
+    "title": "Εισαγωγή στην Πληροφορική και στις Τηλεπικοινωνίες",
+    "status": true,
+    "path": "/studies/undergraduate/courses/gp07",
+    "code": "ΓΠ07",
+    "ects": "2",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Γενικής Παιδείας (ΓΠ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "atsalga"
+    ]
+   },
+   "en": {
+    "title": "Introduction to Computer Science and Telecommunications",
+    "status": true,
+    "path": "/studies/undergraduate/29",
+    "code": "ΓΠ07",
+    "ects": "2",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Γενικής Παιδείας (ΓΠ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "atsalga"
+    ]
+   }
+  },
+  {
+   "nid": 747,
+   "code": "ΕΠ01",
+   "el": {
+    "title": "Σχεδίαση VLSI Κυκλωμάτων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep01",
+    "code": "ΕΠ01",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ19"
+    ],
+    "linked_from_profiles": []
+   },
+   "en": null
+  },
+  {
+   "nid": 305,
+   "code": "ΕΠ04",
+   "el": {
+    "title": "Ψηφιακές Επικοινωνίες",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep04",
+    "code": "ΕΠ04",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ21"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "mathio"
+    ]
+   },
+   "en": {
+    "title": "Digital Communications",
+    "status": true,
+    "path": "/studies/undergraduate/305",
+    "code": "ΕΠ04",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ21"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 286,
+   "code": "ΕΠ05",
+   "el": {
+    "title": "Κύματα, Κυματοδηγοί, Κεραίες",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep05",
+    "code": "ΕΠ05",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ12"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Waves, Waveguides, Antennas (In Greek)",
+    "status": true,
+    "path": "/studies/undergraduate/286",
+    "code": "ΕΠ05",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ12"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 296,
+   "code": "ΕΠ07",
+   "el": {
+    "title": "Επεξεργασία Στοχαστικών Σημάτων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep07",
+    "code": "ΕΠ07",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ11"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Stochastic Signals",
+    "status": true,
+    "path": "/studies/undergraduate/296",
+    "code": "ΕΠ07",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ11"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 417,
+   "code": "ΕΠ08",
+   "el": {
+    "title": "Αναγνώριση Προτύπων–Μηχανική Μάθηση",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep08",
+    "code": "ΕΠ08",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ13"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "yannisp"
+    ]
+   },
+   "en": {
+    "title": "Pattern Recognition - Machine Learning",
+    "status": true,
+    "path": "/studies/undergraduate/417",
+    "code": "ΕΠ08",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ13"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 412,
+   "code": "ΕΠ10",
+   "el": {
+    "title": "Επεξεργασία Εικόνας",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep10",
+    "code": "ΕΠ10",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Digital Image Processing",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep10",
+    "code": "ΕΠ10",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 303,
+   "code": "ΕΠ11",
+   "el": {
+    "title": "Ανάπτυξη Εικονικών Οργάνων για Λήψη και Επεξεργασία Σημάτων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep11",
+    "code": "ΕΠ11",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ11"
+    ],
+    "recommended": [
+     "Κ32"
+    ],
+    "linked_from_profiles": [
+     "koupe"
+    ]
+   },
+   "en": {
+    "title": "Virtual Instruments Development for Signal Acquisition and Processing ",
+    "status": true,
+    "path": "/studies/undergraduate/303",
+    "code": "ΕΠ11",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ11"
+    ],
+    "recommended": [
+     "Κ32"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 414,
+   "code": "ΕΠ12",
+   "el": {
+    "title": "Φωτονική",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep12",
+    "code": "ΕΠ12",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ19"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Photonics ",
+    "status": true,
+    "path": "/studies/undergraduate/414",
+    "code": "ΕΠ12",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ19"
+    ],
+    "recommended": [
+     "Κ19"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 748,
+   "code": "ΕΠ13",
+   "el": {
+    "title": "Ασύρματες Επικοινωνίες και Συστήματα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep13",
+    "code": "ΕΠ13",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ11",
+     "Κ21"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "alexandg"
+    ]
+   },
+   "en": {
+    "title": "Wireless Communications and Systems ",
+    "status": true,
+    "path": "/studies/undergraduate/748",
+    "code": "ΕΠ13",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ11",
+     "Κ21"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "alexandg"
+    ]
+   }
+  },
+  {
+   "nid": 304,
+   "code": "ΕΠ16",
+   "el": {
+    "title": "Οπτικές Επικοινωνίες και Οπτικά Δίκτυα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep16",
+    "code": "ΕΠ16",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ12"
+    ],
+    "recommended": [
+     "ΕΠ05"
+    ],
+    "linked_from_profiles": [
+     "dsyvridi"
+    ]
+   },
+   "en": {
+    "title": "Optical Communications and Optical Networks",
+    "status": true,
+    "path": "/studies/undergraduate/304",
+    "code": "ΕΠ16",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ12"
+    ],
+    "recommended": [
+     "ΕΠ05"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 413,
+   "code": "ΕΠ18",
+   "el": {
+    "title": "Συστήματα Κινητών και Προσωπικών Επικοινωνιών",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep18",
+    "code": "ΕΠ18",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ16"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Mobile and Wireless Communication Systems",
+    "status": true,
+    "path": "/studies/undergraduate/413",
+    "code": "ΕΠ18",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ16"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 752,
+   "code": "ΕΠ19",
+   "el": {
+    "title": "Επεξεργασία Ομιλίας και Φυσικής Γλώσσας ",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep19",
+    "code": "ΕΠ19",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ11"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "koupe"
+    ]
+   },
+   "en": {
+    "title": "Speech and Natural Language Processing ",
+    "status": true,
+    "path": "/studies/undergraduate/752",
+    "code": "ΕΠ19",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ11"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 287,
+   "code": "ΕΠ20",
+   "el": {
+    "title": "Τηλεπικοινωνιακά Δίκτυα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep20",
+    "code": "ΕΠ20",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ16"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "dkats"
+    ]
+   },
+   "en": {
+    "title": "Telecommunication Networks",
+    "status": true,
+    "path": "/studies/undergraduate/287",
+    "code": "ΕΠ20",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ16"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 415,
+   "code": "ΕΠ21",
+   "el": {
+    "title": "Μουσική Πληροφορική",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep21",
+    "code": "ΕΠ21",
+    "ects": "4",
+    "hours": "2",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Computer Music / Music Informatics",
+    "status": true,
+    "path": "/studies/undergraduate/415",
+    "code": "ΕΠ21",
+    "ects": "4",
+    "hours": "2",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 1081,
+   "code": "ΕΠ22β",
+   "el": {
+    "title": "Ειδικά Θέματα Επικοινωνιών και Επεξεργασίας Σήματος – Πολυμέσα και Ασύρματη Δικτύωση",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep22b",
+    "code": "ΕΠ22β",
+    "ects": "4",
+    "hours": "",
+    "tutorial": "",
+    "lab": "3",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "passas"
+    ]
+   },
+   "en": null
+  },
+  {
+   "nid": 751,
+   "code": "ΕΠ22γ",
+   "el": {
+    "title": "Ειδικά Θέματα Επικοινωνιών και Επεξεργασίας Σήματος: Γραμμές μεταφοράς, κυματοδηγοί και οπτικές ίνες",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep22g",
+    "code": "ΕΠ22γ",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Special Topics in Communications and Signal  Processing: Transmission Lines, waveguides and optical fibers",
+    "status": true,
+    "path": "/studies/undergraduate/courses/751",
+    "code": "ΕΠ22γ",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 1770,
+   "code": "ΕΠ22δ",
+   "el": {
+    "title": "Ειδικά Θέματα Επικοινωνιών και Επεξεργασίας Σήματος: Ειδικά Θέματα Κβαντικής Πληροφορίας και Υπολογιστικής",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep22d",
+    "code": "ΕΠ22δ",
+    "ects": "4",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": null
+  },
+  {
+   "nid": 2308,
+   "code": "ΕΠ22ε",
+   "el": {
+    "title": "Ειδικά Θέματα Επικοινωνιών και Επεξεργασίας Σήματος: Ειδικά Θέματα Κβαντικής Μηχανικής Μάθησης",
+    "status": true,
+    "path": "/studies/undergraduate/courses/2308",
+    "code": "ΕΠ22ε",
+    "ects": "4",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": null
+  },
+  {
+   "nid": 2814,
+   "code": "ΕΠ22στ",
+   "el": {
+    "title": "Ειδικά Θέματα Επικοινωνιών και Επεξεργασίας Σήματος: Βαθιά Μάθηση",
+    "status": true,
+    "path": "/studies/undergraduate/courses/2814",
+    "code": "ΕΠ22στ",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "ΕΠ08"
+    ],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Special Topics in Communications and Signal Processing: Deep Learning",
+    "status": true,
+    "path": "/studies/undergraduate/courses/2814",
+    "code": "EP22st",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "ΕΠ08"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 2662,
+   "code": "ΕΠ23",
+   "el": {
+    "title": "Ανάλυση Εικόνας και Τεχνητή Όραση",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep23",
+    "code": "ΕΠ23",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Image Analysis and Computer Vision",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep23",
+    "code": "ΕΠ23",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 416,
+   "code": "ΕΠ24",
+   "el": {
+    "title": "Μικροοικονομική Ανάλυση",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep24",
+    "code": "ΕΠ24",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "dkats"
+    ]
+   },
+   "en": {
+    "title": "Microeconomic Analysis",
+    "status": true,
+    "path": "/studies/undergraduate/416",
+    "code": "ΕΠ24",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 1348,
+   "code": "ΕΠ25",
+   "el": {
+    "title": "Ενισχυτική Μηχανική Μάθηση και Στοχαστικά Παίγνια",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep25",
+    "code": "ΕΠ25",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "alexandg"
+    ]
+   },
+   "en": {
+    "title": "Reinforcement Learning and Stochastic Games",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ep25",
+    "code": "ΕΠ25",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "alexandg"
+    ]
+   }
+  },
+  {
+   "nid": 117,
+   "code": "ΘΠ01",
+   "el": {
+    "title": "Αρχές Γλωσσών Προγραμματισμού",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp01",
+    "code": "ΘΠ01",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ08"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "prondo"
+    ]
+   },
+   "en": {
+    "title": "Principles of programming languages",
+    "status": true,
+    "path": "/studies/undergraduate/117",
+    "code": "ΘΠ01",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ08"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "prondo"
+    ]
+   }
+  },
+  {
+   "nid": 135,
+   "code": "ΘΠ02",
+   "el": {
+    "title": "Γραφικά Ι",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp02",
+    "code": "ΘΠ02",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "0",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ08"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "theotheo"
+    ]
+   },
+   "en": {
+    "title": "Computer Graphics I",
+    "status": true,
+    "path": "/studies/undergraduate/courses/135",
+    "code": "ΘΠ02",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "0",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ08"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 290,
+   "code": "ΘΠ03",
+   "el": {
+    "title": "Επιστημονικοί Υπολογισμοί",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp03",
+    "code": "ΘΠ03",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ03"
+    ],
+    "linked_from_profiles": [
+     "ftzaf"
+    ]
+   },
+   "en": {
+    "title": "Scientific Computing",
+    "status": true,
+    "path": "/studies/undergraduate/290",
+    "code": "ΘΠ03",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ03"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 284,
+   "code": "ΘΠ04",
+   "el": {
+    "title": "Παράλληλα Συστήματα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp04",
+    "code": "ΘΠ04",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": [
+     "cotronis"
+    ]
+   },
+   "en": {
+    "title": "Parallel Systems",
+    "status": true,
+    "path": "/studies/undergraduate/284",
+    "code": "ΘΠ04",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 754,
+   "code": "ΘΠ05",
+   "el": {
+    "title": "Κρυπτογραφία",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp05",
+    "code": "ΘΠ05",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ17"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Cryptography",
+    "status": true,
+    "path": "/studies/undergraduate/754",
+    "code": "ΘΠ05",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ17"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 291,
+   "code": "ΘΠ08",
+   "el": {
+    "title": "Θεωρία Αριθμών",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp08",
+    "code": "ΘΠ08",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ09"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Number Theory (In Greek)",
+    "status": true,
+    "path": "/studies/undergraduate/courses/291",
+    "code": "ΘΠ08",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ09"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 297,
+   "code": "ΘΠ09",
+   "el": {
+    "title": "Αλγοριθμική Επιχειρησιακή Έρευνα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp09",
+    "code": "ΘΠ09",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ17"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "vassilis"
+    ]
+   },
+   "en": {
+    "title": "Algorithmic Operations Research",
+    "status": true,
+    "path": "/studies/undergraduate/297",
+    "code": "ΘΠ09",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ17"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 298,
+   "code": "ΘΠ10",
+   "el": {
+    "title": "Θεωρία Γραφημάτων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp10",
+    "code": "ΘΠ10",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ20α"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "sgk"
+    ]
+   },
+   "en": {
+    "title": "Graph Theory",
+    "status": true,
+    "path": "/studies/undergraduate/298",
+    "code": "ΘΠ10",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ20α"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 758,
+   "code": "ΘΠ11",
+   "el": {
+    "title": "Υπολογιστική Γεωμετρία ",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp11",
+    "code": "ΘΠ11",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ17"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Computational Geometry",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp11",
+    "code": "ΘΠ11",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ17"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 289,
+   "code": "ΘΠ12",
+   "el": {
+    "title": "Προηγμένα Θέματα Αλγορίθμων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp12",
+    "code": "ΘΠ12",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ17"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Advanced Topics on Algorithms",
+    "status": true,
+    "path": "/studies/undergraduate/courses/289",
+    "code": "ΘΠ12",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ17"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 1349,
+   "code": "ΘΠ16β",
+   "el": {
+    "title": "Υπολογιστική Θεωρία Μηχανικής Μάθησης",
+    "status": false,
+    "path": "/studies/undergraduate/courses/thp16b",
+    "code": "ΘΠ16β",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": null
+  },
+  {
+   "nid": 2521,
+   "code": "ΘΠ16β",
+   "el": {
+    "title": "Αλγόριθμοι-Θεμελιώσεις Μηχανικής Μάθησης",
+    "status": true,
+    "path": "/studies/undergraduate/courses/2521",
+    "code": "ΘΠ16β",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": null
+  },
+  {
+   "nid": 1350,
+   "code": "ΘΠ16δ",
+   "el": {
+    "title": "Ειδικά Θέματα Θεωρητικής Πληροφορικής: Αλγόριθμοι Δομικής Βιοπληροφορικής",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp16d",
+    "code": "ΘΠ16δ",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ17"
+    ],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Special topics in Theoretical Informatics: Algorithms in Structural Bioinformaticsοφορικής",
+    "status": true,
+    "path": "/studies/undergraduate/courses/1350",
+    "code": "ΘΠ16δ",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ17"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 299,
+   "code": "ΘΠ18",
+   "el": {
+    "title": "Προηγμένοι Επιστημονικοί Υπολογισμοί",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp18",
+    "code": "ΘΠ18",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ15"
+    ],
+    "linked_from_profiles": [
+     "ftzaf"
+    ]
+   },
+   "en": {
+    "title": "Advanced Scientific Computing",
+    "status": true,
+    "path": "/studies/undergraduate/299",
+    "code": "ΘΠ18",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ15"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 755,
+   "code": "ΘΠ19",
+   "el": {
+    "title": "Παράλληλοι Αλγόριθμοι",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp19",
+    "code": "ΘΠ19",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ17",
+     "ΘΠ04"
+    ],
+    "linked_from_profiles": [
+     "ftzaf"
+    ]
+   },
+   "en": {
+    "title": "Parallel Algorithms",
+    "status": true,
+    "path": "/studies/undergraduate/755",
+    "code": "ΘΠ19",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ17",
+     "ΘΠ04"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 565,
+   "code": "ΘΠ20",
+   "el": {
+    "title": "Υπολογιστική Πολυπλοκότητα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp20",
+    "code": "ΘΠ20",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ25"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "arcgian"
+    ]
+   },
+   "en": {
+    "title": "Computational Complexity",
+    "status": true,
+    "path": "/studies/undergraduate/565",
+    "code": "ΘΠ20",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ25"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 749,
+   "code": "ΘΠ21",
+   "el": {
+    "title": "Σημασιολογία Γλωσσών Προγραμματισμού",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp16a",
+    "code": "ΘΠ21",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "optas"
+    ]
+   },
+   "en": {
+    "title": "Semantics of Programming Languages",
+    "status": true,
+    "path": "/studies/undergraduate/courses/749",
+    "code": "ΘΠ21",
+    "ects": "6",
+    "hours": "3-4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 1707,
+   "code": "ΘΠ23",
+   "el": {
+    "title": "Υπολογιστική Θεωρία Μηχανικής Μάθησης",
+    "status": true,
+    "path": "/studies/undergraduate/courses/thp23",
+    "code": "ΘΠ23",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [
+     "B   Βασικό"
+    ],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": null
+  },
+  {
+   "nid": 2304,
+   "code": "ΘΠ24",
+   "el": {
+    "title": "Αλγοριθμική Επίλυση Προβλημάτων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/2304",
+    "code": "ΘΠ24",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": null
+  },
+  {
+   "nid": 33,
+   "code": "Κ01",
+   "el": {
+    "title": "Ανάλυση Ι",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k01",
+    "code": "Κ01",
+    "ects": "8",
+    "hours": "4",
+    "tutorial": "2",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "2ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Analysis Ι",
+    "status": true,
+    "path": "/studies/undergraduate/33",
+    "code": "Κ01",
+    "ects": "8",
+    "hours": "4",
+    "tutorial": "2",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "2ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 30,
+   "code": "Κ02",
+   "el": {
+    "title": "Λογική Σχεδίαση",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k02",
+    "code": "Κ02",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "paschalis"
+    ]
+   },
+   "en": {
+    "title": "Logic Design",
+    "status": true,
+    "path": "/studies/undergraduate/30",
+    "code": "Κ02",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "paschalis"
+    ]
+   }
+  },
+  {
+   "nid": 28,
+   "code": "Κ02ε",
+   "el": {
+    "title": "Εργαστήριο Λογικής Σχεδίασης",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k02e",
+    "code": "K02ε",
+    "ects": "2",
+    "hours": "",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Αυτοτελές Προαιρετικό Εργαστήριο (ΕΡ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "paschalis"
+    ]
+   },
+   "en": {
+    "title": "Logic Design Lab",
+    "status": true,
+    "path": "/studies/undergraduate/28",
+    "code": "K02ε",
+    "ects": "2",
+    "hours": "",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Αυτοτελές Προαιρετικό Εργαστήριο (ΕΡ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 31,
+   "code": "Κ03",
+   "el": {
+    "title": "Γραμμική Άλγεβρα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k03",
+    "code": "Κ03",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Linear Algebra",
+    "status": true,
+    "path": "/studies/undergraduate/31",
+    "code": "Κ03",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "2",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 18,
+   "code": "Κ04",
+   "el": {
+    "title": "Εισαγωγή στον Προγραμματισμό",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k04",
+    "code": "Κ04",
+    "ects": "7",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "2",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "takis",
+     "thanassis"
+    ]
+   },
+   "en": {
+    "title": "Introduction to Programming",
+    "status": true,
+    "path": "/studies/undergraduate/18",
+    "code": "Κ04",
+    "ects": "7",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "2",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "takis",
+     "thanassis"
+    ]
+   }
+  },
+  {
+   "nid": 37,
+   "code": "Κ06",
+   "el": {
+    "title": "Ανάλυση ΙΙ",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k06",
+    "code": "Κ06",
+    "ects": "8",
+    "hours": "4",
+    "tutorial": "2",
+    "lab": "",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "3ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ01"
+    ],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Analysis II",
+    "status": true,
+    "path": "/studies/undergraduate/37",
+    "code": "Κ06",
+    "ects": "8",
+    "hours": "4",
+    "tutorial": "2",
+    "lab": "",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "3ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ01"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 34,
+   "code": "Κ08",
+   "el": {
+    "title": "Δομές Δεδομένων και Τεχνικές Προγραμματισμού",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k08",
+    "code": "Κ08",
+    "ects": "7",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "2ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ04"
+    ],
+    "linked_from_profiles": [
+     "kostasc",
+     "koubarak"
+    ]
+   },
+   "en": {
+    "title": "Data Structures",
+    "status": true,
+    "path": "/studies/undergraduate/34",
+    "code": "Κ08",
+    "ects": "7",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "2ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ04"
+    ],
+    "linked_from_profiles": [
+     "cotronis",
+     "kostasc",
+     "koubarak"
+    ]
+   }
+  },
+  {
+   "nid": 32,
+   "code": "Κ09",
+   "el": {
+    "title": "Διακριτά Μαθηματικά",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k09",
+    "code": "Κ09",
+    "ects": "7",
+    "hours": "4",
+    "tutorial": "2",
+    "lab": "",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "arcgian",
+     "ihamod",
+     "optas"
+    ]
+   },
+   "en": {
+    "title": "Discrete Mathematics",
+    "status": true,
+    "path": "/studies/undergraduate/32",
+    "code": "Κ09",
+    "ects": "7",
+    "hours": "4",
+    "tutorial": "2",
+    "lab": "",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "1ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "ihamod"
+    ]
+   }
+  },
+  {
+   "nid": 38,
+   "code": "Κ10",
+   "el": {
+    "title": "Αντικειμενοστραφής Προγραμματισμός",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k10",
+    "code": "Κ10",
+    "ects": "8",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "2",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "3ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ04"
+    ],
+    "linked_from_profiles": [
+     "akolovou",
+     "izambo"
+    ]
+   },
+   "en": {
+    "title": "Object-Oriented Programming",
+    "status": true,
+    "path": "/studies/undergraduate/38",
+    "code": "Κ10",
+    "ects": "8",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "2",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "3ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ04"
+    ],
+    "linked_from_profiles": [
+     "akolovou",
+     "izambo"
+    ]
+   }
+  },
+  {
+   "nid": 39,
+   "code": "Κ11",
+   "el": {
+    "title": "Σήματα και Συστήματα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k11",
+    "code": "Κ11",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "3ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ01"
+    ],
+    "linked_from_profiles": [
+     "d-varoutas",
+     "yannisp"
+    ]
+   },
+   "en": {
+    "title": "Signals and Systems",
+    "status": true,
+    "path": "/studies/undergraduate/39",
+    "code": "Κ11",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "3ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ01"
+    ],
+    "linked_from_profiles": [
+     "d-varoutas",
+     "mathio"
+    ]
+   }
+  },
+  {
+   "nid": 40,
+   "code": "Κ11ε",
+   "el": {
+    "title": "Εργαστήριο Κυκλωμάτων και Συστημάτων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k11e",
+    "code": "Κ11ε",
+    "ects": "2",
+    "hours": "",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Αυτοτελές Προαιρετικό Εργαστήριο (ΕΡ)"
+    ],
+    "semester": [
+     "3ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ12"
+    ],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Circuits and Systems Laboratory",
+    "status": true,
+    "path": "/studies/undergraduate/40",
+    "code": "Κ11ε",
+    "ects": "2",
+    "hours": "",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Αυτοτελές Προαιρετικό Εργαστήριο (ΕΡ)"
+    ],
+    "semester": [
+     "3ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ12"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 35,
+   "code": "Κ12",
+   "el": {
+    "title": "Ηλεκτρομαγνητισμός – Οπτική και Σύγχρονη Φυσική",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k12",
+    "code": "Κ12",
+    "ects": "8",
+    "hours": "6",
+    "tutorial": "2",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "2ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "d-varoutas"
+    ]
+   },
+   "en": {
+    "title": "Electromagnetism - Optics and Modern Physics",
+    "status": true,
+    "path": "/studies/undergraduate/35",
+    "code": "Κ12",
+    "ects": "8",
+    "hours": "6",
+    "tutorial": "2",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "2ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "d-varoutas"
+    ]
+   }
+  },
+  {
+   "nid": 41,
+   "code": "Κ13",
+   "el": {
+    "title": "Πιθανότητες και Στατιστική",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k13",
+    "code": "Κ13",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "3ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Propability and Statistics (in greek)",
+    "status": true,
+    "path": "/studies/undergraduate/41",
+    "code": "Κ13",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "3ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 36,
+   "code": "Κ14",
+   "el": {
+    "title": "Αρχιτεκτονική Υπολογιστών Ι",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k14",
+    "code": "Κ14",
+    "ects": "7",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "2ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ02"
+    ],
+    "linked_from_profiles": [
+     "dgizop"
+    ]
+   },
+   "en": {
+    "title": "Computer Architecture I",
+    "status": true,
+    "path": "/studies/undergraduate/36",
+    "code": "Κ14",
+    "ects": "7",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "2ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ02"
+    ],
+    "linked_from_profiles": [
+     "paschalis"
+    ]
+   }
+  },
+  {
+   "nid": 113,
+   "code": "Κ15",
+   "el": {
+    "title": "Αριθμητική Ανάλυση",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k15",
+    "code": "Κ15",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ01",
+     "Κ03"
+    ],
+    "linked_from_profiles": [
+     "ftzaf",
+     "nmis"
+    ]
+   },
+   "en": {
+    "title": "Numerical Analysis",
+    "status": true,
+    "path": "/studies/undergraduate/113",
+    "code": "Κ15",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ01",
+     "Κ03"
+    ],
+    "linked_from_profiles": [
+     "ftzaf",
+     "nmis"
+    ]
+   }
+  },
+  {
+   "nid": 42,
+   "code": "Κ16",
+   "el": {
+    "title": "Δίκτυα Επικοινωνιών I",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k16",
+    "code": "Κ16",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "4ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ13"
+    ],
+    "linked_from_profiles": [
+     "avaios",
+     "ioannis"
+    ]
+   },
+   "en": {
+    "title": "Communication Networks I",
+    "status": true,
+    "path": "/studies/undergraduate/42",
+    "code": "Κ16",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "4ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ13"
+    ],
+    "linked_from_profiles": [
+     "avaios"
+    ]
+   }
+  },
+  {
+   "nid": 43,
+   "code": "Κ16ε",
+   "el": {
+    "title": "Εργαστήριο Δικτύων Επικοινωνιών Ι",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k16e",
+    "code": "Κ16ε",
+    "ects": "2",
+    "hours": "",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Αυτοτελές Προαιρετικό Εργαστήριο (ΕΡ)"
+    ],
+    "semester": [
+     "4ο",
+     "5ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "avaios"
+    ]
+   },
+   "en": {
+    "title": "Communications Network I Lab",
+    "status": true,
+    "path": "/studies/undergraduate/43",
+    "code": "Κ16ε",
+    "ects": "2",
+    "hours": "",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Αυτοτελές Προαιρετικό Εργαστήριο (ΕΡ)"
+    ],
+    "semester": [
+     "4ο",
+     "5ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "avaios"
+    ]
+   }
+  },
+  {
+   "nid": 44,
+   "code": "Κ17",
+   "el": {
+    "title": "Αλγόριθμοι και Πολυπλοκότητα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k17",
+    "code": "Κ17",
+    "ects": "8",
+    "hours": "4",
+    "tutorial": "2",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "4ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ08",
+     "Κ09"
+    ],
+    "linked_from_profiles": [
+     "emiris",
+     "nmis",
+     "vassilis"
+    ]
+   },
+   "en": {
+    "title": "Algorithms and Complexity",
+    "status": true,
+    "path": "/studies/undergraduate/44",
+    "code": "Κ17",
+    "ects": "8",
+    "hours": "4",
+    "tutorial": "2",
+    "lab": "0",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "4ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ08",
+     "Κ09"
+    ],
+    "linked_from_profiles": [
+     "nmis"
+    ]
+   }
+  },
+  {
+   "nid": 26,
+   "code": "Κ18",
+   "el": {
+    "title": "Υλοποίηση Συστημάτων Βάσεων Δεδομένων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k18",
+    "code": "Κ18",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e3": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ29"
+    ],
+    "linked_from_profiles": [
+     "dg"
+    ]
+   },
+   "en": {
+    "title": "Implementation of Database Management Systems",
+    "status": true,
+    "path": "/studies/undergraduate/26",
+    "code": "Κ18",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e3": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ29"
+    ],
+    "linked_from_profiles": [
+     "yannis"
+    ]
+   }
+  },
+  {
+   "nid": 267,
+   "code": "Κ19",
+   "el": {
+    "title": "Ηλεκτρονική",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k19",
+    "code": "K19",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ11ε"
+    ],
+    "linked_from_profiles": [
+     "dsyvridi"
+    ]
+   },
+   "en": {
+    "title": "Electronics",
+    "status": true,
+    "path": "/studies/undergraduate/267",
+    "code": "K19",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ11ε"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 295,
+   "code": "Κ19ε",
+   "el": {
+    "title": "Εργαστήριο Ηλεκτρονικής",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k19e",
+    "code": "Κ19ε",
+    "ects": "6",
+    "hours": "",
+    "tutorial": "1",
+    "lab": "3",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ11ε"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Electronics Laboratory",
+    "status": true,
+    "path": "/studies/undergraduate/295",
+    "code": "Κ19ε",
+    "ects": "6",
+    "hours": "",
+    "tutorial": "1",
+    "lab": "3",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ11ε"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 265,
+   "code": "Κ20α",
+   "el": {
+    "title": "Μαθηματικά Πληροφορικής",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k20a",
+    "code": "Κ20α",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ09"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "sgk"
+    ]
+   },
+   "en": {
+    "title": "Mathematics for Computer Science",
+    "status": true,
+    "path": "/studies/undergraduate/265",
+    "code": "Κ20α",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ09"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 288,
+   "code": "Κ20β",
+   "el": {
+    "title": "Εφαρμοσμένα Μαθηματικά",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k20b",
+    "code": "Κ20β",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "2ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Applied Mathematics",
+    "status": true,
+    "path": "/studies/undergraduate/courses/288",
+    "code": "Κ20β",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "2ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "B   Βασικό"
+    ],
+    "prereq": [
+     "Κ06"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 89,
+   "code": "Κ21",
+   "el": {
+    "title": "Συστήματα Επικοινωνιών",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k21",
+    "code": "Κ21",
+    "ects": "7",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "4ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ11"
+    ],
+    "linked_from_profiles": [
+     "mathio"
+    ]
+   },
+   "en": {
+    "title": "Communication Systems",
+    "status": true,
+    "path": "/studies/undergraduate/89",
+    "code": "Κ21",
+    "ects": "7",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "4ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ11"
+    ],
+    "linked_from_profiles": [
+     "mathio"
+    ]
+   }
+  },
+  {
+   "nid": 112,
+   "code": "Κ22",
+   "el": {
+    "title": "Λειτουργικά Συστήματα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k22",
+    "code": "Κ22",
+    "ects": "8",
+    "hours": "4",
+    "tutorial": "0",
+    "lab": "1",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ08"
+    ],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": [
+     "ad",
+     "shadj"
+    ]
+   },
+   "en": {
+    "title": "Operating Systems",
+    "status": true,
+    "path": "/studies/undergraduate/112",
+    "code": "Κ22",
+    "ects": "8",
+    "hours": "4",
+    "tutorial": "0",
+    "lab": "1",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ08"
+    ],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": [
+     "shadj"
+    ]
+   }
+  },
+  {
+   "nid": 263,
+   "code": "Κ23α",
+   "el": {
+    "title": "Ανάπτυξη Λογισμικού για Πληροφοριακά Συστήματα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k23a",
+    "code": "Κ23α",
+    "ects": "8",
+    "hours": "1",
+    "tutorial": "4",
+    "lab": "1",
+    "type": [
+     "Project"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ18"
+    ],
+    "recommended": [
+     "Κ29"
+    ],
+    "linked_from_profiles": [
+     "yannis"
+    ]
+   },
+   "en": {
+    "title": "Software Development for Information Systems",
+    "status": true,
+    "path": "/studies/undergraduate/263",
+    "code": "Κ23α",
+    "ects": "8",
+    "hours": "1",
+    "tutorial": "4",
+    "lab": "1",
+    "type": [
+     "Project"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ18"
+    ],
+    "recommended": [
+     "Κ29"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 279,
+   "code": "Κ23β",
+   "el": {
+    "title": "Ανάπτυξη Λογισμικού για Συστήματα Δικτύων και Τηλεπικοινωνιών",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k23b",
+    "code": "Κ23β",
+    "ects": "8",
+    "hours": "1",
+    "tutorial": "4",
+    "lab": "1",
+    "type": [
+     "Project"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ16"
+    ],
+    "recommended": [
+     "Κ33"
+    ],
+    "linked_from_profiles": [
+     "nancy"
+    ]
+   },
+   "en": {
+    "title": "Software Development for Network and Telecommunication Systems",
+    "status": true,
+    "path": "/studies/undergraduate/279",
+    "code": "Κ23β",
+    "ects": "8",
+    "hours": "1",
+    "tutorial": "4",
+    "lab": "1",
+    "type": [
+     "Project"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ16"
+    ],
+    "recommended": [
+     "Κ33"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 261,
+   "code": "Κ23γ",
+   "el": {
+    "title": "Ανάπτυξη Λογισμικού για Αλγοριθμικά Προβλήματα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k23g",
+    "code": "Κ23γ",
+    "ects": "8",
+    "hours": "1",
+    "tutorial": "",
+    "lab": "3",
+    "type": [
+     "Project"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ17"
+    ],
+    "recommended": [
+     "Κ25"
+    ],
+    "linked_from_profiles": [
+     "emiris",
+     "ihamod"
+    ]
+   },
+   "en": {
+    "title": "Software Development for Algorithmic Problems",
+    "status": true,
+    "path": "/studies/undergraduate/261",
+    "code": "Κ23γ",
+    "ects": "8",
+    "hours": "1",
+    "tutorial": "",
+    "lab": "3",
+    "type": [
+     "Project"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ17"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "ihamod"
+    ]
+   }
+  },
+  {
+   "nid": 280,
+   "code": "Κ23δ",
+   "el": {
+    "title": "Ανάπτυξη Υλικού-Λογισμικού για Ενσωματωμένα Συστήματα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k23d",
+    "code": "Κ23δ",
+    "ects": "8",
+    "hours": "3",
+    "tutorial": "0",
+    "lab": "3",
+    "type": [
+     "Project"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "ΥΣ03"
+    ],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": [
+     "eliasm"
+    ]
+   },
+   "en": {
+    "title": "Hardware / Software Codesing for Embedded Systems",
+    "status": true,
+    "path": "/studies/undergraduate/280",
+    "code": "Κ23δ",
+    "ects": "8",
+    "hours": "3",
+    "tutorial": "0",
+    "lab": "3",
+    "type": [
+     "Project"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 249,
+   "code": "Κ24",
+   "el": {
+    "title": "Προγραμματισμός Συστήματος",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k24",
+    "code": "Κ24",
+    "ects": "8",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ08"
+    ],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": [
+     "antoulas",
+     "mema"
+    ]
+   },
+   "en": {
+    "title": "Systems Programming",
+    "status": true,
+    "path": "/studies/undergraduate/249",
+    "code": "Κ24",
+    "ects": "8",
+    "hours": "4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ08"
+    ],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 262,
+   "code": "Κ25",
+   "el": {
+    "title": "Θεωρία Υπολογισμού",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k25",
+    "code": "Κ25",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ17"
+    ],
+    "linked_from_profiles": [
+     "prondo"
+    ]
+   },
+   "en": {
+    "title": "Theory of Computation",
+    "status": true,
+    "path": "/studies/undergraduate/262",
+    "code": "Κ25",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ17"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 27,
+   "code": "Κ29",
+   "el": {
+    "title": "Σχεδίαση και Χρήση Βάσεων Δεδομένων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k29",
+    "code": "Κ29",
+    "ects": "7",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "4ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ08"
+    ],
+    "linked_from_profiles": [
+     "akolovou",
+     "mroussou",
+     "yannis"
+    ]
+   },
+   "en": {
+    "title": "Design and Use of Database Systems",
+    "status": true,
+    "path": "/studies/undergraduate/27",
+    "code": "Κ29",
+    "ects": "7",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Υποχρεωτικό (ΥΜ)"
+    ],
+    "semester": [
+     "4ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ08"
+    ],
+    "linked_from_profiles": [
+     "akolovou",
+     "mroussou",
+     "yannis"
+    ]
+   }
+  },
+  {
+   "nid": 114,
+   "code": "Κ30",
+   "el": {
+    "title": "Αρχιτεκτονική Υπολογιστών ΙΙ",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k30",
+    "code": "Κ30",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ14"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "dgizop"
+    ]
+   },
+   "en": {
+    "title": "Computer Architecture II",
+    "status": true,
+    "path": "/studies/undergraduate/114",
+    "code": "Κ30",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ14"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "paschalis"
+    ]
+   }
+  },
+  {
+   "nid": 266,
+   "code": "Κ31",
+   "el": {
+    "title": "Μεταγλωττιστές",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k31",
+    "code": "Κ31",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ08",
+     "Κ10"
+    ],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": [
+     "smaragd"
+    ]
+   },
+   "en": {
+    "title": "Compilers",
+    "status": true,
+    "path": "/studies/undergraduate/266",
+    "code": "Κ31",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ08",
+     "Κ10"
+    ],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 115,
+   "code": "Κ32",
+   "el": {
+    "title": "Ψηφιακή Επεξεργασία Σήματος",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k32",
+    "code": "Κ32",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "0",
+    "lab": "1",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "prereq": [
+     "Κ11"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Digital Signal Processing",
+    "status": true,
+    "path": "/studies/undergraduate/115",
+    "code": "Κ32",
+    "ects": "6",
+    "hours": "4",
+    "tutorial": "0",
+    "lab": "1",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "prereq": [
+     "Κ11"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 116,
+   "code": "Κ33",
+   "el": {
+    "title": "Δίκτυα Επικοινωνιών II",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k33",
+    "code": "Κ33",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ16"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "merakos"
+    ]
+   },
+   "en": {
+    "title": "Communication Networks II",
+    "status": true,
+    "path": "/studies/undergraduate/116",
+    "code": "Κ33",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ16"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 268,
+   "code": "Κ34",
+   "el": {
+    "title": "Διαχείριση Δικτύων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k34",
+    "code": "Κ34",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ16"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "nancy"
+    ]
+   },
+   "en": {
+    "title": "Network Management",
+    "status": true,
+    "path": "/studies/undergraduate/268",
+    "code": "Κ34",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ16"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 269,
+   "code": "Κ35",
+   "el": {
+    "title": "Θεωρία Πληροφορίας",
+    "status": true,
+    "path": "/studies/undergraduate/courses/k35",
+    "code": "Κ35",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [
+     "Υ    Υποχρεωτικό"
+    ],
+    "prereq": [],
+    "recommended": [
+     "Κ13"
+    ],
+    "linked_from_profiles": [
+     "alexandg"
+    ]
+   },
+   "en": {
+    "title": "Information Theory",
+    "status": true,
+    "path": "/studies/undergraduate/269",
+    "code": "Κ35",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Κατ’ Επιλογή Υποχρεωτικό (ΕΥΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ13"
+    ],
+    "linked_from_profiles": [
+     "alexandg"
+    ]
+   }
+  },
+  {
+   "nid": 118,
+   "code": "ΥΣ02",
+   "el": {
+    "title": "Τεχνητή Νοημοσύνη I",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys02",
+    "code": "ΥΣ02",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ08"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "koubarak"
+    ]
+   },
+   "en": {
+    "title": "Artificial Intelligence",
+    "status": true,
+    "path": "/studies/undergraduate/118",
+    "code": "ΥΣ02",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "0",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ08"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "koubarak",
+     "takis"
+    ]
+   }
+  },
+  {
+   "nid": 281,
+   "code": "ΥΣ03",
+   "el": {
+    "title": "Σχεδίαση Ψηφιακών Συστημάτων - VHDL",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys03",
+    "code": "ΥΣ03",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "0",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "5ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ02"
+    ],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": [
+     "paschalis"
+    ]
+   },
+   "en": {
+    "title": "Digital Systems Design - VHDL",
+    "status": true,
+    "path": "/studies/undergraduate/281",
+    "code": "ΥΣ03",
+    "ects": "8",
+    "hours": "3",
+    "tutorial": "0",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ02"
+    ],
+    "recommended": [
+     "Κ14"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 564,
+   "code": "ΥΣ04",
+   "el": {
+    "title": "Ανάλυση/Σχεδίαση Συστημάτων Λογισμικού",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys04",
+    "code": "ΥΣ04",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ10"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "atsalga"
+    ]
+   },
+   "en": {
+    "title": "Analysis and Design of Sotware Systems",
+    "status": true,
+    "path": "/studies/undergraduate/564",
+    "code": "ΥΣ04",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ10"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 293,
+   "code": "ΥΣ05",
+   "el": {
+    "title": "Λογικός Προγραμματισμός",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys05",
+    "code": "ΥΣ05",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ08"
+    ],
+    "linked_from_profiles": [
+     "izambo",
+     "takis"
+    ]
+   },
+   "en": {
+    "title": "Logic Programming",
+    "status": true,
+    "path": "/studies/undergraduate/293",
+    "code": "ΥΣ05",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ08"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 300,
+   "code": "ΥΣ07",
+   "el": {
+    "title": "Πληροφοριακά Συστήματα",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys07",
+    "code": "ΥΣ07",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ29"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Information Systems",
+    "status": true,
+    "path": "/studies/undergraduate/300",
+    "code": "ΥΣ07",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ29"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 90,
+   "code": "ΥΣ08",
+   "el": {
+    "title": "Επικοινωνία Ανθρώπου Μηχανής",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys08",
+    "code": "ΥΣ08",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ29"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "akolovou",
+     "mroussou"
+    ]
+   },
+   "en": {
+    "title": "Human-Computer Interaction",
+    "status": true,
+    "path": "/studies/undergraduate/90",
+    "code": "ΥΣ08",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ29"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "akolovou",
+     "mroussou"
+    ]
+   }
+  },
+  {
+   "nid": 757,
+   "code": "ΥΣ09",
+   "el": {
+    "title": "Τεχνολογία Λογισμικού ",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys09",
+    "code": "ΥΣ09",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ10"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "thanassis",
+     "vatlidak"
+    ]
+   },
+   "en": {
+    "title": "Software Engineering ",
+    "status": true,
+    "path": "/studies/undergraduate/757",
+    "code": "ΥΣ09",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ10"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "thanassis",
+     "vatlidak"
+    ]
+   }
+  },
+  {
+   "nid": 94,
+   "code": "ΥΣ10",
+   "el": {
+    "title": "Διδακτική της Πληροφορικής",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys10",
+    "code": "ΥΣ10",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "rgog"
+    ]
+   },
+   "en": {
+    "title": "Didactics of Informatics",
+    "status": true,
+    "path": "/studies/undergraduate/94",
+    "code": "ΥΣ10",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 292,
+   "code": "ΥΣ11",
+   "el": {
+    "title": "Τεχνικές Εξόρυξης Δεδομένων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys11",
+    "code": "ΥΣ11",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ18"
+    ],
+    "linked_from_profiles": [
+     "akolovou",
+     "dg"
+    ]
+   },
+   "en": {
+    "title": "Data Mining Techniques",
+    "status": true,
+    "path": "/studies/undergraduate/292",
+    "code": "ΥΣ11",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ18"
+    ],
+    "linked_from_profiles": [
+     "akolovou"
+    ]
+   }
+  },
+  {
+   "nid": 753,
+   "code": "ΥΣ12",
+   "el": {
+    "title": "Καινοτομία και Επιχειρηματικότητα  ",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys12",
+    "code": "ΥΣ12",
+    "ects": "4",
+    "hours": "2",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Innovation and Entrepreneurship",
+    "status": true,
+    "path": "/studies/undergraduate/753",
+    "code": "ΥΣ12",
+    "ects": "4",
+    "hours": "2",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 756,
+   "code": "ΥΣ13",
+   "el": {
+    "title": "Προστασία και Ασφάλεια Υπολογιστικών Συστημάτων ",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys13",
+    "code": "ΥΣ13",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ22"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "thanassis"
+    ]
+   },
+   "en": {
+    "title": "Computer Systems Protection and Security ",
+    "status": true,
+    "path": "/studies/undergraduate/756",
+    "code": "ΥΣ13",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "Κ22"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "thanassis"
+    ]
+   }
+  },
+  {
+   "nid": 294,
+   "code": "ΥΣ14",
+   "el": {
+    "title": "Τεχνολογίες Εφαρμογών Διαδικτύου",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys14",
+    "code": "ΥΣ14",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ10"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "ihamod"
+    ]
+   },
+   "en": {
+    "title": "Internet Application Technologies",
+    "status": true,
+    "path": "/studies/undergraduate/294",
+    "code": "ΥΣ14",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "1",
+    "lab": "1",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [
+     "B   Βασικό"
+    ],
+    "e4": [],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ10"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "ihamod"
+    ]
+   }
+  },
+  {
+   "nid": 301,
+   "code": "ΥΣ15",
+   "el": {
+    "title": "Τεχνολογίες της Πληροφορίας και των Επικοινωνιών (ΤΠΕ) στη Μάθηση",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys15",
+    "code": "ΥΣ15",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "rgog"
+    ]
+   },
+   "en": {
+    "title": "Information and Communications Technology (ICT) in Learning",
+    "status": true,
+    "path": "/studies/undergraduate/301",
+    "code": "ΥΣ15",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 750,
+   "code": "ΥΣ16",
+   "el": {
+    "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys16",
+    "code": "ΥΣ16",
+    "ects": "4",
+    "hours": "3-4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο",
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Special Topics on Computing Systems and Computer Science Applications ",
+    "status": true,
+    "path": "/studies/undergraduate/750",
+    "code": "ΥΣ16",
+    "ects": "4",
+    "hours": "3-4",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο",
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 1765,
+   "code": "ΥΣ16α",
+   "el": {
+    "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Υπολογιστικά Συστήματα Μεγάλης Κλίμακας",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys16a",
+    "code": "ΥΣ16α",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ30",
+     "Κ22"
+    ],
+    "linked_from_profiles": []
+   },
+   "en": null
+  },
+  {
+   "nid": 2458,
+   "code": "ΥΣ16β",
+   "el": {
+    "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών – Τεχνολογίες Γνώσεων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys16b",
+    "code": "ΥΣ16β",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "ΥΣ02",
+     "Κ29"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": null
+  },
+  {
+   "nid": 3230,
+   "code": "ΥΣ16β",
+   "el": {
+    "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Αξιόπιστα Συστήματα Λογισμικού",
+    "status": true,
+    "path": "/studies/undergraduate/courses/3230",
+    "code": "ΥΣ16β",
+    "ects": "6",
+    "hours": "",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Special Topics On the Science of Engineering Trustworthy Software Systems",
+    "status": true,
+    "path": "/studies/undergraduate/courses/3230",
+    "code": "ΥΣ16β",
+    "ects": "6",
+    "hours": "",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 3302,
+   "code": "ΥΣ16γ",
+   "el": {
+    "title": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Βιοπληροφορική και Υπολογιστική Γονιδιωματική",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys16g",
+    "code": "ΥΣ16γ",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "Bioinformatics and Computational Genomics",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys16g",
+    "code": "ΥΣ16γ",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 302,
+   "code": "ΥΣ17",
+   "el": {
+    "title": "Ηλεκτρονική Διακυβέρνηση",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys17",
+    "code": "ΥΣ17",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ29"
+    ],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "e-Government",
+    "status": true,
+    "path": "/studies/undergraduate/302",
+    "code": "ΥΣ17",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [
+     "Κ29"
+    ],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 759,
+   "code": "ΥΣ18",
+   "el": {
+    "title": "Ασύρματα Δίκτυα Αισθητήρων",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys18",
+    "code": "ΥΣ18",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ22"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "shadj"
+    ]
+   },
+   "en": {
+    "title": "Wireless Sensor Networks",
+    "status": true,
+    "path": "/studies/undergraduate/759",
+    "code": "ΥΣ18",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [
+     "B   Βασικό"
+    ],
+    "e5": [
+     "B   Βασικό"
+    ],
+    "e6": [],
+    "prereq": [
+     "Κ22"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 805,
+   "code": "ΥΣ19",
+   "el": {
+    "title": "Τεχνητή Νοημοσύνη ΙΙ (Βαθιά Μηχανική Μάθηση για την Επεξεργασία Φυσικής Γλώσσας)",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys19",
+    "code": "ΥΣ19",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "ΥΣ02"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "koubarak"
+    ]
+   },
+   "en": {
+    "title": "Artificial Intelligence II",
+    "status": true,
+    "path": "/studies/undergraduate/805",
+    "code": "ΥΣ19",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "1",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "6ο"
+    ],
+    "direction": [
+     "CS (Computer Science)"
+    ],
+    "e1": [],
+    "e2": [
+     "B   Βασικό"
+    ],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "ΥΣ02"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 411,
+   "code": "ΥΣ20",
+   "el": {
+    "title": "Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys20",
+    "code": "ΥΣ20",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": {
+    "title": "History of Computing and Telecommunications",
+    "status": true,
+    "path": "/studies/undergraduate/411",
+    "code": "ΥΣ20",
+    "ects": "4",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 325,
+   "code": "ΥΣ21",
+   "el": {
+    "title": "Σχολική Τάξη & Μικροδιδασκαλία ",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys21",
+    "code": "ΥΣ21",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "ΥΣ10",
+     "ΥΣ15"
+    ],
+    "recommended": [],
+    "linked_from_profiles": [
+     "rgog"
+    ]
+   },
+   "en": {
+    "title": "School Classroom and Microteaching",
+    "status": true,
+    "path": "/studies/undergraduate/325",
+    "code": "ΥΣ21",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [
+     "ΥΣ10",
+     "ΥΣ15"
+    ],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 326,
+   "code": "ΥΣ22",
+   "el": {
+    "title": "Ψηφιακή Προσβασιμότητα και Υποστηρικτικές Τεχνολογίες Πληροφορικής ",
+    "status": true,
+    "path": "/studies/undergraduate/courses/ys22",
+    "code": "ΥΣ22",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": [
+     "koupe"
+    ]
+   },
+   "en": {
+    "title": "Digital Accessibility and computer-based Assistive Technologies",
+    "status": true,
+    "path": "/studies/undergraduate/courses/326",
+    "code": "ΥΣ22",
+    "ects": "6",
+    "hours": "2",
+    "tutorial": "",
+    "lab": "2",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "7ο"
+    ],
+    "direction": [
+     "CS (Computer Science)",
+     "CΕT (Computer Engineering and Telecoms)"
+    ],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   }
+  },
+  {
+   "nid": 2830,
+   "code": "ΥΣ24",
+   "el": {
+    "title": "Σχεδίαση & Χρήση Περιβαλλόντων η-Μάθησης",
+    "status": true,
+    "path": "/studies/undergraduate/courses/2830",
+    "code": "ΥΣ24",
+    "ects": "6",
+    "hours": "3",
+    "tutorial": "",
+    "lab": "",
+    "type": [
+     "Προαιρετικό (ΠΜ)"
+    ],
+    "semester": [
+     "8ο"
+    ],
+    "direction": [],
+    "e1": [],
+    "e2": [],
+    "e3": [],
+    "e4": [],
+    "e5": [],
+    "e6": [],
+    "prereq": [],
+    "recommended": [],
+    "linked_from_profiles": []
+   },
+   "en": null
+  }
+ ]
+}

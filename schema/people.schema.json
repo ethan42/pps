@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dit.uoa.gr/curriculum/schema/people.schema.json",
+  "title": "People",
+  "description": "Teaching staff. Course files keep names as the guide prints them; named_as joins those names to one person.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "name",
+      "profile_url"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$",
+        "description": "The last part of the di.uoa.gr profile address, or a made-up one if there is no profile."
+      },
+      "name": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "el"
+        ],
+        "properties": {
+          "el": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "named_as": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": "Every spelling used in the guide and in the division spreadsheets."
+      },
+      "profile_url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "null = no profile on di.uoa.gr yet."
+      },
+      "website_id": {
+        "type": "integer",
+        "description": "Drupal node id of the profile."
+      }
+    }
+  }
+}
