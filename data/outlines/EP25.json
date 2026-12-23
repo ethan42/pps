@@ -1,0 +1,159 @@
+{
+  "code": "ΕΠ25",
+  "language": [
+    "el",
+    "en"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/DI729/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Seminars"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Μία (1) Ατομική Εργασία",
+        "en": "One (1) personalized programming assignment"
+      },
+      "hours": 78
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Προφορική Εξέταση",
+        "en": "Independent study"
+      },
+      "hours": 20
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Ατομική Εργασία",
+        "en": "Personalized assignment"
+      },
+      "count": 1,
+      "percent": 40
+    },
+    {
+      "method": {
+        "el": "Προφορική εξέταση",
+        "en": "Final oral examination"
+      },
+      "count": 1,
+      "percent": 60
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα εξετάζει την ακόλουθη ερώτηση: Πώς μπορεί ένας πράκτορας (agent) να μάθει να ενεργεί για την επίτευξη κάποιου σκοπού σε ένα δυναμικό, αβέβαιο και μερικώς παρατηρήσιμο περιβάλλον, πιθανώς υπό την παρουσία και άλλων δρώντων πρακτόρων; Το ερώτημα αυτό κι οι ειδικότερες εκδοχές του (ένας πράκτορας, γνώση του περιβάλλοντος, στοχαστικότητα, μάθηση με χρήση πρότερης γνώσης, κοινός σκοπός και συντονισμός ενεργειών των μονάδων) έχει κεντρικό ενδιαφέρον σε ένα μεγάλο φάσμα επιστημονικών περιοχών και εφαρμογών, όπως η υπολογιστική όραση, ρομποτική, αυτόνομη οδήγηση, επεξεργασία φυσικής γλώσσας, παιχνίδια (επιτραπέζια, παιχνίδια με τράπουλες, βίντεο), και στα ασύρματα συστήματα επικοινωνιών και δίκτυα.",
+      "Το μάθημα επικεντρώνει στη θεωρία, τις μεθόδους και τους αλγορίθμους της ενισχυτικής μηχανικής μάθησης (reinforcement learning) που απαντούν στο παραπάνω ερώτημα. Στοχεύοντας σε πλείστες περιπτώσεις όπου η αλληλεπίδραση μεταξύ των πρακτόρων και του περιβάλλοντος στο οποίο αυτοί ενεργούν είναι συνεχής, η βασική θεώρηση του μαθήματος είναι ότι οι πράκτορες παρατηρούν την κατάσταση του περιβάλλοντος μέσω σχετικών μετρήσεων και έμμεσα αντλούν πληροφορίες για τις ενέργειες των άλλων πρακτόρων. Κάποια στοιχεία πληροφορίας είναι κοινά σε όλους τους πράκτορες, άλλα συνιστούν ιδιωτική πληροφόρηση. Με βάση τις παρατηρήσεις που έχει στη διάθεσή του, κάθε πράκτορας επιλέγει μια ενέργεια και την εκτελεί. Η κατάσταση του περιβάλλοντος μεταβάλλεται χρονικά και εν γένει με αβέβαιο (πιθανοτικό) τρόπο, ανάλογα με τη μέχρι εκείνη τη στιγμή εξέλιξή της και με βάση τις ενέργειεις των υπολοίπων πρακτόρων του συστήματος. Οι αποφάσεις κάθε πράκτορα λαμβάνονται σε αλλεπάλληλες χρονικές στιγμές και στηρίζονται σε κανόνες προτέρας εκμάθησης, κατά συνέπεια η μηχανική μάθηση είναι ακολουθιακή. Ο κύκλος αυτός επαναλαμβάνεται συνεχώς επιτρέποντας στους πράκτορες να μαθαίνουν το τρόπο ενεργειών τους ώστε να βελτιώνουν, όχι μόνο τη στιγμιαία ανταμοιβή, αλλά το συνολικό μακροπρόθεσμο όφελος/απόδοσή τους.",
+      "Οι θεματικές ενότητες του μαθήματος:",
+      [
+        "Προβλήματα πολλαπλών ληστών (με ή χωρίς περιεχόμενο) που απλοποιούν τη διαδικασία αποφάσεων.",
+        "Μαρκοβιανές διαδικασίες απόφασης (Markov decision processes - MDPs) με γνωστά (πιθανώς στοχαστικά) μοντέλα συστήματος, υπό τη σκοπιά του δυναμικού προγραμματισμού και των εξισώσεων Bellman, επεκτείνοντας τα υπό μελέτη προβλήματα σε περιπτώσεις μερικώς-παρατηρήσιμων MDPs (partially observable MDPs - POMDPs).",
+        "Αλγόριθμοι εύρεσης βέλτιστων πολιτικών (Q-learning, Monte Carlo/REINFORCE) σε περιπτώσεις απουσίας γνώσης του μοντέλου περιβάλλοντος.",
+        "Αλγόριθμοι βαθιάς ενισχυτικής μηχανικής μάθησης που μαθαίνουν προσεγγιστικά βέλτιστες αποφάσεις με τη χρήση τεχνητών νευρωνικών δικτύων.",
+        "Επέκταση αλγορίθμων βαθιάς ενισχυτικής μηχανικής μάθησης ως «μοντέλα κόσμου» καθώς και σε περιβάλλοντα πολλαπλών πρακτόρων με συναδελφικότητα ή αντιπαλότητα.",
+        "Προγραμματιστικά περιβάλλοντα υλοποίησης αλγορίθμων βαθιάς ενισχυτικής μηχανικής μάθησης σε Python/Pytorch με τη χρήση βιβλιοθηκών Gymnasium και Stable Baselines."
+      ]
+    ],
+    "outcomes": [
+      "Απόκτηση γνώσεων και δεξιοτήτων πάνω σε μια σημαντική περιοχή της μηχανικής μάθησης που έχει ισχυρούς δεσμούς με θεωρία βέλτιστου ελέγχου, στοχαστική βελτιστοποίηση, προσεγγιστικές δομές (νευρωνικά δίκτυα) και θεωρία παιγνίων, με εξαιρετικές επιτυχίες τα τελευταία χρόνια.",
+      "Κατά την ολοκλήρωση του μαθήματος, ο φοιτητής θα είναι σε θέση να:",
+      [
+        "μοντελοποιεί ορθώς προβλήματα ενισχυτικής μηχανικής μάθησης χρησιμοποιώντας των κατάλληλο φορμαλισμό ανά περίπτωση",
+        "υλοποιεί εξ’ολοκλήρου αλγορίθμους βέλτιστου ελέγχου και στοχαστικής βελτιστοποίησης «πολλαπλών ληστών» και «Μαρκοβιανών διαδικασιών» βασισμένων στις εξισώσεις Bellman",
+        "κατανοεί, γνωρίζει τις διαφορές και χρησιμοποιεί αλγορίθμους βαθιάς ενισχυτικής μηχανικής μάθησης τόσο σε θεωρητικό επίπεδο όσο και σε προγραμματιστικά περιβάλλοντα",
+        "σχεδιάζει πειραματικές μεθόδους εφαρμογής αλγορίθμων ενισχυτικής μηχανικής μάθησης μέσω αριθμητικών/προγραμματιστικών προσομοιώσεων και να αξιολογεί τα αποτελέσματά τους."
+      ]
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με μία (1) υποχρεωτική ατομική εργασία και μια (1) τελική προφορική εξέταση βασισμένη στην εργασία και την ύλη του μαθήματος. Η εργασία χωρίζεται σε υποερωτήματα που καλύπτουν το σύνολο της ύλης και περιέχει προγραμματιστική υλοποίηση αλγορίθμων και προβλημάτων, καθώς και θεωρητικές ερωτήσεις πάνω στο υλοποιημένο υλικό. Συνοδεύεται από εκτεταμένο κείμενο αναφοράς και σχολιασμού των αποτελεσμάτων.",
+      "Η προφορική εξέταση είναι συνδεδεμένη με την αναφορά της εργασίας και σκοπός της είναι να καλύψει την κατανόηση του αντικειμένου των υλοποιημένων τμημάτων μέσω περαιτέρω θεωρητικών ερωτήσεων πάνω στην ύλη του μαθήματος."
+    ],
+    "bibliography": [
+      "“Reinforcement Learning: An Introduction,” R. S. Sutton and A. G. Barto, MIT Press, Cambridge, MA, 2018.",
+      "“Dynamic Programming and Optimal Control,” D. P. Bertsekas, Athena Scientific, 4th edition, 2007.",
+      "“Reinforcement Learning: State-of-the-Art,” M. Wiering and M. Otterlo, Springer Berlin, Heidelberg, 2012."
+    ],
+    "skills": [
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Εργασία σε διεπιστημονικό περιβάλλον",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ]
+  },
+  "en": {
+    "content": [
+      "This course addresses the following question: How can an agent learn to act towards achieving a certain goal in a dynamic, uncertain, and partially observable environment, possibly in the presence of other acting agents? This question and its specific variants (single agent, knowledge of the environment, stochasticity, learning from prior knowledge, common objectives, and coordination among agents) are of central importance in a broad range of modern applications, including computer vision, robotics, autonomous driving, natural language processing, games (board games, card games, and video games), and wireless communications.",
+      "The course focuses on the theory, methods, and algorithms of reinforcement learning dealing with the above question. Considering that the interaction between agents and their environment is continuous, the former observe the state of the environment through relevant measurements, and indirectly obtain information about the actions of other agents in the overall system. Some information is shared among all agents, while other information remains private. Based on the available observations, each agent selects and executes an action. The state of the environment evolves over time, generally in an uncertain (probabilistic) manner, depending on its previous evolution and the actions of the agents. Each agent makes decisions sequentially based on learned rules; consequently, learning itself is sequential. This interaction cycle is repeated continuously, allowing agents to learn how to act so as to optimize not merely their immediate reward, but their overall long-term return.",
+      "The course 's content:",
+      [
+        "Multi-armed bandit problems, with or without context, which simplify the decision-making process.",
+        "Markov decision processes (MDPs) with known, possibly stochastic, system models; the perspective of dynamic programming and the Bellman equations will be studied, extending the formulation to partially observable MDPs (POMDPs).",
+        "Algorithms for learning optimal policies (Q-learning, Monte Carlo/REINFORCE) when the environment model is unknown.",
+        "Deep reinforcement learning algorithms that learn approximately optimal decisions using artificial neural networks.",
+        "Extensions of deep reinforcement learning algorithms to world models and multi-agent environments involving cooperation or competition.",
+        "Programming environments for deep reinforcement learning algorithms in Python/PyTorch using the Gymnasium and Stable-Baselines libraries."
+      ]
+    ],
+    "outcomes": [
+      "Acquisition of knowledge and skills in an important area of machine learning with strong connections to optimal control theory, stochastic optimization, function approximation (neural networks), and game theory, which has achieved remarkable successes in recent years.",
+      "Upon completion of the course, students will be able to:",
+      [
+        "correctly formulate reinforcement learning problems using the appropriate formalism for each case",
+        "implement from scratch optimal control and stochastic optimization algorithms for multi-armed bandits and Markov decision processes based on the Bellman equations",
+        "understand and distinguish between deep reinforcement learning algorithms, and apply them both theoretically and in programming environments",
+        "design experimental methodologies for applying reinforcement learning algorithms through numerical/computational simulations and evaluate their results."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "The learning process will be supported by the e-class platform. More specifically: Course Description, Material Supply, Announcements, Calendar, Assignment and Submission of Exercises, Discussion on Exercises, Questionnaires, External Links)",
+      "E-mail communication"
+    ],
+    "assessment_notes": [
+      "Students are assessed through one (1) compulsory individual assignment and one (1) final oral examination based on the assignment and the overall material of the course. The assignment is divided into sub-tasks covering the entire course material and includes programming implementations of algorithms and problems, as well as theoretical questions related to the implemented material. It is accompanied by an extensive written report presenting and discussing the results.",
+      "The oral examination is based on the assignment report and aims to assess the student's understanding of the implemented material through further theoretical questions."
+    ],
+    "bibliography": [
+      "“Reinforcement Learning: An Introduction,” R. S. Sutton and A. G. Barto, MIT Press, Cambridge, MA, 2018.",
+      "“Dynamic Programming and Optimal Control,” D. P. Bertsekas, Athena Scientific, 4th edition, 2007.",
+      "“Reinforcement Learning: State-of-the-Art,” M. Wiering and M. Otterlo, Springer Berlin, Heidelberg, 2012."
+    ],
+    "skills": [
+      "Decision-making",
+      "Working independently",
+      "Adapting to new situations",
+      "Working in an international environment",
+      "Working in an interdisciplinary environment",
+      "Production of new research ideas",
+      "Criticism and self-criticism",
+      "Production of free, creative and inductive thinking"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_E%CE%A025_%CE%95%CE%BD%CE%B9%CF%83%CF%87%CF%85%CF%84%CE%B9%CE%BA%CE%AE%20%CE%9C%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE%20%CE%9C%CE%AC%CE%B8%CE%B7%CF%83%CE%B7%20%CE%BA%CE%B1%CE%B9%20%CE%A3%CF%84%CE%BF%CF%87%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%AC%20%CE%A0%CE%B1%CE%AF%CE%B3%CE%BD%CE%B9%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_E%CE%A025_Reinforcement%20Learning%20and%20Stochastic%20Games.pdf"
+  },
+  "notes": [
+    "skills: the English PDF lists 8 competences, the Greek PDF 5"
+  ]
+}

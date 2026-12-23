@@ -1,0 +1,190 @@
+{
+  "code": "Κ35",
+  "language": [
+    "el",
+    "en"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/DI663/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Teaching aid"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Ενασχόληση με ασκήσεις",
+        "en": "Solving exercises"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη",
+        "en": "Self-study"
+      },
+      "hours": 45
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written exam"
+      },
+      "percent": 100
+    }
+  ],
+  "el": {
+    "content": [
+      [
+        "Ενότητα 1: Η ζωή το έργο του Shannon και η επίδραση του στις σύγχρονες επικοινωνίες.",
+        "Ενότητα 2: Μέτρα πληροφορίας και βασικές ιδιότητες: εντροπία, αμοιβαία πληροφορία, απόσταση Kullback-Leibler, κυρτότητα.",
+        "Ενότητα 3: Τυπικότητα και ιδιότητα της ασυμπτωτικής ισοδιαμέρισης.",
+        "Ενότητα 4: Στατικές (εργοδικές) πηγές και ρυθμός εντροπίας.",
+        "Ενότητα 5: Συμπίεση πηγής χωρίς απώλειες, κώδικες προθέματος, θεμελιώδη όρια συμπίεσης με βάση το ρυθμό εντροπίας, κώδικες Shannon και Huffman.",
+        "Ενότητα 6: Χωρητικότητα καναλιού, παραδείγματα (δυαδικό συμμετρικό κανάλι, κανάλι διαγραφής) και ιδιότητες, διατύπωση και απόδειξη του θεωρήματος κωδικοποίησης καναλιού για διακριτά κανάλια χωρίς μνήμη, επιτευξιμότητα, από κοινού τυπικότητα.",
+        "Ενότητα 7: Ανισότητα Fano και αντίστροφο θεώρημα, χωρητικότητα ανάδρασης.",
+        "Ενότητα 8: Πηγές και κανάλια συνεχούς χρόνου, διαφορική εντροπία, αμοιβαία πληροφορία και ιδιότητες, εντροπία κανονικού τυχαίου διανύσματος.",
+        "Ενότητα 9: Το αθροιστικό κανάλι Gauss κι η χωρητικότητά του, τυπικότητα, θεώρημα κωδικοποίησης, χωρητικότητα ζωνοπερατών καναλιών.",
+        "Ενότητα 10: Παράλληλα κανάλια Gauss, κανάλι με έγχρωμο θόρυβο, κατανομή ισχύος με σκοπό τη μεγιστοποίηση του ρυθμού μετάδοσης, μέθοδος waterfilling.",
+        "Ενότητα 11: Κωδικοποίηση πηγής με κώδικες συρμού, αριθμητικοί κώδικες και κωδικοποίηση Lempel Ziv.",
+        "Ενότητα 12: Εισαγωγή στη θεωρία ρυθμού παραμόρφωσης κα συμπίεση με απώλειες.",
+        "Ενότητα 13: Γραμμικοί κώδικες, περιγραφή και κωδικοποίηση, κώδικες Hamming",
+        "Ενότητα 14: Εισαγωγή στην στατιστική επεξεργασία σήματος και στο τεστ Wald.",
+        "Ενότητα 15: Θεμελιώδεις ανισότητες της θεωρίας πληροφορίας κι εφαρμογές τους σε δίκτυα επικοινωνίας."
+      ]
+    ],
+    "outcomes": [
+      "Να εκπαιδεύσει τους φοιτητές στις βασικές έννοιες και μεθοδολογίες της θεωρίας πληροφορίας καθώς και στην εφαρμογή βασικών εργαλείων της σε αντιπροσωπευτικές εφαρμογές αναδυόμενων τεχνολογιών. Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Περιγράφει και εξηγεί βασικές αρχές και έννοιες της θεωρίας πληροφορίας.",
+        "Αναπτύσσει τα διάφορα μέτρα ποσοτικοποίησης της πληροφορίας.",
+        "Ορίζει το μέτρο ποσότητας πληροφορίας κατά Shannon.",
+        "Αναλύει τη στατιστική συμπεριφορά Μαρκοβιανών πηγών.",
+        "Εξηγεί το αντικείμενο της θεωρίας κωδικοποίησης.",
+        "Αναπτύσσει διαδικασίες κωδικοποίησης και αποκωδικοποίησης γραμμικών κωδίκων.",
+        "Υλοποιεί αλγόριθμους κωδικοποίησης και να σχηματίζει κώδικες που βασίζονται σε αυτούς.",
+        "Υπολογίζει τη χωρητικότητα ή το άνω φράγμα της χωρητικότητας συνεχών καναλιών χωρίς μνήμη.",
+        "Διατυπώνει το θεώρημα κωδικοποίησης για συνεχή κανάλια επικοινωνίας.",
+        "Υπολογίζει την ποσότητα πληροφορίας τυχαίων μεταβλητών.",
+        "Εφαρμόζει θεμελιώδεις ανισότητες της στατιστικής και της θεωρίας πληροφορίας (π.χ. ανιστότητα Hoeffding)."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Λήψη αποφάσεων",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στο αμφιθέατρο (πρόσωπο με πρόσωπο) και με τηλε-εκπαίδευση (κατά το δοκούν).",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας eclass. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι).",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Ζωντανή μετάδοση διαλέξεων (κατά το δοκούν)",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων (κατά το δοκούν)."
+    ],
+    "assessment_notes": [
+      "Γραπτή εξέταση: 100%"
+    ],
+    "bibliography": [
+      "T. M. Cover, J. A. Thomas, Elements of Information Theory, Wiley-Interscience, 2nd edition, 2006. (Ελληνική έκδοση διαθέσιμη στον Εύδοξο)",
+      "Y. Polyanskiy, Y. Wu, Information Theory: From Coding to Learning, Cambridge University Press, 2025."
+    ],
+    "journals": [
+      "IEEE Transactions on Information Theory",
+      "IEEE Journal on Selected Areas in Information Theory",
+      "IEEE BITS",
+      "IEEE Transactions on Information Forensics and Security",
+      "Annals of Statistics"
+    ],
+    "teaching": [
+      "Η θεωρία του μαθήματος παρουσιάζεται με προβολή αναλυτικών διαφανειών στο αμφιθέατρο και επίλυση ασκήσεων εμπέδωσης της θεωρίας στον πίνακα. Οι διαφάνειες γίνονται διαθέσιμες στους φοιτητές μέσω της ηλεκτρονικής πλατφόρμας e-class."
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Section 1: C. E. Shannon: His life, work, and influence on modern communications.",
+        "Section 2: Information measures and basic properties: Eetropy, mutual information, Kullback-Leibler divergence, convexity.",
+        "Section 3: Typicality and the asymptotic equipartition property.",
+        "Section 4: Stationary (ergodic) sources and entropy rate.",
+        "Section 5: Lossless source compression, prefix codes, fundamental compression limits based on entropy rate, Shannon and Huffman codes.",
+        "Section 6: Channel capacity examples (binary symmetric channel, erasure channel) and properties, statement and proof of the channel coding theorem for discrete memoryless channels, achievability, joint typicality.",
+        "Section 7: Fano's inequality and the converse theorem, feedback capacity.",
+        "Section 8: Continuous-time sources and channels, differential entropy, mutual information and properties, entropy of a Gaussian random vector.",
+        "Section 9: Additive Gaussian channel and its capacity, typicality, coding theorem, bandlimited channel capacity.",
+        "Section 10: Parallel Gaussian channels, the colored noise channel, power allocation for rate maximization, water-filling method.",
+        "Section 11: Source coding with stream codes, arithmetic coding, and Lempel-Ziv coding.",
+        "Section 12: Introduction to rate-distortion theory and lossy compression.",
+        "Section 13: Linear codes, description and encoding, Hamming codes.",
+        "Section 14: Introduction to statistical signal processing and the Wald test.",
+        "Section 15: Fundamental information-theoretic inequalities and applications to communication networks."
+      ]
+    ],
+    "outcomes": [
+      "To train students in the basic concepts and methodologies of information theory as well as in the application of its basic tools in representative applications of emerging technologies. Upon successful completion of the course, the student will be able to:",
+      [
+        "Describe and explain basic principles and concepts of information theory.",
+        "Develop the various measures of information quantification.",
+        "Define the Shannon measure of information quantity.",
+        "Analyze the statistical behavior of Markovian sources.",
+        "Explain the principle of coding theory.",
+        "Develop procedures for encoding and decoding linear codes.",
+        "Implement coding algorithms and form codes based on them.",
+        "Calculate the capacity or upper bound of the capacity of contiguous channels without memory.",
+        "Formulate the coding theorem for continuous communication channels.",
+        "Calculate the amount of information of random variables.",
+        "Apply fundamental inequalities of statistics and information theory (e.g. Hoeffding inequality)."
+      ]
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technology",
+      "Decision-making",
+      "Production of new research ideas",
+      "Production of free, creative and inductive thinking"
+    ],
+    "delivery": "In class (face-to-face) and live transmission of lectures (if needed)",
+    "technology": [
+      "Learning process supported by the eclass platform; more specifically: Course Description, Material Supply, Announcements, Calendar, Assignment and Submission of Exercises, Discussion on Exercises, Questionnaires, External Links)",
+      "e-mail communication",
+      "Live transmission of lectures (if needed)",
+      "Ability to follow recorded lectures (if needed)"
+    ],
+    "assessment_notes": [
+      "Written Exam: 100%"
+    ],
+    "bibliography": [
+      "T. M. Cover, J. A. Thomas, Elements of Information Theory, Wiley-Interscience, 2nd edition, 2006. (Available free hardcopy)",
+      "Y. Polyanskiy, Y. Wu, Information Theory: From Coding to Learning, Cambridge University Press, 2025."
+    ],
+    "journals": [
+      "IEEE Transactions on Information Theory",
+      "IEEE Journal on Selected Areas in Information Theory",
+      "IEEE BITS",
+      "IEEE Transactions on Information Forensics and Security",
+      "Annals of Statistics"
+    ],
+    "teaching": [
+      "The course's lectures and seminars are given through slide show presentations in the amphitheater; representative applications of the mathematical approaches are demonstrated. The lectures’ presentations are made available to the students in the course’s eclass."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K35-%CE%98%CE%B5%CF%89%CF%81%CE%AF%CE%B1%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CE%BA%CE%B1%CE%B9%20%CE%9A%CF%89%CE%B4%CE%AF%CE%BA%CF%89%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K35-Information%20Theory.pdf"
+  },
+  "differences": [
+    "teaching: the Greek mentions solving exercises on the board; the English says applications of the mathematical approaches are demonstrated",
+    "bibliography: the Greek notes a Greek edition of Cover and Thomas on Eudoxus; the English says a free hardcopy is available"
+  ]
+}

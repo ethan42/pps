@@ -1,0 +1,176 @@
+{
+  "code": "ΘΠ01",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://di.uoa.gr/~prondo/languages.html",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Seminars"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για φροντιστήριο",
+        "en": "Preparation for seminars"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Μελέτη και ανάλυση συνιστώμενης βιβλιογραφίας",
+        "en": "Study and analysis of the literature"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για την επόμενη διάλεξη",
+        "en": "Preparation for the next lecture"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργασίες (1-2 άτομα)",
+        "en": "Homework assignments"
+      },
+      "hours": 15
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Study for the written exam"
+      },
+      "hours": 30
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Εργασίες",
+        "en": "Homeworks"
+      },
+      "count": 3,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει βασικά και προχωρημένα θέματα των Αρχών Γλωσσών Προγραμματισμού που αποτελούν απαραίτητο υπόβαθρο σε διάφορους κλάδους της Πληροφορικής. Ιστορία των γλωσσών προγραμματισμού. Συντακτικό και σημασιολογία. Τύποι δεδομένων, εμβέλεια, διαδικασίες, μέθοδοι περάσματος παραμέτρων, υλοποίηση διαδικασιών. Βασικές κατηγορίες γλωσσών προγραμματισμού: διαδικαστικές, αντικειμενοστραφείς, λογικές, συναρτησιακές, παράλληλες. Θεωρητικά θέματα γλωσσών προγραμματισμού. Τεχνικές μετασχηματισμού και βελτιστοποίησης προγραμμάτων. Απόδειξη ορθότητας προγραμμάτων με τη χρήση της λογικής (λογική Floyd-Hoare). Λάμδα-λογισμός χωρίς τύπους: μετατροπές, κανονικές μορφές, θεώρημα Church-Rosser, εκφραστική ισχύς, εφαρμογές στις γλώσσες προγραμματισμού. Λάμδα-λογισμός με τύπους. Θεωρία τύπων και συστήματα εξαγωγής τύπων."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "ορίζει βασικές έννοιες των Αρχών Γλωσσών Προγραμματισμού και να εξηγεί με παραδείγματα τις σχετικές έννοιες",
+        "διακρίνει τις διάφορες κατηγορίες γλωσσών προγραμματισμού",
+        "ορίζει με ακρίβεια το συντακτικό μιας γλώσσας προγραμματισμού",
+        "ορίζει με ακρίβεια τη σημασιολογία απλών χαρακτηριστικών μιας γλώσσας προγραμματισμού",
+        "αποδεικνύει την ορθότητα προγραμμάτων",
+        "υλοποιεί λογικά και συναρτησιακά προγράμματα"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ιστοσελίδας του μαθήματος. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Εξωτερικοί Σύνδεσμοι, κοκ. Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου. Υπάρχει δυνατότητα τηλεμετάδοσης."
+    ],
+    "teaching": [
+      "Η Θεωρία υποστηρίζεται από προβολή διαφανειών. Γίνεται επίσης εκτενής χρήση του πίνακα. Δίνεται έμφαση σε ασκήσεις, τόσο στη Θεωρία, όσο και στο φροντιστήριο. Εκπονούνται ατομικές εργασίες ή σε ομάδες των 2."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και γραπτές ασκήσεις. Οι ασκήσεις αξιολογούνται και ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα αναβαθμολόγησης με τεκμηριωμένα αιτήματα."
+    ],
+    "bibliography": [
+      "M. Scott, Πραγματολογία Γλωσσών Προγραμματισμού, Εκδόσεις Κλειδάριθμος, Αθήνα 2008.",
+      "Adam Brooks Webber, Σύγχρονες Γλώσσες Προγραμματισμού: Μια πρακτική Εισαγωγή, Πανεπιστημιακές Εκδόσεις Κρήτης, 2009.",
+      "Π. Σταματόπουλος, Λογικός και Συναρτησιακός Προγραμματισμός, Σύνδεσμος Ελληνικών Ακαδημαϊκών Βιβλιοθηκών, 2016.",
+      "Ν. Παπασπύρου και Π. Ροντογιάννης. Αρχές Γλωσσών Προγραμματισμού (σημειώσεις).",
+      "Επιπλέον παρέχονται διαφάνειες του Π. Ροντογιάννη, οι οποίες βρίσκονται στη σελίδα του μαθήματος, καθώς και συνιστώμενη ξενόγλωσση βιβλιογραφία."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course covers basic and advanced techniques of the principles of programming languages that are needed in various branches of Computer Science. History of programming languages. Syntax and Semantics. Data types, scope, calling conventions, implementation of functions and procedures. Basic categories of programming languages: imperative, object-oriented, logic, functional, parallel. Program transformations and optimizations. Proving program correctness using Hoare logic. Lambda calculus: reductions, normal forms, Church-Rosser theorem, expressiveness, applications in programming languages. Typed lambda calculus. Theory of types and type checking."
+    ],
+    "outcomes": [
+      "The goal of the class is for the student to acquire knowledge in the Theory of Computation that is necessary in computer science. Upon successful completion of the course the student will be able to:",
+      [
+        "Distinguish the different categories of programming languages.",
+        "Accurately define the syntax of a programming language.",
+        "Accurately define the semantics of simple constructs of a programming language.",
+        "Prove that a program is correct.",
+        "Implement problems in functional and logic programming."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the web-page of the course (Teaching material; Announcements; Task assignments; Outside links, etc)",
+      "Email communication. There exists a possibility of lecture transmission."
+    ],
+    "bibliography": [
+      "Basic textbooks in Greek: M. Scott, Pragmatics of Programming Languages, Kleidarithmos editions, Athens 2008.",
+      "Adam Brooks Webber, Modern Programming Languages: A Practical Introduction, Crete University Press, 2009.",
+      "P. Stamatopoulos, Logic and Functional Programming, 2016.",
+      "N. Papaspyrou and P. Rondogiannis, Principles of Programming Languages (notes).",
+      "Additionally, the students have access to transparencies by P. Rondogiannis, and recommended literature in English."
+    ],
+    "skills": [
+      "Decision-making",
+      "Working independently",
+      "Teamwork",
+      "Respect for diversity and multiculturalism",
+      "Production of new research ideas",
+      "Creativity"
+    ],
+    "teaching": [
+      "Lectures are supported by transparencies. The board is also used extensively. An emphasis is placed both during the lectures and the seminars on problem solving. Homework assignments are individual or in groups of 2."
+    ],
+    "assessment_notes": [
+      "Evaluation by written examination and homework assignments. Grade Feedback is available upon request."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A001-%CE%91%CF%81%CF%87%CE%AD%CF%82%20%CE%93%CE%BB%CF%89%CF%83%CF%83%CF%8E%CE%BD%20%CE%A0%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CE%BF%CF%8D.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A001-PrinciplesOfProgrammingLanguages.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "outcomes: the English introduction says 'Theory of Computation', apparently copied from another course"
+  ],
+  "differences": [
+    "workload: Greek has lectures 39, preparation for seminars 20, study of the literature 20, assignments 15, exam study 30; English has lectures 52, preparation for seminars 15, literature 15, homework assignments 12, independent study 30 (both total 150)",
+    "assessment: 3 assignments in Greek, 2 homeworks in English (70/30 in both)",
+    "prerequisites: none in Greek, K08 in English",
+    "outcomes: the English PDF omits the Greek outcome about defining basic concepts of programming language principles and explaining them with examples"
+  ]
+}

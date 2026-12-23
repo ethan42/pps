@@ -1,0 +1,170 @@
+{
+  "code": "ΕΠ13",
+  "language": [
+    "el",
+    "en"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/DI691/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Seminars"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Δύο (2) Ατομικές Εργασίες",
+        "en": "Two (2) Personalized Programming Exercises"
+      },
+      "hours": 48
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Independent Study"
+      },
+      "hours": 50
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Ατομικές Εργασίες",
+        "en": "Personalized programming assignments"
+      },
+      "count": 2,
+      "percent": 40
+    },
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Final work"
+      },
+      "count": 1,
+      "percent": 60
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα επικεντρώνεται στην αναλυτική περιγραφή των βασικών εννοιών ασύρματων επικοινωνιών και συστημάτων, με έμφαση στον εξοπλισμό των φοιτητών με δεξιότητες επεξεργασίας σήματος για το σχεδιασμό σύγχρονων τεχνικών για το φυσικό επίπεδο.",
+      "Στο πρώτο μέρος του μαθήματος, θα παρουσιαστούν τα χαρακτηριστικά των ασύρματων καναλιών, εξηγώντας λεπτομερώς τα βασικά στοιχεία που διέπουν την διάδοση του σήματος σε διάφορες μπάντες συχνοτήτων (π.χ., FR1, FR2, FR3, THz και δορυφορικές ζεύξεις). Επίσης, θα εισαχθεί το εργαλείο ανάλυσης προϋπολογισμού ζεύξης, καθώς και θα λάβει χώρα λεπτομερής περιγραφή των πιο σημαντικών στατιστικών μοντέλων για κανάλια διαλείψεων. Επιπλέον, θα περιγραφεί το μαθηματικό μοντέλο εισόδου/εξόδου του ασύρματου καναλιού (τόσο για περιπτώσεις στενής όσο και για ευρείας ζώνης) και θα παρουσιαστεί η μεγάλη ποικιλία των διαθέσιμων τεχνικών διαφορισμού (στις διαστάσεις του χρόνου, χώρου και της συχνότητας). Θα αναλυθούν, επίσης, διάφορες διαφορισμού λήψης και θα περιγραφή η βασική πτυχή των συστημάτων MIMO. Το πρώτο μέρος του μαθήματος θα ολοκληρωθεί με μια εκτενή εισαγωγή στα κυψελωτά συστήματα, συμπεριλαμβανομένων των κυριότερων τεχνικών πολλαπλής πρόσβασης και διαχείρισης παρεμβολών, καθώς και σχημάτων που βασίζονται σε CDMA και OFDM. Τέλος, θα παρουσιαστούν τα βασικά στοιχεία των συστημάτων 5G και οι τάσεις για τα επερχόμενα συστήματα 6G.",
+      "Το δεύτερο μέρος του μαθήματος αφιερώνεται σε μια εκτενή μαθηματική περιγραφή των βασικών αρχών της πρωτοποριακής τεχνολογίας MIMO, η οποία εισήχθη για πρώτη φορά στο Wi-Fi 4 (IEEE 802.11n), στη συνέχεια στο 4G LTE (3GPP Έκδοση 8), και έκτοτε ενσωματώνεται στη συντριπτική πλειοψηφία των ασύρματων προτύπων (συμπεριλαμβανομένου του 5G και του επερχόμενου 6G). Θα παρουσιαστεί η μοντελοποίηση των ντετερμινιστικών και στοχαστικών καναλιών MIMO, συμπεριλαμβανομένων γεωμετρικών αναλύσεων και του χαρακτηρισμού των βαθμών ελευθερίας. Επιπλέον, θα αναλυθεί λεπτομερώς η χωρική πολυπλεξία σε συστήματα MIMO και θα παρουσιαστούν τεχνικές επεξεργασίας σήματος για την εκτίμηση καναλιών MIMO (συμπεριλαμβανομένων σύγχρονων τεχνικών που βασίζονται σε εργαλεία μηχανικής μάθησης). Επίσης, θα αποδειχθεί ο τύπος χωρητικότητας καναλιού MIMO, θα σχεδιαστούν τεχνικές λήψης σε συστήματα MIMO και θα παρουσιαστούν αρχιτεκτονικές πομποδεκτών για συστήματα MIMO (συμπεριλαμβανομένων υβριδικών εκδοχών, εκδοχών βασισμένων σε εξαιρετικά μεγάλες συστοιχίες κεραιών κι υλοποιήσεων που βασίζονται σε δυναμικές κεραίες μεταεπιφανειών) μαζί με τη μαθηματική τους μοντελοποίηση. Τέλος, θα παρουσιαστούν λεπτομερώς οι διάσημες αρχιτεκτονικές V-BLAST και D-BLAST για συστήματα MIMO."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής / η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Περιγράφει τα βασικά χαρακτηριστικά της ασύρματης διάδοσης σήματος σε μπάντες συχνοτήτων (FR1, FR2, FR3, THz και δορυφορικές συνδέσεις) και να υπολογίζει προϋπολογισμούς ζεύξεων.",
+        "Ορίζει στατιστικά μοντέλα διαλείψεων καναλιών και να διακρίνει την επάρκειά τους για συγκεκριμένα ασύρματα περιβάλλοντα.",
+        "Ορίζει μοντέλα εισόδου/εξόδου για διάφορα ασύρματα συστήματα.",
+        "Σχεδιάζει τεχνικές διαφορισμούς μετάδοσης και λήψης.",
+        "Αναπτύσσει τεχνικές πολλαπλής πρόσβασης και διαχείρισης παρεμβολών, συμπεριλαμβανομένων της τεχνικής CDMA και τεχνικών βασιζόμενων σε OFDM.",
+        "Περιγράφει τα βασικά στοιχεία των συστημάτων 5G και τις τάσεις για τα επερχόμενα συστήματα 6G.",
+        "Ορίζει ντετερμινιστικά και στοχαστικά μοντέλα για κανάλια MIMO (πολλαπλών εισόδων πολλαπλών εξόδων, Μultiple-Input and Multiple-Output).",
+        "Υλοποιεί τεχνικές εκτίμησης καναλιού MIMO.",
+        "Υπολογίζει τη χωρητικότητα του καναλιού MIMO.",
+        "Αναπτύσσει τεχνικές λήψης για συστήματα MIMO.",
+        "Περιγράφει αρχιτεκτονικές πομποδεκτών για συστήματα MIMO καθώς και τα μοντέλα εισόδου/εξόδου τους.",
+        "Υλοποιεί τις αρχιτεκτονικές V-BLAST και D-BLAST σε συστήματα ΜΙΜΟ."
+      ]
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με δύο (2) υποχρεωτικές ατομικές εργασίες και μια (1) τελική γραπτή εξέταση. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ οι εργασίες βασίζονται στον προγραμματισμό εφαρμογών κατανόησης της θεωρίας. Οι εργασίες αξιολογούνται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "«Βασικές Αρχές Ασύρματης Επικοινωνίας», D. Tse, P. Viswanath, Εκδόσεις Κλειδάριθμος, 2009.",
+      "«Wireless Communications», A. Goldsmith, Cambridge University Press, 2005.",
+      "«Wireless communications: Principles and Practice», T. S. Rappaport, Cambridge University Press, 2nd edition, 2024."
+    ],
+    "skills": [
+      "Κατανόηση του ρόλου των ασυρμάτων επικοινωνιών στην κοινωνία και των σχετικών προκλήσεων",
+      "Λήψη αποφάσεων",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Αυτόνομη εργασία",
+      "Εργασία σε διεθνές περιβάλλον",
+      "Εργασία σε διεπιστημονικό περιβάλλον",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course focuses on the introduction of the fundamental concepts for wireless communications and systems, with emphasis on equipping students with signal processing skills for designing modern physical-layer techniques. In the first part of the course, the characteristics of wireless channels will be presented, explaining in detail the key features of signal propagation at various frequencies (eg, FR1, FR2, FR3, THz, and satellite links). In addition, the tool of link budget analysis will be introduced, as well as a detailed description of the most prominent fading channel models will be provided. The input/output mathematical model of the wireless channel (for both narrowband and wideband cases) will be described, together with the large variety of the available diversity techniques (in the time, space, and frequency dimensions). Furthermore, various diversity reception techniques will be analyzed, and the key aspects of MIMO systems will be introduced. This first part will be concluded with an extended introduction to cellular systems, including multiple access and interference management techniques as well as schemes based on CDMA and OFDM. The core components of 5G systems and trends for the upcoming 6G systems will be discussed.",
+      "The second part of the course is devoted to an extended mathematical description of the key principles of the groundbreaking MIMO technology, which was first introduced in Wi-Fi 4 (IEEE 802.11n), then in 4G LTE (3GPP Release 8), and since then it is being embedded in the vast majority of wireless standards (including 5G and the upcoming 6G). The modeling of deterministic and stochastic MIMO channels will be presented, including geometrical analyses and characterization of the degrees of freedom. In addition, spatial multiplexing in MIMO systems will be detailed and signal processing techniques for estimating MIMO channels will be presented (including state-of-the-art techniques based on machine learning tools). Moreover, the MIMO channel capacity formula will be proven, reception techniques in MIMO systems will be designed, and transceiver architectures for MIMO systems (including hybrid versions, extremely large antenna arrays, and implementations based on dynamic metasurfaces antennas) will be presented together with their mathematical modeling. Finally, the celebrated V-BLAST and D-BLAST architectures for MIMO systems will be presented in detail."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe the key features of wireless signal propagation at various frequencies (FR1, FR2, FR3, THz, and satellite links) and perform link budget analysis.",
+        "Define statistical fading channel models and distinguish their adequacy for given wireless environments.",
+        "Define input/output models for various wireless systems.",
+        "Design transmit and receive diversity techniques.",
+        "Develop multiple access and interference management techniques, including CDMA and techniques based on OFDM.",
+        "Describe the core components of 5G systems and the trends for the upcoming 6G systems.",
+        "Define deterministic and stochastic models for Μultiple-Input and Multiple-Output (MIMO) channels.",
+        "Implements MIMO channel estimation techniques.",
+        "Calculate the MIMO channel capacity.",
+        "Develop reception techniques for MIMO systems.",
+        "Describe transceiver architectures for MIMO systems as well as their input/output models.",
+        "Implement the V-BLAST and D-BLAST architectures in MIMO systems."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "The learning process will be supported by the e-class platform. More specifically: Course Description, Material Supply, Announcements, Calendar, Assignment and Submission of Exercises, Discussion on Exercises, Questionnaires, External Links)",
+      "E-mail communication",
+      "Live transmission of lectures",
+      "Ability to follow recorded lectures"
+    ],
+    "assessment_notes": [
+      "Students will be assessed with two (2) compulsory individual assignments and one (1) final written examination. The written examination will cover the theoretical part of the course, while the exercises will be based on the programming of applications for understanding the theory. The exercises will be evaluated with classified criteria and communicated to the students. Complaints and retrains are allowed."
+    ],
+    "bibliography": [
+      "«Fundamentals of Wireless Communication», D. Tse, P. Viswanath, Cambridge University Press, 2005.",
+      "«Wireless Communications», A. Goldsmith, Cambridge University Press, 2005.",
+      "«Wireless communications: Principles and Practice», T. S. Rappaport, Cambridge University Press, 2nd edition, 2024."
+    ],
+    "teaching": [
+      "The course's lectures and exercises will be given through slide show presentations. Two individual programming assignments (one for each part of the course) will be also given in order to embed the theory through the implementation of the taught methods for wireless communication in Matlab or Python. Support for the exercises is given via discussions in eclass."
+    ],
+    "skills": [
+      "Understanding of the role of wireless communications to society as well as the relevant challenges",
+      "Working independently",
+      "Adapting to new situations",
+      "Working in an international environment",
+      "Working in an interdisciplinary environment",
+      "Production of new research ideas",
+      "Criticism and self-criticism",
+      "Production of free, creative and inductive thinking"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A013-%CE%91%CF%83%CF%8D%CF%81%CE%BC%CE%B1%CF%84%CE%B5%CF%82%20%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AF%CE%B5%CF%82%20%CE%BA%CE%B1%CE%B9%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1%20GRE.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A013-Wireless%20Communications%20and%20Systems-ENG.pdf"
+  },
+  "notes": [
+    "teaching: the prose appears only in the English PDF",
+    "assessment: the two assignments are given as 20%+20%=40%"
+  ],
+  "differences": [
+    "bibliography: the first book is the Greek translation (Kleidarithmos, 2009) in Greek and the English original (Cambridge University Press, 2005) in English",
+    "skills: the Greek also lists decision-making"
+  ]
+}

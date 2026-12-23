@@ -1,0 +1,140 @@
+{
+  "code": "Κ16",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI410/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Exercises"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Study"
+      },
+      "hours": 98
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Final written examination"
+      },
+      "count": 1,
+      "percent": 100
+    }
+  ],
+  "el": {
+    "content": [
+      [
+        "Βασικές έννοιες και σχεδιαστικές αρχές των δικτύων επικοινωνιών.",
+        "Δομή του Διαδικτύου, ιστορία του Διαδικτύου.",
+        "Επίπεδο εφαρμογής (HTTP, FTP, e-mail, DNS, P2P, δίκτυα διανομής περιεχομένου).",
+        "Λειτουργίες του επιπέδου μεταφοράς (TCP, UDP, αξιόπιστη μεταφορά δεδομένων στο TCP, έλεγχος ροής, έλεγχος συμφόρησης).",
+        "Επίπεδο δικτύου (δρομολογητές, διευθυνσιοδότηση, πρωτόκολλο IP, DHCP, NAT, πρωτόκολλα δρομολόγησης).",
+        "Γενικευμένη προώθηση και SDN.",
+        "Διαχείριση δικτύου και SNMP.",
+        "Επίπεδο ζεύξης (τεχνικές ανίχνευσης λαθών, πρωτόκολλα πολλαπλής πρόσβασης, τοπικά δίκτυα (Ethernet, VLANs)."
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "εξηγεί τις αρχές λειτουργίας και τις σχεδιαστικές επιλογές των δικτύων επικοινωνιών",
+        "συγκρίνει τα βασικά χαρακτηριστικά των επικρατέστερων δικτυακών τεχνολογιών και εφαρμογών",
+        "αναγνωρίζει τη διαφορετική λειτουργικότητα των συσκευών δικτύωσης και μεταγωγής",
+        "αξιολογεί και να συγκρίνει τις λειτουργίες και τα κύρια πρωτόκολλα των επιπέδων εφαρμογής, μεταφοράς, δικτύου και ζεύξης δεδομένων",
+        "περιγράφει τους μηχανισμούς ελέγχου συμφόρησης και ελέγχου ροής καθώς και τις διαφορετικές κατηγορίες δρομολόγησης της κίνησης δεδομένων"
+      ]
+    ],
+    "skills": [
+      "Σχεδιασμός και διαχείριση έργων",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Παραγωγή νέων ερευνητικών ιδεών"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class για την διαδικτυακή πρόσβαση σε εκπαιδευτικό υλικό (διαφάνειες, καταγεγραμμένες διαλέξεις, διαδραστικά στοιχεία/ασκήσεις αυτοεξέτασης, αναφορές) και ανακοινώσεις.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Ζωντανή μετάδοση διαλέξεων.",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων."
+    ],
+    "teaching": [
+      "Το μάθημα πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, ηλεκτρονικός πίνακας, ενώ διεξάγονται και φροντιστηριακά μαθήματα με ασκήσεις στο τέλος κάθε ενότητας ώστε οι φοιτητές να εμπεδώσουν την διδακτέα ύλη. Μέσω email ή συναντήσεων δίνεται η δυνατότητα επίλυσης αποριών από φοιτητές που το έχουν ανάγκη."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση στα Ελληνικά. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Δικτύωση Υπολογιστών, J. Kurose και Κ. Ross, Εκδόσεις Γκιούρδας",
+      "Δίκτυα Υπολογιστών, A.Tanenbaum και D.Wetherall, Εκδόσεις Κλειδάριθμος.",
+      "Δίκτυα Υπολογιστών, L.Peterson και B.Davie, Εκδόσεις Κλειδάριθμος."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course covers the following topics:",
+      "Basic concepts and design principles of communication networks. Structure of the Internet, history of the Internet. Application layer (HTTP, FTP, e-mail, DNS, P2P, Content Delivery Networks). Functionality of transport layer (TCP, UDP, flow control, congestion control). Network layer (routers, addressing, IP protocol, routing algorithms and protocols). Generalized forwarding and SDN. Network management and SNMP. Link layer (error detection techniques, multiple access protocols, local area networks (Ethernet, VLANs), virtual links (MPLS))."
+    ],
+    "outcomes": [
+      "Introduction to the Internet architecture, its primary applications as well as the functionality of the protocols used.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Explain the principles of operation and the design aspects of communication networks",
+        "Mention and compare the basic characteristics of various network technologies and applications",
+        "Identify the different functionality of networking/switching devices",
+        "Compare and assess the functions of the basic protocols that govern the application, transport, network and link layers",
+        "Describe the flow control and congestion control mechanisms, as well as the different choices in routing traffic in the Internet"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform for accessing the course’s digital educational content (Power Point Presentations, Recorded Videolectures, Interactive Elements, Self-Assessment Exercises, References) and announcements.",
+      "Email communication",
+      "Live streaming of lectures",
+      "On demand access of recorded lectures"
+    ],
+    "bibliography": [
+      "Computer Networking, J. Kurose και Κ. Ross, Pearson/Addison-Wesley, Greek Translation, Giourdas Publishing",
+      "Computer Networks, A.Tanenbaum and D.Wetherall, Greek Translation, Klidarithmos Publishing",
+      "Computer Networks, L.Peterson and B.Davie, Greek Translation, Klidarithmos Publishing"
+    ],
+    "skills": [
+      "Project planning and management",
+      "Decision-making",
+      "Working independently",
+      "Production of new research ideas"
+    ],
+    "teaching": [
+      "The course is delivered using visual aids such as slides and an electronic whiteboard, and tutorial sessions with exercises are held at the end of each unit so that students consolidate the course material. Students who need it can have their questions answered via email or in meetings."
+    ],
+    "assessment_notes": [
+      "Students are evaluated based on written exams. If requested, the exam problems and their solutions are discussed with the students after the exams."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K16-%CE%94%CE%AF%CE%BA%CF%84%CF%85%CE%B1%20%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CF%8E%CE%BD%20%CE%99.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K16-CommunicationNetworksI.pdf"
+  },
+  "notes": [
+    "en: skills and teaching translated"
+  ]
+}

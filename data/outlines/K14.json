@@ -1,0 +1,194 @@
+{
+  "code": "Κ14",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D19/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 42
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για το εργαστήριο",
+        "en": "Lab preparation"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Ατομικές εργασίες (κουίζ)",
+        "en": "Individual assignments (quizzes)"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 70
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "count": 1,
+      "percent": 30
+    },
+    {
+      "method": {
+        "el": "Κουίζ (bonus 10%)",
+        "en": "Quizzes (10% bonus)"
+      },
+      "count": 1,
+      "percent": 0
+    }
+  ],
+  "el": {
+    "content": [
+      "Ο φοιτητής αρχικά διδάσκεται τις βασικές έννοιες της οργάνωσης και της τεχνολογίας των υπολογιστών ενώ μαθαίνει για τις σύγχρονες προκλήσεις της αρχιτεκτονικής υπολογιστών. Στην συνέχεια, διδάσκεται την αρχιτεκτονική συνόλου εντολών ως διασύνδεση ανάμεσα στο υλικό και το λογισμικό χρησιμοποιώντας ως όχημα για την συστηματική και σε βάθος διδασκαλία την αρχιτεκτονική συνόλου εντολών επεξεργαστών με αρχιτεκτονική RISC. Σε αυτό το σημείο, ο φοιτητής διδάσκεται τις βασικές γνώσεις σχετικά με τον προγραμματισμό σε χαμηλότερο επίπεδο, στην συμβολική γλώσσα (assembly language). Ακολουθεί η αναλυτική παρουσίαση των εννοιών που σχετίζονται με την αξιολόγηση και την κατανόηση της απόδοσης ενός υπολογιστή. Στην συνέχεια, ο φοιτητής διδάσκεται σε βάθος την οργάνωση και την σχεδίαση του υπολογιστή για την υλοποίηση μιας αρχιτεκτονικής συνόλου εντολών σε επίπεδο συστήματος (χωρίς τεχνικές διοχέτευσης), ξεκινώντας από τα βασικά συστατικά του υλικού (λογικές πύλες και στοιχεία κατάστασης) που είδη γνωρίζει από το μάθημα της Λογικής Σχεδίασης. Τέλος, διδάσκονται οι βασικές αρχές της τεχνικής της διοχέτευσης (pipelining), τα σημαντικά της οφέλη από πλευράς απόδοσης καθώς και οι δυσκολίες της τεχνικής αυτής.",
+      "Το μάθημα περιλαμβάνει τις ακόλουθες ενότητες.",
+      [
+        "Εισαγωγή, αφηρημένες έννοιες, και τεχνολογία των υπολογιστών.",
+        "Αξιολόγηση της απόδοσης και μέτρα που χρησιμοποιούνται.",
+        "Αρχιτεκτονικές συνόλου εντολών (Instruction Set Architectures) και ο μικροεπεξεργαστής MIPS.",
+        "Συμβολική γλώσσα (assembly language) και γλώσσα μηχανής.",
+        "Η διασύνδεση υλικού και λογισμικού. Από τις γλώσσες προγραμματισμού υψηλού επιπέδου στη γλώσσα μηχανής του υπολογιστή",
+        "Αριθμητική υπολογιστών για ακεραίους και πραγματικούς αριθμούς (αναπαραστάσεις, πράξεις, εντολές και υλικό).",
+        "Σχεδίαση κεντρικής μονάδας επεξεργασίας (CPU) χωρίς διοχέτευση. Διαδρομή δεδομένων (datapath) και μονάδα ελέγχου (control unit).",
+        "Τα βασικά της σχεδίασης της CPU με διοχέτευση (pipelining)."
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "ορίζει βασικές έννοιες της Οργάνωσης και της Αρχιτεκτονικής Υπολογιστών",
+        "αξιολογεί τις επιδόσεις, την κατανάλωση ενέργειας, το κόστος των υπολογιστικών συστημάτων",
+        "αναγνωρίζει τη συμβολική γλώσσα (assembly language) και τη γλώσσα μηχανής και να περιγράφει τη λειτουργία σχετικών εντολών",
+        "εξηγεί τη διασύνδεση του υλικού και του λογισμικού",
+        "αναγνωρίζει την αναπαράσταση ακεραίων και πραγματικών αριθμών σε υπολογιστικά συστήματα",
+        "αξιολογεί τη σχεδίαση ενός μικροεπεξεργαστή με σχεδίαση ενός κύκλου ρολογιού",
+        "περιγράφει τη σχεδίαση ενός μικροεπεξεργαστή με διοχέτευση (pipelining)",
+        "χρησιμοποιεί προσομοιωτές μικροεπεξεργαστών"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη με χρήση διαφανειών και πίνακα για τη θεωρία και τα παραδείγματα και ασκήσεις του μαθήματος. Στο εργαστήριο των PC με χρήση προσομοιωτών για αρχιτεκτονικές υπολογιστών. Συγκεκριμένα, το εργαστηριακό μέρος καλύπτει την αρχιτεκτονική συνόλου εντολών και τον προγραμματισμό στην συμβολική γλώσσα του μικροεπεξεργαστή.",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (χρησιμοποιούνται όλα τα εργαλεία που παρέχει η πλατφόρμα: Ανακοινώσεις, Εγγραφα, Ερωτηματολόγια, Εργασίες, Ομάδες Χρηστών, κλπ)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, βίντεο και διδακτικές τεχνικές για βιωματική μάθηση και ενεργοποίηση των φοιτητών και ανάδειξη των εμπειριών τους όπως καταιγισμός ιδεών, ερωτο-αποκρίσεις, συζήτηση καθώς και δραστηριότητες για εισαγωγή σε σχετικά θέματα.",
+      "Σε εβδομαδιαία βάση και μέσω του συστήματος eclass οι φοιτητές καλούνται να απαντήσουν σε κουίζ που αφορούν την ύλη της εβδομάδας. Το εργαστηριακό μέρος λαμβάνει χώρα σε εργαστήριο Windows ώστε να υπάρχει δυνατότητα πρόσβασης και αξιοποίησης σε εγκατεστημένο λογισμικό προσομοίωσης. Στις εβδομαδιαίες δραστηριότητες παρέχεται ανατροφοδότηση σε ατομικό ή/και ομαδικό επίπεδο."
+    ],
+    "assessment_notes": [
+      "Η αξιολόγηση περιλαμβάνει γραπτή εξέταση, ατομική εξέταση εργαστηρίου (προσομοιωτής), και προαιρετική συμμετοχή (με bonus) στα κουίζ μέσω του eclass."
+    ],
+    "bibliography": [
+      "\"Οργάνωση και Σχεδίαση Υπολογιστών: η Διασύνδεση Υλικού και Λογισμικού\" των D.A.Patterson, J.L.Hennessy, 6η αμερικανική έκδοση MIPS, Εκδόσεις Κλειδάριθμος, 2023.",
+      "\"Οργάνωση και Σχεδίαση Υπολογιστών: η Διασύνδεση Υλικού και Λογισμικού\" των D.A.Patterson, J.L.Hennessy, 2η αμερικανική έκδοση RISC-V, Εκδόσεις Κλειδάριθμος, 2024.",
+      "\"Αρχιτεκτονική Υπολογιστών: μια ποσοτική προσέγγιση\" των J.L.Hennessy και D.A.Patterson, εκδόσεις Κλειδάριθμός 2021."
+    ]
+  },
+  "en": {
+    "content": [
+      "Computer organization and design. Hardware/software interface.",
+      "Instruction set architecture. RISC vs. CISC. Assembly language for MIPS microprocessor. Assemblers, compilers, loaders basics. Performance evaluation and benchmarking. Power/energy/yield/cost calculations and models. Computer arithmetic for integers and reals.",
+      "CPU simple design.",
+      "Pipeline and caches basics.",
+      "Architectural simulators."
+    ],
+    "outcomes": [
+      "Introduction to computer organization and design of modern computer architectures and the details of the hardware and software interface.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe the organization of a computing system",
+        "Evaluate performance, power, energy and cost",
+        "Write programs in assembly language",
+        "Use architectural simulators",
+        "Design a simple central processing unit",
+        "Explain the basics of pipelining and caches"
+      ]
+    ],
+    "delivery": "In Class with slides and whiteboard for examples and exercises of the course. In the PCs Lab using educational architectural simulators.",
+    "technology": [
+      "Electronic platform e-class (all tools employed: announcements, documents, assignments, groups of users, etc.)",
+      "Email communication",
+      "Live broadcasting of lectures",
+      "Recording of lectures for offline study"
+    ],
+    "bibliography": [
+      "“Computer Organization and Design: the Hardware/Software Interface”, 4th Edition, D.A.Patterson, J.L.Hennessy, Elsevier/Morgan Kaufmann, 2010."
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Adaptation to new situations",
+      "Decision-making",
+      "Autonomous work",
+      "Teamwork",
+      "Exercising criticism and self-criticism",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "teaching": [
+      "The theoretical part of the course is taught using visual aids such as slides and videos, and teaching techniques for experiential learning, to engage students and bring out their experiences, such as brainstorming, questions and answers and discussion, as well as activities that introduce related topics.",
+      "On a weekly basis, through the eclass system, students are asked to answer quizzes on the material of the week. The laboratory part takes place in a Windows laboratory, so that the installed simulation software can be accessed and used. Feedback on the weekly activities is given at individual and/or group level."
+    ],
+    "assessment_notes": [
+      "Assessment includes a written examination, an individual laboratory examination (simulator), and optional participation (with a bonus) in the quizzes through eclass."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K14-%CE%91%CF%81%CF%87%CE%B9%CF%84%CE%B5%CE%BA%CF%84%CE%BF%CE%BD%CE%B9%CE%BA%CE%AE%20%CE%A5%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CF%8E%CE%BD%20%CE%99.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K14-ComputerArchitectureI.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: teaching translated",
+    "en: assessment_notes translated"
+  ],
+  "differences": [
+    "workload: Greek gives lectures 42, laboratory 26, lab preparation 52, individual assignments (quizzes) 20, independent study 70 (total 210); English gives lectures 39, tutorial 13, laboratory 13, lab preparation 39, small exercises 15, independent study 69 (says 175)",
+    "assessment: Greek includes optional eclass quizzes as a bonus; English does not",
+    "content: the Greek description is much longer; English also mentions RISC vs. CISC, assemblers, compilers, loaders and caches",
+    "bibliography: Greek lists 6th MIPS (2023) and 2nd RISC-V (2024) editions plus Hennessy and Patterson (2021); English lists only the 4th edition (2010)",
+    "prerequisites: English says K02 Logic Design; Greek says Logic Design (recommended)"
+  ]
+}

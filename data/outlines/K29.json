@@ -1,0 +1,174 @@
+{
+  "code": "Κ29",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "http://eclass.uoa.gr/courses/D47/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures (physical presence)"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Seminars (physical presence)"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο (φυσική παρουσία)",
+        "en": "Laboratory practice (physical presence)"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία #1 (2-3 άτομα)",
+        "en": "Group project #1 (team of 2-3)"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Ατομική Εργασία #2",
+        "en": "Individual project #2"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία #3 (2-3 άτομα)",
+        "en": "Group project #3 (team of 2-3)"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Independent Study"
+      },
+      "hours": 20
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Εργασία (3 τμήματα)",
+        "en": "Project"
+      },
+      "count": 1,
+      "percent": 50
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει θέματα των επάνω στρωμάτων ενός συστήματος βάσεων δεδομένων, δηλαδή του \"λογικού\" και του \"σημασιολογικού\" επιπέδου, και της εξωτερικής διάδρασης. Εισάγει τους/τις φοιτητές/τριες στις βασικές έννοιες της οργάνωσης των δεδομένων και την ιστορία των βάσεων δεδομένων. Παρουσιάζει το Μοντέλο Οντοτήτων-Συσχετίσεων (Ο/Σ), το σχεδιασμό σχημάτων βάσεων με το μοντέλο Ο/Σ, το σχεσιακό μοντέλο δεδομένων, τη μετάφραση από το Ο/Σ στο σχεσιακό, τη μελέτη σχεσιακών σχημάτων με επίκεντρο τις συναρτησιακές εξαρτήσεις, τις κανονικές μορφές σχεσιακών σχημάτων, τη γλώσσα SQL, τη γλώσσα QBE, τις φόρμες επικοινωνίας, τις όψεις, τους περιορισμούς, την ανάπτυξη εφαρμογών με ενσωματωμένη SQL, την ανάπτυξη εφαρμογών πάνω από πρότυπες διεπαφές επικοινωνίας με βάσεις (python, ή PHP, JDBC), τις βάσεις δεδομένων και Διαδίκτυο."
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές/τριες στο σημασιολογικό σχεδιασμό δεδομένων σε βάσεις δεδομένων (ΒΔ), τη δημιουργία ερωτημάτων και τη σχεδίαση εφαρμογών επικοινωνίας με ΒΔ.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "σχεδιάζει το πώς συνδέονται και πώς οργανώνονται τα δεδομένα",
+        "μοντελοποιεί δεδομένα με το Μοντέλο Οντοτήτων-Συσχετίσεων",
+        "χρησιμοποιεί εργαλεία μοντελοποίησης όπως το MySQL Workbench",
+        "σχεδιάζει (σχεσιακές) ΒΔ με βάση το Σχεσιακό Μοντέλο",
+        "βελτιστοποιεί τα σχήματα ΒΔ με Κανονικοποίηση",
+        "ορίζει αιτήματα ανάκτησης - ερωτήματα προς μια ΒΔ και να επεξεργάζεται τα δεδομένα της με τη γλώσσα ερωτημάτων SQL",
+        "προγραμματίζει εφαρμογές πάνω από κάθε ΒΔ με τη γλώσσα προγραμματισμού Python",
+        "προσδιορίζει βασικά αιτήματα ανάκτησης με Σχεσιακή Άλγεβρα"
+      ]
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργαστήρια και Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Εργαστήρια Επίδειξης"
+    ],
+    "teaching": [
+      "Η Θεωρία παρουσιάζεται με προβολή διαφανειών. Τα προγραμματιστικά περιβάλλοντα παρουσιάζονται σε εργαστήρια επίδειξης. Δίδεται Εργασία σε τρία τμήματα:",
+      [
+        "1. Σχεδιασμός ΒΔ με το Μοντέλο Ο/Σ σε MySQL Workbench, σε ομάδες 2-3 ατόμων.",
+        "2. Ερωτήματα SQL, ατομικά.",
+        "3. Προγραμματισμός διαδικτυακής εφαρμογής σύνδεσης με ΒΔ σε Python, σε ομάδες 2-3 ατόμων."
+      ],
+      "Υποστήριξη εργασίας και εργαστηρίων με συζητήσεις στο eclass."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές/τριες αξιολογούνται με γραπτή εξέταση και υποχρεωτική εργασία που αποτελείται από τρία τμήματα. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ οι ασκήσεις της εργασίας το σχεδιαστικό και προγραμματιστικό. Οι εργασίες αξιολογούνται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές/τριες. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Elmasri, R., & Navathe, S. B. (2016). Θεμελιώδεις αρχές συστημάτων βάσεων δεδομένων (7η έκδοση). ΔΙΑΥΛΟΣ Α.Ε. ΕΚΔΟΣΕΙΣ ΒΙΒΛΙΩΝ.",
+      "Ullman, J. D., & Widom, J. (2008). Βασικές αρχές για τα συστήματα βάσεων δεδομένων (2η). ΕΚΔΟΣΕΙΣ ΚΛΕΙΔΑΡΙΘΜΟΣ ΕΠΕ."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course covers the upper levels of a database management system (DBMS), i.e. the conceptual and external or view levels. Specifically, the course provides students with an overview of databases; database history; the different conceptual models used to design a database, in particular the Entity-Relationship (E-R) model; the translation from the E-R to the Relational Model; Functional Dependencies and Normalization; the Relational Model; the Structured Query Language (SQL) to access and manipulate databases, the Query-By-Example language (QBE), Views and Constraints; Relational Algebra; the design and development of web applications to interface with databases using e.g., python, PHP, JDBC."
+    ],
+    "outcomes": [
+      "To introduce students to relational database concepts, data modeling, the interaction and manipulation of data with the use of SQL, and the design of applications to interface with databases.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Design conceptually and model how data is structured and organized",
+        "Use the Entity-Relationship model and draft E-R diagrams using modeling tools such as MySQL Workbench",
+        "Design relational databases using the Relational Model",
+        "Optimize database schemas with Normalization",
+        "Define retrieval queries, specify Constraints and perform operations on a database using SQL",
+        "Define basic retrieval queries using Relational Algebra",
+        "Develop web applications to interface with databases using the Python programming language"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported through the use of the e-class platform (Teaching material; Announcements; Discussions on projects and laboratory assignments; Task assignments; Student groups; External links and related resources)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to view recorded lectures",
+      "Programming support via laboratory seminars"
+    ],
+    "bibliography": [
+      "Elmasri, R., & Navathe, S. B. (2015). Fundamentals of Database Systems (7th Edition). Pearson. Edited and translated in Greek by Prof. M. Chatzopoulos.",
+      "Ullman, J. D., & Widom, J. (2007). A First Course in Database Systems (2nd ed.). Prentice Hall. Translated in Greek.",
+      "Notes, presentations, tutorials on programming and tools are provided on e-class."
+    ],
+    "assessment_notes": [
+      "Evaluation of theory by written examination and design and programming by a compulsory project consisting of 3 parts. Grade Feedback is given in the written examination at the level of questions. In the project a rubric is given and feedback is provided accordingly with explanations in case of missing grades."
+    ],
+    "teaching": [
+      "The theory is presented using slides. The programming environments are presented in demonstration labs. A project is assigned in three parts:",
+      [
+        "1. Database design with the E-R Model in MySQL Workbench, in teams of 2-3.",
+        "2. SQL queries, individually.",
+        "3. Programming a web application that connects to a database in Python, in teams of 2-3."
+      ],
+      "Support for the project and the labs through discussions on eclass."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K29-%CE%A3%CF%87%CE%B5%CE%B4%CE%AF%CE%B1%CF%83%CE%B7%20%CE%BA%CE%B1%CE%B9%20%CE%A7%CF%81%CE%AE%CF%83%CE%B7%20%CE%92%CE%AC%CF%83%CE%B5%CF%89%CE%BD%20%CE%94%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CF%89%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K29-DesignAndUseOfDatabaseSystems.pdf"
+  },
+  "notes": [
+    "en: teaching translated",
+    "bibliography: publication years differ between Greek and English entries (translated editions vs originals)"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "code": "Κ01",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/DI496/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Tutorial"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για φροντιστήριο",
+        "en": "Preparation for the tutorial"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Μελέτη και ανάλυση συνιστώμενης βιβλιογραφίας",
+        "en": "Study and analysis of the recommended bibliography"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για την επόμενη διάλεξη",
+        "en": "Preparation for the next lecture"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για γραπτή εξέταση",
+        "en": "Study for the written exam"
+      },
+      "hours": 23
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 10,
+      "percent": 100
+    }
+  ],
+  "el": {
+    "content": [
+      [
+        "Αρχή επαγωγής, αρχή πληρότητας και εφαρμογές, βασικές ανισότητες.",
+        "Ακολουθίες, σύγκλιση ακολουθιών και ιδιότητες, κριτήρια σύγκλισης ακολουθιών, βασικά όρια.",
+        "Συνέχεια συναρτήσεων και ιδιότητες, βασικά θεωρήματα συνεχών συναρτήσεων, όριο συναρτήσεων, σχέση ορίου και συνέχειας.",
+        "Παραγώγισιμες συναρτήσεις και αντίστοιχος λογισμός, ιδιότητες παραγωγίσιμων συναρτήσεων.",
+        "Υπακολουθίες, θεώρημα Bolzano–Weierstrass.",
+        "Σύγκλιση σειρών πραγματικών αριθμών, σειρές με θετικούς όρους, απόλυτη σύγκλιση, κριτήρια σύγκλισης σειρών.",
+        "Ολοκλήρωμα Riemann (ορισμός και ιδιότητες), ολοκληρωσιμότητα συνεχών και μονότονων συναρτήσεων.",
+        "Αόριστο ολοκλήρωμα, θεμελιώδες θεώρημα του απειροστικού λογισμού.",
+        "Τεχνικές ολοκλήρωσης, ολοκλήρωση ρητών συναρτήσεων με τη μέθοδο χωριζόμενων μεταβλητών.",
+        "Ανάπτυγμα Taylor και σχετικά παραδείγματα"
+      ]
+    ],
+    "outcomes": [
+      "Σκοπός του μαθήματος είναι να παρέχει στον φοιτητή τις απαραίτητες γνώσεις για τη μελέτη συναρτήσεων μίας μεταβλητής. Οι ανωτέρω μαθηματικές γνώσεις είναι ο ακρογωνιαίος λίθος για τα περισσότερα μαθήματα που ακολουθούν στα επόμενα εξάμηνα.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "υπολογίζει το όριο ακολουθιών",
+        "αποφαίνεται για τη σύγκλιση σειρών",
+        "εξετάζει τη συνέχεια πραγματικών συναρτήσεων",
+        "βρίσκει την παράγωγο πραγματικών συναρτήσεων και να τη χρησιμοποιεί",
+        "υπολογίζει το ολοκλήρωμα πραγματικών συναρτήσεων",
+        "υπολογίζει το ανάπτυγμα Taylor συναρτήσεων"
+      ]
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου."
+    ],
+    "bibliography": [
+      "Απειροστικός Λογισμός 1, Σ. Νεγρεπόντης, Σ. Γιωτόπουλος και Ε. Γιαννακούλιας, ΕΚΔΟΣΕΙΣ ΣΥΜΜΕΤΡΙΑ.",
+      "Διαφορικός και Ολοκληρωτικός Λογισμός, M. Spivak, ΠΑΝΕΠΙΣΤΗΜΙΑΚΙΕΣ ΕΚΔΟΣΕΙΣ ΚΡΗΤΗΣ.",
+      "Απειροστικός Λογισμός Ι & ΙΙ, Α. Γιαννόπουλος, σημειώσεις"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση. Δίδεται η δυνατότητα αναβαθμολόγησης με τεκμηριωμένα αιτήματα."
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Principle of induction, completeness of the reals, basic inequalities.",
+        "Sequences, convergence of sequences and related properties, criteria of convergence, basic limits.",
+        "Continuity of functions, basic properties of continuous functions, limit of functions, relation between limit and continuity.",
+        "Differentiable functions and related calculus, properties of differentiable functions.",
+        "Subsequences, the Bolzano – Weierstrass theorem.",
+        "Convergence of series of reals numbers, series with non-negative terms, absolute convergence, criteria of convergence.",
+        "The Riemann integral (definition and properties), integrability of continuous and monotone functions.",
+        "Indefinite integral, the fundamental theorem of calculus.",
+        "Techniques of integration, integration of rational functions by partial fractions.",
+        "Taylor expansion and examples."
+      ]
+    ],
+    "outcomes": [
+      "The main goal of the course is to offer to the student the necessary knowledge for the study of real-valued functions of one variable. This knowledge is the cornerstone for most of the courses that follow in later semesters.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "calculate the limit of sequences",
+        "decide whether a given series is convergent",
+        "study the continuity of real functions",
+        "find the derivative of real functions, and using it",
+        "compute the integral of real functions",
+        "find the Taylor expansion of functions."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "bibliography": [
+      "Απειροστικός Λογισμός 1, Σ. Νεγρεπόντης, Σ. Γιωτόπουλος και Ε. Γιαννακούλιας, ΕΚΔΟΣΕΙΣ ΣΥΜΜΕΤΡΙΑ.",
+      "Διαφορικός και Ολοκληρωτικός Λογισμός, M. Spivak, ΠΑΝΕΠΙΣΤΗΜΙΑΚΙΕΣ ΕΚΔΟΣΕΙΣ ΚΡΗΤΗΣ.",
+      "Απειροστικός Λογισμός Ι & ΙΙ, Α. Γιαννόπουλος, σημειώσεις."
+    ],
+    "assessment_notes": [
+      "Students are assessed by a written examination. Regrading is possible upon documented request."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K01-%CE%91%CE%BD%CE%AC%CE%BB%CF%85%CF%83%CE%B7%20%CE%99.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K01-CalculusI.pdf"
+  },
+  "notes": [
+    "en: assessment_notes translated",
+    "assessment: the Greek table gives the number of written exams as 10, probably a typo for 1"
+  ],
+  "differences": [
+    "erasmus: offered to Erasmus students in Greek, not offered in English",
+    "assessment: written exam 100% in Greek, 50% in English",
+    "assessment: count of the written exam is 10 in Greek, 1 in English",
+    "workload: the English PDF merges the four preparation and study activities into one row of 140 hours (same total, 218)",
+    "technology: live transmission and recorded lectures are only in the English PDF"
+  ]
+}

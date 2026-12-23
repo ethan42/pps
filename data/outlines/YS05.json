@@ -1,0 +1,176 @@
+{
+  "code": "ΥΣ05",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI660/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις + Φροντιστήρια",
+        "en": "Lectures + Tutorials"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Ασκήσεις + Αυτοτελής Μελέτη",
+        "en": "Individual exercises + Independent Study"
+      },
+      "hours": 98
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτό",
+        "en": "Written examination"
+      },
+      "percent": 30
+    },
+    {
+      "method": {
+        "el": "Εργασίες",
+        "en": "Exercises"
+      },
+      "percent": 70
+    }
+  ],
+  "el": {
+    "content": [
+      [
+        "Γενικά περί διαδικαστικού και δηλωτικού προγραμματισμού",
+        "Ο λογικός προγραμματισμός σαν μία εκδοχή του δηλωτικού προγραμματισμού",
+        "Η γλώσσα προγραμματισμού Prolog",
+        "Σύνταξη προγραμμάτων",
+        "Λίστες",
+        "Τελεστές",
+        "Αριθμητική",
+        "Έλεγχος οπισθοδρόμησης",
+        "Άρνηση στην Prolog",
+        "Ενσωματωμένα κατηγορήματα",
+        "Χειρισμός δομών δεδομένων",
+        "Απλές εφαρμογές της Prolog σε προβλήματα αναζήτησης, συμβολική επεξεργασία, κατανόηση φυσικής γλώσσας και μεταπρογραμματισμό",
+        "Θεωρία λογικού προγραμματισμού",
+        "Ερμηνείες και μοντέλα",
+        "Μοντελοθεωρητική σημασιολογία",
+        "Σημασιολογία σταθερού σημείου",
+        "Ενοποίηση",
+        "SLD- επίλυση",
+        "Λειτουργική σημασιολογία",
+        "Λογικός προγραμματισμός με περιορισμούς",
+        "Λογικός προγραμματισμός για συλλογισμό πάνω σε μεγάλες ροές δεδομένων",
+        "Τεχνικές υλοποίησης συστημάτων λογικού προγραμματισμού",
+        "Παράλληλος λογικός προγραμματισμός",
+        "Λογικός προγραμματισμός για αναπαράσταση γνώσης",
+        "Αναπαράσταση γνώσης - μεθοδολογίες και υλοποιήσεις τους με χρήση της Prolog",
+        "Συστήματα βασισμένα σε γνώση - η περίπτωση των εμπείρων συστημάτων",
+        "Συμπερασματικές βάσεις δεδομένων - η περίπτωση της Datalog",
+        "Λογικός προγραμματισμός και παγκόσμιος ιστός"
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Προγραμματίζει σε prolog χρησιμοποιώντας κατάλληλα τις αρχές του λογικού προγραμματισμού",
+        "Προγραμματίζει σε περιβάλλοντα προγραμματισμού με περιορισμούς",
+        "Εξηγεί τη λειτουργικότητα ενός λογικού προγράμματος",
+        "Διατυπώνει και εξηγεί τη θεωρία του λογικού προγραμματισμού",
+        "Περιγράφει τεχνικές υλοποίησης συστημάτων λογικού προγραμματισμού",
+        "Ερμηνεύει τη συμπεριφορά ενός προγράμματος με περιορισμούς",
+        "Αναγνωρίζει τις βασικές αρχές αναπαράστασης γνώσης και πώς να τις υλοποιεί με λογικό προγραμματισμό"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Εργασία σε διεπιστημονικό περιβάλλον",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω διαδικτυακής σελίδας όπου περιέχεται όλο το υλικό του μαθήματος καθώς και σύνοψη της πορείας των διαλέξεων",
+      "Ανακοινώσεις",
+      "Ανάθεση εργασιών",
+      "Συζητήσεις και διατύπωση αποριών επί του μαθήματος και των ασκήσεων μέσω της πλατφόρμας piazza",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "assessment_notes": [
+      "Ο τελικός βαθμός των φοιτητών προκύπτει από την γραπτή εξέταση του μαθήματος και από προγραμματιστικές ασκήσεις που οφείλουν να παραδώσουν κατά τη διάρκεια του εξαμήνου σε τακτές προθεσμίες. Προκειμένου ο βαθμός να είναι προβιβάσιμος, απαιτείται ο βαθμός της γραπτής εξέτασης να είναι τουλάχιστο 5/10."
+    ],
+    "bibliography": [
+      "Παναγιώτης Σταματόπουλος, Ιζαμπώ Καράλη. Σημειώσεις Λογικού Προγραμματισμού, 2011.",
+      "Παναγιώτης Σταματόπουλος, \"Λογικός και Συναρτησιακός Προγραμματισμός\", Σύνδεσμος Ελληνικών Ακαδημαϊκών Βιβλιοθηκών, 2016. http://hdl.handle.net/11419/3587."
+    ]
+  },
+  "en": {
+    "content": [
+      "Procedural and declarative programming. Logic programming as an instance of declarative programming. The Prolog programming language. Syntax of programs. Lists. Operators. Arithmetic. Control of backtracking. Negation in Prolog. Built-in predicates. Handling of data structures. Applications of Prolog in search problems, symbolic processing, natural language understanding and meta-programming. Expert systems and logic programming. Theory of logic programming. Interpretations and models. Model theoretic semantics. Fixpoint semantics. Unification. SLD-resolution. Operational semantics. Constraint logic programming. Implementation techniques of logic programming systems. Parallel logic programming. Logic programming for knowledge representation. Knowledge representation – methodologies and implementations using Prolog. Knowledge-based systems – the expert systems case. Deductive databases – the Datalog case. Logic programming and the World Wide Web."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Program in prolog using logic programming principles",
+        "Program in constraint programming environments",
+        "Explain what a specific logic program does",
+        "Present the theory of logic programming",
+        "Present the main ideas of the logic programming implementations",
+        "Explain the behavior of a specific program in constraint logic programming",
+        "Present the principles of knowledge representation and how logic programming can be used to represent knowledge"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by web site page where all course material is uploaded as well as the course of the lectures",
+      "Mailing list, Announcements, Task assignments, Email communication",
+      "Ability to track recorded lectures"
+    ],
+    "teaching": [
+      "During the lectures, slides are used as well as program code which is explained and executed to illustrate the theory. Any time during the semester, students can express any questions or views about the theory or the assignments into the course’s mailing list."
+    ],
+    "bibliography": [
+      "Panagiotis Stamatopoulos, Isambo Karali, “Logic Programming: Lecture Notes”, 2011.",
+      "Panagiotis Stamatopoulos, \"Logic and Functional Programming\", Hellenic Academic Libraries Link, 2016. http://hdl.handle.net/11419/3587."
+    ],
+    "assessment_notes": [
+      "The requirements of the course consist of a written exam plus a sequence of practical work assignments submitted in the course of the semester. A pass mark should be reached in the written examination, in any case."
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Adapting to new situations",
+      "Decision making",
+      "Working independently",
+      "Team work",
+      "Working in an interdisciplinary environment",
+      "Production of new research ideas",
+      "Criticism and self-criticism",
+      "Promotion of free, creative and inductive thinking"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A305-%CE%9B%CE%BF%CE%B3%CE%B9%CE%BA%CF%8C%CF%82%20%CE%A0%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CF%8C%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A305-LogicProgramming.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "source: the Greek PDF gives the e-class page DI660, the English one D51"
+  ],
+  "differences": [
+    "assessment: written exam 30% / assignments 70% in Greek, 60% / 40% (7 exercises) in English",
+    "assessment: the Greek requires at least 5/10 in the written exam; the English only says a pass mark",
+    "content: the Greek includes logic programming for reasoning over large data streams; the English does not",
+    "technology: the Greek lists the piazza platform and live streaming; the English lists a mailing list and neither of these",
+    "teaching: only the English describes the teaching method"
+  ]
+}

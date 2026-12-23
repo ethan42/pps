@@ -1,0 +1,126 @@
+{
+  "code": "ΘΠ23",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI626/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 50
+    },
+    {
+      "activity": {
+        "el": "Ατομική εργασίες",
+        "en": "Individual assignments"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελή μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 70
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Τελική Εργασία",
+        "en": "Final assignment"
+      },
+      "count": 1,
+      "percent": 20
+    },
+    {
+      "method": {
+        "el": "Ασκήσεις",
+        "en": "Exercises"
+      },
+      "count": 6,
+      "percent": 80
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα θα δώσει μια εισαγωγή σε μερικά από τα κεντρικά θέματα της υπολογιστικής θεωρίας μάθησης. Θα μελετήσουμε καλώς-ορισμένα υπολογιστικά μοντέλα μάθησης στα οποία είναι δυνατό να δοθούν ακριβείς και αυστηρές αναλύσεις των προβλημάτων και των αλγορίθμων μάθησης. Ένα μεγάλο κομμάτι του μαθήματος θα είναι η υπολογιστική αποδοτικότητα της μάθησης σε αυτά τα μοντέλα. Θα αναπτύξουμε υπολογιστικά αποδοτικούς αλγόριθμους για ορισμένα προβλήματα μηχανικής μάθησης και θα δούμε γιατί δεν είναι πιθανό να υπάρχουν αποδοτικοί αλγόριθμοι για άλλα προβλήματα."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/ η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "αναφέρει και περιγράφει διάφορα μοντέλα μάθησης (PAC learning, online learning κτλ)",
+        "αναγνωρίζει και σχολιάζει διάφορα προβλήματα μάθησης (κατηγοριοποίηση, παλινδρόμηση, εκμάθηση κατανομών)",
+        "αναλύει τη δειγματική και υπολογιστική πολυπλοκότητα αλγορίθμων μάθησης"
+      ]
+    ],
+    "skills": [
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Παροχή υλικού, Ανακοινώσεις, Ανάθεση εργασιών, Ομάδες φοιτητών)",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "teaching": [
+      "Η Θεωρία παρουσιάζεται με προβολή διαφανειών και οι φροντιστηριακές ασκήσεις λύνονται στον πίνακα με συμμετοχή των φοιτητών"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση επί της ύλης. Οι φροντιστηριακές ασκήσεις αξιολογούνται βάσει διαβαθμισμένων κριτηρίων και έχουν βαρύτητα 10% στην τελική αξιολόγηση."
+    ],
+    "bibliography": [
+      "S. Shalev-Shwartz and S. Ben-David. Understanding Machine Learning: From Theory to Algorithms.",
+      "M. Kearns and U. Vazirani. An Introduction to Computational Learning Theory."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course gives an introduction to some of the central topics of computational learning theory. We will study well-defined computational models of learning in which it is possible to give precise and rigorous analyses of learning problems and algorithms. A large part of the course concerns the computational efficiency of learning in these models. We will develop computationally efficient algorithms for certain machine learning problems and see why efficient algorithms are unlikely to exist for other problems."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "state and describe various learning models (PAC learning, online learning, etc.)",
+        "recognise and discuss various learning problems (classification, regression, distribution learning)",
+        "analyse the sample and computational complexity of learning algorithms"
+      ]
+    ],
+    "skills": [
+      "Criticism and self-criticism",
+      "Creativity",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "delivery": "In class (face to face)",
+    "technology": [
+      "Learning process supported by the e-class platform (provision of material, announcements, assignment of coursework, student groups)",
+      "Live streaming of lectures",
+      "Access to recorded lectures"
+    ],
+    "teaching": [
+      "The theory is presented with slides, and the tutorial exercises are solved on the board with the participation of students."
+    ],
+    "assessment_notes": [
+      "Students are assessed by a written examination on the course material. The tutorial exercises are assessed on the basis of graded criteria and carry a weight of 10% in the final assessment."
+    ],
+    "bibliography": [
+      "S. Shalev-Shwartz and S. Ben-David. Understanding Machine Learning: From Theory to Algorithms.",
+      "M. Kearns and U. Vazirani. An Introduction to Computational Learning Theory."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A023_%CE%A5%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CE%AE%20%CE%98%CE%B5%CF%89%CF%81%CE%AF%CE%B1%20%CE%9C%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE%CF%82%20%CE%9C%CE%AC%CE%B8%CE%B7%CF%83%CE%B7%CF%82.pdf"
+  },
+  "notes": [
+    "assessment: the text mentions a written exam and says the tutorial exercises count for 10%, while the table gives final assignment 20% and exercises 80%"
+  ]
+}

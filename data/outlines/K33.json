@@ -1,0 +1,183 @@
+{
+  "code": "Κ33",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI540/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Ατομικές εργασίες",
+        "en": "Individual assignments"
+      },
+      "hours": 16
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτή εξέταση",
+        "en": "Preparation for the written exam"
+      },
+      "hours": 22
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "method": {
+        "el": "Εργασία",
+        "en": "Assignments"
+      },
+      "count": 2,
+      "percent": 20
+    }
+  ],
+  "el": {
+    "content": [
+      "Εισαγωγή: ανασκόπηση αρχιτεκτονικής και στοίβας πρωτοκόλλων Διαδικτύου (ύλη που καλύφθηκε στα Δίκτυα Επικοινωνιών Ι)",
+      "Επίπεδο Ζεύξης και τοπικά δίκτυα: ανίχνευση λαθών, πρωτόκολλα πολλαπλής πρόσβασης, διευθύνσεις επιπέδου ζεύξης, Τοπικά Δίκτυα, Ethernet, μεταγωγή επιπέδου 2, εικονικά τοπικά δίκτυα, εικονικές ζεύξης και δρομολόγηση με βάση ετικέτα (MPLS), δίκτυα κέντρων δεδομένων",
+      "Συστήματα Αναμονής: νόμος του Little, ουρά Μ/Μ/1 και παραλλαγές, Μ/G/1, συστήματα με προτεραιότητες, δίκτυα ουρών)",
+      "Ασύρματα/Κινητά Δίκτυα: ασύρματα τοπικά δίκτυα, ιδιαιτερότητες ασύρματης ζεύξης και πρωτόκολλα πολλαπλής πρόσβασης, wifi, Bluetooth, υποστήριξη κινητικότητας στο Διαδίκτυο, κινητά δίκτυα νέας γενιάς 4G και 5G",
+      "Ασφάλεια δικτύων: εννοείς εμπιστευτικότατες, ακεραιότητας και ταυτοποίησης, παραδείγματα παροχής ασφαλείας στη στοίβα πρωτοκόλλων του Διαδικτύου, ασφάλεια σε email (PGP), ασφάλεια στο επίπεδο μεταφοράς (TLS), ασφάλεια στο επίπεδο δικτύου (IPSec, VPN), ασφάλεια στο επίπεδο ζεύξης (WPA), λειτουργική ασφάλεια (firewalls, intrusion detection systems)"
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος, ο φοιτητής / η φοιτήτρια θα έχει αποκτήσει κατανόηση:",
+      [
+        "Στις αρχές που διέπουν τις υπηρεσίες του επιπέδου ζεύξης δεδομένων: ανίχνευση, διόρθωση σφαλμάτων, πολλαπλή πρόσβαση, διευθυνσιοδότηση επιπέδου ζεύξης. Θα έχει καλή κατανόηση των τεχνολογιών επιπέδου ζεύξης: Ethernet, τοπικά δίκτυα μεταγωγής, εικονικά τοπικά δίκτυα (VLANs), εικονικοποιημένα δίκτυα ως επίπεδο ζεύξης (MPLS). Θα έχει δει αρχιτεκτονικές που χρησιμοποιούνται για την υλοποίηση των δικτύων στα κέντρα δεδομένων.",
+        "Στην καθυστέρηση σε δίκτυα μεταγωγής πακέτων. Θα γνωρίζει: α) παράγοντες που επηρεάζουν την καθυστέρηση στους δρομολογητές, β) χρήση μοντέλων συστημάτων αναμονής για ποσοτικοποίηση ουρών και καθυστερήσεων, γ) δυσκολίες ανάλυσης διασυνδεδεμένων ουρών και δ) προσεγγίσεις για ανάλυση και διαστασιοποίηση δικτύων.",
+        "Στα χαρακτηριστικά των ασύρματων ζεύξεων και την κινητικότητα των χρηστών που δυσκολεύουν την παροχή υπηρεσιών στο σημερινό Διαδίκτυο. Θα γνωρίζει τη βασική αρχιτεκτονική και τα πρωτόκολλα των ασύρματων τοπικών δικτύων (IEEE 802.11). Θα έχει καλή κατανόηση των αρχών σχεδιασμού της πρόσβασης στο Διαδίκτυο μέσω κυψελωτών συστημάτων, της διαχείρισης της κινητικότητας των χρηστών, της δρομολόγησης σε κινητούς χρήστες και του κινητού IP.",
+        "Στις τεχνικές που επιτρέπουν την κρυπτογράφηση και αποκρυπτογράφηση επικοινωνιών, την πιστοποίηση της αυθεντικότητας των επικοινωνούντων μερών και την ακεραιότητα του μηνύματος, καθώς και τρόπους προστασίας από κακόβουλες επιθέσεις. Θα έχει δει εφαρμογές ασφάλειας για email (PGP), επίπεδο συνόδου (TLS), δικτύου (IPsec) και ζεύξης (WPA), καθώς και τεχνικές με χρήση firewall και συστημάτων ανίχνευσης εισβολών.",
+        "Επίσης, θα έχει πρακτική εμπειρία στη λειτουργία πρωτοκόλλων του Διαδικτύου που διδάσκεται στη θεωρία, μέσω δύο ατομικών εργαστηριακών εργασιών στους προσωπικούς του υπολογιστές. Οι εργασίες βασίζονται στη χρήση του packet sniffer Wireshark, το οποίο επιτρέπει την παρακολούθηση πακέτων, επικεφαλίδων και την υλοποίηση των πρωτοκόλλων."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων (διαλέξεις σε powerpoint), Ανακοινώσεις, Μηνύματα, Ανακοίνωση/ Ανάθεση/ Κατάθεση εργασιών, Ανατροφοδότηση δραστηριοτήτων, Συζητήσεις για εργασίες",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "2 ατομικές εργασίες εργαστηριακού χαρακτήρα που εκτελούνται στους προσωπικούς υπολογιστές των φοιτητών με τη χρήση του packet sniffer wireshark. Οι εργασίες ανακοινώνονται και καταθέτονται στο eclass."
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται με τη χρήση διαφανειών, βίντεο και διδακτικών τεχνικών για βιωματική μάθηση, ενεργοποίηση των μαθητών και αξιοποίηση των εμπειριών τους, όπως καταιγισμός ιδεών, ερωταποκρίσεις, συζήτηση, καθώς και δραστηριότητες για εισαγωγή σε σχετικά θέματα. Το μάθημα χωρίζεται σε Εισαγωγή και 4 θεματικές ενότητες. Στο τέλος κάθε θεματικής ενότητας πραγματοποιείται διάλεξη με ανασκόπηση της ύλης που καλύφθηκε, συζήτηση και φροντιστήριο με ασκήσεις.",
+      "Οι φοιτητές/ήτριες εκπονούν δύο ατομικές εργασίες εργαστηριακού χαρακτήρα στους προσωπικούς τους υπολογιστές, οι οποίες βασίζονται στη χρήση του packet sniffer Wireshark. Αυτό επιτρέπει στους φοιτητές να παρακολουθούν τα πακέτα που στέλνονται και λαμβάνονται από την κάρτα δικτύου του υπολογιστή τους, ώστε να παρατηρούν τις επικεφαλίδες και την υλοποίηση των πρωτοκόλλων που μελετούν στη θεωρία.",
+      "Η εξέταση του μαθήματος είναι γραπτή και χωρίς σημειώσεις, όπου οι φοιτητές καλούνται να αποδείξουν επάρκεια σε θέματα της ύλης (Διαδίκτυο, επίπεδο ζεύξης, συστήματα αναμονής, ασύρματα και κινητά δίκτυα, ασφάλεια)."
+    ],
+    "assessment_notes": [
+      "Γλώσσα Αξιολόγησης: Ελληνικά",
+      "Μέθοδοι αξιολόγησης:",
+      [
+        "γραπτή εξέταση (χωρίς σημειώσεις) με Ερωτήσεις Σύντομης Απάντησης και Ερωτήσεις Ανάπτυξης.",
+        "2 ατομικές εργασίες με εργαστηριακό χαρακτήρα που εκτελούνται από τους φοιτητές σε προσωπικό υπολογιστή."
+      ]
+    ],
+    "bibliography": [
+      "ΔΙΚΤΥΩΣΗ ΥΠΟΛΟΓΙΣΤΩΝ, ΠΡΟΣΕΓΓΙΣΗ ΑΠΟ ΠΑΝΩ ΠΡΟΣ ΤΑ ΚΑΤΩ (ΟΓΔΟΗ ΕΚΔΟΣΗ), KUROSE JAMES, ROSS W. KEITH, Εκδόσεις Γκιούρδας",
+      "Δίκτυα Υπολογιστών, A.Tanenbaum and D.Wetherall, Εκδόσεις Κλειδάριθμος.",
+      "Δίκτυα Υπολογιστών, L.Peterson and B.Davie, Εκδόσεις Κλειδάριθμος."
+    ],
+    "journals": [
+      "IEEE Communications Magazine",
+      "IEEE Network",
+      "IEEE/ACM Transactions on Networking",
+      "IEEE Journal on Selected Areas in Communications",
+      "IEEE Internet of Things Journal",
+      "IEEE Communications Standards Magazine",
+      "IEEE Transactions on Mobile Computing",
+      "Elsevier Computer Networks"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course aims to cover at the undergraduate level the following thematic units:",
+      [
+        "Queuing Delay in Packet Switched Networks",
+        "Wireless/Mobile Networks (Wireless LANs, mobility support for the Internet, new generation mobile networks)",
+        "Networking and Multimedia Applications",
+        "Network Security"
+      ]
+    ],
+    "outcomes": [
+      "The aim of the course is to provide students with a deeper understanding of the factors that affect latency in packet switched networks, design principles and architectures of wireless / mobile networks, network architectures, and quality of service support mechanisms in multimedia transmission, as well as the techniques that ensure confidentiality, authentication and integrity of communication and ways of protecting networks from malicious attacks.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Explain the factors affecting the queuing delay in packet switched networks. More specifically, a) describe the factors that affect the waiting time of packets in Internet routers, b) use simple queuing models to quantitate queue size and delay, c) describe and explain how the delay of a packet differs depending on the flow priority it belongs to; d) recognize why the analysis of a network of interconnected queues is difficult; and e) to apply useful approximations for analyzing the delay and for network dimensioning.",
+        "Describe and explain why the characteristics of wireless links and user mobility make it difficult to provide service quality in today's Internet. Describe and illustrate the basic architecture and protocols of wireless local area networks (IEEE 802.11). Apply the principles of planning Internet access through cellular systems, user mobility management, routing to mobile users and mobile IP.",
+        "Describe and explain multimedia design choices and networking support mechanisms that can best exploit a \"best effort\" network such as the Internet. Separate, categorize and explain the basic approaches to expanding the Internet architecture to meet multimedia service quality requirements.",
+        "Explain, select and apply techniques that enable encryption / decryption of communications, authentication of the communicating parties and message integrity, as well as use and implement ways to protect against malicious attacks."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform for accessing the course’s digital educational content (Power Point Presentations, Recorded Videolectures, Interactive Elements, Self-Assessment Exercises, References) and announcements.",
+      "Email communication",
+      "Live streaming of lectures",
+      "On demand access of recorded lectures (https://delos.uoa.gr/opendelos/search?crs=78e30551)."
+    ],
+    "bibliography": [
+      "Computer Networking, J. Kurose και Κ. Ross:, Pearson/Addison-Wesley, 7th Edition (In Greek), Giourdas Publishing",
+      "Computer Networks, A.Tanenbaum and D.Wetherall, Kleidarithmos Publishing",
+      "Computer Networks, L.Peterson and B.Davie, Kleidarithmos Publishing"
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, using the necessary technologies",
+      "Decision-making",
+      "Working independently",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "journals": [
+      "IEEE Communications Magazine",
+      "IEEE Network",
+      "IEEE/ACM Transactions on Networking",
+      "IEEE Journal on Selected Areas in Communications",
+      "IEEE Internet of Things Journal",
+      "IEEE Communications Standards Magazine",
+      "IEEE Transactions on Mobile Computing",
+      "Elsevier Computer Networks"
+    ],
+    "teaching": [
+      "Theory is presented using slide projection. During the tutorial sessions, problems are discussed and exercises are presented / solved in an interactive way. The lectures are broadcast via live streaming and are recorded, so that students can view them on demand. Four (4) laboratory sessions, lasting 2 hours and 15 minutes each, are offered."
+    ],
+    "assessment_notes": [
+      "Students are assessed by written examination and the reporting of laboratory exercises. The written examination covers the theoretical part, and counts for 60% of the final grade.",
+      "In the laboratory part, 4 laboratory exercises are delivered. The grade of the laboratory exercises counts for 40% of the final grade."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K33-%CE%94%CE%AF%CE%BA%CF%84%CF%85%CE%B1%20%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CF%8E%CE%BD%20%CE%99%CE%99.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K33-CommunicationNetworksII.pdf"
+  },
+  "notes": [
+    "en: skills and journals translated",
+    "workload: the total is 90 hours"
+  ],
+  "differences": [
+    "assessment: written exam 80% / 2 assignments 20% in Greek, 60% / 4 laboratory exercises 40% in English",
+    "workload: the English PDF has no workload table (Greek: lectures 52, assignments 16, exam preparation 22)",
+    "content: Greek lists an introduction, link layer and LANs, queuing systems, wireless/mobile networks and security; English lists queuing delay, wireless/mobile, multimedia applications and security (no link layer)",
+    "teaching: four laboratory sessions in English, two individual assignments with Wireshark in Greek"
+  ]
+}

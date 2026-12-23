@@ -1,0 +1,152 @@
+{
+  "code": "ΕΠ07",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI461/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures (in person)"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Tutorial (in person)"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Δύο (2) Ατομικές Εργασίες",
+        "en": "Two (2) Personalized Programming Exercises"
+      },
+      "hours": 48
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Independent Study"
+      },
+      "hours": 50
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Ατομικές Εργασίες",
+        "en": "Individual assignments"
+      },
+      "count": 2,
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written exam"
+      },
+      "count": 1,
+      "percent": 50
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα επικεντρώνεται στα στοχαστικά σήματα / τυχαίες διαδικασίες καλύπτοντας τα βασικά μαθηματικά εργαλεία του ποιοτικού και ποσοτικού χαρακτηρισμού τους καθώς και της επεξεργασίας τους. Στο πρώτο μέρος του μαθήματος περιλαμβάνεται επισκόπηση βασικών εννοιών της γραμμικής άλγεβρας (νόρμες, διανυσματικοί χώροι, ιδιοτιμές κι ιδιοδιανύσματα πινάκων), των πιθανοτήτων (ορισμοί κι ιδιότητες) και των τυχαίων μεταβλητών (στατιστικές συναρτήσεις και μετρικές, μετασχηματισμός τυχαίων μεταβλητών, πολλαπλές τυχαίες μεταβλητές, ανεξαρτησία, συσχέτιση, ορθογωνιότητα, αντιπροσωπευτικές κατανομές, εκτιμητές). Στο δεύτερο μέρος του μαθήματος μελετώνται οι τυχαίες διαδικασίες (φάσμα ισχύος, στασιμότητα, εργοδικότητα), η ανάλυσή τους στο πεδίο του χρόνου και της συχνότητας (περιοδιόγραμμα, φιλτράρισμα, ανάλυση σε πρωτεύουσες συνιστώσες, παραμετρικές μέθοδοι AR, MA, ARMA ), τα φίλτρα Wiener, εκτίμηση μέγιστης πιθανοφάνειας, Kalman και το γραμμικά περιορισμένο φίλτρο ελάχιστης διασποράς καθώς κι εφαρμογές τους (επεξεργασία σε περιβάλλοντα θορύβου, γραμμική πρόβλεψη, αναγνώριση συστήματος, συστήματα πολλαπλών έξυπνων κεραιών) και βασικές μέθοδοι προσαρμοστικού φιλτραρίσματος (μέθοδος αποτομότερης καθόδου, αλγόριθμοι LMS, NLMS, RLS ). Η θεωρία και οι ασκήσεις του μαθήματος περιέχουν παραδείγματα εφαρμογών των μεθόδων ανάλυσης κι επεξεργασίας στοχαστικών σημάτων σε συστήματα επικοινωνιών πέμπτης γενεάς (5 G)."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής / η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Ορίζει τις στατιστικές συναρτήσεις και μετρικές τυχαίων μεταβλητών καθώς και τις γνωστές κατανομές μιας και πολλαπλών τυχαίων μεταβλητών.",
+        "Διακρίνει τους βασικούς εκτιμητές των κυριότερων στατιστικών μετρικών.",
+        "Υπολογίζει στατιστικές συναρτήσεις μετασχηματισμών τυχαίων μεταβλητών.",
+        "Ορίζει τις βασικές ιδιότητες των τυχαίων διαδικασιών.",
+        "Αναπτύσσει τις μεθόδους ανάλυσης στοχαστικών σημάτων: περιοδιόγραμμα, φιλτράρισμα, ανάλυση σε πρωτεύουσες συνιστώσες, και τις παραμετρικές μεθόδους AR, MA, ARMA.",
+        "Εκτελεί τις μεθόδους ανάλυσης στοχαστικών σημάτων χρησιμοποιώντας αντίστοιχες ενσωματωμένες συναρτήσεις σε ευρέως γνωστά προγραμματιστικά περιβάλλοντα μαθηματικού προγραμματισμού.",
+        "Σχεδιάζει εκτιμητές μέγιστης πιθανοφάνειας για τις παραμέτρους μοντέλων AR.",
+        "Σχεδιάζει τα βέλτιστα φίλτρα Wiener, το φίλτρο Kalman και το γραμμικά περιορισμένο φίλτρο ελάχιστης διασποράς.",
+        "Αναπτύσσει τις βασικές μεθόδους προσαρμοστικού φιλτραρίσματος και να αναγνωρίζει την καταλληλότητα της χρησιμοποίησής τους σε διάφορες εφαρμογές της επεξεργασίας στοχαστικών σημάτων."
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e - class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με δύο (2) υποχρεωτικές ατομικές εργασίες και μια (1) τελική γραπτή εξέταση. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ οι εργασίες βασίζονται στον προγραμματισμό εφαρμογών κατανόησης της θεωρίας. Οι εργασίες αξιολογούνται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Δ. Αμπελιώτης, Χ. Μαυροκεφαλίδης, Κ. Μπερμπερίδης, «Στατιστική επεξεργασία σημάτων και μάθηση: Βασικές Έννοιες, Αλγόριθμοι και Μοντέλα», Εκδόσεις Κάλλιπος (Ηλεκτρονικές Εκδ. Συνδέσμου Ελληνικών Ακαδημαϊκών Βιβλιοθηκών), 2015. Διαθέσιμο ηλεκτρονικά",
+      "M. Hayes, “ Statistical Digital Signal Processing and Modeling ”, Εκδόσεις Wiley, 1996.",
+      "N. Benvenuto and G. Cherubini, «Αλγόριθμοι και εφαρμογές συστημάτων επικοινωνιών: Σήματα και συστήματα», Εκδόσεις Παν/μιου Πατρών, 2004."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course focuses on stochastic signals / random processes covering the basic mathematical tools of their qualitative and quantitative characterization as well as their processing. In the first part of the course, an overview of basic concepts of linear algebra (norms, vector spaces, eigenvalues and eigenvectors of a matrix), probabilities (definitions and properties) and random variables (statistical functions and metrics, transformation of random variables, multiple random variables, correlation, orthogonality, well known distributions, estimators). In the second part of the course, we study random processes (power spectrum, stationarity, ergodicity), their time and frequency analysis (periodogram, filtering, principal component analysis, parametric methods AR, MA, ARMA), Wiener filters, Kalman filtering, and the reduced rank minimum variance filter as well as their applications (processing in noisy environments, linear prediction, system identification, multi-antenna systems) and basic adaptive filtering methods (steepest descent method as well as algorithms LMS, NLMS, and RLS). The course's theory and exercises contain example applications of the methods for analyzing and processing stochastic signals in fifth generation (5G) communications systems."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Define statistical functions and metrics of random variables as well as will known distributions of a marginal and multiple random variables.",
+        "Distinguish the key estimators of the main statistical metrics.",
+        "Calculate statistical functions of transformations of random variables.",
+        "Define the basic properties of random processes.",
+        "Develop methods of stochastic signal analysis: periodogram, filtering, principal component analysis, and parametric methods AR, MA, ARMA.",
+        "Implement methods of stochastic signal analysis using embedded functions in well-known software packages for mathematical programming.",
+        "Design the Wiener and Kalman filters, as well as the reduced rank minimum variance filter.",
+        "Develop the basic adaptive filtering methods and recognize the suitability of their use in various applications of stochastic signal processing."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform. More specifically: Course Description, Material Supply, Announcements, Calendar, Assignment and Submission of Exercises, Discussion on Exercises, Questionnaires, External Links)",
+      "E-mail communication",
+      "Live transmission of lectures",
+      "Ability to follow recorded lectures"
+    ],
+    "assessment_notes": [
+      "Students are assessed with two (2) compulsory individual exercises and one (1) final written examination.The written examination covers the theoretical part of the course, while the exercises are based on the programming of applications for understanding the theory. The exercises are evaluated with classified criteria and communicated to the students. Complaints and retrains are allowed."
+    ],
+    "bibliography": [
+      "«Statistical Signal Processing and Learning: Basic Definitions, Algorithms, and Models», D. Ambeliotis, C. Maurokefalidis, Κ. Berberidis, Kallipos, 2015. (available online)",
+      "«Principles of Communication Networks and Systems», N. Benvenuto and G. Cherubini, University of Patras, 2004. (available online via ΕΥΔΟΞΟΣ)"
+    ],
+    "skills": [
+      "Decision-making",
+      "Working independently",
+      "Production of new research ideas",
+      "Respect for difference and multiculturalism"
+    ],
+    "teaching": [
+      "The course's lectures and seminars are given through slide show presentations. Two individual programming exercises (one for each part of the course) are given in order to embed the theory through the programming of taught methods of stochastic signal processing in Matlab or Python mathematical programming software. Support for the exercises is given via discussions in eclass."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A007-%CE%95%CF%80%CE%B5%CE%BE%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%20%CE%A3%CF%84%CE%BF%CF%87%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CF%8E%CE%BD%20%CE%A3%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A007-StochasticSignals.pdf"
+  },
+  "notes": [
+    "en: skills translated"
+  ],
+  "differences": [
+    "workload: programming exercises 48 hours (24+24) and study 50 hours, total 150 in Greek; 28 hours (14+14) and 20 hours, total 100 in English",
+    "bibliography: the Greek PDF lists three books including M. Hayes, the English lists two",
+    "teaching: only the English PDF describes the teaching organisation"
+  ]
+}

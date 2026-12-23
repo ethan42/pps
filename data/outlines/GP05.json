@@ -1,0 +1,183 @@
+{
+  "code": "ΓΠ05",
+  "kind": [
+    "general",
+    "skills"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D82/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Μελέτη περίπτωσης",
+        "en": "Case Studies"
+      },
+      "hours": 4
+    },
+    {
+      "activity": {
+        "el": "Ασκήσεις χρονικού προγραμματισμού έργου",
+        "en": "Project scheduling exercises"
+      },
+      "hours": 4
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 16
+    }
+  ],
+  "assessment": [],
+  "el": {
+    "content": [
+      "Το μάθημα αποσκοπεί στη παροχή γνώσεων και δεξιοτήτων στη Διοίκηση και Διαχείριση έργων, ώστε να ανταποκριθούν οι φοιτητές/φοιτήτριες στις απαιτήσεις της αγοράς εργασίας και του σύγχρονου επιχειρησιακού και εργασιακού περιβάλλοντος και καλύπτει τα κατωτέρω θέματα:",
+      [
+        "Εισαγωγή στη Διοίκηση - Διαχείριση των έργων - βασικές έννοιες.",
+        "Κύκλος ζωής, φάσεις και βασικά στοιχεία στη Διοίκηση Έργων.",
+        "Περιβάλλον των έργων, ενδιαφερόμενα μέρη, ρόλοι και Υπευθυνότητες.",
+        "Οργανωτικές δομές στην εκτέλεση των έργων.",
+        "Επιλογή των έργων - μέθοδοι επιλογής (Ανάλυση κόστους όφελος, περίοδος αποπληρωμής επενδυμένων κεφαλαίων, απόδοση της επένδυσης κλπ.).",
+        "Δομική ανάλυση των έργων.",
+        "Χρονικός προγραμματισμός, μέθοδοι προγραμματισμού.",
+        "Προγραμματισμός και κατανομή πόρων, τύποι πόρων.",
+        "Οικονομική προσέγγιση των έργων - κοστολόγηση.",
+        "Διαχείριση κινδύνων και αβεβαιότητας (αναγνώριση κινδύνων, αποτίμηση, σχέδιο διαχείρισης κινδύνων).",
+        "Παρακολούθηση και έλεγχος των έργων, τεχνικές και περιεχόμενο ελέγχου.",
+        "Αξιολόγηση και αποθήκευση έργου."
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Περιγράφει τις βασικές έννοιες της διοίκησης των έργων, καθώς και τις επιμέρους φάσεις του κύκλου ζωής αυτών.",
+        "Διακρίνει τις οργανωτικές δομές για την εκτέλεση των έργων.",
+        "Αναγνωρίζει και εφαρμόζει μεθόδους επιλογής και αξιολόγησης των έργων.",
+        "Εφαρμόζει μεθόδους χρονικού προγραμματισμού.",
+        "Καταρτίζει τον προϋπολογισμό των έργων.",
+        "Υπολογίζει το κόστος των έργων.",
+        "Καταγράφει και εκτιμά τους κινδύνους των έργων.",
+        "Προσδιορίζει και εφαρμόζει τεχνικές παρακολούθησης των έργων.",
+        "Αξιολογεί τα αποτελέσματα της υλοποίησης των έργων.",
+        "Εκπονεί μελέτη περίπτωσης έργου ως προς τους στόχους, την οργάνωση, την ανάλυση δομής των εργασιών και τα πακέτα εργασίας, το χρονοπρογραμματισμό και την κοστολόγησή του."
+      ]
+    ],
+    "skills": [
+      "Σχεδιασμός και διαχείριση έργων",
+      "Λήψη αποφάσεων",
+      "Ομαδική εργασία",
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων εργαλείων",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Χρήση Τ.Π.Ε. στη Διδασκαλία.",
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ιστοσελίδας του μαθήματος. Ηλεκτρονικό εκπαιδευτικό υλικό."
+    ],
+    "assessment_notes": [
+      "Γλώσσα Αξιολόγησης: Ελληνικά",
+      "Γραπτή τελική εξέταση η οποία περιλαμβάνει:",
+      [
+        "Ερωτήσεις πολλαπλής επιλογής",
+        "Ερωτήσεις Ανάπτυξης",
+        "Επίλυση προβλημάτων - ασκήσεις με ποσοτικά δεδομένα."
+      ],
+      "Ο τρόπος και τα κριτήρια αξιολόγησης είναι προσβάσιμα από τους φοιτητές στην ιστοσελίδα του μαθήματος."
+    ],
+    "bibliography": [
+      "Burke, R,. Διαχείριση Έργων - Project Management. Τεχνικές Σχεδιασμού και Ελέγχου. Εκδόσεις Κριτική, 2002.",
+      "Δημητριάδης, Α,. Διοίκηση - Διαχείριση Έργου. Εκδόσεις Νέων Τεχνολογιών, 2004.",
+      "Πολύζος, Σ,. Διοίκηση και διαχείριση των έργων. Εκδόσεις Κριτική, 2011.",
+      "Maylor, H,. Διαχείριση Έργων. Εκδόσεις Κλειδάριθμος, 2005.",
+      "Avraham Shtub, Jonathan F. Bard, Shlomo Globerson, (Πρόλογος Κ.Π. Αναγνωστόπουλος), “Διαχείριση Έργων – Διεργασίες, Μεθοδολογία και Τεχνικοοικονομική”, 2η Έκδοση, Εκδόσεις Επίκεντρο, Θεσσαλονίκη, 2008.",
+      "Verzuh, E,. Εισαγωγή στην Διαχείριση Έργου. Εκδόσεις Σταμούλη, 2002.",
+      "Βαγιώνα, Δ,. Διαχείριση Έργων: Θεωρία, Τεχνικές και Εργαλεία. Εκδόσεις Δίσιγμα, 2021.",
+      "Lock, D., “Project Management”, 9th Edition, Gower, 2007",
+      "Σημειώσεις - διαφάνειες μαθήματος"
+    ],
+    "journals": [
+      "Project Management Journal",
+      "nternational Journal of Project Management"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course includes the main body of knowledge and skills in Project Management and covers the following topics: Introduction to Management-Management of Projects - Basic Concepts. Life Cycle, Phases and Key Elements in Project Management. Environment of projects, stakeholders, roles and responsibilities. Organizational structures in the execution of projects. Selection of projects - selection methods (cost benefit analysis, repayment period of invested funds, return on investment, net present value). Structural analysis of projects. Time scheduling, programming methods. Programming and resource allocation, resource types. Economic approach of projects - costing. Risk and uncertainty management (risk identification, valuation, management plan). Monitoring and control of projects, techniques and control content. Evaluation of projects."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe the basic concepts of project management, as well as the individual phases of their life cycle.",
+        "Identify ways of organization - organizational structures for the execution of projects, their advantages and disadvantages.",
+        "Recognize and apply selection and evaluation methods for projects.",
+        "Apply timing methods.",
+        "Draft the budget of the projects.",
+        "Calculate the cost of the projects.",
+        "Record and estimate the risks of the projects.",
+        "Identify and implement project tracking techniques with respect to their basic dimensions.",
+        "Evaluate the results of the implementation of the projects.",
+        "Prepare a project case study on objectives, organization, analysis of work structure and work packages, scheduling and costing."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Use ICT in Teaching.",
+      "Support the learning process through the course's website. Notes and educational material, etc.",
+      "Useful links from Greek and European websites related to European Union policies, financial tools and programs."
+    ],
+    "teaching": [
+      "Lectures are supported by slide show. Emphasis is given to case studies and time planning applications."
+    ],
+    "assessment_notes": [
+      "Written final Examination which includes the following:",
+      [
+        "Multiple choice questions",
+        "Evaluation of theory",
+        "Solving problems with quantitative data"
+      ]
+    ],
+    "bibliography": [
+      "Burke, R, .Management – Project Management. Planning and Control Techniques. Kritiki Publications, 2002.",
+      "Dimitriadis, A ,. Management - Project Management. New Technologies Publications, 2004.",
+      "Polyzos, S, management and management of projects. Kritiki Publications, 2011.",
+      "Maylor, H ,. Project management. Klidarithmos Publications, 2005.",
+      "Verzuh, E,. Introduction to Project Management. Stamoulis Publications, 2002.",
+      "Course notes."
+    ],
+    "skills": [
+      "Project planning and management",
+      "Decision-making",
+      "Teamwork",
+      "Search, analysis and synthesis of data and information, also using the necessary tools",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "journals": [
+      "Project Management Journal",
+      "nternational Journal of Project Management"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%93%CE%A005-%CE%94%CE%B9%CE%BF%CE%AF%CE%BA%CE%B7%CF%83%CE%B7%20%CE%88%CF%81%CE%B3%CF%89%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CE%A4%CE%B5%CF%87%CE%BD%CE%B9%CE%BA%CE%AD%CF%82%20%CE%A0%CE%B1%CF%81%CE%BF%CF%85%CF%83%CE%AF%CE%B1%CF%83%CE%B7%CF%82%20%CE%BA%CE%B1%CE%B9%20%CE%A3%CF%85%CE%B3%CE%B3%CF%81%CE%B1%CF%86%CE%AE%CF%82%20%CE%95%CF%80%CE%B9%CF%83%CF%84%CE%B7%CE%BC%CE%BF%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD%20%CE%95%CE%BA%CE%B8%CE%AD%CF%83%CE%B5%CF%89%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%93%CE%A005-ProjectManagementAndTechniquesForPresentingAndWritingScientificReports.pdf"
+  },
+  "notes": [
+    "assessment: the PDF describes a written final exam but gives no percentages",
+    "journals: the PDF has 'nternational Journal of Project Management' (first letter missing)",
+    "en: skills translated",
+    "en: journals translated"
+  ],
+  "differences": [
+    "workload: Greek lists case study 4 h and project scheduling exercises 4 h, English lists case studies 8 h and omits the scheduling exercises"
+  ]
+}

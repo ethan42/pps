@@ -1,0 +1,135 @@
+{
+  "code": "ΓΠ07",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D253/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτή εξέταση",
+        "en": "Preparation for the Exams"
+      },
+      "hours": 24
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written Exams"
+      },
+      "count": 1,
+      "percent": 100
+    }
+  ],
+  "el": {
+    "content": [
+      "Παρουσίαση βασικών στοιχείων θεματικών ενοτήτων του χώρου της Πληροφορικής και των Τηλεπικοινωνιών, π.χ. Μοντέλο Turing και Μοντέλο von Neumann, Αποθήκευση και Διαχείριση Δεδομένων, Θεωρία και Μοντέλα Υπολογισμού, Λειτουργικά Συστήματα, Δικτύωση και Διαδίκτυο, Σχεδιασμός Αλγορίθμων, Τεχνητή Νοημοσύνη, Τεχνολογία Λογισμικού, κ.ά. Στους στόχους του μαθήματος περιλαμβάνεται η προετοιμασία των φοιτητών/τριών για την παρακολούθηση των μελλοντικών μαθημάτων του προγράμματος σπουδών και η υποκίνηση της περιέργειας και δημιουργικότητας τους με σκοπό την περαιτέρω προσωπική ενασχόλησή τους με τις θεματικές ενότητες που διδάσκονται. Σε αυτό το πλαίσιο, το μάθημα έχει σεμιναριακή μορφή, με διαφορετικές διαλέξεις από διαφορετικούς διδάσκοντες/ουσες."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει τα μοντέλα Turing και Von Neumann",
+        "διακρίνει τις διαφορές μεταξύ των εννοιών υπολογισιμότητα, πολυπλοκότητα και υπολογιστική",
+        "πολυπλοκότητα μετατρέπει αναπαραστάσεις αριθμών μεταξύ διαφόρων αριθμητικών συστημάτων και να κάνει σχετικές",
+        "πράξεις αναφέρει τα κύρια μέρη της ΚΜΕ και να περιγράφει τη λειτουργία τους",
+        "διακρίνει τη διαφορά μεταξύ σκληρού δίσκου, κύριας μνήμης και άλλων αποθηκευτικών μονάδων",
+        "κατονομάζει τις βασικές κατηγορίες λογισμικού και να προσδιορίζει τις διαφορές τους",
+        "απαριθμεί τα συστατικά στοιχεία ενός λειτουργικού συστήματος και να περιγράφει τις λειτουργίες τους",
+        "αναφέρει κατηγορίες δικτύων και να αναγνωρίζει συσκευές σύνδεσης σε ένα δίκτυο",
+        "περιγράφει τις φάσεις του κύκλου ζωής λογισμικού",
+        "δίνει παραδείγματα τρόπων ασφάλειας των δεδομένων"
+      ]
+    ],
+    "skills": [
+      "Αυτόνομη εργασία",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού, Ανακοινώσεις, Μηνύματα",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται σε αίθουσα διδασκαλίας αξιοποιώντας εποπτικά μέσα όπως διαφάνειες και βίντεο."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές/τριες αξιολογούνται με γραπτή εξέταση που καλύπτει το θεωρητικό τμήμα της ύλης."
+    ],
+    "bibliography": [
+      "«Η επιστήμη των υπολογιστών – Μια ολοκληρωμένη παρουσίαση» (J. Glenn Brookshear, 10η Αμερικανική έκδοση, Εκδόσεις Κλειδάριθμος)",
+      "«Εισαγωγή στην επιστήμη των υπολογιστών» (Behrouz A. Forouzan, 3η έκδοση, Εκδόσεις Κλειδάριθμος)",
+      "Σημειώσεις μαθήματος στο e-class"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course objective is to enable first year students to become accustomed with basic concepts and themes of the science of Information Technology and Telecommunications such as the Turing Model and the von Neumann Model, Data Storage and Management, Theory and Calculation Models, Operating Systems, Networking and Internet, Software Engineering and Security."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe the Turing and Von Neumann models",
+        "Distinguish between computational concepts, complexity and computational complexity",
+        "Convert number representations between different arithmetic systems and perform related operations",
+        "Name the main parts of CPU and describe their function",
+        "Distinguish between hard drive, main memory and other storage units",
+        "Name the basic categories of software and identify their differences",
+        "List the components of an operating system and describe their operation",
+        "List network categories and identify devices to connect to a network",
+        "Describe the phases of the software life cycle",
+        "Give examples of data security"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Exploitation and Use of the Learner Centered Learning (LcL) Learning Environment https://lcl.di.uoa.gr/ through the development of activities related to the content of the course. Assignment / Submission / Evaluation of activities through the LcL environment.",
+      "Support of the learning process through the e-class platform. Specifically: Course description, Material provision, Announcements, Messages, Discussion about course concepts and LcL activities and Provision of Feedback.",
+      "E-mail communication."
+    ],
+    "skills": [
+      "Autonomous work",
+      "Practising criticism and self-criticism",
+      "Creativity"
+    ],
+    "bibliography": [
+      "«Computer Science – An Overview» (J. Glenn Brookshear, 10th Edition, Εκδόσεις Κλειδάριθμος)",
+      "«Foundations of Computer Science» (Behrouz A. Forouzan, Cengage Learning, 2014)",
+      "Course Notes on e-class"
+    ],
+    "teaching": [
+      "The theoretical part of the course takes place in a classroom using various tools such as slides and videos and other teaching techniques in order to motivate student participation through brainstorming, questions and answers, discussions and various activities.",
+      "Optional activities in the online learning environment LcL are also included. These are assigned alongside the theoretical part of the course. The engagement of students in the LcL activities and the feedback provided by it contribute to the learning and consolidation of the subject matter by students, which is also the main purpose of LcL's inclusion in the teaching of the course."
+    ],
+    "assessment_notes": [
+      "Students are examined through a final written examination and through performing optional activities in the adaptive learning environment LcL. Optional LcL activities give a bonus of up to 2 units. For example, if the grade in the written exams is 7 units and the student has completed all of the assigned LcL activities, the final grade is 7 + 2 = 9."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%93%CE%A007-%CE%95%CE%B9%CF%83%CE%B1%CE%B3%CF%89%CE%B3%CE%AE%20%CF%83%CF%84%CE%B7%CE%BD%20%CE%95%CF%80%CE%B9%CF%83%CF%84%CE%AE%CE%BC%CE%B7%20%CF%84%CE%B7%CF%82%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE%CF%82%20%CE%BA%CE%B1%CE%B9%20%CF%84%CF%89%CE%BD%20%CE%A4%CE%B7%CE%BB%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CF%8E%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%93%CE%A007-IntroductionToComputerScienceAndTelecommunications.pdf"
+  },
+  "notes": [
+    "en: skills translated"
+  ],
+  "differences": [
+    "assessment: the English PDF adds optional LcL activities giving a bonus of up to 2 units (max 20%); the Greek PDF has only the written exam (100%)",
+    "workload: the English PDF adds 25 optional hours of LcL activities (total 50 (+25)); the Greek PDF has 50 hours only",
+    "technology: the English PDF mentions the LcL environment and not live or recorded lectures; the Greek PDF mentions live and recorded lectures and no LcL"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "code": "ΕΠ22γ",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D64/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Μελέτη βιβλιογραφίας",
+        "en": "Bibliography analysis"
+      },
+      "hours": 6
+    },
+    {
+      "activity": {
+        "el": "Ατομική εργασία ή πρόοδος",
+        "en": "Individual assignment or midterm"
+      },
+      "hours": 35
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτή εξέταση",
+        "en": "Preparation for the written examination"
+      },
+      "hours": 60
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "method": {
+        "el": "Εργασία ή πρόοδος",
+        "en": "Assignment or midterm"
+      },
+      "count": 2,
+      "percent": 20
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα στηρίζεται στο υπόβαθρο, που έχει αποκτηθεί από τη διδασκαλία της Ηλεκτρομαγνητικής Θεωρίας και αποτελεί εφαρμογή της στα μέσα μετάδοσης. Διδάσκονται βασικές έννοιες κυματοδήγησης, και αναδεικνύεται η επίδραση της συχνότητας στους διάφορους τύπους των μέσων μετάδοσης που χρησιμοποιούνται στις τηλεπικοινωνίες. Εξετάζονται οι βασικές διατάξεις των ανοιχτών και των κλειστών κυματοδηγών αλλά και των γραμμών μεταφοράς από την οπτική γωνία του Μηχανικού, ορίζονται θεμελιώδη μεγέθη και εξάγονται χρήσιμα αποτελέσματα στις τηλεπικοινωνίες. Το περιεχόμενο του μαθήματος περιλαμβάνει τα ακόλουθα:",
+      "ΕΝΟΤΗΤΑ 1: Κυματοδηγοί αγωγών",
+      [
+        "Θεωρία Γραμμών Μεταφοράς, Τύποι Γραμμών Μεταφοράς",
+        "Χάρτης Smith. Μέθοδοι Προσαρμογής",
+        "Ομογενείς κυματοδηγοί (ορθογώνιος, κυκλικός, ομοαξονικός, τρόποι διάδοσης)",
+        "Ηλεκτρομαγνητικά αντηχεία",
+        "Μικροταινίες",
+        "παράμετροι S (μήτρες σκέδασης)"
+      ],
+      "ΕΝΟΤΗΤΑ 2: Διηλεκτρικοί κυματοδηγοί",
+      [
+        "Παράλληλες διηλεκτρικές πλάκες (slabs)",
+        "Ορθογώνιοι διηλεκτρικοί κυματοδηγοί (τρόποι διάδοσης, μέθοδος ΕΙΜ, αριθμητικές μέθοδοι)",
+        "Οπτικές ίνες (τρόποι διάδοσης, μονότροπες ίνες, χαρακτηριστικά οπτικών ινών, γραμμικά πολωμένοι τρόποι, διασπορά, τύποι οπτικών ινών), οπτικά καλώδια, παράμετροι υποβάθμισης οπτικών ινών (εξασθένιση, διασπορά), Βασικές αρχές Τηλ/κων συστημάτων μετάδοσης με οπτικές ίνες",
+        "Παθητικά οπτικά δομοστοιχεία"
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει τη λειτουργία των ενσύρματων φυσικών μέσων μετάδοσης των Τηλ/κών Συστημάτων με κατάλληλα μαθηματικά εργαλεία",
+        "διακρίνει τύπους κυματοδηγών αναδεικνύοντας τις βασικές τους ιδιότητες",
+        "αναφέρει τα χαρακτηριστικά των ενσύρματων μέσων μετάδοσης",
+        "αναφέρει τις βασικές αρχές διάδοσης των ηλεκτρομαγνητικών κυμάτων σε κυματοδηγούς",
+        "χρησιμοποιεί τις απλουστευτικές υποθέσεις στις ισχύουσες ΗΜ εξισώσεις",
+        "εφαρμόζει τις αρχές της ηλεκτρομαγνητικής θεωρίας στα ενσύρματα μέσα μετάδοσης",
+        "επιλέγει από διαφόρους τύπους κυματοδηγών ανάλογα με την εφαρμογή",
+        "σχεδιάζει και να συνθέτει κυματοδηγούς σύμφωνα με ορισμένες προδιαγραφές"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Δημιουργικότητα",
+      "επίλυση προβλημάτων",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης",
+      "Ομαδική και αυτόνομη εργασία",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων - Ασκήσεων, Ανατροφοδότηση δραστηριοτήτων, Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων.",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων."
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, βίντεο, εκπαιδευτικά applets ενώ η ενεργοποίηση των φοτητών/τριων με τη συμμετοχή στην επίλυση προβλημάτων."
+    ],
+    "assessment_notes": [
+      "Η αξιολόγηση περιλαμβάνει: την τελική ή ανακεφαλαιωτική αξιολόγηση που γίνεται με γραπτές εξετάσεις, (με ανοικτές σημειώσεις), που περιλαμβάνουν ερωτήσεις κλειστού ή ανοιχτού τύπου και Επίλυση Προβλημάτων. Η αξιολόγηση γίνεται στην Ελληνική Γλώσσα."
+    ],
+    "bibliography": [
+      "Μικροκυματική Τεχνολογία, D.M. Pozar, Εκδόσεις Ίων, 2004",
+      "Διαμόρφωση και Μετάδοση Σημάτων, Π. Κωττής, Εκδόσεις Τζιόλα, 2006",
+      "Μικροκύματα Κ. Λιολούσης",
+      "Σημειώσεις, Θ. Σφηκόπουλος"
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Theory of Transmission Lines",
+        "Types of Transmission Lines",
+        "Smith Chart. Transmission Line impendence matching",
+        "Homogeneous waveguides (rectangular, circular, coaxial)",
+        "Electromagnetic resonance",
+        "Microstrips",
+        "Parallel dielectric plates",
+        "Rectangular optical waveguides.",
+        "Optical fibers (propagation modes, optical fiber characteristics, linear polarized modes, dispersion, types of optical fibers)."
+      ]
+    ],
+    "outcomes": [
+      "The lesson is based on the background obtained from the teaching of Electromagnetic Theory is applied to the transmission media. Basic guiding concepts are taught, and the effect of frequency on the different types of transmission media used in telecommunications is demonstrated. It examines the basic provisions of open and closed waveguides as well as the transmission lines from the perspective of the Engineer, defining fundamental figures and produces useful results for telecommunications.",
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "use the principles of electromagnetic theory to solve problems related to transmission media",
+        "use simplistic hypotheses in HM equations in waveguide design",
+        "examine various types of waveguides by highlighting their basic properties and understanding their use"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Discussions, Announcements, Task assignments, Student groups)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Utilization of Specialized Software - applets"
+    ],
+    "bibliography": [
+      "Σημειώσεις, Θ. Σφηκόπουλος",
+      "Μικροκυματική Τεχνολογία, D.M. Pozar, Εκδόσεις Ίων, 2004",
+      "Διαμόρφωση και Μετάδοση Σημάτων, Π. Κωττής, Εκδόσεις Τζιόλα, 2006",
+      "Μικροκύματα Κ. Λιολούσης"
+    ],
+    "skills": [
+      "Decision-making",
+      "Creativity",
+      "Problem solving",
+      "Production of free, creative and inductive thinking",
+      "Team work and working independently",
+      "Respect for difference and multiculturalism",
+      "Criticism and self-criticism"
+    ],
+    "teaching": [
+      "The theoretical part of the course is delivered using visual aids such as slides, videos and educational applets, while students are actively engaged through participation in problem solving."
+    ],
+    "assessment_notes": [
+      "The evaluation includes: the final - recapitulative written examination, including closed or open-ended questions and problems. The evaluation is done in the Greek language"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A022%CE%B3-%CE%95%CE%B9%CE%B4%20%CE%98%CE%AD%CE%BC%20%CE%95%CF%80%CE%B9%CE%BA%20%CE%BA%CE%B1%CE%B9%20%CE%95%CF%80%CE%B5%CE%BE%20%CE%A3%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82%20%CE%93%CF%81%CE%B1%CE%BC%CE%BC%CE%AD%CF%82%20%CE%BC%CE%B5%CF%84%CE%B1%CF%86%CE%BF%CF%81%CE%AC%CF%82%2C%20%CE%BA%CF%85%CE%BC%CE%B1%CF%84%CE%BF%CE%B4%CE%B7%CE%B3%CE%BF%CE%AF%20%CE%BA%CE%B1%CE%B9%20%CE%BF%CF%80%CF%84%CE%B9%CE%BA%CE%AD%CF%82%20%CE%AF%CE%BD%CE%B5%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_EP22-Special%20Topics%20in%20Communications%20and%20Signal%20Processing.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: teaching translated",
+    "assessment: the English percentages add up to 80 only"
+  ],
+  "differences": [
+    "workload: Greek totals 150 hours (lectures 39, tutorial 10, bibliography 6, assignment or midterm 35, exam preparation 60), English totals 100 (lectures 39, tutorial 8, bibliography 3, exercises 10, independent study 40)",
+    "assessment: written exam 80% / assignment or midterm 20% in Greek, written exam 50% / progress exercises 20% / laboratory small project 10% in English",
+    "content: the English list omits several Greek topics (e.g. S parameters, passive optical components)",
+    "outcomes: eight learning outcomes in Greek, three in English"
+  ]
+}

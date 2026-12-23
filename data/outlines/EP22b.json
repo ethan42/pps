@@ -1,0 +1,139 @@
+{
+  "code": "ΕΠ22β",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI570/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο/Ασκήσεις",
+        "en": "Laboratory/Exercises"
+      },
+      "hours": 83
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 28
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Προφορική εξέταση",
+        "en": "Oral examination"
+      },
+      "percent": 30
+    },
+    {
+      "method": {
+        "el": "Εργαστήριο/Ασκήσεις",
+        "en": "Laboratory/Exercises"
+      },
+      "percent": 70
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα είναι εργαστηριακό και αποτελεί ουσιαστικά το εργαστήριο του μαθήματος \"Δίκτυα Επικοινωνιών ΙΙ\" του 5ου εξαμήνου. Αποτελείται από ασκήσεις τις οποίες οι φοιτητές καλούνται να υλοποιήσουν, παραδίδοντας την αντίστοιχη αναφορά. Οι διαλέξεις περιλαμβάνουν την περιγραφή και ανάλυση των απαιτήσεων κάθε άσκησης, καθώς και απαντήσεις σε απορίες που θα προκύπτουν στην πορεία. Στόχος μας δεν είναι η μονόδρομη μεταφορά θεωρητικής γνώσης, αλλά η διάδραση με τους φοιτητές και η απόκτηση πρακτικών δεξιοτήτων στα προς μελέτη θέματα. Αν και τυπικά το μάθημα \"Πολυμέσα και Ασύρματη Δικτύωση\" δεν έχει προαπαιτούμενα, στην ουσία η επιτυχής παρακολούθηση του μαθήματος \"Δίκτυα Επικοινωνιών ΙΙ\" θεωρείται εξαιρετικά χρήσιμη για τους φοιτητές που θα παρακολουθήσουν και αυτό το μάθημα.",
+      "Το μάθημα αποτελείται από δύο ενότητες:",
+      [
+        "Πολυμέσα: Η συγκεκριμένη ενότητα περιλαμβάνει τρεις εργαστηριακές ασκήσεις με στόχο την πρακτική εξάσκηση και εμβάθυνση σε τεχνολογίες δικτύωσης πολυμέσων (εικονογραφία κατά απαίτηση, ζωντανή μετάδοση εικονοροών, κτλ).",
+        "Ασύρματη Δικτύωση: Η συγκεκριμένη ενότητα περιλαμβάνει τρεις εργαστηριακές ασκήσεις με στόχο την πρακτική εξάσκηση και εμβάθυνση σε τεχνολογίες ασύρματης δικτύωσης (WiFi, 4G, 5G, κτλ)."
+      ],
+      "Οι φοιτητές έχουν τη δυνατότητα να τις εκτελέσουν εξ αποστάσεως και να τις υποβάλλουν σε προθεσμίες που θα δοθούν, σε διάστημα περίπου δύο εβδομάδων η κάθε μία."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Αναφέρει τις αρχές που διέπουν τις τεχνολογίες πολυμέσων και ασύρματης δικτύωσης: Λειτουργικές οντότητες, ο ρόλος τους, οι διαδικασίες επικοινωνίας μεταξύ τους και η εξέλιξή τους στην πάροδο των χρόνων.",
+        "Περιγράφει και εξηγεί γιατί τα χαρακτηριστικά της ασύρματης επικοινωνίας και η κινητικότητα των χρηστών δυσκολεύουν την παροχή ποιότητας υπηρεσίας σε ασύρματους χρήστες. Θα γνωρίζει τα πλέον εξελιγμένα πρωτόκολλα των ασύρματων τοπικών δικτύων (ΙΕΕΕ 802.11), τα πλεονεκτήματα και τα μειονεκτήματά τους, καθώς και την εξέλιξή τους από την αρχική τους μορφή μέχρι και σήμερα.",
+        "Περιγράφει και εξηγεί τις απαιτήσεις ασύρματης δικτύωσης, τις διαδικασίες που απαιτούνται για την ικανοποίησή τους, καθώς και την ανάλογη σηματοδοσία μεταξύ των λειτουργικών οντοτήτων του συστήματος.",
+        "Σχεδιάζει και παραμετροποιεί ασύρματα δίκτυα, αναλόγως του χώρου και των ιδιαίτερων συνθηκών και απαιτήσεων επικοινωνίας κατά περίπτωση.",
+        "Περιγράφει, εξηγεί και λειτουργεί υπηρεσίες μετάδοσης αποθηκευμένου βίντεο (Video on Demand) και υπηρεσίες ζωντανής μετάδοσης",
+        "Χρησιμοποιεί τεχνολογίες μετάδοσης βίντεο συνεχούς ροής DASH, HLS και λογισμικά αναπαραγωγής βίντεο."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο) και εξ αποστάσεως μέσω τηλεκπαίδευσης.",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class μέσω της παροχής του εκπαιδευτικού υλικού (διαφάνειες, καταγεγραμμένες διαλέξεις, διαδραστικά στοιχεία) και ανακοινώσεις.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Ζωντανή μετάδοση διαλέξεων.",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων.",
+      "Εκφώνηση και καταχώρηση εργαστηριακών ασκήσεων"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται κυρίως όσον αφορά την επίδοσή τους στις εργαστηριακές ασκήσεις και πιθανή προφορική εξέταση ως προς αυτές στο τέλος του εξαμήνου. Η προφορική εξέταση αφορά στο υλικό των ασκήσεων που έχουν ήδη παραδοθεί κατά τη διάρκεια του εξαμήνου. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης. Η γλώσσα αξιολόγησης είναι η Ελληνική."
+    ],
+    "bibliography": [
+      "Δίκτυα Κινητών και Προσωπικών Επικοινωνιών, 2η έκδοση, Μ.Ε. Θεολόγου, Εκδόσεις Τζιόλας",
+      "Ασύρματες Επικοινωνίες, Τ. Rappaport, Εκδόσεις Γκιούρδας.",
+      "Computer Networking: A Top-Down Approach, by Kurose & Ross, Addison-Wesley, Ελληνική Μετάφραση: Εκδόσεις: Μ. Γκιούρδας.",
+      "Υλικό αναφοράς διδασκόντων."
+    ]
+  },
+  "en": {
+    "content": [
+      "This is a laboratory course and is essentially the laboratory of the 5th semester course \"Communication Networks II\". It consists of assignments that students are asked to implement, submitting the corresponding report. The lectures include the description and analysis of the requirements of each assignment, as well as answers to questions that arise along the way. Our aim is not the one-way transfer of theoretical knowledge, but interaction with the students and the acquisition of practical skills in the topics under study. Although formally the course \"Multimedia and Wireless Networking\" has no prerequisites, in practice successful attendance of the course \"Communication Networks II\" is considered extremely useful for students who will also attend this course.",
+      "The course consists of two units:",
+      [
+        "Multimedia: This unit includes three laboratory assignments aimed at practical training and deeper study of multimedia networking technologies (video on demand, live video streaming, etc.).",
+        "Wireless Networking: This unit includes three laboratory assignments aimed at practical training and deeper study of wireless networking technologies (WiFi, 4G, 5G, etc.)."
+      ],
+      "Students can carry them out remotely and submit them by deadlines that will be given, within a period of about two weeks for each one."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "State the principles that govern multimedia and wireless networking technologies: functional entities, their role, the communication procedures between them and their evolution over the years.",
+        "Describe and explain why the characteristics of wireless communication and user mobility make it difficult to provide quality of service to wireless users. They will know the most advanced protocols of wireless local area networks (IEEE 802.11), their advantages and disadvantages, as well as their evolution from their original form to the present day.",
+        "Describe and explain the requirements of wireless networking, the procedures needed to meet them, and the corresponding signalling between the functional entities of the system.",
+        "Design and configure wireless networks according to the space and the particular communication conditions and requirements of each case.",
+        "Describe, explain and operate stored video delivery services (Video on Demand) and live streaming services",
+        "Use the DASH and HLS video streaming technologies and video player software."
+      ]
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Working independently"
+    ],
+    "delivery": "In class (face-to-face) and remotely through distance learning.",
+    "technology": [
+      "Support of the learning process through the e-class electronic platform, by providing the educational material (slides, recorded lectures, interactive elements) and announcements.",
+      "Communication by email.",
+      "Live streaming of lectures.",
+      "Recorded lectures can be watched.",
+      "Posting and submission of laboratory assignments"
+    ],
+    "assessment_notes": [
+      "Students are assessed mainly on their performance in the laboratory assignments and on a possible oral examination on them at the end of the semester. The oral examination covers the material of the assignments already submitted during the semester. Complaints and regrading are possible. The language of assessment is Greek."
+    ],
+    "bibliography": [
+      "Δίκτυα Κινητών και Προσωπικών Επικοινωνιών, 2η έκδοση, Μ.Ε. Θεολόγου, Εκδόσεις Τζιόλας",
+      "Ασύρματες Επικοινωνίες, Τ. Rappaport, Εκδόσεις Γκιούρδας.",
+      "Computer Networking: A Top-Down Approach, by Kurose & Ross, Addison-Wesley, Ελληνική Μετάφραση: Εκδόσεις: Μ. Γκιούρδας.",
+      "Reference material by the instructors."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A022%CE%B2-%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CE%AC%20%CE%98%CE%AD%CE%BC%CE%B1%CF%84%CE%B1%20%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CF%8E%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CE%95%CF%80%CE%B5%CE%BE%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%CF%82%20%CE%A3%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82%20%E2%80%93%20%CE%A0%CE%BF%CE%BB%CF%85%CE%BC%CE%AD%CF%83%CE%B1%20%CE%BA%CE%B1%CE%B9%20%CE%91%CF%83%CF%8D%CF%81%CE%BC%CE%B1%CF%84%CE%B7%20%CE%94%CE%B9%CE%BA%CF%84%CF%8D%CF%89%CF%83%CE%B7.pdf"
+  }
+}

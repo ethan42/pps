@@ -1,0 +1,170 @@
+{
+  "code": "ΕΠ08",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI499/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 42
+    },
+    {
+      "activity": {
+        "el": "Φροντιστηριακές Ασκήσεις",
+        "en": "Tutorial exercises"
+      },
+      "hours": 14
+    },
+    {
+      "activity": {
+        "el": "Ατομικές Εργασίες",
+        "en": "Individual assignments"
+      },
+      "hours": 50
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη θεωρίας και υλοποιήσεων",
+        "en": "Independent study of theory and implementations"
+      },
+      "hours": 44
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written exam"
+      },
+      "count": 1,
+      "percent": 60
+    },
+    {
+      "method": {
+        "el": "Ατομική Εργασία",
+        "en": "Individual assignment"
+      },
+      "count": 2,
+      "percent": 40
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα Αναγνώριση Προτύπων –Μηχανική Μάθηση, αποτελεί μια εισαγωγή στα μοντέλα επιβλεπόμενης μηχανικής μάθησης υπό το πρίσμα της στατιστικής μάθησης και της υπολογιστικής βελτιστοποίησης. Στοχεύει στη μετάδοση θεμελιωδών μαθηματικών, αλγοριθμικών και υπολογιστικών εργαλείων για την επίλυση προβλημάτων ανάλυσης δεδομένων του πραγματικού κόσμου. Το περιεχόμενο ξεκινά με βασικές έννοιες αναπαράστασης δεδομένων (εικόνων, ήχου, κειμένου) και εξαγωγής χαρακτηριστικών, συνεχίζει με στατιστικά μοντέλα και αλγορίθμους βελτιστοποίησης για παλινδρόμηση, ταξινόμηση, ομαδοποίηση, μείωση διαστάσεων και επιλογή χαρακτηριστικών, καθώς και τοπικές μεθόδους, μεθόδους πυρήνων και μηχανές εδραίων διανυσμάτων, και ολοκληρώνεται με νευρωνικά δίκτυα και μεθοδολογίες βαθιάς μάθησης, συμπεριλαμβανομένων των στοιχείων τους, αλγορίθμων εκπαίδευσης και αρχιτεκτονικών δικτύων. Η διδασκαλία συνδυάζει θεωρητικές διαλέξεις με σεμινάρια πρακτικής εφαρμογής των αλγορίθμων σε Python."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Περιγράφει τις βασικές έννοιες της αναγνώρισης προτύπων και μηχανικής μάθησης",
+        "Αναγνωρίζει τις διαφορετικές κατηγορίες αλγορίθμων μηχανικής μάθησης και τα χαρακτηριστικά τους",
+        "Εξηγεί τις μαθηματικές αρχές και τους μηχανισμούς βελτιστοποίησης που διέπουν τα μοντέλα μηχανικής μάθησης",
+        "Περιγράφει τις βασικές αρχιτεκτονικές νευρωνικών δικτύων και τις μεθόδους εκπαίδευσής τους",
+        "Σχεδιάζει και υλοποιεί αλγορίθμους επιβλεπόμενης μάθησης για προβλήματα ταξινόμησης και παλινδρόμησης",
+        "Εφαρμόζει κατάλληλες τεχνικές για την αναπαράσταση δεδομένων και την εξαγωγή χαρακτηριστικών από διαφορετικούς τύπους δεδομένων (εικόνες, ήχος, κείμενο)",
+        "Αναπτύσσει και εκπαιδεύει μοντέλα νευρωνικών δικτύων χρησιμοποιώντας σύγχρονες αρχιτεκτονικές",
+        "Εφαρμόζει τεχνικές αξιολόγησης και επικύρωσης μοντέλων",
+        "Αναλύει και αντιμετωπίζει προβλήματα υπερπροσαρμογής/υποπροσαρμογής",
+        "Επιλέγει κατάλληλες μετρικές αξιολόγησης ανάλογα με το πρόβλημα",
+        "Υλοποιεί αλγορίθμους μηχανικής μάθησης σε Python αξιοποιώντας τις κατάλληλες βιβλιοθήκες",
+        "Αξιολογεί την απόδοση διαφορετικών μοντέλων μηχανικής μάθησης και επιλέγει το καταλληλότερο για συγκεκριμένες εφαρμογές",
+        "Συνδυάζει διαφορετικές τεχνικές και μεθοδολογίες για την αντιμετώπιση σύνθετων προβλημάτων αναγνώρισης προτύπων"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών με χρήση των απαραίτητων τεχνολογιών",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Σχεδιασμός και διαχείριση έργων",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης",
+      "Άσκηση κριτικής και αυτοκριτικής"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Συζητήσεις",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας σύγχρονα εποπτικά μέσα όπως διαφάνειες, διαδραστικές παρουσιάσεις και οπτικοποιήσεις αλγορίθμων μηχανικής μάθησης. Χρησιμοποιούνται διδακτικές τεχνικές για την ενεργό συμμετοχή των φοιτητών όπως επίλυση προβλημάτων ταξινόμησης και παλινδρόμησης, ανάλυση παραδειγμάτων από σύγχρονες εφαρμογές τεχνητής νοημοσύνης, ερωτήσεις-απαντήσεις και συζήτηση για την κατανόηση των θεωρητικών εννοιών της στατιστικής μάθησης και των μαθηματικών εργαλείων βελτιστοποίησης.",
+      "Το φροντιστηριακό μέρος πραγματοποιείται με την επίδειξη υλοποίησης αλγορίθμων μηχανικής μάθησης σε Python και καλύπτουν όλο το φάσμα της διδασκόμενης ύλης. Οι φοιτητές/τριες εισάγονται στην ανάπτυξη μοντέλων μηχανικής μάθησης και νευρωνικών δικτύων μέσω προγραμματιστικών εργασιών με πραγματικά δεδομένα. Στις εβδομαδιαίες συναντήσεις παρέχεται συστηματική καθοδήγηση στη χρήση των βιβλιοθηκών μηχανικής μάθησης (scikit-learn, PyTorch, κ.α.), την κατανόηση των υλοποιήσεων και την αντιμετώπιση τεχνικών δυσκολιών."
+    ],
+    "bibliography": [
+      "Christopher M. Bishop, \"Αναγνώριση προτύπων και μηχανική μάθηση\", Εκδόσεις Foundas",
+      "Σέργιος Θεοδωρίδης, Κωνσταντίνος Κουτρούμπας, \"Αναγνώριση προτύπων\", Εκδόσεις Π. Χ. Πασχαλίδης",
+      "Trevor Hastie, Robert Tibshirani, Jerome Friedman, \"The Elements of Statistical Learning\", Springer",
+      "Ian Goodfellow, Yoshua Bengio, Aaron Courville, \"Deep Learning\", MIT Press"
+    ],
+    "journals": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "Journal of Machine Learning Research",
+      "IEEE Transactions on Neural Networks and Learning Systems"
+    ],
+    "assessment_notes": [
+      "Η αξιολόγηση του μαθήματος πραγματοποιείται μέσω γραπτής εξέτασης που περιλαμβάνει προβλήματα σχεδιασμού και ανάλυσης μοντέλων μηχανικής μάθησης, καθώς και ερωτήσεις θεωρίας, κρίσεως και σύντομης απάντησης σχετικές με τις έννοιες της στατιστικής μάθησης και των νευρωνικών δικτύων. Η αξιολόγηση των γραπτών βασίζεται στην ορθότητα και πληρότητα των απαντήσεων, στην ικανότητα ανάλυσης και σχεδιασμού συστημάτων μηχανικής μάθησης, στην κατανόηση των θεμελιωδών εννοιών και αρχών, καθώς και στην ικανότητα εφαρμογής των θεωρητικών γνώσεων σε πρακτικά προβλήματα. Παράλληλα, οι φοιτητές αξιολογούνται μέσω ατομικών εργασιών που περιλαμβάνουν την υλοποίηση αλγορίθμων μηχανικής μάθησης σε Python και την ανάπτυξη ολοκληρωμένων εφαρμογών με χρήση πραγματικών δεδομένων."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course Pattern Recognition – Machine Learning is an introduction to supervised machine learning models from the perspective of statistical learning and computational optimization. It aims to convey fundamental mathematical, algorithmic and computational tools for solving real-world data analysis problems. The content begins with basic concepts of data representation (images, audio, text) and feature extraction, continues with statistical models and optimization algorithms for regression, classification, clustering, dimensionality reduction and feature selection, as well as local methods, kernel methods and support vector machines, and concludes with neural networks and deep learning methodologies, including their components, training algorithms and network architectures. Teaching combines theoretical lectures with seminars on the practical application of the algorithms in Python."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "Describe the basic concepts of pattern recognition and machine learning",
+        "Identify the different categories of machine learning algorithms and their characteristics",
+        "Explain the mathematical principles and optimization mechanisms that govern machine learning models",
+        "Describe the basic neural network architectures and their training methods",
+        "Design and implement supervised learning algorithms for classification and regression problems",
+        "Apply appropriate techniques for data representation and feature extraction from different types of data (images, audio, text)",
+        "Develop and train neural network models using modern architectures",
+        "Apply model evaluation and validation techniques",
+        "Analyse and address overfitting/underfitting problems",
+        "Select appropriate evaluation metrics according to the problem",
+        "Implement machine learning algorithms in Python using the appropriate libraries",
+        "Evaluate the performance of different machine learning models and select the most suitable one for specific applications",
+        "Combine different techniques and methodologies to address complex pattern recognition problems"
+      ]
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information using the necessary technologies",
+      "Decision-making",
+      "Working independently",
+      "Project planning and management",
+      "Promotion of free, creative and inductive thinking",
+      "Exercise of criticism and self-criticism"
+    ],
+    "delivery": "Face to face",
+    "technology": [
+      "Support of the learning process through the e-class electronic platform. More specifically: course description, provision of material as files/multimedia, announcements, messages, discussions",
+      "Communication by e-mail"
+    ],
+    "teaching": [
+      "The theoretical part of the course is delivered using modern teaching aids such as slides, interactive presentations and visualizations of machine learning algorithms. Teaching techniques that encourage active student participation are used, such as solving classification and regression problems, analysing examples from modern artificial intelligence applications, questions and answers, and discussion for understanding the theoretical concepts of statistical learning and the mathematical tools of optimization.",
+      "The tutorial part consists of demonstrations of implementations of machine learning algorithms in Python, covering the full range of the course material. Students are introduced to the development of machine learning models and neural networks through programming assignments with real data. The weekly meetings provide systematic guidance on the use of machine learning libraries (scikit-learn, PyTorch, etc.), on understanding the implementations and on resolving technical difficulties."
+    ],
+    "assessment_notes": [
+      "The course is assessed through a written examination that includes problems on the design and analysis of machine learning models, as well as theory, critical-thinking and short-answer questions on the concepts of statistical learning and neural networks. Grading of the written examinations is based on the correctness and completeness of the answers, the ability to analyse and design machine learning systems, the understanding of fundamental concepts and principles, and the ability to apply theoretical knowledge to practical problems. In addition, students are assessed through individual assignments that involve implementing machine learning algorithms in Python and developing complete applications using real data."
+    ],
+    "bibliography": [
+      "Christopher M. Bishop, \"Αναγνώριση προτύπων και μηχανική μάθηση\", Foundas Publications",
+      "Σέργιος Θεοδωρίδης, Κωνσταντίνος Κουτρούμπας, \"Αναγνώριση προτύπων\", Π. Χ. Πασχαλίδης Publications",
+      "Trevor Hastie, Robert Tibshirani, Jerome Friedman, \"The Elements of Statistical Learning\", Springer",
+      "Ian Goodfellow, Yoshua Bengio, Aaron Courville, \"Deep Learning\", MIT Press"
+    ],
+    "journals": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "Journal of Machine Learning Research",
+      "IEEE Transactions on Neural Networks and Learning Systems"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A008-%CE%91%CE%BD%CE%B1%CE%B3%CE%BD%CF%8E%CF%81%CE%B9%CF%83%CE%B7%20%CE%A0%CF%81%CE%BF%CF%84%CF%8D%CF%80%CF%89%CE%BD%20-%20%CE%9C%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE%20%CE%9C%CE%AC%CE%B8%CE%B7%CF%83%CE%B7.pdf"
+  }
+}

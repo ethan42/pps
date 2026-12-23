@@ -1,0 +1,169 @@
+{
+  "code": "Κ16ε",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI349/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Εργαστηριακές Ασκήσεις",
+        "en": "Laboratory exercises"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Ατομική Εργασία",
+        "en": "Individual assignment"
+      },
+      "hours": 6
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Εξέταση",
+        "en": "Study for the examination"
+      },
+      "hours": 14
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 100
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει ένα μεγάλο μέρος των θεμάτων που αφορούν την στοίβα πρωτοκόλλων TCP/IP του Διαδικτύου όπως:",
+      [
+        "Μελέτη φυσικών μέσων μετάδοσης - Κατασκευή καλωδίων Ethernet",
+        "Οργάνωση, παραμετροποίηση και έλεγχος συνδεσιμότητας ενός τοπικού δικτύου υπολογιστών",
+        "Χρήση του εργαλείου Wireshark για την καταγραφή της κίνησης δεδομένων (φίλτρα παρακολούθησης κι εμφάνισης)",
+        "Απομακρυσμένη πρόσβαση σε Η/Υ (Remote Desktop, Telnet)",
+        "ARP πρωτόκολλο",
+        "ΙΡ, MAC διευθύνσεις",
+        "Χρήση εντολών ping, netstat",
+        "Στατική δρομολόγηση",
+        "Λειτουργία Η/Υ ως δρομολογητής",
+        "Παραμετροποίηση Cisco δρομολογητών",
+        "Εφαρμογή πινάκων δρομολόγησης",
+        "Λειτουργία πρωτοκόλλων δρομολόγησης RIP, OSPF",
+        "Λειτουργία TCP, UDP",
+        "Λειτουργία πρωτοκόλλων DHCP, ΝΑΤ",
+        "Προσομοιωτής Packet Tracer"
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "ανακαλύπτει και να εξετάζει τη λειτουργία και απόδοση πρωτοκόλλων που αφορούν το Επίπεδο Ζεύξης, το Επίπεδο Δικτύου και το Επίπεδο Μεταφοράς της στοίβας πρωτοκόλλων TCP/IP",
+        "υπολογίζει, προσδιορίζει τις απαιτούμενες παραμέτρους για την οργάνωση ενός τοπικού δικτύου αλλά και την αποδοτική χρήση των εξεταζόμενων πρωτοκόλλων",
+        "κατασκευάζει καλώδια Ethernet για τοπικά δίκτυα",
+        "σχεδιάζει και να οργανώνει υποδίκτυα από ένα εύρος ΙΡ διευθύνσεων",
+        "χρησιμοποιεί εργαλεία packet sniffing για την κατανόηση της λειτουργίας των εξεταζόμενων πρωτοκόλλων",
+        "χρησιμοποιεί τον προσομοιωτή Packet Tracer για να ελέγχει σενάρια λειτουργίας δικτυακών τεχνολογιών",
+        "αντιμετωπίζει πρακτικά θέματα που αφορούν την δικτύωση υπολογιστών"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Σχεδιασμός και διαχείριση έργων",
+      "Παράγωγή νέων ερευνητικών ιδεών"
+    ],
+    "delivery": "Στο Εργαστήριο (Πρόσωπο με πρόσωπο, επαφή με το πραγματικό υλικό/λογισμικό υποδομής δικτύωσης)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class.",
+      "Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Συζητήσεις, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Διαδικτυακές Συναντήσεις"
+    ],
+    "teaching": [
+      "Υπάρχει εξοπλισμός με δρομολογητές της Cisco όπου οι φοιτητές έρχονται σε επαφή με το πραγματικό υλικό (καθώς και μέσω του προσομοιωτή της Cisco, Packet Tracer). Οι φοιτητές/ήτριες εμπλέκονται σε δραστηριότητες, σε εβδομαδιαία βάση, στο πλαίσιο των οποίων σχεδιάζουν, ρυθμίζουν και ελέγχουν την καλή λειτουργία δικτυακών τοπολογιών. Υπάρχει παράλληλη δραστηριότητα με ασκήσεις στον προσομοιωτή."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση με ερωτήσεις πολλαπλής επιλογής. Η γραπτή εξέταση αποτυπώνει και καλύπτει τα θέματα των Εργαστηριακών Ασκήσεων. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Βασικό σύγγραμμα: Σημειώσεις Εργαστήριο Δικτύων, Επιμέλεια Υλικού: Νάσος Βάιος (Εκτύπωση από Τυπογραφική μονάδα του Ε.Κ.Π.Α.).",
+      "Βοηθητικό υλικό ανεβασμένο στο eclass."
+    ]
+  },
+  "en": {
+    "content": [
+      "TCP/IP layer protocols are examined as:",
+      [
+        "Ethernet cable construction",
+        "Organization, setup and connectivity check of local area networks",
+        "Use of Wireshark (packet sniffer) to capture traffic",
+        "Remote access to PC",
+        "ARP protocol",
+        "ΙΡ, MAC addresses",
+        "Using ping, netstat commands",
+        "Static routing",
+        "Setting up a router",
+        "Routing tables",
+        "RIP, OSPF routing protocols",
+        "TCP, UDP, DHCP, ΝΑΤ"
+      ]
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Discover and examine the operation and the efficiency of the protocols of Link layer, Network layer and Transport layer",
+        "Calculate and specify the required parameters to set up a local area network or efficiently use the examined protocols",
+        "Construct Ethernet cables",
+        "Design and calculate subnets within an IP address range",
+        "Use packet sniffing tools in order to understand the functionality of the examined protocols"
+      ]
+    ],
+    "delivery": "In the LAb (face to face, using the real hardware/software of infrastructure)",
+    "technology": [
+      "Support through e-class. Specifically: Description, Material, Announcements, Callendar, Links, Conversation",
+      "Communication through email"
+    ],
+    "bibliography": [
+      "Communication Networks I Lab – Notes (written/edited by Athanasios Vaios, printed by University of Athens). Support material uploaded in e-class."
+    ],
+    "skills": [
+      "Decision making",
+      "Working independently",
+      "Team work",
+      "Project planning and management",
+      "Production of new research ideas"
+    ],
+    "teaching": [
+      "Labs in real networking environment (no simulation).",
+      "Support through e-class."
+    ],
+    "assessment_notes": [
+      "Students go through written examinations that describe lab configurations. Assessment is discussed with students if asked."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K16%CE%B5-%CE%95%CF%81%CE%B3%CE%B1%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BF%20%CE%94%CE%B9%CE%BA%CF%84%CF%8D%CF%89%CE%BD%20%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CF%8E%CE%BD%20%CE%99.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K16%CE%B5-CommunicationsNetworkILab_0.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: workload row names translated, as the English table has different rows",
+    "content: the English introductory line is garbled (\"TCP/IP layer protocols are examined as:\")"
+  ],
+  "differences": [
+    "content: the Greek lists Cisco router configuration and the Packet Tracer simulator; the English does not",
+    "outcomes: the Greek has two more items (Packet Tracer scenarios and practical networking issues) than the English",
+    "teaching: the Greek says exercises on the Packet Tracer simulator run alongside the labs; the English says no simulation",
+    "workload: Greek rows are lab exercises 30, individual assignment 6, exam study 14; English rows are lectures 30, independent study 20",
+    "assessment: the Greek says a multiple-choice written exam with complaints and regrading; the English says written examinations that describe lab configurations"
+  ]
+}

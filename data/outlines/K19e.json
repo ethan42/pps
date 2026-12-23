@@ -1,0 +1,201 @@
+{
+  "code": "Κ19ε",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI365/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Εργαστήριο (φυσική παρουσία)",
+        "en": "Laboratory"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία Εργαστηρίου",
+        "en": "Laboratory preparation"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ατομικές Εργασίες (13 αναφορές)",
+        "en": "Individual assignments (13 reports)"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Independent Study"
+      },
+      "hours": 33
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 60
+    },
+    {
+      "method": {
+        "el": "Φύλλα εργασίας",
+        "en": "Exercises"
+      },
+      "count": 13,
+      "percent": 20
+    },
+    {
+      "method": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "count": 13,
+      "percent": 20
+    }
+  ],
+  "el": {
+    "content": [
+      "Το περιεχόμενο του Εργαστήριου Ηλεκτρονικής περιλαμβάνει τα εξής:",
+      [
+        "(α) Μελέτη επαφής pn, προσομοίωση με spice, DC και AC ανάλυση, ορθή και ανάστροφη πόλωση, απλή ανόρθωση",
+        "(β) κυκλώματα διόδων, διπλή ανόρθωση με μεσαία λήψη, διπλή ανόρθωση με συνδεσμολογία γέφυρας, προσομοίωση με spice",
+        "(γ) δίοδος Zener, ορθή και ανάστροφη πόλωση διόδου Zener, χάραξη χαρακτηριστικής, κυκλώματα ψαλιδισμού, προσομοίωση με spice",
+        "(δ) σταθεροποίηση τάσης με δίοδο Zener, σχεδίαση τροφοδοτικού με δίοδο Zener, προσομοίωση με το spice",
+        "(ε) Πόλωση του τρανζίστορ, συνδεσμολογία κοινού εκπομπού, υπολογισμοί σημείου ηρεμίας, συνδεσμολογία ενισχυτή κοινού εκπομπού χαμηλών συχνοτήτων, μελέτη απολαβής και εσωτερικών αντιστάσεων, προσομοίωση με το spice",
+        "(στ) ενισχυτής ακουστικών συχνοτήτων με MOSFET, προσομοίωση με το spice",
+        "(ζ) Απλός αναστροφέας με pMOS και nMOS τρανζίστορ, buffer, DC απόκριση, προσομοίωση με το spice."
+      ]
+    ],
+    "outcomes": [
+      "Το Εργαστήριο Ηλεκτρονικής εισάγει τους φοιτητές στις βασικές τεχνικές σχεδίασης, υλοποίησης και ελέγχου απλών κυκλωμάτων φέρνοντας τους φοιτητές σε επαφή με τις βασικές διατάξεις της ηλεκτρονικής που έχουν διδαχθεί στο μάθημα της Ηλεκτρονικής και συνδέοντας τις θεωρητικές γνώσεις με τα αντίστοιχα κυκλώματα και τα ηλεκτρονικά εξαρτήματα.",
+      "Πιο συγκεκριμένα με την επιτυχή ολοκλήρωση του εργαστηρίου ο φοιτητής/η φοιτήτρια θα μπορεί να:",
+      [
+        "Εξηγεί τις βασικές αρχές των ηλεκτρονικών κυκλωμάτων",
+        "σχεδιάζει απλά κυκλώματα με διόδους και τρανζίστορ",
+        "ερμηνεύει και να εξηγεί τη λειτουργία κυκλωμάτων με τρανζίστορ και διόδους",
+        "κατασκευάζει απλά κυκλώματα και να επαληθεύουν τη λειτουργία τους στο εργαστήριο",
+        "αναζητά και αναγνωρίζει τις παραμέτρους λειτουργίας των ηλεκτρονικών εξαρτημάτων σε φύλλα πληροφοριών των κατασκευαστών",
+        "χρησιμοποιεί στον Η/Υ εργαλεία προσομοίωσης (spice) για απλά κυκλώματα με διόδους και τρανζίστορ για να επιλύουν προβλήματα σχετικά με απλά ηλεκτρονικά κυκλώματα"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Δημιουργικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Παρουσιάσεις στην θεωρητική και εργαστηριακή εκπαίδευση (PowerPoint).",
+      "Εξειδικευμένο λογισμικό σχεδίασης και προσομοίωσης αναλογικών και ψηφιακών κυκλωμάτων για την εργαστηριακή εκπαίδευση (LTspice).",
+      "Επικοινωνία με τους φοιτητές μέσω email και της ιστοσελίδας του μαθήματος (πλατφόρμα e-class) όπου αναρτώνται παρουσιάσεις, εργαστηριακές ασκήσεις και υποστηρικτικό υλικό."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με 13 εργασίες, την συμμετοχή τους στην εργαστηριακή άσκηση και μια γραπτή τελική εξέταση."
+    ],
+    "bibliography": [
+      "Μικροηλεκτρονικά κυκλώματα, Sedra, Adel S., and Kenneth C. Smith, ISBN 978-0-19-933913-6",
+      "Analog Electronics: Analog Circuitry Explained, Ian Hickman, ISBN-13: 978-0434907236",
+      "https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html",
+      "http://www.ti.com/tool/TINA-TI",
+      "http://www.allaboutcircuits.com"
+    ],
+    "journals": [
+      "IEEE Transactions on Consumer Electronics",
+      "MDPI Electronics"
+    ],
+    "teaching": [
+      "Χρήση διαφανειών στις διαλέξεις.",
+      "Στο εργαστηριακό μέρος οι φοιτητές εξετάζονται σε ομάδες των δύο ή τριών ατόμων και προσκομίζουν μετά από κάθε άσκηση ατομική αναφορά βασισμένη στο Φύλλο Εργασίας που τους δίνεται. Συνολικά κάθε φοιτητής θα πραγματοποιήσει 13 αναφορές ασκήσεων στα κυκλώματα διόδων, ανόρθωσης, τροφοδοτικών, σταθεροποίησης τάσης, ενισχυτών με BJT και με MOSFET και ενός ψηφιακού αναστροφέα με τρανζίστορ nMOS και pMOS."
+    ]
+  },
+  "en": {
+    "content": [
+      "The content of the Electronics Laboratory includes the followings:",
+      [
+        "(i) Building blocks of simple Analog Circuits and use of Laboratory Instruments such as oscilloscope and Function Generator",
+        "(ii) Diode Circuits, Forward and Reverse bias of diode, Voltage Regulation with diodes, DC and AC analysis, Circuit simulation with spice, Circuit analysis with Load Line",
+        "(iii) Zener diode, Voltage regulation with Zener, Linear Power Supply design, Transformers and Rectification, Circuit simulation with spice",
+        "(iv) Common Emitter Bipolar Transistor Circuit, DC Analysis, Load-Line solution of BJT circuits, Operating Point of Single transistor Amplifier, Low Frequency Common Emitter Amplifier, Gain and Output Resistance",
+        "(v)) DC Analysis of Common Source MOSFET Circuit, Load-Line solution of nMOS circuit, Operating Point of Single nMOS Transistor Amplifier, Low Frequency Amplifier with nMOS Transistor",
+        "(vi) CMOS inverter with nMOS and pMOS transistors, Buffer circuit, DC analysis, Simulation with spice"
+      ]
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Explain the basic principles in simple analog circuits",
+        "Design, construct and test simple analog circuits with diodes in the laboratory.",
+        "Build and undertake measurements of simple transistor amplifier circuits.",
+        "Analyze and explain the DC and AC behavior and operation of simple diode or transistor circuit.",
+        "Demonstrate understanding of circuit analysis for bipolar and MOS single transistor circuits.",
+        "Interpret diode and transistor datasheets and use them to aid the design of circuits.",
+        "Use SPICE Simulation Tools to find solutions to simple analog circuit related problems."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform",
+      "Use of the online course page: Course Description, Discussions Notes and Instructions, Announcements, Task assignments",
+      "Email communication"
+    ],
+    "bibliography": [
+      "Γιάννης Τσιβίδης, \"Εισαγωγικό Εργαστήριο Κυκλωμάτων & Ηλεκτρονικής\", εκδ. Παπασωτηρίου, Αθήνα 2018, ISBN:978-960-491-121-9 (Εύδοξος: 77117449).",
+      "Make Electronics – Learning by Discovery, Charles Platt, Maker Media, Inc, 2009",
+      "The Art of Electronics, Horowitz & Hill, Cambridge University Press; 2nd ed., 1989",
+      "http://www.allaboutcircuits.com",
+      "Lecture Notes and Work Sheets, http://users.uoa.gr/~matakias/Links.html"
+    ],
+    "journals": [
+      "IEEE Transactions on Consumer Electronics",
+      "MDPI Electronics"
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Working independently",
+      "Team work",
+      "Creativity",
+      "Criticism and self-criticism"
+    ],
+    "teaching": [
+      "Slides are used in the lectures.",
+      "In the laboratory part, students are examined in groups of two or three and, after each exercise, hand in an individual report based on the worksheet given to them. In total, each student will complete 13 exercise reports on diode circuits, rectification, power supplies, voltage regulation, amplifiers with BJTs and MOSFETs, and a digital inverter with nMOS and pMOS transistors."
+    ],
+    "assessment_notes": [
+      "Students are assessed through 13 assignments, their participation in the laboratory exercise and a written final examination."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_19%CE%B5-%CE%95%CF%81%CE%B3%CE%B1%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BF%20%CE%97%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BD%CE%B9%CE%BA%CE%AE%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K19%CE%B5-ElectronicsLaboratory.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: teaching translated",
+    "en: assessment_notes translated (the English PDF has only the template instructions)",
+    "en: journals translated"
+  ],
+  "differences": [
+    "content: the English PDF lists a differently organised set of topics (e.g. laboratory instruments, transformers)",
+    "bibliography: the two PDFs list almost entirely different books and links"
+  ]
+}

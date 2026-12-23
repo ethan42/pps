@@ -1,0 +1,173 @@
+{
+  "code": "ΕΠ22ε",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI641/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 0
+    },
+    {
+      "activity": {
+        "el": "Δραστηριότητες εργαστηρίου (εκπόνηση/ολοκλήρωση/υποβολή)",
+        "en": "Laboratory activities (preparation/completion/submission)"
+      },
+      "hours": 0
+    },
+    {
+      "activity": {
+        "el": "Μελέτη βιβλιογραφίας",
+        "en": "Study of the literature"
+      },
+      "hours": 25
+    },
+    {
+      "activity": {
+        "el": "Ατομικές εργασίες",
+        "en": "Individual assignments"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Παρουσιάσεις και ομότιμη αξιολόγηση ατομικής εργασίας",
+        "en": "Presentations and peer assessment of the individual assignment"
+      },
+      "hours": 5
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτή εξέταση",
+        "en": "Preparation for the written exam"
+      },
+      "hours": 0
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written exam"
+      },
+      "count": 0,
+      "percent": 0
+    },
+    {
+      "method": {
+        "el": "Εργασία 1",
+        "en": "Assignment 1"
+      },
+      "count": 1,
+      "percent": 40
+    },
+    {
+      "method": {
+        "el": "Εργασία 2",
+        "en": "Assignment 2"
+      },
+      "count": 1,
+      "percent": 60
+    }
+  ],
+  "el": {
+    "content": [
+      [
+        "Εισαγωγή",
+        "Βασικά Στοιχεία Κλασσικής Μηχανικής Μάθησης",
+        "Βασικές έννοιες Κβαντικής Υπολογιστικής",
+        "Κωδικοποιώντας κλασική πληροφορία σε κβαντικούς υπολογιστές",
+        "Κβαντικά Μεταβλητά Κυκλώματα και η χρήση τους ως κβαντικά νευρωνικά",
+        "Κβαντικά kernels και η χρήση τους στη κβαντική μηχανική μάθηση",
+        "Fault-Tolerant κβαντική μηχανική μάθηση"
+      ]
+    ],
+    "outcomes": [
+      "Οι κβαντικές τεχνολογίες αρχίζουν να υλοποιούνται και ο σκοπός αυτού του μαθήματος είναι οι φοιτητές να εκτεθούν στους βασικούς κβαντικούς αλγορίθμους μηχανικής μάθησης που έχουν σχεδιαστεί τα τελευταία χρόνια. Οι φοιτητές σε αυτό το μάθημα μέσα από εργασίες θα εισαχθούν σε σύγχρονες επιστημονικές ιδέες, θα έχουν τη δυνατότητα να παρουσιάσουν, συζητήσουν και να αναπτύξουν τις ερευνητικές και υπολογιστικές τους ικανότητες."
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Αυτόνομη εργασία",
+      "Παραγωγή νέων ερευνητικών ιδεών"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. (Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασίας, Συζητήσεις για εργασία)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Αξιοποίηση των λογισμικών PennyLane και Qiskit (IBM) για το σχεδιασμό και τη προσομοίωση κβαντικών κυκλωμάτων και κβαντικών αλγορίθμων."
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες και βίντεο. Η πληροφορία που παρέχεται στις διαφάνειες συμπληρώνεται με μαθηματικά που γράφονται στον πίνακα. Στο μάθημα επίσης συμπεριλαμβάνονται κάποιες ομιλίες από ερευνητές πάνω στο θέμα της κβαντικής μηχανικής μάθησης."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται από τις εργασίες που παραδίδουν, οι οποίες είναι ερευνητικές. Η αξιολόγηση αποτελείται και από μια προφορική εξέταση πάνω στα παραδοτέα ώστε να κατανοήσει καλύτερα ο διδάσκον το επίπεδο της κατανόησης του θέματος του κάθε φοιτητή."
+    ],
+    "bibliography": [
+      "Machine Learning with Quantum Computers, Second edition, Springer, by Maria Schuld and Francesco Petruccione. PDF available on https://link.springer.com/book/10.1007/978-3-030-83098-4"
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Introduction",
+        "Basic elements of classical machine learning",
+        "Basic concepts of quantum computing",
+        "Encoding classical information into quantum computers",
+        "Variational quantum circuits and their use as quantum neural networks",
+        "Quantum kernels and their use in quantum machine learning",
+        "Fault-tolerant quantum machine learning"
+      ]
+    ],
+    "outcomes": [
+      "Quantum technologies are beginning to be realized, and the aim of this course is to expose students to the basic quantum machine learning algorithms designed in recent years. Through assignments, students in this course will be introduced to contemporary scientific ideas and will have the opportunity to present, discuss and develop their research and computational skills."
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Adapting to new situations",
+      "Working independently",
+      "Production of new research ideas"
+    ],
+    "delivery": "In class (face to face)",
+    "technology": [
+      "Support of the learning process through the e-class electronic platform. (Course description, provision of material as files/multimedia, announcements, messages, assignment/submission of laboratory activities, feedback on activities, assignment/submission of coursework, discussions on coursework)",
+      "Communication by e-mail",
+      "Live streaming of lectures",
+      "Ability to watch recorded lectures",
+      "Use of the PennyLane and Qiskit (IBM) software for designing and simulating quantum circuits and quantum algorithms."
+    ],
+    "teaching": [
+      "The theoretical part of the course is delivered using teaching aids such as slides and videos. The information on the slides is supplemented with mathematics written on the board. The course also includes some talks by researchers on the subject of quantum machine learning."
+    ],
+    "assessment_notes": [
+      "Students are assessed on the assignments they hand in, which are research-oriented. The assessment also includes an oral examination on the deliverables, so that the instructor can better understand each student's level of understanding of the subject."
+    ],
+    "bibliography": [
+      "Machine Learning with Quantum Computers, Second edition, Springer, by Maria Schuld and Francesco Petruccione. PDF available on https://link.springer.com/book/10.1007/978-3-030-83098-4"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CE%B1%CC%81%20%CE%98%CE%B5%CC%81%CE%BC%CE%B1%CF%84%CE%B1%20%CE%9A%CE%B2%CE%B1%CE%BD%CF%84%CE%B9%CE%BA%CE%B7%CC%81%20%CE%BC%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%B7%CC%81%20%CE%BC%CE%B1%CC%81%CE%B8%CE%B7%CF%83%CE%B7.pdf"
+  },
+  "notes": [
+    "workload: three activities are listed with 0 hours",
+    "assessment: the written exam is listed with 0% and count 0; the prose mentions an oral examination on the deliverables with no percentage"
+  ]
+}

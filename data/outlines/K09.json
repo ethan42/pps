@@ -1,0 +1,161 @@
+{
+  "code": "Κ09",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D268/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ατομική εργασίες",
+        "en": "Small individual exercises"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελή μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 70
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτές εξέτασεις",
+        "en": "Preparation for written examinations"
+      },
+      "hours": 20
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Πρόοδος",
+        "en": "Midterm examination"
+      },
+      "count": 1,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα συνίσταται στην παρουσίαση των εξής εννοιών: Λογική, Τεχνικές Αποδείξεων, Σύνολα (πεπερασμένα, άπειρα, μη αριθμήσιμα), Επαγωγή, Διμελείς Σχέσεις, Αριθμητκές Συναρτήσεις, Αρχή Εγκλεισμού – Αποκλεισμού, Μεταθέσεις, Συνδυασμοί, Δημιουργία Μεταθέσεων και Συνδυασμών, Διακριτή Πιθανότητα. Δίδονται φροντιστηριακές ασκήσεις για την επίλυση προβλημάτων επί της ύλης και τελική εξέταση."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει και εξηγεί προβλήματα θεωρίας συνόλων και συναρτήσεων",
+        "επιλέγει κατάλληλες τεχνικές για την επίλυση προβλημάτων της πληροφορικής με χρήση συνδυαστικής και ειδικότερα επαγωγής, αρχής του περιστερώνα, και της μεθόδου εγκλεισμού-αποκλεισμού",
+        "κατασκευάζει μεθόδους για την επίλυση απλών προβλημάτων στην καταμέτρηση διακριτών αντικειμένων",
+        "εκτελεί αξιολόγηση της απόδοσης των αλγοριθμικών τεχνικών με βάση την ασυμπτωτική τους πολυπλοκότητα"
+      ]
+    ],
+    "skills": [
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Πιο συγκεκριμένα: Παροχή υλικού, Συζητήσεις, Ανακοινώσεις.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Ζωντανή μετάδοση διαλέξεων και παρουσίασης.",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Αξιοποίηση εκπαιδευτικών περιβαλλόντων (https://eclass.uoa.gr/courses/D268/)"
+    ],
+    "teaching": [
+      "Η Θεωρία παρουσιάζεται με προβολή διαφανειών και οι φροντιστηριακές ασκήσεις λύνονται στον πίνακα με συμμετοχή των φοιτητών"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση επί της ύλης. Οι φροντιστηριακές ασκήσεις αξιολογούνται βάσει διαβαθμισμένων κριτηρίων και έχουν βαρύτητα 10% στην τελική αξιολόγηση."
+    ],
+    "bibliography": [
+      "K.H. Rosen. Διακριτά Μαθηματικά και Εφαρμογές τους.7η Έκδοση, Εκδόσεις Τζιόλα, 2015. Πρωτότυπο: Discrete Mathematics and its Applications (6th Edition). McGraw-Hill, 2007. Είναι το βασικό σύγγραμμα, το οποίο και ακολουθούμε στις διαλέξεις.",
+      "C.L. Liu. Στοιχεία Διακριτών Μαθηματικών (απόδοση στα Ελληνικά: Κ. Μπους και Δ. Γραμμένος). Πανεπιστημιακές Εκδόσεις Κρήτης, 2003.",
+      "Λ. Κυρούσης, Χ. Μπούρας, Π. Σπυράκης. Διακριτά Μαθηματικά: Τα Μαθηματικά της Επιστήμης των Υπολογιστών. Gutenberg, 1994.",
+      "Cormen, Leiserson, Rivest, Stein. Εισαγωγή στους αλγόριθμους, Πανεπιστημιακές εκδόσεις Κρήτης. Βασικό σύγγραμμα στο \"Αλγόριθμοι και Πολυπλοκότητα\".",
+      "Η. Κουτσουπιάς. Μαθηματικά της Πληροφορικής. ΕΚΠΑ, 2008."
+    ]
+  },
+  "en": {
+    "content": [
+      "Introduction to the following concepts: Sets, Mathematical logic and iduction, binary relations, functions, combinations and permutations, discrete probability distributions, conditional probability, independent events, Bayes theorem, asymptotic behavior of arithmetic functions. Seminar exercises are given as well as a final test."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe and explain problems in set theory and function theory.",
+        "Choose appropriate techniques for solving discrete math questions using combinatorics, discrete probability, induction, pigeonhole principle, inclusion-exclusion principle.",
+        "Construct methods for solving problems in enumeration of discrete objects.",
+        "Evaluate algorithm performance based on their asymptotic complexity."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform, specifically Lecture material, Discussions, Announcements, Exercises solved, and Student groups.",
+      "Email communication",
+      "Live transmission of lectures with presentation.",
+      "Ability to track recorded lectures",
+      "Utilization of educational environments (https://eclass.uoa.gr/courses/D268/)"
+    ],
+    "bibliography": [
+      "K.H. Rosen. Discrete Mathematics and its Applications (6th Edition). McGraw-Hill, 2007.",
+      "C.L. Liu. Elements of Discrete Mathematics. Crete University Press, 2003.",
+      "L. Kirousis, C. Bouras, P. Spiraki. Discrete Mathematics with Applications. Gutenberg, 2004.",
+      "H. Cormen, E. Leiserson, R.L. Rivest, C. Stein. Introduction to Algorithms. Crete University Press."
+    ],
+    "skills": [
+      "Exercising criticism and self-criticism",
+      "Creativity",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "teaching": [
+      "Theory is presented with slide projection, and tutorial exercises are solved on the board with student participation"
+    ],
+    "assessment_notes": [
+      "Students evaluation tools by final written exam. Seminar tests weighted by 10%. Solutions discussed in class with student participation (oral). Re-grading possible after meeting and discussion with student."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K09-%CE%94%CE%B9%CE%B1%CE%BA%CF%81%CE%B9%CF%84%CE%AC%20%CE%9C%CE%B1%CE%B8%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AC.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K09-DiscreteMathematics.pdf"
+  },
+  "notes": [
+    "assessment: the prose says tutorial exercises count for 10%, but the table (written exam 70%, midterm 30%) has no row for them",
+    "workload: the English table rows add up to 175 but its total says 150",
+    "en: skills translated",
+    "en: teaching translated"
+  ],
+  "differences": [
+    "workload: Greek gives lectures 52, tutorial 13, individual assignments 20, independent study 70, exam preparation 20 (total 175); English gives lectures 52, tutorial 13, case-study teamwork 10, individual exercises 20, independent study 80 (says total 150)",
+    "assessment: written exam 70% / midterm 30% in Greek; written exam 90% / seminar exercises 10% in English",
+    "content: the topic lists differ (e.g. proof techniques and countability only in Greek; conditional probability, independence and Bayes theorem only in English)",
+    "bibliography: Kirousis et al. is 1994 in Greek, 2004 in English; Koutsoupias appears only in Greek"
+  ]
+}

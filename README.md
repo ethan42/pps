@@ -15,10 +15,12 @@ schema/                     JSON Schema (Draft 2020-12), one per entity type
   program.schema.json
   specialization.schema.json
   people.schema.json
+  outline.schema.json
 data/                       Source of truth — hand-editable JSON
   program.json              Academic year, institution, directions, graduation rules
   specializations/S1..S6.json
   courses/<CODE>.json       One file per course → clean, line-level diffs
+  outlines/<CODE>.json      What each course teaches and how (the ΕΘΑΕΕ form)
   people.json               Teaching staff, each linked to a di.uoa.gr profile
 sources/2026-27/            What each source says today, unedited
   assignments.json          Division spreadsheets: who teaches what (no workloads)
@@ -29,9 +31,11 @@ scripts/
   validate.py               Schema validation + cross-file referential integrity
   build.py                  Bundle data/ → dist/curriculum.json
   compare.py                Guide vs spreadsheets vs website → deviations.json
+  outline_gaps.py           What is missing from the outlines
   apply_decisions.py        Apply decisions.json; run it after every extract.py
 dist/
   curriculum.json           Generated single-file bundle for consumers
+  outlines.json  courses/   Generated on deploy, not in Git
 site/                       Static dashboard (Curriculum Atlas) — reads the bundle
   index.html  styles.css  app.js
 .github/workflows/
@@ -87,6 +91,39 @@ Course `code` is the natural key; prerequisites and specialization roles referen
 it. `validate.py` enforces uniqueness and referential integrity beyond what JSON
 Schema alone can express.
 
+## Course outlines
+
+`data/outlines/` holds what each course teaches and how, in Greek and English:
+content, learning outcomes, skills, teaching, workload, assessment, books and
+journals. It follows the official ΕΘΑΕΕ form (Περίγραμμα Μαθήματος), and
+`schema/outline.schema.json` names the form field behind each value. A course's
+own file has the rest of the form (code, title, semester, hours, ECTS,
+prerequisites), so the two together can produce it.
+
+The outlines were read from the PDFs on di.uoa.gr in December 2026:
+
+- Text is as its authors wrote it. Facts such as percentages and hours come from
+  the Greek PDF; where the English one disagrees, see `differences`.
+- Where there is no English PDF, or it lacks a section, the English is a
+  translation: no `source.en`, or a note like `en: skills translated`.
+- `notes` lists what is missing from a form or doesn't add up.
+  `python scripts/outline_gaps.py` collects these for all courses.
+
+To correct an outline, edit its file. A string is a paragraph and a list of
+strings is a bulleted list. Delete the note once it is settled.
+
+## Use the data
+
+Rebuilt on every push to `main`:
+
+| Address | Contents |
+|---|---|
+| [`curriculum.json`](https://ethan42.github.io/pps/curriculum.json) | Programme, courses, specializations, people |
+| [`outlines.json`](https://ethan42.github.io/pps/outlines.json) | All outlines |
+| `courses/<CODE>.json`, such as [`courses/Κ17.json`](https://ethan42.github.io/pps/courses/%CE%9A17.json) | One course with its outline (`null` if it has none) |
+
+Codes use Greek letters: `Κ17`, not `K17`.
+
 ## Extraction
 
 All courses were extracted from the PDF with `scripts/extract.py` (uses
@@ -123,6 +160,5 @@ formatting (47 required, 34 recommended).
   their ECTS are printed as "4/6"; the files carry the family's hours and 4 ECTS.
 - **Codes for thesis/internship** (`ΠΕ1`, `ΠΕ2`, `ΠΑ1`, `ΠΑ2`) are assigned by
   this dataset — the guide describes them in prose without codes.
-- Full per-course descriptions (content, learning outcomes, assessment,
-  bibliography) are **not** in this PDF; the guide hyperlinks them externally.
-  Capture later via `description_url` if needed.
+- Full per-course descriptions are **not** in this PDF; see
+  [Course outlines](#course-outlines).

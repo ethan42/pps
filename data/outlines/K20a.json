@@ -1,0 +1,170 @@
+{
+  "code": "Κ20α",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D24/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Seminars"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για φροντιστήριο",
+        "en": "Preparation for seminars"
+      },
+      "hours": 15
+    },
+    {
+      "activity": {
+        "el": "Μελέτη και ανάλυση συνιστώμενης βιβλιογραφίας",
+        "en": "Study and analysis of the literature"
+      },
+      "hours": 15
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για την επόμενη διάλεξη",
+        "en": "Preparation for the next lecture"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργασίες (1-2 άτομα)",
+        "en": "Homework assignments"
+      },
+      "hours": 12
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για γραπτή εξέταση",
+        "en": "Independent Study"
+      },
+      "hours": 30
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 90
+    },
+    {
+      "method": {
+        "el": "Εργασία",
+        "en": "Homeworks"
+      },
+      "count": 1,
+      "percent": 10
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει βασικές και προχωρημένες τεχνικές των Διακριτών Μαθηματικών που είναι απαραίτητες στη μελέτη και την ανάλυση υπολογιστικών μοντέλων και συστημάτων. Μέθοδοι αποδείξεων με έμφαση στην επαγωγή και στις αποδείξεις ύπαρξης (αρχή του Περιστερεώνα, διαγωνοποίηση). Εφαρμογές των μεθόδων σε προβλήματα ακολουθιών και στη Θεωρία Αριθμών. Στοιχεία Θεωρίας Ramsey. Αριθμήσιμα και μη αριθμήσιμα σύνολα. Θεωρία γραφημάτων: δέντρα, συνεκτικότητα, επιπεδότητα, ταιριάσματα σε διμερή γραφήματα. Σχέσεις ισοδυναμίας και σχέσεις μερικής διάταξης. Θεωρήματα Sperner και Dilworth. Πιθανοτική Μέθοδος."
+    ],
+    "outcomes": [
+      "Γενικοί Διδακτικοί-Μαθησιακοί Στόχοι -Προσδοκώμενα Μαθησιακά Αποτελέσματα:",
+      "Να αποκτήσουν οι φοιτητές/φοιτήτριες βασικές γνώσεις Μαθηματικών που είναι απαραίτητες στην Πληροφορική. Να εμβαθύνουν περαιτέρω στη συμβολική αναπαράσταση και επεξεργασία εννοιών και διακριτών δομών.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "διακρίνει τις κατασκευαστικές από τις μη κατασκευαστικές αποδείξεις",
+        "ορίζει με ακρίβεια το χώρο εφικτών λύσεων διακριτών προβλημάτων",
+        "αναπτύσσει μαθηματικές αποδείξεις με συνεκτικό και κομψό τρόπο",
+        "μοντελοποιεί εισόδους χρησιμοποιώντας γραφήματα και τις ιδιότητες τους",
+        "αναλύει σχέσεις μερικής διάταξης και ισοδυναμίας",
+        "εκφράζει με ακρίβεια τις απαιτήσεις ενός προβλήματος"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανάθεση και Κατάθεση Εργασιών, Εξωτερικοί Σύνδεσμοι κοκ.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου. Υπάρχει δυνατότητα τηλεμετάδοσης."
+    ],
+    "bibliography": [
+      "Βασικό σύγγραμμα: Μ. Κολουντζάκης, Χ. Παπαχριστόδουλος. Διακριτά Μαθηματικά, ΣΕΑΒ/Κάλλιπος, 2015.",
+      "Επικουρικό σύγγραμμα: C. L. Liu. Στοιχεία Διακριτών Μαθηματικών, Πανεπιστημιακές Εκδόσεις Κρήτης, 2009.",
+      "Επιπλέον παρέχονται 1) ηλεκτρονικές σημειώσεις των Η. Κουτσουπιά και Ι. Εμίρη 2) λεπτομερείς διαφάνειες του Σ. Κολλιόπουλου 3) συνιστώμενη ξενόγλωσση βιβλιογραφία (Lazlo Lovasz, Jozsef Pelikan, Katalin Vesztergombi. Discrete Mathematics: elementary and beyond. Springer, 2003. Eric Lehman, Tom Leighton, Albert Meyer. Mathematics for Computer Science, MIT, 2015. Jiri Matousek, Jaroslav Nesetril. Invitation to Discrete Mathematics, 2nd edition. Oxford University Press, 2008.)"
+    ],
+    "teaching": [
+      "Η Θεωρία υποστηρίζεται από προβολή διαφανειών. Γίνεται επίσης εκτενής χρήση του πίνακα. Δίνεται έμφαση σε ασκήσεις, τόσο στη Θεωρία, όσο και στο φροντιστήριο. Εκπονούνται ατομικές εργασίες ή σε ομάδες των 2."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και γραπτές ασκήσεις. Οι ασκήσεις αξιολογούνται και ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα αναβαθμολόγησης με τεκμηριωμένα αιτήματα."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course covers basic and advanced techniques in Discrete Mathematics that are necessary for the study and analysis of computer models and systems. Proof methods with an emphasis on induction and existence proofs (Pigeonhold principle, Diagonalization). Applications to Fibonacci Sequences and Number Theory. Elements of Ramsey Theory. Countanble and uncountable sets. Graph theory: trees, connectivity, planarity, bipartite matching. Equivalence and partial order relations. Theorems of Sperner and Dilworth. Tools from Probability Theory."
+    ],
+    "outcomes": [
+      "The goal of the class is for the student to acquire math knowledge that is necessary in computer science and acquaint herself further with symbolic thinking.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Distinguish between constructive and non-constructive proofs.",
+        "Accurately define the space of feasible solutions of problems.",
+        "Develop mathematical proofs in a coherent and elegant way.",
+        "Model problem inputs using graphs and their properties.",
+        "Analyze partial order and equivalence relations.",
+        "Express in an accurate and concise manner problem requirements."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Teaching material; Announcements; Task assignments; Outside links etc)",
+      "Email communication. There exists a possibility of lecture transmission."
+    ],
+    "bibliography": [
+      "Basic textbook in Greek: Μ. Κολουντζάκης, Χ. Παπαχριστόδουλος. Διακριτά Μαθηματικά, ΣΕΑΒ/Κάλλιπος, 2015.",
+      "Also the greek translation of C. L. Liu “Discrete Mathematics”.",
+      "Additionally the students have access to 1) Lecture notes by Emiris and Koutsoupias 2) transparencies by S. Kolliopoulos 3) recommended literature in English (Lazlo Lovasz, Jozsef Pelikan, Katalin Vesztergombi. Discrete Mathematics: elementary and beyond. Springer, 2003. Eric Lehman, Tom Leighton, Albert Meyer. Mathematics for Computer Science, MIT, 2015. Jiri Matousek, Jaroslav Nesetril. Invitation to Discrete Mathematics, 2nd edition. Oxford University Press, 2008.)"
+    ],
+    "teaching": [
+      "Lectures are supported by transparencies. The board is also used extensively. An emphasis is placed both during the lectures and the seminars on problem solving. Homework assignments are individual or in groups of 2."
+    ],
+    "assessment_notes": [
+      "Evaluation by written examination and homework assignments. Grade Feedback is available upon request."
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technology",
+      "Adapting to new situations",
+      "Decision-making",
+      "Working independently",
+      "Criticism and self-criticism",
+      "Production of free, creative and inductive thinking"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K20%CE%B1-%CE%9C%CE%B1%CE%B8%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AC%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K20%CE%B1-MathematicsForComputerScience.pdf"
+  },
+  "notes": [
+    "en: skills translated"
+  ]
+}

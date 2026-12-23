@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Bundle the per-file curriculum data into a single dist/curriculum.json.
+"""Bundle the per-file curriculum data into dist/.
+
+  curriculum.json      everything except the outlines
+  outlines.json        what each course teaches and how (not in Git)
+  courses/<CODE>.json  one course with its outline (not in Git)
 
 Usage:  python scripts/build.py
 
-Consumers (UIs, scripts) can load the single bundle instead of walking the
+Consumers (UIs, scripts) can load a bundle instead of walking the
 data/ tree. The per-file layout under data/ remains the source of truth.
 """
 from __future__ import annotations
@@ -21,6 +25,12 @@ def load(path: Path) -> dict:
         return json.load(fh)
 
 
+def write(path: Path, data: dict) -> None:
+    with path.open("w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, indent=2, sort_keys=False)
+        fh.write("\n")
+
+
 def main() -> None:
     bundle = {
         "people": load(DATA / "people.json"),
@@ -30,12 +40,19 @@ def main() -> None:
     }
     DIST.mkdir(exist_ok=True)
     out = DIST / "curriculum.json"
-    with out.open("w", encoding="utf-8") as fh:
-        json.dump(bundle, fh, ensure_ascii=False, indent=2, sort_keys=False)
-        fh.write("\n")
+    write(out, bundle)
+
+    outlines = {o["code"]: o for o in map(load, sorted((DATA / "outlines").glob("*.json")))}
+    write(DIST / "outlines.json", {
+        "academic_year": bundle["program"]["academic_year"],
+        "outlines": list(outlines.values()),
+    })
+    (DIST / "courses").mkdir(exist_ok=True)
+    for course in bundle["courses"]:
+        write(DIST / "courses" / f"{course['code']}.json", course | {"outline": outlines.get(course["code"])})
     print(
         f"Wrote {out.relative_to(ROOT)}: "
-        f"{len(bundle['courses'])} courses, {len(bundle['specializations'])} specializations."
+        f"{len(bundle['courses'])} courses, {len(outlines)} outlines, {len(bundle['specializations'])} specializations."
     )
 
 

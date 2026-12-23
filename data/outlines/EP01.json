@@ -1,0 +1,181 @@
+{
+  "code": "ΕΠ01",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D60/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Μελέτη υλικού διαλέξεων",
+        "en": "Study of lecture material"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργαστηριακές ασκήσεις",
+        "en": "Laboratory exercises"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Μελέτη εκπαιδευτικού υλικού και επεξεργασία προσομοιώσεων για τα εργαστήρια",
+        "en": "Study of educational material and work on simulations for the laboratories"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτή εξέταση",
+        "en": "Preparation for the written examination"
+      },
+      "hours": 20
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Ασκήσεις",
+        "en": "Exercises"
+      },
+      "count": 13,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Θεωρητικό Μέρος",
+      "Διδάσκονται τα παρακάτω γνωστικά αντικείμενα:",
+      "Τεχνολογία κατασκευής Ολοκληρωμένων Κυκλωμάτων (Ο.Κ.) (ανάπτυξη κρυστάλλων, κατασκευή δισκιδίων, επιταξία, οξείδωση, διάχυση, εμφύτευση ιόντων, απόθεση στιβάδων), μέθοδοι σχεδίασης φυσικού αναπτύγματος (layout) Ο.Κ., κανόνες φυσικής σχεδίασης nMOS και CMOS, μικρολιθογραφία.",
+      "Μοντέλα DC λειτουργίας των MOSFET.",
+      "Βασικά ψηφιακά Ο.Κ. MOSFET (αναστροφέας, συνδυαστικά και ακολουθιακά κυκλώματα, μνήμες).",
+      "Αρχές πόλωσης των MOSFET (κυκλώματα πόλωσης, πηγές ρεύματος και ενεργοί φόρτοι). Ενισχυτές με μία και περισσότερες βαθμίδες (μοντέλα μικρού σήματος, βασικές αναλογικές δομικές βαθμίδες ενισχυτών, διαφορικός ενισχυτής, τελεστικός ενισχυτής).",
+      "Απόκριση κατά συχνότητα των κυκλωμάτων με MOSFET (ισοδύναμα κυκλώματα Υ.Σ., αντιστάθμιση συχνότητας).",
+      "Κυκλώματα διακοπτόμενων πυκνωτών (switched – capacitor circuits).",
+      "Σχεδίαση φυσικού αναπτύγματος, σχεδίαση και προσομοίωση Ο.Κ. σε επίπεδο ηλεκτρονικού κυκλώματος.",
+      "Εργαστηριακό Μέρος",
+      "Το εργαστηριακό μέρος του μαθήματος διδάσκεται με προσομοιώσεις. Οι φοιτητές σχεδιάζουν τα επιμέρους κυκλώματα και μελετούν τις επιδράσεις των διαφόρων παραμέτρων στις επιδόσεις των κυκλωμάτων. Οι προσομοιώσεις συνοδεύονται από φύλλο εργασίας."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "εξηγούν την βασική τεχνολογία κατασκευής Ο.Κ., και τις μεθόδους σχεδίασης φυσικού αναπτύγματος (layout) Ο.Κ.",
+        "αναφέρουν και να χρησιμοποιούν τους κανόνες φυσικής σχεδίασης nMOS και CMOS.",
+        "αναλύουν την DC λειτουργία των MOSFET και τις βασικές ενισχυτικές βαθμίδες MOSFET χρησιμοποιώντας μοντέλα μικρού σήματος.",
+        "εξηγούν τη δομή και λειτουργία των βασικών ψηφιακών MOSFET Ο.Κ.",
+        "σχεδιάζουν το φυσικό ανάπτυγμα Ο.Κ.",
+        "σχεδιάζουν και προσομοιώνουν συνολικά το Ο.Κ."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Δημιουργικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Παρουσιάσεις στην θεωρητική και εργαστηριακή εκπαίδευση (PowerPoint).",
+      "Εξειδικευμένο λογισμικό σχεδίασης και προσομοίωσης αναλογικών και ψηφιακών ολοκληρωμένων κυκλωμάτων για την εργαστηριακή εκπαίδευση (LTspice, Electric).",
+      "Επικοινωνία με τους φοιτητές μέσω email και της ιστοσελίδας του μαθήματος (πλατφόρμα e-class) όπου αναρτώνται παρουσιάσεις, ασκήσεις θεωρίας, εργαστηριακές ασκήσεις και υποστηρικτικό υλικό."
+    ],
+    "assessment_notes": [
+      "Θεωρητικό Μέρος",
+      "Η βαθμολογία του θεωρητικού μέρους του μαθήματος προκύπτει από την τελική γραπτή εξέταση σε όλη τη διδαχθείσα ύλη η οποία θα αφορά την ανάπτυξη θεωρητικών ζητημάτων, σχεδίαση κυκλωμάτων και επίλυση αριθμητικών προβλημάτων.",
+      "Εργαστηριακό Μέρος",
+      "Η βαθμολογία του εργαστηριακού μέρους του μαθήματος προκύπτει ως ο μέσος όρος όλων των επιμέρους βαθμών των ασκήσεων που έχουν διεξαχθεί με επιτυχία."
+    ],
+    "bibliography": [
+      "Μικροηλεκτρονικά κυκλώματα, Sedra, Adel S., and Kenneth C. Smith, ISBN 978-0-19-933913-6",
+      "RF microelectronics, Razavi Behzad. Pearson Education 2012, ISBN-13: 978-0137134731",
+      "VLSI design (full book), Debaprasad Das, ISBN-13: 978-0-19-809486-9",
+      "IC Mask Design: Essential Layout Techniques 1st Edition, Christopher Saint, Judy Saint, ISBN-13: 978-0071389969",
+      "https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html"
+    ],
+    "journals": [
+      "IEEE Transactions on Very Large Scale Integration Systems",
+      "Elsevier, Integration, the VLSI journal"
+    ]
+  },
+  "en": {
+    "content": [
+      "Theoretical part",
+      "The following subjects are taught:",
+      "Integrated Circuit (IC) fabrication technology (crystal growth, wafer manufacturing, epitaxy, oxidation, diffusion, ion implantation, layer deposition), IC physical layout design methods, nMOS and CMOS physical design rules, microlithography.",
+      "DC operation models of MOSFETs.",
+      "Basic digital MOSFET ICs (inverter, combinational and sequential circuits, memories).",
+      "Principles of MOSFET biasing (bias circuits, current sources and active loads). Single-stage and multi-stage amplifiers (small-signal models, basic analog amplifier building blocks, differential amplifier, operational amplifier).",
+      "Frequency response of MOSFET circuits (high-frequency equivalent circuits, frequency compensation).",
+      "Switched-capacitor circuits.",
+      "Physical layout design; design and simulation of ICs at the electronic circuit level.",
+      "Laboratory part",
+      "The laboratory part of the course is taught with simulations. Students design the individual circuits and study the effects of the various parameters on circuit performance. The simulations are accompanied by a worksheet."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "explain the basic IC fabrication technology and the methods of IC physical layout design.",
+        "state and use the nMOS and CMOS physical design rules.",
+        "analyse the DC operation of MOSFETs and the basic MOSFET amplifier stages using small-signal models.",
+        "explain the structure and operation of the basic digital MOSFET ICs.",
+        "design the physical layout of ICs.",
+        "design and simulate complete ICs."
+      ]
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Working independently",
+      "Team work",
+      "Creativity",
+      "Criticism and self-criticism"
+    ],
+    "delivery": "Face-to-face",
+    "technology": [
+      "Presentations in theoretical and laboratory teaching (PowerPoint).",
+      "Specialised software for the design and simulation of analog and digital integrated circuits for laboratory teaching (LTspice, Electric).",
+      "Communication with students by email and through the course website (e-class platform), where presentations, theory exercises, laboratory exercises and supporting material are posted."
+    ],
+    "assessment_notes": [
+      "Theoretical part",
+      "The grade of the theoretical part of the course is based on the final written examination on all the material taught, which involves discussing theoretical topics, designing circuits and solving numerical problems.",
+      "Laboratory part",
+      "The grade of the laboratory part of the course is the average of all the individual grades of the exercises that have been successfully completed."
+    ],
+    "bibliography": [
+      "Μικροηλεκτρονικά κυκλώματα, Sedra, Adel S., and Kenneth C. Smith, ISBN 978-0-19-933913-6",
+      "RF microelectronics, Razavi Behzad. Pearson Education 2012, ISBN-13: 978-0137134731",
+      "VLSI design (full book), Debaprasad Das, ISBN-13: 978-0-19-809486-9",
+      "IC Mask Design: Essential Layout Techniques 1st Edition, Christopher Saint, Judy Saint, ISBN-13: 978-0071389969",
+      "https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html"
+    ],
+    "journals": [
+      "IEEE Transactions on Very Large Scale Integration Systems",
+      "Elsevier, Integration, the VLSI journal"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A001-%CE%A3%CF%87%CE%B5%CE%B4%CE%AF%CE%B1%CF%83%CE%B7%20VLSI%20%CE%BA%CF%85%CE%BA%CE%BB%CF%89%CE%BC%CE%AC%CF%84%CF%89%CE%BD.pdf"
+  }
+}

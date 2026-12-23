@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dit.uoa.gr/curriculum/schema/outline.schema.json",
+  "title": "Course outline",
+  "description": "What a course teaches and how: the parts of the official ΕΘΑΕΕ form (Περίγραμμα Μαθήματος) that data/courses/ doesn't have. One file per course, named like its course file. The form's school, level, code, title, semester, hours, ECTS and prerequisites come from the course file, so together the two files fill the whole form.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["code", "language", "erasmus", "workload", "assessment", "el", "en"],
+  "properties": {
+    "code": {
+      "type": "string",
+      "description": "The course in data/courses/."
+    },
+    "kind": {
+      "type": "array",
+      "description": "Form: ΤΥΠΟΣ ΜΑΘΗΜΑΤΟΣ. general = γενικού υποβάθρου, special = ειδικού υποβάθρου, specialization = ειδίκευσης γενικών γνώσεων, skills = ανάπτυξης δεξιοτήτων. Absent where the older form was used, which doesn't ask.",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["general", "special", "specialization", "skills"] }
+    },
+    "language": {
+      "type": "array",
+      "description": "Form: ΓΛΩΣΣΑ ΔΙΔΑΣΚΑΛΙΑΣ και ΕΞΕΤΑΣΕΩΝ.",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["el", "en"] }
+    },
+    "erasmus": {
+      "type": ["boolean", "null"],
+      "description": "Form: ΤΟ ΜΑΘΗΜΑ ΠΡΟΣΦΕΡΕΤΑΙ ΣΕ ΦΟΙΤΗΤΕΣ ERASMUS. null = the form doesn't say."
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Form: ΗΛΕΚΤΡΟΝΙΚΗ ΣΕΛΙΔΑ ΜΑΘΗΜΑΤΟΣ."
+    },
+    "workload": {
+      "type": "array",
+      "description": "Form: the table of ΟΡΓΑΝΩΣΗ ΔΙΔΑΣΚΑΛΙΑΣ, without its total. Hours per semester; the form expects 25 per ECTS.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["activity", "hours"],
+        "properties": {
+          "activity": { "$ref": "#/$defs/both" },
+          "hours": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "assessment": {
+      "type": "array",
+      "description": "Form: the table of ΑΞΙΟΛΟΓΗΣΗ ΦΟΙΤΗΤΩΝ.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["method"],
+        "properties": {
+          "method": { "$ref": "#/$defs/both" },
+          "count": {
+            "type": ["integer", "string"],
+            "description": "How many, e.g. 3 or \"3-4\"."
+          },
+          "percent": { "type": "number", "minimum": 0, "maximum": 100 },
+          "share": {
+            "$ref": "#/$defs/both",
+            "description": "In place of percent, when it isn't one number."
+          }
+        },
+        "oneOf": [{ "required": ["percent"] }, { "required": ["share"] }]
+      }
+    },
+    "el": { "$ref": "#/$defs/text" },
+    "en": { "$ref": "#/$defs/text" },
+    "source": {
+      "type": "object",
+      "description": "The PDFs this was read from. Without \"en\", the English is a translation of the Greek.",
+      "additionalProperties": false,
+      "required": ["el"],
+      "properties": {
+        "el": { "type": "string", "format": "uri" },
+        "en": { "type": "string", "format": "uri" }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "description": "What is missing from the form or doesn't add up, for the course's teachers. Starts with the field.",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "differences": {
+      "type": "array",
+      "description": "Where the English PDF gives other facts than the Greek one. The Greek is used.",
+      "items": { "type": "string", "minLength": 1 }
+    }
+  },
+  "$defs": {
+    "line": { "type": "string", "pattern": "^\\S(.*\\S)?$" },
+    "lines": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/line" } },
+    "blocks": {
+      "type": "array",
+      "description": "A string is a paragraph; a list of strings is a bulleted list.",
+      "minItems": 1,
+      "items": { "anyOf": [{ "$ref": "#/$defs/line" }, { "$ref": "#/$defs/lines" }] }
+    },
+    "both": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["el", "en"],
+      "properties": { "el": { "$ref": "#/$defs/line" }, "en": { "$ref": "#/$defs/line" } }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "content": { "$ref": "#/$defs/blocks", "description": "Form: ΠΕΡΙΕΧΟΜΕΝΟ ΜΑΘΗΜΑΤΟΣ." },
+        "outcomes": { "$ref": "#/$defs/blocks", "description": "Form: ΜΑΘΗΣΙΑΚΑ ΑΠΟΤΕΛΕΣΜΑΤΑ." },
+        "skills": { "$ref": "#/$defs/lines", "description": "Form: Γενικές Ικανότητες." },
+        "delivery": { "$ref": "#/$defs/line", "description": "Form: ΤΡΟΠΟΣ ΠΑΡΑΔΟΣΗΣ." },
+        "technology": { "$ref": "#/$defs/lines", "description": "Form: ΧΡΗΣΗ ΤΕΧΝΟΛΟΓΙΩΝ ΠΛΗΡΟΦΟΡΙΑΣ ΚΑΙ ΕΠΙΚΟΙΝΩΝΙΩΝ." },
+        "teaching": { "$ref": "#/$defs/blocks", "description": "Form: ΟΡΓΑΝΩΣΗ ΔΙΔΑΣΚΑΛΙΑΣ, the text beside its table." },
+        "assessment_notes": { "$ref": "#/$defs/blocks", "description": "Form: ΑΞΙΟΛΟΓΗΣΗ ΦΟΙΤΗΤΩΝ, the text beside its table." },
+        "bibliography": { "$ref": "#/$defs/lines", "description": "Form: ΣΥΝΙΣΤΩΜΕΝΗ ΒΙΒΛΙΟΓΡΑΦΙΑ." },
+        "journals": { "$ref": "#/$defs/lines", "description": "Form: Συναφή επιστημονικά περιοδικά." }
+      }
+    }
+  }
+}

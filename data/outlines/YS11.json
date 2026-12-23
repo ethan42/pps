@@ -1,0 +1,150 @@
+{
+  "code": "ΥΣ11",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/D424/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις+Φροντιστήριο (φυσική παρουσία)",
+        "en": "Lectures + tutorials (in person)"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία #1",
+        "en": "Group assignment #1"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία #2",
+        "en": "Group assignment #2"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Study for the written examination"
+      },
+      "hours": 28
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή τελική εξέταση",
+        "en": "Final written examination"
+      },
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Εργασίες",
+        "en": "Assignments"
+      },
+      "count": 2,
+      "percent": 50
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει τις παρακάτω περιοχές: Θέματα τεχνικών εξόρυξης δεδομένων: Δεδομένα, προβλήματα, εφαρμογές. Γενικές τεχνικές ανάλυσης και επεξεργασίας δεδομένων. Γενικές τεχνικές μηχανικής μάθησης. Αλγόριθμοι κατηγοριοποίησης (δένδρα αποφάσεων, στατιστικές τεχνικές, αλγόριθμος του Κοντινότερου Γείτονα). Αλγόριθμοι κατηγοριοποίησης δεδομένων για πολυδιάστατα δεδομένα και για χρονοσειρές. Τεχνικές για ομαδοποίηση δεδομένων. Τεχνικές για ανεύρεση συσχετισμών σε πολυδιάστατα δεδομένα και σε σχεσιακά δεδομένα. Εφαρμογές των τεχνικών εξόρυξης δεδομένων σε περιοχές όπως αναζήτηση στο διαδίκτυο ή βιοϊατρική."
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές/τριες στην εξόρυξη δεδομένων, στις τεχνικές εξόρυξης δεδομένων, στις τεχνικές μηχανικής μάθησης, και στις τεχνικές ανάλυσης μεγάλων δεδομένων.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Υλοποιεί τεχνικές και μεθόδους για τη διαχείριση μεγάλων δεδομένων",
+        "Υλοποιεί αλγόριθμους για ανάλυση και εξόρυξη δεδομένων σε μεγάλα δεδομένα και βάσεις μεγάλων δεδομένων",
+        "Προγραμματίζει εφαρμογές εξόρυξης δεδομένων με τη γλώσσα προγραμματισμού Python"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Παραγωγή νέων ερευνητικών ιδεών"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργαστήρια και Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Εργαστήρια Επίδειξης"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές/τριες αξιολογούνται με γραπτή εξέταση και υποχρεωτική εργασία που αποτελείται από τμήματα. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ οι 2 ασκήσεις της εργασίας το σχεδιαστικό και προγραμματιστικό. Οι εργασίες γίνονται από ομάδες 2 ατόμων. Αξιολογούνται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές/τριες. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης. Ο τελικός βαθμός προκύπτει από την γραπτή τελική εξέταση (50%) και από τις εργασίες (50%)."
+    ],
+    "bibliography": [
+      "\"Εισαγωγή στην εξόρυξη δεδομένων, 2η Έκδοση\", Tan Pang -Ning, Steinbach Michael, Kumar Vipin, 2018, ΤΖΙΟΛΑ, ISBN: 978-960-418-813-0"
+    ],
+    "journals": [
+      "ACM Transactions on Knowledge Discovery from Data",
+      "Springer Data Mining and Knowledge Discovery",
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "IEEE Transactions on Knowledge and Data Engineering",
+      "Journal of Machine Learning Research"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course covers the following areas: Topics in data mining techniques: data, problems, applications. General techniques for data analysis and processing. General machine learning techniques. Classification algorithms (decision trees, statistical techniques, the Nearest Neighbour algorithm). Data classification algorithms for multidimensional data and time series. Data clustering techniques. Techniques for discovering associations in multidimensional and relational data. Applications of data mining techniques in areas such as web search or biomedicine."
+    ],
+    "outcomes": [
+      "To introduce students to data mining, data mining techniques, machine learning techniques and big data analysis techniques.",
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "Implement techniques and methods for managing big data",
+        "Implement algorithms for data analysis and data mining on big data and large databases",
+        "Program data mining applications in the Python programming language"
+      ]
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Adapting to new situations",
+      "Decision making",
+      "Autonomous work",
+      "Teamwork",
+      "Production of new research ideas"
+    ],
+    "delivery": "In class (face to face)",
+    "technology": [
+      "Support of the learning process through the e-class platform. Specifically: course description, provision of material, announcements, calendar, assignment and submission of coursework, discussions on laboratories and assignments, questionnaires, external links",
+      "Communication by email",
+      "Live streaming of lectures",
+      "Access to recorded lectures",
+      "Demonstration laboratories"
+    ],
+    "assessment_notes": [
+      "Students are assessed through a written examination and a compulsory assignment consisting of several parts. The written examination covers the theoretical part of the material, while the 2 exercises of the assignment cover the design and programming parts. Assignments are carried out by groups of 2. They are assessed using graded criteria and the results are announced to students. Students may submit complaints and request re-grading. The final grade results from the final written examination (50%) and the assignments (50%)."
+    ],
+    "bibliography": [
+      "\"Εισαγωγή στην εξόρυξη δεδομένων, 2nd edition\", Tan Pang-Ning, Steinbach Michael, Kumar Vipin, 2018, ΤΖΙΟΛΑ, ISBN: 978-960-418-813-0"
+    ],
+    "journals": [
+      "ACM Transactions on Knowledge Discovery from Data",
+      "Springer Data Mining and Knowledge Discovery",
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "IEEE Transactions on Knowledge and Data Engineering",
+      "Journal of Machine Learning Research"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A311-%CE%A4%CE%B5%CF%87%CE%BD%CE%B9%CE%BA%CE%AD%CF%82%20%CE%95%CE%BE%CF%8C%CF%81%CF%85%CE%BE%CE%B7%CF%82%20%CE%94%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CF%89%CE%BD.pdf"
+  },
+  "notes": [
+    "assessment: no table in the PDF; percentages taken from the prose"
+  ]
+}

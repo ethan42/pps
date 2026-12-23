@@ -1,0 +1,134 @@
+{
+  "code": "Κ03",
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Μικρές ατομικές εργασίες – λύση ασκήσεων",
+        "en": "Small individual assignments – problem solving"
+      },
+      "hours": 0
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 40
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "percent": 100
+    }
+  ],
+  "el": {
+    "content": [
+      "Επίλυση γραμμικών συστημάτων, ανηγμένη κλιμακωτή μορφή πίνακα, γραμμική ανεξαρτησία, πράξεις μεταξύ πινάκων (πολλαπλασιασμός, πρόσθεση), γραμμικέ απεικονίσεις και σχέση με πολλαπλασιασμό πινάκων, ιδιότητες και ορισμός οριζουσών, αντίστροφος πίνακας, διανυσματικοί χώροι και βάση διανυσματικών χώρων, μηδενοχώρος πίνακα, διαγωνιοποίηση και χαρακτηριστικό πολυώνυμο."
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές σε βασικά θέματα ηλεκτρονικής καλύπτοντας της σχετικές περιοχές τόσο θεωρητικά όσο και πρακτικά.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "επιλύει γραμμικά συστήματα με τη μέθοδο της απαλοιφής Γκάους",
+        "να βρίσκει βασικές, ελεύθερες μεταβλητές και βαθμό πίνακα",
+        "να εξηγεί τι είναι γραμμική ανεξαρτησία διανυσμάτων και να ελέγχει αν δοθέντα γραμμικά διανύσματα είναι γραμμικός εξαρτημένα ή όχι",
+        "Ξέρει να πολλαπλασιάζει πίνακες",
+        "Ξέρει να ελέγχει τη γραμμικότητα απεικονίσεων και να βρίσκει τον πίνακα των απεικονισέων",
+        "εξηγεί τι είναι οι διανυσματικοί χώροι",
+        "Κατανοεί και υπολογίζει την ορίζουσα πίνακα",
+        "γνωρίζει τι είναι η βάση ενός διανυσματικού χώρου",
+        "διαγωνιοποιεί πίνακες",
+        "κατανοεί τις ιδιότητες του χαρακτηριστικού πολυώνυμου"
+      ]
+    ],
+    "skills": [
+      "Δημιουργικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Παροχή υλικού, Ανακοινώσεις, Ανάθεση εργασιών)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου"
+    ],
+    "assessment_notes": [
+      "Γραπτή εξέταση στα Ελληνικά, ποσοστό συμμετοχής στην τελική αξιολόγηση κατά 100%. Ερωτήσεις σύντομης απάντησης, ερωτήσεις πολλαπλής επιλογής, επίλυση προβλημάτων. Σε κάθε θέμα της γραπτής εξέτασης περιγράφονται αναλυτικά οι μονάδες αξιολόγησης."
+    ],
+    "bibliography": [
+      "Εισαγωγή στη γραμμική άλγεβρα και εφαρμογές, Anton Howard,Rorres Chris",
+      "ΓΡΑΜΜΙΚΗ ΑΛΓΕΒΡΑ ΚΑΙ ΕΦΑΡΜΟΓΕΣ, Gilbert Strang",
+      "ΜΙΑ ΕΙΣΑΓΩΓΗ ΣΤΗ ΓΡΑΜΜΙΚΗ ΑΛΓΕΒΡΑ, ΒΑΡΣΟΣ ΔΗΜΗΤΡΗΣ, ΔΕΡΙΖΙΩΤΗΣ ΔΗΜΗΤΡΗΣ, ΕΜΜΑΝΟΥΗΛ ΓΙΑΝΝΗΣ, ΜΑΛΙΑΚΑΣ ΜΗΧΑΛΗΣ, ΜΕΛΑΣ ΑΝΤΩΝΗΣ, ΤΑΛΕΛΛΗ ΟΛΥΜΠΙΑ",
+      "Γραμμική Άλγεβρα και Εφαρμογές, Lay David C., Lay Steven R., McDonald Judi J.",
+      "Γραμμική άλγεβρα, Δονάτος Γεώργιος Σ., Αδάμ Μαρία Χ"
+    ]
+  },
+  "en": {
+    "content": [
+      "Solution of linear systems, reduced row echelon form of a matrix, linear independence, matrix operations (multiplication, addition), linear mappings and their relation to matrix multiplication, properties and definition of determinants, inverse matrix, vector spaces and bases of vector spaces, null space of a matrix, diagonalisation and characteristic polynomial."
+    ],
+    "outcomes": [
+      "To introduce students to basic topics of electronics, covering the relevant areas both theoretically and practically.",
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "solve linear systems using Gaussian elimination",
+        "find pivot variables, free variables and the rank of a matrix",
+        "explain what linear independence of vectors is and check whether given vectors are linearly dependent or not",
+        "multiply matrices",
+        "check the linearity of mappings and find the matrix of the mappings",
+        "explain what vector spaces are",
+        "understand and compute the determinant of a matrix",
+        "know what a basis of a vector space is",
+        "diagonalise matrices",
+        "understand the properties of the characteristic polynomial"
+      ]
+    ],
+    "skills": [
+      "Creativity",
+      "Criticism and self-criticism"
+    ],
+    "delivery": "Face to face",
+    "technology": [
+      "Learning process supported by the e-class platform (provision of material, announcements, assignment of coursework)",
+      "Communication by email"
+    ],
+    "assessment_notes": [
+      "Written examination in Greek, counting for 100% of the final assessment. Short-answer questions, multiple-choice questions, problem solving. The marks for each question of the written examination are described in detail."
+    ],
+    "bibliography": [
+      "Εισαγωγή στη γραμμική άλγεβρα και εφαρμογές, Anton Howard,Rorres Chris",
+      "ΓΡΑΜΜΙΚΗ ΑΛΓΕΒΡΑ ΚΑΙ ΕΦΑΡΜΟΓΕΣ, Gilbert Strang",
+      "ΜΙΑ ΕΙΣΑΓΩΓΗ ΣΤΗ ΓΡΑΜΜΙΚΗ ΑΛΓΕΒΡΑ, ΒΑΡΣΟΣ ΔΗΜΗΤΡΗΣ, ΔΕΡΙΖΙΩΤΗΣ ΔΗΜΗΤΡΗΣ, ΕΜΜΑΝΟΥΗΛ ΓΙΑΝΝΗΣ, ΜΑΛΙΑΚΑΣ ΜΗΧΑΛΗΣ, ΜΕΛΑΣ ΑΝΤΩΝΗΣ, ΤΑΛΕΛΛΗ ΟΛΥΜΠΙΑ",
+      "Γραμμική Άλγεβρα και Εφαρμογές, Lay David C., Lay Steven R., McDonald Judi J.",
+      "Γραμμική άλγεβρα, Δονάτος Γεώργιος Σ., Αδάμ Μαρία Χ"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K03-%CE%93%CF%81%CE%B1%CE%BC%CE%BC%CE%B9%CE%BA%CE%AE%20%CE%86%CE%BB%CE%B3%CE%B5%CE%B2%CF%81%CE%B1.pdf"
+  },
+  "notes": [
+    "outcomes: the PDF keeps the form's instruction text before the outcomes; it was left out",
+    "outcomes: the first sentence speaks of electronics, apparently copied from another course",
+    "workload: individual assignments are listed with 0 hours"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "code": "ΥΣ15",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D58/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Δραστηριότητες εργαστηρίου (εκπόνηση/ολοκλήρωση/υποβολή)",
+        "en": "Completion of lab activities"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Μελέτη βιβλιογραφίας",
+        "en": "Study and presentation of relevant literature"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ατομική εργασία",
+        "en": "Personal assignment"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Παρουσιάσεις και ομότιμη αξιολόγηση ατομικής εργασίας",
+        "en": "Presentations and commentary of assignments"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτή εξέταση",
+        "en": "Preparation for the exams"
+      },
+      "hours": 15
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Δραστηριότητες",
+        "en": "Activities (lab & literature)"
+      },
+      "count": 13,
+      "percent": 20
+    },
+    {
+      "method": {
+        "el": "Εργασία",
+        "en": "Personal assignment"
+      },
+      "count": 1,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Οι Τεχνολογίες της Πληροφορίας και των Επικοινωνίας και γενικότερα οι Ψηφιακές Τεχνολογίες έχουν συνδεθεί εδώ και χρόνια με την εκπαίδευση. Αποτελούν βασικό πυλώνα των σύγχρονων εκπαιδευτικών πολιτικών και προάγεται η αξιοποίησή τους στα Προγράμματα Σπουδών όλων των βαθμίδων εκπαίδευσης. Το περιεχόμενο του μαθήματος αφορά σε Θεωρίες Μάθησης, Στρατηγικές Διδασκαλίας, Εκπαιδευτικός και Μαθησιακός Σχεδιασμός, Πρόγραμμα Σπουδών – Σχολικά Εγχειρίδια – Διαθεματικότητα – Διεπιστημονικότητα, Επισκόπηση Προγραμμάτων Σπουδών της Πληροφορικής και των ΤΠΕ, Το μοντέλο της Τεχνολογικής Παιδαγωγικής Γνώσης Περιεχομένου & Σχεδιασμός Εκπαιδευτικών Σεναρίων, Εκπαιδευτικά περιβάλλοντα και εφαρμογές των ΤΠΕ που βασίζονται στις θεωρίες μάθηση, Μαθησιακά Αντικείμενα - Ψηφιακό Υλικό για μαθήματα Πληροφορικής και ΤΠΕ, Μοντέλα ένταξης των ΤΠΕ στην εκπαίδευση, Αξιοποίηση του Web και των εργαλείων του στη διδασκαλία της Πληροφορικής, Παιδαγωγική και Εκπαιδευτική αξιοποίηση Web 2.0 εργαλείων, Ιστοεξερευνήσεις."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "αναφέρει τις βασικές αρχές των κυρίαρχων θεωριών μάθησης",
+        "προσδιορίζει τα δομικά στοιχεία του εκπαιδευτικού/μαθησιακού σχεδιασμού και να τα εφαρμόζει για τη δημιουργία διαφορετικών μαθησιακών εμπειριών",
+        "καθορίζει και αξιολογεί προσδοκώμενα μαθησιακά αποτελέσματα σύμφωνα με την αναθεωρημένη ταξινομία του Bloom",
+        "αναγνωρίζει στρατηγικές διδασκαλίας και εκπαιδευτικές τεχνικές και να τις χρησιμοποιεί στο πλαίσιο σχεδιασμού ενός μαθήματος/εκπαιδευτικού σεναρίου",
+        "εντοπίζει εκπαιδευτικές εφαρμογές (εκπαιδευτικό λογισμικό, μαθησιακά αντικείμενα) σε αποθετήρια ανοικτών εκπαιδευτικών πόρων και να τις αξιοποιεί στον μαθησιακό σχεδιασμό",
+        "αξιοποιεί ψηφιακές τεχνολογίες για την ανάπτυξη μαθησιακών αντικειμένων",
+        "σχεδιάζει εκπαιδευτικά σενάρια, μαθησιακές δραστηριότητες και φύλλα εργασίας αξιοποιώντας εκπαιδευτικές εφαρμογές και διδακτικές προσεγγίσεις για την επίτευξη συγκεκριμένων μαθησιακών στόχων σύμφωνα με τα Προγράμματα Σπουδών Πληροφορικής της Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης",
+        "σχεδιάζει (διαθεματικά) σχέδια εργασίας (project)",
+        "συζητά για θέματα ψηφιακού και πληροφορικού γραμματισμού και να προσδιορίζει και αναπτύσσει ψηφιακές δεξιότητες απαραίτητες για την Εκπαίδευση - Μάθηση του 21ου αιώνα"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασίας, Συζητήσεις για εργασία και δραστηριότητες εργαστηρίου, εργασία σε ομάδες, wiki",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Αξιοποίηση Web 2.0 εργαλείων για συνεργασία και ανάπτυξη μαθησιακών αντικειμένων"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, βίντεο και διδακτικές τεχνικές για βιωματική μάθηση και ενεργοποίηση των μαθητών και ανάδειξη των εμπειριών τους όπως καταιγισμός ιδεών, ερωτο-αποκρίσεις, συζήτηση καθώς και δραστηριότητες για εισαγωγή σε σχετικά θέματα.",
+      "Το εργαστηριακό μέρος λαμβάνει χώρα σε εργαστήριο Windows ώστε να υπάρχει δυνατότητα πρόσβασης και αξιοποίησης σε εγκατεστημένο εκπαιδευτικό λογισμικό και σε διαδικτυακά περιβάλλοντα/εργαλεία. Οι φοιτητές/ήτριες εμπλέκονται σε δραστηριότητες, σε εβδομαδιαία βάση, στο πλαίσιο των οποίων αναπτύσσουν μαθησιακά αντικείμενα, σχεδιάζουν κατάλληλες μαθησιακές δραστηριότητες, αξιολογούν μαθησιακές δραστηριότητες, και συμμετέχουν βιωματικά στην κατανόηση των αρχών των παιδαγωγικών στρατηγικών και εκπαιδευτικών τεχνικών. Στις εβδομαδιαίες δραστηριότητες παρέχεται ανατροφοδότηση σε ατομικό ή/και ομαδικό επίπεδο. Οι φοιτητές/ήτριες εκπονούν ατομική εργασία που αφορά στον σχεδιασμό εκπαιδευτικού σεναρίου (διαφορετική για κάθε φοιτητή/ήτρια) την οποία παρουσιάζουν στην ολομέλεια και προβαίνουν σε ομότιμη αξιολόγηση.",
+      "Το μάθημα εξετάζεται γραπτά με ανοικτές σημειώσεις όπου οι φοιτητές καλούνται να αποδείξουν επάρκεια σε θέματα μαθησιακού σχεδιασμού (αξιολόγηση/σχεδιασμός μαθησιακών δραστηριοτήτων αξιοποιώντας συγκεκριμένες διδακτικές προσεγγίσεις και προτείνοντας τη χρήση συγκεκριμένων εκπαιδευτικών περιβαλλόντων)."
+    ],
+    "assessment_notes": [
+      "Στο μάθημα ακολουθείται διαμορφωτική αξιολόγηση στις δραστηριότητες του εργαστηρίου και στην εργασία. Οι φοιτητές λαμβάνουν ατομικά ανατροφοδότηση για κάθε δραστηριότητα που εκπονούν και υποβάλουν μέσω του eclass. Στην εργασία οι φοιτητές λαμβάνουν γραπτή ανατροφοδότηση υπό τη μορφή κλίμακας διαβαθμισμένων κριτηρίων (rubric) με ενσωματωμένα σχόλια τόσο από τη διδάσκουσα όσο και από ομότιμους."
+    ],
+    "bibliography": [
+      "Προτεινόμενα συγγράμματα (Εύδοξος): Τζιμογιάννης Αθ. (2019). Ψηφιακές Τεχνολογίες και Μάθηση του 21ου αιώνα. Εκδόσεις Κριτική.",
+      "Δημητριάδης Στ. (2015). Θεωρίες Μάθησης & Εκπαιδευτικό Λογισμικό. Ελληνικά Ακαδημαϊκά Ηλεκτρονικά Συγγράμματα και Βοηθήματα.",
+      "Γρηγοριάδου, M., Γόγουλου, A., Γουλή, E., Γλέζου, K., Μπούμπουκα, M., Παπανικολάου, Κ., Τσαγκάνου, Γ., Κανίδης, Ε., Βεργίνης, Η., Δουκάκης, Δ. (2009). Διδακτικές Προσεγγίσεις και Εργαλεία για τη διδασκαλία της Πληροφορικής. Αθήνα: Εκδόσεις Νέων Τεχνολογιών."
+    ],
+    "journals": [
+      "Computers & Education",
+      "Teacher Development",
+      "Australian Journal of Educational Technology",
+      "Interactive Learning Environments",
+      "Journal of Computer Assisted Learning",
+      "Journal of Educational Technology & Society"
+    ]
+  },
+  "en": {
+    "content": [
+      "The main aim of the course is to introduce students in educational environments and learning tools, give them the opportunity to discuss and comment on their exploitation in teaching and learning practice and support them in the development of skills for learning design that support technology enhanced learning. The content involves: learning theories, teaching strategies, lesson design/planning, curriculum design, Informatics curriculum, Multidisciplinarity, the technological pedagogical content knowledge framework, educational environments and applications that address learning theories principles, learning objects, open educational resources and repositories, models on introducing ICT in education, Web 2.0 tools for education, Webquests, didactical practices for general purpose software"
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "describe the main principles of dominant learning theories",
+        "name teaching techniques and use them in the context of designing a learning scenario",
+        "interpret the ICT curriculum of the primary and secondary education and design relevant learning activities",
+        "search for open educational resources, appreciate their educational value and use them in learning scenarios",
+        "list educational Web 2.0 tools and construct learning objects",
+        "design learning activities and scenarios by choosing educational applications and teaching techniques in order to achieve specific learning outcomes",
+        "design projects"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform: course description, provision of material, announcements, messages, assignment/submission of activities, provision of feedback, discussions concerning the activities/assignments",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Utilization of Specialized Software during labs"
+    ],
+    "teaching": [
+      "The theoretical part of the course is taking place in a typical classroom using slides, videos and teaching methods that promote students active involvement and the elicitation of their prior knowledge such as brainstorming, Q & A, discussion and activities to introduce them in the subject. The practical part is taking place in a Microsoft Windows lab where dedicated software is installed. The students are engaged in activities that give them the chance to use various computer-based/web-based educational environments that address characteristics from specific learning theories, use Web 2.0 tools in order to develop learning objects e.g. comics, timelines, mind maps), design and evaluate learning activities and project designs and discuss learning design scenario issues. The students have to submit all the lab activities plus their personal assignment (different for each student). They present and support their work in front of their colleagues. The students participate in written exams having at their disposal and for use the course material in order to perform adequate knowledge and skills in the course content."
+    ],
+    "bibliography": [
+      "Εισαγωγή στις εκπαιδευτικές εφαρμογές των Τεχνολογιών της Πληροφορίας και των Επικοινωνιών, Βασίλης Ι. Κόμης",
+      "Μάθε Ψηφιακά... Παίζοντας Συνεργατικά, Κορδάκη Μ., Μάνεσης Ν., Νταραντούμης Θ.",
+      "Γρηγοριάδου, M., Γόγουλου, A., Γουλή, E., Γλέζου, K., Μπούμπουκα, M., Παπανικολάου, Κ., Τσαγκάνου, Γ., Κανίδης, Ε., Βεργίνης, Η., Δουκάκης, Δ. (2009). Διδακτικές Προσεγγίσεις και Εργαλεία για τη διδασκαλία της Πληροφορικής. Αθήνα: Εκδόσεις Νέων Τεχνολογιών.",
+      "Δημητριάδης Στ. (2015). Θεωρίες Μάθησης & Εκπαιδευτικό Λογισμικό. Ελληνικά Ακαδημαϊκά Ηλεκτρονικά Συγγράμματα και Βοηθήματα."
+    ],
+    "journals": [
+      "Computers & Education",
+      "Teacher Development",
+      "Australian Journal of Educational Technology",
+      "Interactive Learning Environments",
+      "Journal of Computer Assisted Learning",
+      "Journal of Educational Technology & Society"
+    ],
+    "skills": [
+      "Decision-making",
+      "Working independently",
+      "Team work",
+      "Respect for difference and multiculturalism",
+      "Criticism and self-criticism",
+      "Creativity"
+    ],
+    "assessment_notes": [
+      "In the framework of the course formative and summative assessment is followed. For each lab activity, feedback is provided to each student. As feedback to the personal assignment, they receive a rubric enriched with comments. The feedback is provided through eclass."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A315-%CE%9F%CE%B9%20%CE%A4%CE%B5%CF%87%CE%BD%CE%BF%CE%BB%CE%BF%CE%B3%CE%AF%CE%B5%CF%82%20%CF%84%CE%B7%CF%82%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CE%BA%CE%B1%CE%B9%20%CF%84%CF%89%CE%BD%20%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CF%8E%CE%BD%20%28%CE%A4%CE%A0%CE%95%29%20%CF%83%CF%84%CE%B7%20%CE%9C%CE%AC%CE%B8%CE%B7%CF%83%CE%B7.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A315-InformationAndCommunicationsTechnology%28ICT%29InLearning.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: journals translated"
+  ],
+  "differences": [
+    "workload: lab activities 20 / literature 13 / assignment 30 / presentations 20 / exam preparation 15 hours in Greek, 26 / 10 / 35 / 15 / 12 in English",
+    "bibliography: the English PDF lists the Komis and Kordaki books instead of the Tzimogiannis book"
+  ]
+}

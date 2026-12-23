@@ -1,0 +1,169 @@
+{
+  "code": "ΕΠ16",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D68/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Ατομική εργασία",
+        "en": "Individual assignment"
+      },
+      "hours": 8
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written exam"
+      },
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "method": {
+        "el": "Δραστηριότητες",
+        "en": "Activities"
+      },
+      "count": 5,
+      "percent": 10
+    },
+    {
+      "method": {
+        "el": "Εργασία",
+        "en": "Assignment"
+      },
+      "count": 1,
+      "percent": 10
+    }
+  ],
+  "el": {
+    "content": [
+      "Βασικά δομικά και λειτουργικά χαρακτηριστικά συστημάτων οπτικών επικοινωνιών και δικτύων. Χαρακτηριστικά διάδοσης σημάτων σε οπτική ίνα, οπτικοί πομποί, οπτικοί ενισχυτές, οπτικά φίλτρα, φωτοδέκτες. Αρχιτεκτονικές συστημάτων οπτικών επικοινωνιών, σχήματα διαμόρφωσης/αποδιαμόρφωσης. Γραμμικά και μη γραμμικά συστήματα οπτικών επικοινωνιών υψηλού ρυθμού. Συστήματα οπτικής πολυπλεξίας χρόνου και πολυπλεξίας μήκους κύματος. Βασικές αρχιτεκτονικές οπτικών μητροπολιτικών και δικτύων κορμού."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Εξηγεί τα βασικά χαρακτηριστικά διάδοσης σημάτων σε οπτικές ίνες",
+        "Περιγράφει τις διαφορετικές υλοποιήσεις οπτικών ινών και τα αντίστοιχα χαρακτηριστικά τους ως τηλεπικοινωνιακά κανάλια",
+        "Εξηγεί την αρχή λειτουργίας ημιαγωγικών laser και τη χρήση τους ως οπτικών πομπών",
+        "Κατηγοριοποιεί τους διαφόρους τύπους οπτικών πομπών σε σχέση με τα λειτουργικά τους χαρακτηριστικά",
+        "Εξηγεί την αρχή λειτουργίας των οπτικών ενισχυτών",
+        "Εξηγεί την αρχή λειτουργίας οπτικών δεκτών",
+        "Σχεδιάζει σύνθετα συστήματα οπτικών επικοινωνιών και να υπολογίσει τις επιδόσεις τους με βάση τις παραμέτρους των επιμέρους δομικών χαρακτηριστικών τους",
+        "Περιγράφει την τοπολογία διαφορετικών τύπων οπτικών δικτύων κορμού και πρόσβασης"
+      ]
+    ],
+    "skills": [
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Εργασία σε διεπιστημονικό περιβάλλον",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Επίδειξη κοινωνικής, επαγγελματικής και ηθικής υπευθυνότητας και ευαισθησίας σε θέματα φύλου",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασίας, Συζητήσεις για εργασία και δραστηριότητες εργαστηρίου",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Εργαστήρια εκπόνησης δραστηριοτήτων"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, βίντεο και διδακτικές τεχνικές για βιωματική μάθηση και ενεργοποίηση των μαθητών και ανάδειξη των εμπειριών τους όπως καταιγισμός ιδεών, ερωτο-αποκρίσεις, συζήτηση καθώς και δραστηριότητες για εισαγωγή σε σχετικά θέματα.",
+      "Το εργαστηριακό μέρος λαμβάνει χώρα στο εργαστήριο Οπτικών Επικοινωνιών και Φωτονικής Τεχνολογίας ώστε να υπάρχει δυνατότητα πρόσβασης και αξιοποίησης σε εγκατεστημένο εργαστηριακό εξοπλισμό. Οι φοιτητές/ήτριες εμπλέκονται σε δραστηριότητες, σε εβδομαδιαία βάση, στο πλαίσιο των οποίων χρησιμοποιούν τον εξοπλισμό και παρακολουθούν επίδειξη εργαστηριακών ασκήσεων. Στις εβδομαδιαίες δραστηριότητες παρέχεται ανατροφοδότηση σε ατομικό ή/και ομαδικό επίπεδο. Οι φοιτητές/ήτριες εκπονούν ατομική εργασία (διαφορετική για κάθε φοιτητή/ήτρια) που συνοψίζει τις αποκτηθείσες γνώσεις στο εργαστήριο. Το μάθημα εξετάζεται γραπτά με ανοικτές σημειώσεις όπου οι φοιτητές καλούνται να αποδείξουν επάρκεια σε θέματα μαθησιακού σχεδιασμού (αξιολόγηση/σχεδιασμός μαθησιακών δραστηριοτήτων αξιοποιώντας συγκεκριμένες διδακτικές προσεγγίσεις)."
+    ],
+    "bibliography": [
+      "«Συστήματα Επικοινωνιών με Οπτικές Ινες», G.P.Agrawal, Τέταρτη έκδοση 2012, Εκδ. Τζιόλα",
+      "Baziana, P., & Βogris, A. (2023). Optical Communications and Networks [Undergraduate textbook]. Kallipos, Open Academic Editions. https://dx.doi.org/10.57713/kallipos-190"
+    ]
+  },
+  "en": {
+    "content": [
+      "Basic structural and functional characteristics of the optical communications systems and networks. Transmission properties of the optical fiber, optical transmitters, amplifiers, filters and receivers. Optical communications system architectures, modulation / demodulation schemes. High bit rate linear and nonlinear systems. Optical time and wavelength division multiplexing. Basic architectiutre of core, metro and access networks"
+    ],
+    "outcomes": [
+      "To introduce the students in the major topics of the Optical communications and Optical Networks, covering the related areas at both the theoretical and applied level.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Explain the transmission properties of signal in optical fibers",
+        "Describe the different realization approaches of the optical fibers and their corresponding properties when considered as telecommunication channels",
+        "Explain the principle of operation of semiconductor lasers and their use as optical transmittters",
+        "Classify the different types of semiconductor laser when used as optical trasnmitters",
+        "Explain the operation of optical amplifiers",
+        "Explain the operation of optical receivers",
+        "Design complex optical communications systems and calculate their performance parameters based on their structural and functional properties",
+        "Describe the topology of different optical core metro and access network architectures"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Discussions, Announcements, Task assignments)",
+      "Email communication"
+    ],
+    "bibliography": [
+      "G.P. Agrawal, “Communication Systems woth Optical Fibers” 4th Edition 2012, Tziolas Publ."
+    ],
+    "skills": [
+      "Adapting to new situations",
+      "Decision-making",
+      "Working independently",
+      "Working in an interdisciplinary environment",
+      "Production of new research ideas",
+      "Showing social, professional and ethical responsibility and sensitivity to gender issues",
+      "Criticism and self-criticism",
+      "Production of free, creative and inductive thinking"
+    ],
+    "teaching": [
+      "The theoretical part of the course is delivered using teaching aids such as slides and videos, together with teaching techniques for experiential learning that engage students and draw out their experiences, such as brainstorming, questions and answers and discussion, as well as activities that introduce related topics.",
+      "The laboratory part takes place in the Optical Communications and Photonics Technology Laboratory, so that the installed laboratory equipment can be accessed and used. Students take part in weekly activities in which they use the equipment and watch demonstrations of laboratory exercises. Feedback on the weekly activities is given individually and/or in groups. Students complete an individual assignment (different for each student) that summarizes the knowledge acquired in the laboratory. The course is assessed by an open-notes written examination in which students are asked to demonstrate competence in learning design (evaluation/design of learning activities using specific teaching approaches)."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A016-%CE%9F%CF%80%CF%84%CE%B9%CE%BA%CE%AD%CF%82%20%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AF%CE%B5%CF%82%20%CE%BA%CE%B1%CE%B9%20%CE%9F%CF%80%CF%84%CE%B9%CE%BA%CE%AC%20%CE%94%CE%AF%CE%BA%CF%84%CF%85%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A016-OpticalCommunicationsAndOpticalNetworks.pdf"
+  },
+  "notes": [
+    "workload: rows add up to 100, the PDF says 140",
+    "en: skills translated",
+    "en: teaching translated",
+    "teaching: the last sentences on an open-notes exam about learning design look copied from another course"
+  ],
+  "differences": [
+    "workload: Greek has independent study 40 and individual assignment 8 hours; English has 40 hours of small individual exercises and 45 hours of independent study, and calls the 13 hours Tutorial instead of Laboratory",
+    "assessment: written exam 80% / activities 10% / assignment 10% in Greek, written examination 85% / progress exercises 15% in English",
+    "assessment: 5 activities in Greek, 10 progress exercises in English",
+    "bibliography: the Kallipos textbook by Baziana and Bogris (2023) is only in the Greek PDF",
+    "outcomes: the English PDF adds an introductory aim that the Greek does not have"
+  ]
+}

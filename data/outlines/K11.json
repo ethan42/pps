@@ -1,0 +1,161 @@
+{
+  "code": "Κ11",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI539/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Φροντιστηριακές Ασκήσεις",
+        "en": "Tutorial"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη Θεωρίας",
+        "en": "Independent Study of theory"
+      },
+      "hours": 47
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη και επίλυση ασκήσεων",
+        "en": "Independent Study of exercises"
+      },
+      "hours": 47
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 100
+    }
+  ],
+  "el": {
+    "content": [
+      "Τα Σήματα και Συστήματα μελετούν τα θεμέλια της ανάλυσης σημάτων και συστημάτων συνεχούς χρόνου μέσω μαθηματικών μοντέλων για την επίλυση προβλημάτων επεξεργασίας πληροφορίας. Το μάθημα αποσκοπεί στο να μεταδώσει βασικές έννοιες και μεθοδολογίες απαραίτητες για πολλά πεδία της Πληροφορικής και των Τηλεπικοινωνιών, όπως η επεξεργασία σημάτων (φωνής, μουσικής, εικόνας, βίντεο, βιοϊατρικά), τα συστήματα επικοινωνιών, η θεωρία πληροφορίας, η υπολογιστική όραση, η ρομποτική καθώς και οι τεχνολογίες τεχνητής νοημοσύνης και μηχανικής μάθησης. Το περιεχόμενο του μαθήματος περιλαμβάνει: Μιγαδικούς αριθμούς και συναρτήσεις για την αναπαράσταση σημάτων, Βασικές κατηγορίες σημάτων και στοιχειώδη σήματα για την αναπαράσταση και ανάλυση πληροφορίας, Συστήματα και βασικές κατηγορίες τους, Ανάλυση Fourier (Σειρές και Μετασχηματισμό) για τη φασματική αναπαράσταση σημάτων και την εξαγωγή, επεξεργασία και μετάδοση πληροφορίας, Μετασχηματισμό Laplace και εφαρμογές του στην ανάλυση συστημάτων, Δειγματοληψία και κβάντιση ως εισαγωγή στα σήματα διακριτού χρόνου και την ψηφιακή επεξεργασία σήματος, και Εφαρμογές σε συστήματα επεξεργασίας φωνής/εικόνας, επικοινωνιών, ρομποτικής και τεχνητής νοημοσύνης."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει την έννοια του σήματος ως φορέα πληροφορίας και να αναγνωρίζει τα στοιχειώδη σήματα και τη σημασία τους στην αναπαράσταση πληροφορίας",
+        "ορίζει και διακρίνει τις βασικές κατηγορίες σημάτων και συστημάτων και να εξηγεί με παραδείγματα τις ιδιότητές τους",
+        "διατυπώνει και επιλύει μαθηματικά μοντέλα για προβλήματα επεξεργασίας πληροφορίας σε διάφορες τεχνολογικές εφαρμογές",
+        "αναλύει και ερμηνεύει το φασματικό/συχνοτικό περιεχόμενο σημάτων χρησιμοποιώντας τα κατάλληλα μαθηματικά εργαλεία (Σειρές και Μετασχηματισμό Fourier)",
+        "εφαρμόζει τον μετασχηματισμό Laplace για την ανάλυση συστημάτων",
+        "σχεδιάζει βασικά φίλτρα για την επεξεργασία σημάτων με βάση τις προδιαγραφές και τις απαιτήσεις της εκάστοτε εφαρμογής",
+        "εξηγεί και εφαρμόζει τις αρχές της δειγματοληψίας και κβάντισης για τη μετατροπή αναλογικών σημάτων σε ψηφιακά",
+        "αναγνωρίζει και αξιολογεί τις εφαρμογές της θεωρίας σημάτων και συστημάτων σε διάφορους τομείς όπως επεξεργασία φωνής/εικόνας, επικοινωνίες, ρομποτική, μηχανική μάθηση και τεχνητή νοημοσύνη."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης",
+      "Λήψη αποφάσεων"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Συζητήσεις",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, διαδραστικές παρουσιάσεις και οπτικοποιήσεις σημάτων και συστημάτων. Χρησιμοποιούνται διδακτικές τεχνικές για την ενεργό συμμετοχή των φοιτητών όπως επίλυση προβλημάτων, ανάλυση παραδειγμάτων από πραγματικές εφαρμογές, ερωτήσεις-απαντήσεις και συζήτηση για την κατανόηση των θεωρητικών εννοιών και των μαθηματικών εργαλείων.",
+      "Το φροντιστηριακό μέρος πραγματοποιείται με την επίλυση ασκήσεων που καλύπτουν όλο το φάσμα της διδασκόμενης ύλης. Οι φοιτητές/τριες εξασκούνται στη χρήση μαθηματικών εργαλείων και τεχνικών μέσω ασκήσεων και προβλημάτων επεξεργασίας σήματος και ανάλυσης συστημάτων. Στις εβδομαδιαίες ασκήσεις παρέχεται συστηματική καθοδήγηση την κατανόηση των λύσεων και την αντιμετώπιση δυσκολιών."
+    ],
+    "bibliography": [
+      "Γ. Καφετζής ”Επεξεργασία Σήματος Συνεχούς και Διακριτού Χρόνου\", Εκδόσεις: Gutenberg, 2019.",
+      "Σ. Θεοδωρίδης, Κ. Μπερμπερίδης, Λ. Κοφίδης \"Εισαγωγή στη Θεωρία Σημάτων και Συστημάτων”, Εκδόσεις: Δαρδανός, 2003.",
+      "Ν. Καλουπτσίδης \"Σήματα Συστήματα και Αλγόριθμοι\", εκδόσεις ΔΙΑΥΛΟΣ, 1993"
+    ],
+    "journals": [
+      "IEEE Signal Processing Magazine",
+      "IEEE Transactions on Signal Processing",
+      "IEEE Journal on Selected Topics in Signal Processing"
+    ],
+    "assessment_notes": [
+      "Η αξιολόγηση του μαθήματος πραγματοποιείται μέσω γραπτής εξέτασης που περιλαμβάνει αναλυτικές ασκήσεις αντίστοιχες με αυτές που επιλύθηκαν κατά τη διάρκεια του μαθήματος, καθώς και ερωτήσεις, θεωρίας, κρίσεως και σύντομης απάντησης. Κατά την εξέταση επιτρέπεται αποκλειστικά και μόνο η χρήση του τυπολογίου του μαθήματος σε έντυπη μορφή, το οποίο διατίθεται μέσω της ηλεκτρονικής πλατφόρμας του μαθήματος. Η αξιολόγηση των γραπτών βασίζεται στην ορθότητα και πληρότητα των απαντήσεων, στην ικανότητα ανάλυσης και επίλυσης σύνθετων προβλημάτων, στην κατανόηση των βασικών εννοιών και αρχών, καθώς και στην ικανότητα εφαρμογής των θεωρητικών γνώσεων σε πρακτικά προβλήματα."
+    ]
+  },
+  "en": {
+    "content": [
+      "Basic classes of signals, spectrum representation of periodic and non-periodic signals, main classes of systems, convolution-based representation, state models, representation of systems with differential equations and finite difference equations, Fourier, Laplace and Z transforms, Bode diagrams, stability, sampling and quantisation."
+    ],
+    "outcomes": [
+      "Course objectives:",
+      [
+        "To provide an overview of what is a signal and classify the various signals according to their main characteristics",
+        "To provide an overview of what is a system and classify them according with the number and the kind of their inputs and outputs general as well as to describe their main characteristics",
+        "To familiarize students with the formulation, the mathematical tools and the applications of the Fourier transform for the analogue and the discrete signals",
+        "To introduce the Fourier, Laplace and Z transforms and their main properties."
+      ],
+      "After the successful completion of the course the student will be able to:",
+      [
+        "Recognise, categorize and classify the signals and the systems",
+        "Select and apply basic signal processing methodologies",
+        "Specify, analyze and apply in practice appropriate systems and handling tools and signal transformation, such as the Fourier analysis and the Laplace or Z transformations"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Provision of educational content, Announcements, Discussions)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "teaching": [
+      "The theory is presented with power-point slides that are available in the e-class. More solution of more than 50 exercises are explained during the tutorials."
+    ],
+    "bibliography": [
+      "S. Karabogias \"Signals and Systems\", University of Athens edition, 2009, ISBN 978-960-931517-3 (in Greek)",
+      "N. Kalouptidis \"Signals, Systems and Algorithms\", DIAVLOS editions, 1993 (in Greek)",
+      "S. Theodoridis, K. Berberidis, L. Kofidis \"Introduction to Signals’ and Systems’ Theory\" G. Dardanos & K. Dardanios editions, 2003 (in Greek)"
+    ],
+    "assessment_notes": [
+      "The evaluation method is based on a written examination with exercises of variable difficulty. Students can access the errors on their written examinations and ask for a regrading."
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Autonomous work",
+      "Promotion of free, creative and inductive thinking",
+      "Decision-making"
+    ],
+    "journals": [
+      "IEEE Signal Processing Magazine",
+      "IEEE Transactions on Signal Processing",
+      "IEEE Journal on Selected Topics in Signal Processing"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K11-%CE%A3%CE%AE%CE%BC%CE%B1%CF%84%CE%B1%20%CE%BA%CE%B1%CE%B9%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K11-SignalsAndSystems.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: journals translated"
+  ],
+  "differences": [
+    "workload: Greek gives lectures 30, tutorials 26, theory study 47, exercise study 47; English gives lectures 39, tutorials 13, exercise study 48, theory study 50",
+    "content: English also lists convolution, state models, differential and difference equations, Z transforms, Bode diagrams and stability; Greek mentions application areas not in the English",
+    "outcomes: the Greek and English lists differ (e.g. filter design only in Greek; Z transforms only in English)",
+    "bibliography: Greek lists Kafetzis (2019), English lists Karabogias (2009)",
+    "assessment_notes: the permitted formula sheet and grading criteria are described only in Greek"
+  ]
+}

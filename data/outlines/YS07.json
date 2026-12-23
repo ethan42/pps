@@ -1,0 +1,186 @@
+{
+  "code": "ΥΣ07",
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI441/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εκπόνηση Final Project",
+        "en": "Final Project"
+      },
+      "hours": 35
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Study for Final Exams"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Μελέτη και Ανάλυση Βιβλιογραφίας",
+        "en": "Critical study and analysis"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Μελέτες Περίπτωσης",
+        "en": "Case Studies"
+      },
+      "hours": 23
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία και Εκπόνηση Παρουσιάσεων",
+        "en": "Presentations"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εκπόνηση Extra Mile Project",
+        "en": "Extra Mile Project"
+      },
+      "hours": 16
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Τελική εργασία",
+        "en": "Final Assignment 4IS"
+      },
+      "count": 1,
+      "percent": 30
+    },
+    {
+      "method": {
+        "el": "Προαιρετική Εργασία (Μελέτη Περίπτωσης και Παρουσίαση)",
+        "en": "Extra Mile Project 4IS"
+      },
+      "count": 1,
+      "percent": 10
+    }
+  ],
+  "el": {
+    "content": [
+      "Εισαγωγή σε ορισμούς και έννοιες αναφορικά με τα Επιχειρησιακά Πληροφοριακά Συστήματα. Σχέση Δεδομένων, Πληροφορίας, Πληροφοριακών Συστημάτων, Επιχειρησιακών Εφαρμογών και Επιχειρησιακών Λειτουργιών και Διαδικασιών. Θέματα Διοίκησης και Στρατηγικής Πληροφοριακών Συστημάτων. Ψηφιακός Μετασχηματισμός και Πληροφοριακά Συστήματα. Σχεδιασμός και υλοποίηση επιχειρησιακού Συστημικού χάρτη. Διαχείριση ανάπτυξης επιχειρησιακών εφαρμογών. Κατηγορίες Επιχειρησιακών Πληροφοριακών Συστημάτων. Το μάθημα καλύπτει την ύλη από τα Συστήματα Διαχείρισης Επιχειρησιακών Πόρων, τα Συστήματα Διαχείρισης Σχέσεων Πελατών, τα Συστήματα Επιχειρηματικής Ευφυίας, τα Συστήματα υποστήριξης Αποφάσεων, τα Συστήματα Διαχείρισης Γνώσης και Εταιρικής Μνήμης, τα Συστήματα Εφοδιαστικής Αλυσίδας και τα Συστήματα Ηλεκτρονικής Μάθησης. Μελετά τον Κύκλο ζωής των Επιχειρησιακών Εφαρμογών. Καλύπτει τα θέματα της Μετάπτωσης Επιχειρησιακών Εφαρμογών και Δεδομένων. Καλύπτει τα θέματα της Ασφάλειας Πληροφοριακών Συστημάτων και Απόδοσης Συστημάτων. Προσεγγίζει διεπιστημονικά τα θέματα ανάπτυξης ολοκληρωμένων Πληροφοριακών Συστημάτων και μελετά τα θέματα υιοθέτησης των Επιχειρησιακών Εφαρμογών από βασικούς και τελικούς χρήστες. Μελετά τις Τεχνολογίες Υλικού και Λογισμικού. Μελετά τις Σύγχρονες Τάσεις - Big Data analytics, Cloud, Mobility. Μελετά τη σχέση της επιχειρηματικής Ευφυίας με τις επιχειρησιακές εφαρμογές."
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Διαφάνειες Διαλέξεων, Σημειώσεις Διαλέξεων, Παροχή Συμπληρωματικού Υλικού, Μελέτες Περίπτωσης, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργασίες, Εξωτερικοί Σύνδεσμοι.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων."
+    ],
+    "bibliography": [
+      "Βασικό σύγγραμμα (Εύδοξος) Πληροφοριακά Συστήματα Διοίκησης, Εκδόσεις Κλειδάριθμος, 11η έκδοση, Laudon and Laudon, ISBN: 978-960-461-623-7",
+      "Σημειώσεις και Διαφάνειες στα Πληροφοριακά Συστήματα",
+      "Επικουρικό Σύγγραμμα (Εύδοξος) Διαχείριση Πληροφοριακών Συστημάτων: Στρατηγική και Οργάνωση, Εκδόσεις Κλειδάριθμος, 3η έκδοση, D.Boddy, A. Boonstra, G. Kennedy, ISBN: 978-960-461-364-9",
+      "Επικουρικό Σύγγραμμα (Εύδοξος) Διοίκηση Επιχειρήσεων και Πληροφοριακά Συστήματα, 2η έκδοση, Γ. Δουκίδης, Εκδόσεις Σιδέρης, ISBN: 978-960-08-0305-1",
+      "Επικουρικό Σύγγραμμα (Εύδοξος) Πληροφοριακά Συστήματα για τη Διοίκηση Επιχειρήσεων, 3η έκδοση, Οικονόμου και Γεωργόπουλος, εκδόσεις Μπένου, ISBN: 960-359-002-9",
+      "Επικουρικό Σύγγραμμα (Εύδοξος) Πληροφοριακά Συστήματα, 2η Έκδοση, Γ. Βασιλακόπουλος, εκδόσεις Τσότρας, ISBN: 978-618-5309-39-8"
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές στα Πληροφοριακά Συστήματα και στις Επιχειρησιακές Εφαρμογές.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Εξηγεί τα Συστήματα ERPs, CRMs, SCM, KMS, DSS, ESS, BI",
+        "Περιγράφει τα Συστήματα Επεξεργασίας Συναλλαγών (TPS) και τα Πληροφοριακά Συστήματα Διοίκησης (MIS)",
+        "Σχεδιάζει ένα Ολοκληρωμένο Συστημικό Χάρτη Επιχειρησιακών Εφαρμογών",
+        "Σχεδιάζει το πλάνο Μετάπτωσης Δεδομένων και Εφαρμογών σε Λειτουργικά Περιβάλλοντα",
+        "Σχεδιάζει ένα πλάνο επιχειρησιακής και συστημικής αλλαγής στο πλαίσιο ενός ψηφιακού μετασχηματισμού",
+        "Προσδιορίζει τα KPIs απόδοσης και αποτελεσματικότητας συστημάτων και εφαρμογών",
+        "Σχεδιάζει Κυκλώματα Λειτουργίας εφαρμογών και συντάσσει Blueprints",
+        "Διαχειρίζεται ένα έργο ανάπτυξης επιχειρησιακών εφαρμογών",
+        "Εφαρμόζει βέλτιστες πρακτικές σχεδιασμού ολοκληρωμένων λύσεων επιχειρηματικής ευφυίας"
+      ]
+    ],
+    "teaching": [
+      "Η Θεωρία παρουσιάζεται με προβολή διαφανειών.",
+      "Δίδεται εργασία με 3 θεματικές ενότητες η οποία υποστηρίζεται και με προφορική παρουσίαση.",
+      "Προσφέρεται η δυνατότητα εκπόνησης Μελέτης Περίπτωσης ως προαιρετική Εργασία η οποία υποστηρίζεται και προφορικά. Δίδεται συμπληρωματικό υλικό υποστήριξης της θεωρίας του Μαθήματος."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με Γραπτή Εξέταση, Τελική Εργασία (Final Assignment 4IS) και ενδιάμεσης περιόδου προαιρετική εργασία (extra Mile Project 4IS) (προαιρετικό).",
+      "Για την επιτυχή ολοκλήρωση του Μαθήματος οι φοιτητές πρέπει να επιτύχουν 3.5/7 βαθμολογικές μονάδες στη γραπτή εξέταση και 1.5/3 βαθμολογικές μονάδες στην Τελική Εργασία. Επιπλέον οι φοιτητές έχουν τη δυνατότητα να εκπονήσουν και να παρουσιάσουν Μελέτη Περίπτωσης ως Extra Mile Project (1 επιπλέον βαθμολογική μονάδα).",
+      "Η γραπτή εξέταση καλύπτει το θεωρητικό Τμήμα της ύλης, εμπεριέχει ερωτήσεις πολλαπλών απαντήσεων (multiple choice), ασκήσεις, και ερωτήσεις κριτικής τοποθέτησης επί της ύλης.",
+      "Η τελική εργασία αξιολογείται με διαβαθμισμένα κριτήρια σύμφωνα με τον Οδηγό εκπόνησης τελικού project ο οποίος ανακοινώνεται στους φοιτητές. Οι φοιτητές έχουν τη δυνατότητα και προφορικής τεκμηρίωσης του τελικού project.",
+      "Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ]
+  },
+  "en": {
+    "content": [
+      "Introduction to definitions and concepts related to Business Information Systems. Data, Information, Information Systems, Business Applications and Operations and Processes. Study the issues of Management and Strategy of Information Systems. Study the digital transformation and the Information Systems implementation. Study the design and implementation of an operational Systems Landscape. Study the business applications development. Study the categories of Business Information Systems. The course covers Business Resource Management Systems, Customer Relationship Management Systems, Business Intelligence Systems, Decision Support Systems, Knowledge Management and Corporate Memory Systems, Supply Chain Systems and eLearning Systems. The Life Cycle of Business Applications is studied. Business Applications and Data Migration are covered. Information Systems Security and Systems Performance issues are covered. Presents the interdisciplinary perspective of Information Systems and the issues of Business Systems Applications adoption by key and end users. Study the Hardware and Software Technologies. Study the IT mega trends - Big Data analytics, Cloud, Mobility. Study the relation of business intelligence with business systems applications."
+    ],
+    "outcomes": [
+      "To introduce students to Information Systems and Business Applications",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Explain the ERPs, CRMs, SCM, KMS, DSS, ESS, BI Information Systems",
+        "Describe the Transaction Processing Systems (TPS) and Management Information Systems (MIS)",
+        "Design an Integrated Landscape of Systems and Business Systems Applications",
+        "Design the Data and Applications Migration Plan in Operational Environments",
+        "Design a plan of business and systems change in the context of a digital transformation",
+        "Define the Information Systems and Business Systems applications KPIs for performance and efficiency",
+        "Design Integrated applications processes and construct the Blueprints",
+        "Manage a business systems application development project",
+        "Apply best practices for designing integrated business intelligence solutions"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform. Specifically: Course Description, Lecture slides, Lecture Notes, Supplementary Material, Case Studies, Announcements, Calendar, Task Assignments, Discussion of Works, External Links.",
+      "Email communication",
+      "Ability to track recorded lectures."
+    ],
+    "teaching": [
+      "Theory supported with slide presentations in lectures. The Final Assignment Project includes 3 distinct units and the students support their work with presentation as well. A case study presentation is provided as optional. Additional study material is given to support theory in practice."
+    ],
+    "bibliography": [
+      "Harvey Maylor, Project Management, Kleidarithmos Publishing, 3rd edition, 2005",
+      "Information Systems Management, Kleidarithmos Publications, 11th edition, Laudon and Laudon, ISBN: 978-960-461-623-7",
+      "Lecture Notes and Slides in Information Systems",
+      "Information Systems Management: Strategy and Organization, Kleidarithmos Publications, 3rd Edition, D.Boddy, A. Boonstra, G. Kennedy, ISBN: 978-960-461-364-9",
+      "Business Administration and Information Systems, 2nd edition, G. Doukidis, Sideris Publications, ISBN: 978-960-08-0305-1",
+      "Information Systems for Business Administration, 3rd edition, Economou and Georgopoulos, Benou, ISBN: 960-359-002-9",
+      "Information Systems, 2nd Edition, G. Vassilakopoulos, Issues of Tsotras, ISBN: 978-618-5309-39-8"
+    ],
+    "assessment_notes": [
+      "Students are assessed by Written Exam, Final Assignment 4IS, and Extra Mile Project 4IS (optional).",
+      "For the successful completion of the course, students must achieve 3.5/7 marks in the written exam and 1.5/3 points in the Final Assignment Project. In addition, students have the opportunity to develop and present a Case Study as an Extra Mile Project.",
+      "Written examination covers the theoretical part of the subject, multiple choice questions, exercises, and critical thinking questions on the matter.",
+      "The final work is assessed with a graded criteria scheme according to the Final Project Wizard which is announced to the students. Students present and document their Final Assignment Project."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A307-%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%B1%CE%BA%CE%AC%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A307-InformationSystems.pdf"
+  },
+  "notes": [
+    "workload: the optional Extra Mile Project (16 hours) is listed below the total of 150, so the rows add up to 166",
+    "assessment: percentages add up to 110 because the 10% case study is an optional extra"
+  ],
+  "differences": [
+    "bibliography: the English PDF also lists Harvey Maylor, Project Management, which the Greek does not"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "code": "ΥΣ12",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI368/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Γραπτή εργασία: Εκπόνηση επιχειρηματικού σχεδίου - Business plan",
+        "en": "Final Work-Business Plan"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 21
+    }
+  ],
+  "assessment": [],
+  "el": {
+    "content": [
+      "Το μάθημα περιλαμβάνει το βασικό κορμό γνώσεων και δεξιοτήτων στα πεδία της επιχειρηματικότητας και της καινοτομίας και καλύπτει τα παρακάτω θέματα:",
+      [
+        "Έννοια και σημασία της επιχειρηματικότητας και της καινοτομίας.",
+        "Επιχειρηματικό και οικονομικό περιβάλλον. Επιχειρηματική ευκαιρία, αβεβαιότητα, επιχειρηματικός κίνδυνος και λήψη απόφασης.",
+        "Επιχειρηματικές δεξιότητες, το προφίλ του επιχειρηματία.",
+        "Ο κύκλος της επιχειρηματικής διαδικασίας (σύλληψη επιχειρηματικής ιδέας, αξιολόγηση επιχειρηματικής ευκαιρίας, ανάπτυξη επιχειρηματικού μοντέλου, δημιουργία επιχειρηματικού σχεδίου, πηγές χρηματοδότησης).",
+        "Επιχειρηματικό σχέδιο, επιχειρηματικός καμβάς - Business plan",
+        "Ίδρυση επιχείρησης.",
+        "Διεθνής επιχειρηματικότητα.",
+        "Κοινωνική Επιχειρηματικότητα.",
+        "Εταιρική κοινωνική ευθύνη και επιχειρηματική ηθική.",
+        "Εθνικές πολιτικές για την επιχειρηματικότητα και κοινοτικές δράσεις."
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "ορίζει την έννοια της επιχειρηματικότητας και της καινοτομίας",
+        "προσδιορίζει τα είδη καινοτομίας",
+        "αξιολογεί τη σημασία της καινοτομίας στο επίπεδο της επιχείρησης και τη σημασία της στην οικονομική ανάπτυξη",
+        "περιγράφει το προφίλ και τις δεξιότητες του επιχειρηματία",
+        "αναγνωρίζει κατάλληλες ευκαιρίες για την ανάληψη επιχειρηματικής δραστηριότητας",
+        "προσδιορίζει τα συστατικά μέρη ενός επιχειρηματικού σχεδίου",
+        "αναπτύσσει ένα επιχειρηματικό σχέδιο",
+        "διακρίνει τις διάφορες νομικές μορφές των επιχειρήσεων",
+        "προσδιορίζει και διακρίνει τη κοινωνική επιχειρηματικότητα σε σχέση με τις άλλες μορφές επιχειρηματικότητας"
+      ]
+    ],
+    "skills": [
+      "Εκπόνηση επιχειρηματικού σχεδίου - Business plan",
+      "Λήψη αποφάσεων",
+      "Ομαδική εργασία",
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Χρήση Τ.Π.Ε. στη Διδασκαλία.",
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ιστοσελίδας του μαθήματος.",
+      "Ηλεκτρονικό εκπαιδευτικό υλικό."
+    ],
+    "assessment_notes": [
+      "Γλώσσα Αξιολόγησης: Ελληνικά",
+      "Γραπτή εργασία: Εκπόνηση επιχειρηματικού σχεδίου - Business plan",
+      "Γραπτή τελική εξέταση η οποία περιλαμβάνει:",
+      [
+        "Ερωτήσεις πολλαπλής επιλογής",
+        "Ερωτήσεις Ανάπτυξης"
+      ],
+      "Ο τρόπος και τα κριτήρια αξιολόγησης είναι προσβάσιμα από τους φοιτητές στην ιστοσελίδα του μαθήματος."
+    ],
+    "bibliography": [
+      "Καραγιάννης, Η. & Μπακούρος, Ι. Καινοτομία και επιχειρηματικότητα. Θεωρία - πράξη. Εκδόσεις σοφία, 2010.",
+      "Χατζηκωνσταντίνου, Γ. & Γωνιάδης, Η. Επιχειρηματικότητα και καινοτομία. Εκδόσεις Gutenberg, 2009.",
+      "Κέφης, Β. & Παπαζαχαρίου, Π. Το επιχειρηματικό όραμα σε business plan. Εκδόσεις Κριτική, 2009.",
+      "Deakins, D. & Freel, M. Επιχειρηματικότητα & μικρές επιχειρήσεις. Νεοφυείς επιχειρήσεις. Εκδόσεις Rosili, 2012.",
+      "Osterwalder, A., Pigneur, Y. (2011) Business Model Generation, Self- Published, ISBN: 978-2-8399-0580-0",
+      "Σημειώσεις - διαφάνειες μαθήματος"
+    ],
+    "journals": [
+      "The International Journal of Entrepreneurship and Innovation",
+      "Strategic Entrepreneurship Journal",
+      "Journal of Innovation and Entrepreneurship"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course includes the main body of knowledge and skills in the fields of entrepreneurship and innovation and covers the following topics: Concept and Importance of Entrepreneurship and Innovation. Business and economic environment. Business opportunity, uncertainty, business risk and decision-making. Business skills, entrepreneur profile. The business process cycle (business concept, business opportunity assessment, business model development, business plan creation, funding sources). Establishment of a business. International entrepreneurship. Social entrepreneurship. Corporate Social Responsibility and Business Ethics. National policies on entrepreneurship and community actions."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Define the concept of entrepreneurship and innovation.",
+        "Identify types of innovation.",
+        "Evaluate the importance of innovation at company level and its importance in economic growth.",
+        "Describe the profile and skills of the entrepreneur.",
+        "Develop the ability to identify and exploit the right opportunities for doing business.",
+        "Identify the components of a business plan.",
+        "Develop a business plan.",
+        "Identify the different legal forms of business.",
+        "Identify and distinguish social entrepreneurship from other forms of entrepreneurship."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Use ICT in Teaching.",
+      "Support the learning process through the course's website. Notes and educational material, etc.",
+      "Useful links from Greek and European websites related to European Union policies, financial tools and programs."
+    ],
+    "teaching": [
+      "Lectures are supported by slide show. The teaching techniques which are followed are: questions and answers, discussion, brainstorming are followed. Also, whenever is possible, entrepreneurs are invited and present their activity, as well as young people who have already established a new business. In the tutorial students made case studies, as well as the steps of developing a business plan."
+    ],
+    "bibliography": [
+      "Karagiannis, H. & Bakouros, I. Innovation and Entrepreneurship. Theory - act. Sofia Publications, 2010.",
+      "Chatzikonstantinou, G. & Goniadis, H. Entrepreneurship and Innovation. Gutenberg Publications, 2009.",
+      "Kefis, V. & Papazachariou, P. The Business Vision in a Business Plan. Kritiki Publications, 2009.",
+      "Deakins, D. & Freel, M. Entrepreneurship & Small Business. Newborn businesses. Rosili Publications, 2012.",
+      "Course notes."
+    ],
+    "skills": [
+      "Preparation of a business plan",
+      "Decision-making",
+      "Team work",
+      "Search for, analysis and synthesis of data and information",
+      "Production of free, creative and inductive thinking"
+    ],
+    "assessment_notes": [
+      "Students are assessed through a written examination that includes multiple choice questions and evaluation of theory data as well as a final work."
+    ],
+    "journals": [
+      "The International Journal of Entrepreneurship and Innovation",
+      "Strategic Entrepreneurship Journal",
+      "Journal of Innovation and Entrepreneurship"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A312-%CE%9A%CE%B1%CE%B9%CE%BD%CE%BF%CF%84%CE%BF%CE%BC%CE%AF%CE%B1%20%CE%BA%CE%B1%CE%B9%20%CE%95%CF%80%CE%B9%CF%87%CE%B5%CE%B9%CF%81%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CF%8C%CF%84%CE%B7%CF%84%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_YS12-Innovation%20and%20Entrepreneurship.pdf"
+  },
+  "notes": [
+    "assessment: the Greek PDF gives no percentages, so no rows",
+    "en: skills translated",
+    "journals: not in the English PDF, titles copied",
+    "teaching: only the English PDF has teaching prose"
+  ],
+  "differences": [
+    "assessment: no percentages in Greek; written exam 30% / final work (business plan) 70% in English",
+    "workload: independent study 21 hours and no case study in Greek; case study 6 and independent study 15 hours in English"
+  ]
+}

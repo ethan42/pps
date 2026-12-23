@@ -1,0 +1,150 @@
+{
+  "code": "ΕΠ18",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D74/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για το Εργαστήριο",
+        "en": "Preparation for the Laboratory"
+      },
+      "hours": 25
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 73
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "count": 1,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Είναι μάθημα επιλογής κατεύθυνσης του τομέα Επικοινωνιών και Επεξεργασίας Σήματος. Προσφέρεται στο 7ο (χειμερινό) εξάμηνο με τρεις ώρες θεωρία και μια ώρα εργαστήριο. Για πρακτικούς λόγους τα εργαστήρια γίνονται όλα μαζί στο τέλος του εξαμήνου. Χρήσιμο για την ευχερέστερη κατανόηση του μαθήματος είναι ο φοιτητής να έχει προηγουμένως πάρει τα μαθήματα Δίκτυα Επικοινωνιών Ι και προαιρετικά Δίκτυα Επικοινωνιών ΙΙ.",
+      "Το μάθημα έχει οργανωθεί σε δύο κύριες ενότητες: α) γενικές αρχές ασύρματων και κυψελωτών συστημάτων και β) σύντομη περιγραφή σύγχρονων συστημάτων κυψελωτών επικοινωνιών (με έμφαση στα συστήματα GSM, UMTS, LTE). Οι εργαστηριακές ασκήσεις γίνονται στο τελευταίο μέρος του μαθήματος και περιλαμβάνουν σύντομες παρουσιάσεις σε θέματα σχετικά με την ύλη που διδάσκεται."
+    ],
+    "outcomes": [
+      "Να αποκτήσουν οι φοιτητές/φοιτήτριες μια βαθύτερη κατανόηση των αρχών σχεδιασμού των σύγχρονων συστημάτων ασύρματων και κινητών επικοινωνιών, των αρχιτεκτονικών συστημάτων κινητών επικοινωνιών, της διαχείρισης ραδιοδιαύλων, καθώς και των βασικών διαδικασιών υποστήριξης κινητικότητας και επικοινωνίας στα συστήματα αυτά (εγκαθίδρυση κλήσης, μεταπομπή, ενημέρωση θέσης, κτλ.).",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Περιγράφει και εξηγεί τις αρχές που διέπουν τα δίκτυα ασύρματων και κινητών επικοινωνιών: Λειτουργικές οντότητες, ο ρόλος τους, οι διαδικασίες επικοινωνίας μεταξύ τους και η εξέλιξή τους στην πάροδο των χρόνων.",
+        "Περιγράφει και εξηγεί γιατί τα χαρακτηριστικά της ασύρματης επικοινωνίας και η κινητικότητα των χρηστών δυσκολεύουν την παροχή ποιότητας υπηρεσίας σε ασύρματους χρήστες. Στη συνέχεια να γνωρίζει τα πλέον εξελιγμένα πρωτόκολλα των ασύρματων τοπικών δικτύων (ΙΕΕΕ 802.11), τα πλεονεκτήματα και τα μειονεκτήματά τους, καθώς και την εξέλιξή τους από την αρχική τους μορφή μέχρι και σήμερα.",
+        "Περιγράφει και εξηγεί τις απαιτήσεις υποστήριξης κινητικότητας σε δίκτυα κινητών επικοινωνιών, τις διαδικασίες που απαιτούνται για την ικανοποίησή τους, καθώς και την ανάλογη σηματοδοσία μεταξύ των λειτουργικών οντοτήτων του συστήματος, με έμφαση στην ενημέρωση θέσης και την μεταπομπή.",
+        "Περιγράφει και εξηγεί τις διαδικασίες αρχικοποίησης επικοινωνίας και εγκαθίδρυσης κλήσης σε δίκτυα κινητών επικοινωνιών, με έμφαση στην αναζήτηση χρήστη και στη σηματοδοσία από τον χρήστη που καλεί στο χρήστη που καλείται."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Εργασία σε διεθνές περιβάλλον",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασίας, Συζητήσεις για εργασία και δραστηριότητες εργαστηρίου",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Ζωντανή μετάδοση διαλέξεων.",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων (https://delos.uoa.gr/opendelos/search?dp=di&crs=816970c3)."
+    ],
+    "teaching": [
+      "Η Θεωρία παρουσιάζεται με προβολή διαφανειών. Οι διαλέξεις μεταδίδονται ζωντανά και καταγράφονται ώστε οι φοιτητές/ φοιτήτριες να μπορούν να παρακολουθούν τις διαλέξεις όποτε το επιθυμούν. Το εργαστήριο οργανώνεται με τη μορφή εργασιών/παρουσιάσεων που αναλαμβάνουν οι φοιτητές και υποβάλλουν μέσω eclass στο τέλος του εξαμήνου."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και υποβολή της εργαστηριακής άσκησης/παρουσίασης. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης. Ο βαθμός της γραπτής εξέτασης είναι το 70% της τελικής βαθμολογίας. Ο βαθμός της άσκησης αποτελεί το 30% της τελικής βαθμολογίας. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Δίκτυα Κινητών και Προσωπικών Επικοινωνιών, 2η έκδοση, Μ.Ε. Θεολόγου, Εκδόσεις Τζιόλας.",
+      "Ασύρματες Επικοινωνίες, Τ. Rappaport, Εκδόσεις Γκιούρδας."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course is organized into two main modules: a) general principles of wireless and cellular systems; and b) short description of modern cellular communication systems (with emphasis on GSM, UMTS, LTE). Laboratory exercises take place in the last part of the course and include short presentations on topics related to the subjects being taught."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe and explain the principles governing wireless and mobile networks: Functional entities, their role, processes of communication between them and their evolution over the years.",
+        "Describe and explain why wireless communication features and user mobility make it difficult to provide quality of service to wireless users and mention the most advanced protocols of wireless local area networks (IEEE 802.11), their advantages and disadvantages, and their evolution from their original form to the present day.",
+        "Describe and explain mobility support requirements for mobile communication networks, the procedures required to meet them, and the appropriate signaling between the functional entities of the system, with emphasis on location update and handover.",
+        "Describe and explain the initialization of communication and call origination processes on mobile communications networks, focusing on user search and signaling between calling and called user."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Announcements, Teaching Material, Exercises, Recorded Videolectures)",
+      "Email communication",
+      "Live streaming of lectures",
+      "Ability to view recorded lectures (https://delos.uoa.gr/opendelos/search?dp=di&crs=816970c3)."
+    ],
+    "bibliography": [
+      "Mobile and Personal Communication Networks, 2nd Edition, M.E. Theologou, Tziolas Publishing",
+      "Wireless Communications: Principles and Practice, 2nd Edition, Theodore S. Rappaport, Prentice Hall Publishing"
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Adapting to new situations",
+      "Decision making",
+      "Autonomous work",
+      "Working in an international environment",
+      "Promoting free, creative and inductive thinking"
+    ],
+    "teaching": [
+      "Theory is presented with slide projection. The lectures are broadcasted live and recorded so that students can rehearse the lectures. The laboratory is organized through exercises/presentations that the students deliver through eclass at the end of the semester."
+    ],
+    "assessment_notes": [
+      "Students are assessed by written examination and submission of the laboratory exercise/presentation. The written examination covers the theoretical part. The written examination is 70% of the final grade. The laboratory exercise is 30% of the final grade. Complaints and retrains are allowed."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A018-%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1%20%CE%9A%CE%B9%CE%BD%CE%B7%CF%84%CF%8E%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CE%A0%CF%81%CE%BF%CF%83%CF%89%CF%80%CE%B9%CE%BA%CF%8E%CE%BD%20%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CF%8E%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A018-MobileAndWirelessCommunicationSystems.pdf"
+  },
+  "notes": [
+    "en: skills translated"
+  ],
+  "differences": [
+    "content: the Greek PDF has a first paragraph (7th semester, 3 hours of theory and 1 hour of lab per week, recommended prior courses) that the English PDF lacks",
+    "outcomes: the Greek PDF has an opening paragraph on design principles that the English PDF lacks"
+  ]
+}

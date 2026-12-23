@@ -1,0 +1,111 @@
+{
+  "code": "Κ24",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI507/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures (attendance)"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Ατομικές Εργασίες (3-4)",
+        "en": "Programming Assignments (3-4)"
+      },
+      "hours": 86
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Study for the written examination"
+      },
+      "hours": 12
+    }
+  ],
+  "assessment": [],
+  "el": {
+    "content": [
+      "Ο στόχος αυτού του μαθήματος είναι να εξετάσει σε βάθος το περιβάλλον Unix ως περιβάλλον ανάπτυξης. Θα εξετάσουμε την προγραμματιστική διεπαφή (API) του Linux για τις γλώσσες C/C++ καθώς επίσης και το κέλυφος (shell) του Linux. Θα καλύψουμε θέματα όπως: βοηθητικά προγράμματα του Unix, προγραμματισμός σε κέλυφος (shell programming), γλώσσες σεναρίων (script languages), προγραμματισμός λειτουργιών συστήματος σε C/C++ για χειρισμό λαθών, δημιουργία και τερματισμό διεργασιών, αποστολή/παραλαβή σημάτων, είσοδο/έξοδο χαμηλού επιπέδου, επικοινωνία μεταξύ τοπικών διεργασιών, δημιουργία, τερματισμό και συγχρονισμό νημάτων, διαχείριση συστήματος αρχείων, καθώς επίσης και μηχανισμοί απομακρυσμένης επικοινωνίας. Από την φύση του, το μάθημα αυτό χρειάζεται αυτενέργεια και συνεχή προσωπική προσπάθεια."
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές στον προγραμματισμό συστήματος σε περιβάλλον Unix.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "χρησιμοποιεί βασικές εντολές Unix και να διαχειρίζεται το σύστημα αρχείων σε Unix περιβάλλον",
+        "αναπτύσσει προγράμματα κελύφους με χρήση γλώσσων σεναρίων (script languages)",
+        "ορίζει, διακρίνει, και προγραμματίζει τους μηχανισμούς επικοινωνίας μεταξύ τοπικών διεργασιών",
+        "σχεδιάζει, αναπτύσσει και αξιολογεί προγράμματα συγχρονισμού μεταξύ νημάτων",
+        "σχεδιάζει, αναπτύσσει και αξιολογεί προγράμματα διαδικτυακών εφαρμογών"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Αυτόνομη εργασία"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ιστοσελίδας του μαθήματος και ηλεκτρονικής πλατφόρμας Piazza. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι",
+      "Επικοινωνία μέσω ηλεκτρονικής πλατφόρμας Piazza"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και εργασίες. Η γραπτή εξέταση καλύπτει το θεωρητικό Τμήμα της ύλης, ενώ οι εργασίες το προγραμματιστικό. Οι εργασίες αξιολογούνται με προφορική εξέταση. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Βασικό σύγγραμμα: Peter S. Pacheco. M.J. Rochkind, Advanced Unix Programming, Prentice-Hall Software Series, Englewood Cliffs, NJ, 2004.",
+      "Επικουρικό σύγγραμμα: Kay Robbins, Steven Robbins, \"Unix Systems Programming: Communication, Concurrency, and Threads\", Prentice Hall PTR, 2003."
+    ]
+  },
+  "en": {
+    "content": [
+      "This course examines in depth the Unix environment as a development environment. We will look at the Linux API for the C / C ++ languages as well as the Linux shell. We will cover topics such as: basic Unix commands, shell programming, script languages, programming of system functions in C / C ++ for error handling, creation and termination of processes, sending / receiving signals, low-level input / output system calls, communication between local processes, creation, termination and synchronization of threads, file system management, as well as network programming. This course requires independent and consistent effort from the student."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Use basic Unix commands and navigate/manage a Unix file system",
+        "Develop shell programs and program with script languages",
+        "Explain and program Unix inter-process communication mechanisms",
+        "Design, implement, and evaluate multi-threaded programs",
+        "Design, implement and evaluate network programs (Internet applications)"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by class web page and Piazza class forum. Posted class materials include: course description and syllabus, slides, announcements, programming assignments, discussions on programming assignments, and pointers to external links."
+    ],
+    "bibliography": [
+      "Peter S. Pacheco. M.J. Rochkind, Advanced Unix Programming, Prentice-Hall Software Series, Englewood Cliffs, NJ, 2004.",
+      "Kay Robbins, Steven Robbins, \"Unix Systems Programming: Communication, Concurrency, and Threads\", Prentice Hall PTR, 2003."
+    ],
+    "assessment_notes": [
+      "Students are evaluated via final written exam and programming assignments. Programming assignments are graded via oral exam. Re-grades of exam and assignments are possible."
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Adapting to new situations",
+      "Autonomous work"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K24-%CE%A0%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CF%8C%CF%82%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K24-SystemsProgramming.pdf"
+  },
+  "notes": [
+    "assessment: the Greek PDF gives no percentages",
+    "content: several words are run together in the Greek PDF",
+    "en: skills translated"
+  ],
+  "differences": [
+    "assessment: the English PDF gives written examination 50% / programming assignments (3-4) 50%, the Greek one gives no percentages"
+  ]
+}

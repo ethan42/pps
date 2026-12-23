@@ -1,0 +1,136 @@
+{
+  "code": "Κ34",
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D73/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Μελέτη εργαλείων διαχείρισης και προσωμοίωσης δικτύου",
+        "en": "Study of NMS related tools"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία σε μελέτη περίπτωσης",
+        "en": "Teamwork in a case study"
+      },
+      "hours": 33
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 45
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Προφορική εξέταση",
+        "en": "Oral examination"
+      },
+      "count": 1,
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Τελική εργασία",
+        "en": "Final work"
+      },
+      "count": 1,
+      "percent": 50
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει αφ’ ενός τα βασικά μοντέλα διαχείρισης σταθερών και ασύρματων/κινητών επικοινωνιών και αφ’ ετέρου τους βασικούς μηχανισμούς για τον σχεδιασμό, την ανάπτυξη και την αξιολόγηση Συστημάτων Διαχείρισης Δικτύων. Επίσης καλύπτει την Εισαγωγή στη διαχείριση δικτύων υπολογιστών, διαχείριση με βάση το μοντέλο FCAPS, οργάνωση συστήματος διαχείρισης και πλατφόρμες διαχείρισης. Αναλύει τη Δομή της πληροφορίας διαχείρισης, κατηγορίες υπό διαχείριση αντικειμένων και πρωτόκολλα διαχείρισης. Καλύπτει τις Υπηρεσίες διαχείρισης και το πρωτόκολλο SNMP. Λειτουργικές περιοχές και λειτουργίες διαχείρισης δικτύων. Μεθοδολογία σχεδιασμού συστήματος διαχείρισης δικτύου. Νέες τεχνολογίες διαχείρισης δικτύων, έννοιες της αυτο-διαχείρισης, της γνωσιακής διαχείρισης δικτύου και της διαχείρισης ετερογενών συστημάτων επικοινωνιών. Θέματα διαχείρισης κινητών και ασύρματων δικτύων και μελλοντικού Διαδικτύου. Ζητήματα διαχείρισης της ασφάλειας δικτύων."
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (π.χ. Παροχή υλικού, Συζητήσεις, Ανακοινώσεις, Ανάθεση και Κατάθεση εργασιών, Ομάδες φοιτητών)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων"
+    ],
+    "bibliography": [
+      "Διαχείριση δικτύων υπολογιστών, Μήλιου Αμαλία Ν.,Νικοπολιτίδης Πέτρος,Πομπόρτσης Ανδρέας Σ. ISBN: 978-960-418-133-9",
+      "Ασύρματες Επικοινωνίες, Δίκτυα και Συστήματα, Stallings W. - Beard C. ISBN: 978-960-418-549-8"
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Περιγράφει τους μηχανισμούς παρακολούθησης των λειτουργιών των δικτύων",
+        "Αναφέρει τα πρωτόκολλα και εργαλεία για τη συλλογή και επεξεργασία δεδομένων μεγάλου όγκου για τη λήψη αποφάσεων στο πλαίσιο της διαχείρισης και βελτιστοποίησης της λειτουργίας του δικτύου",
+        "Σχεδιάζει βασικές λειτουργίες και μηχανισμούς για τη διαχείριση του δικτύου",
+        "Αναπτύσσει γνωσιακούς μηχανισμούς βελτιστοποίησης και συμμόρφωσης του δικτύου ως προς τις στρατηγικές παροχής υπηρεσιών και τους δείκτες απόδοσης για κάθε τύπο δικτύου"
+      ]
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με τελική εργασία και προφορική εξέταση. Η προφορική εξέταση καλύπτει τόσο το θεωρητικό Τμήμα της ύλης όσο και το προγραμματιστικό. Η εργασία αξιολογείται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course covers the following topics:",
+      [
+        "Introduction to the concepts of Network Management",
+        "Models for Network Management in fixed and mobile networks",
+        "Tools, Mechanisms and Platforms for Network Management Systems",
+        "Network Management Protocols (e.g., SNMP)",
+        "Management Information Base",
+        "Cognitive Network Management",
+        "Self-Management concepts",
+        "Network Security Management",
+        "Data analytics and Machine Learning for Network Management decision making"
+      ]
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Explain the foundations of Network Management principles",
+        "Identify the necessary mechanisms and tools for building a Network Management System",
+        "Design tools exploiting network data for cognitive network management and knowledge based decision making",
+        "Identify and develop mechanisms and tools for network monitoring, operational optimization and self-management (prediction mechanisms for fault identification etc.)"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (e.g., Discussions, Announcements, Task assignments, Student groups, Project/exercise delivery)",
+      "Email communication",
+      "Live transmission of lectures"
+    ],
+    "assessment_notes": [
+      "Students are evaluated based on team projects/exercises and oral exams. In oral exams both the theoretical as well as the technical skills are evaluated. The team project is evaluated based on several criteria, which are explained to the students in the beginning of the semester."
+    ],
+    "bibliography": [
+      "Computer Network Management, Miliou Amalia N.,Nikopolitidis Petros,Pomportsis Andreas S.. ISBN: 978-960-418-133-9",
+      "Wireless Communication Networks and Systems, Stallings W. - Beard C. ISBN: 978-960-418-549-8"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K34-%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7%20%CE%94%CE%B9%CE%BA%CF%84%CF%8D%CF%89%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K34-NetworkManagement.pdf"
+  },
+  "notes": [
+    "teaching: neither PDF has prose here; the Greek one still shows the form's instructions",
+    "assessment_notes: the English PDF leaves two lines of form instructions in the field, omitted"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "code": "ΕΠ21",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el",
+    "en"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI623/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργασίες",
+        "en": "Assignments"
+      },
+      "hours": 16
+    },
+    {
+      "activity": {
+        "el": "Τελικό πρότζεκτ",
+        "en": "Final Project"
+      },
+      "hours": 56
+    },
+    {
+      "activity": {
+        "el": "Παρουσίαση",
+        "en": "Presentation"
+      },
+      "hours": 8
+    },
+    {
+      "activity": {
+        "el": "Τελική Εξέταση",
+        "en": "Final Examination"
+      },
+      "hours": 18
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή Εξέταση",
+        "en": "Written Examination"
+      },
+      "count": 1,
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Εργασίες",
+        "en": "Assignments"
+      },
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "method": {
+        "el": "Τελικό Πρότζεκτ",
+        "en": "Final Project"
+      },
+      "count": 1,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Aυτό το μάθημα εισάγει τους φοιτητές στις θεμελιώδεις τεχνικές σύνθεσης ήχου, τα ηχητικά εφέ και μεθόδους ανάκτησης μουσικής πληροφορίας, εστιάζοντας κυρίως σε ηχητικά σήματα. Ξεκινά με θεμελιώδεις τεχνικές επεξεργασίας σήματος για την ανάλυση χαρακτηριστικών ήχου χαμηλού επιπέδου και προχωρά στην εξαγωγή ουσιαστικών χαρακτηριστικών υψηλού επιπέδου που σχετίζονται με τον ρυθμό, τη μελωδία, την αρμονία, το ηχόχρωμα και τη μουσική δομή. Οι φοιτητές αποκτούν πρακτική εμπειρία αναλύοντας και επεξεργάζοντας δεδομένα ήχου και μουσικής μέσω εργασιών Python (ή MATLAB) και ενός τελικού πρότζεκτ της επιλογής τους."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Εξηγεί τις βασικές αρχές σύνθεσης ήχου και ηχητικών εφφέ για την δημιουργία και επεξεργασία ηχητικών σημάτων",
+        "Εφαρμόζει τεχνικές ψηφιακής επεξεργασίας σήματος για την εξαγωγή ηχητικών χαρακτηριστικών χαμηλού επιπέδου",
+        "Εξάγει και ερμηνεύει μουσικά χαρακτηριστικά υψηλού επιπέδου συμπεριλαμβανομένων του ρυθμού, μελωδίας, αρμονίας, ηχοχρώματος, και μουσικής δομής από ηχητικά δεδομένα",
+        "Χρησιμοποιεί την Python ή το MATLAB για την ανάλυση και την επεξεργασία μουσικών δεδομένων μέσω εργασιών και ενός τελικού πρότζεκτ",
+        "Να επικοινωνεί, να συνεργάζεται, να παρουσιάζει την εργασία του/της στην ολομέλεια"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη ηλεκτρονικής μάθησης μέσω της πλατφόρμας e-class",
+      "Περιγραφή μαθήματος",
+      "Παροχή υλικού σε μορφή πολυμέσων",
+      "Ανακοινώσεις & Προσωπικά Μηνύματα",
+      "Αναθέσεις εργασιών & Υποβολή εργασιών",
+      "Ατομική ανατροφοδότηση στις υποβληθείσες εργασίες",
+      "Συζητήσεις σχετικά με τις εργασίες και το υλικό των διαλέξεων"
+    ],
+    "assessment_notes": [
+      "Η αξιολόγηση βασίζεται στις εργασίες και στην τελική εξέταση. Οι φοιτητές/τριες λαμβάνουν εξατομικευμένη ανατροφοδότηση στις εργασίες και τα τελικά πρότζεκτ, και προτάσεις για βελτίωση."
+    ],
+    "bibliography": [
+      "U. Zölzer (ed.), DAFX: Digital Audio Effects, John Wiley & Sons, 2002",
+      "M. Müller, Fundamentals of Music Processing, Springer, 2021",
+      "Lerch, An Introduction to Audio Content Analysis, Wiley-IEEE Press, 2023"
+    ],
+    "teaching": [
+      "Το περιεχόμενο της διάλεξης παρουσιάζεται συνδυάζοντας επιδείξεις στον πίνακα, διαφάνειες, βίντεο και ζωντανό προγραμματισμό. Οι μέθοδοι διδασκαλίας προωθούν τη συμμετοχή των φοιτητών μέσω brainstorming, συνεδριών ερωτήσεων και απαντήσεων και συζητήσεων, οι οποίες σχετίζονται είτε με την τρέχουσα διάλεξη είτε με συγκεκριμένες εργασίες. Οι εργασίες και τα τελικά πρότζεκτ ολοκληρώνονται σε Python ή MATLAB (χρησιμοποιώντας την ετήσια άδεια χρήσης του σχολείου) και οι φοιτητές λαμβάνουν ατομική ανατροφοδότηση για να βελτιώσουν τις υποβολές τους και την κατανόησή τους του προβλήματος. Οι εργασίες και τα τελικά πρότζεκτ αντικατοπτρίζουν επίσης την έμφαση του μαθήματος στην πρακτική μάθηση και στην ανάπτυξη εργαλείων για πραγματικές εφαρμογές. Η παρουσίαση των τελικών πρότζεκτ είναι υποχρεωτική. Αυτές οι παρουσιάσεις προωθούν ένα υγιές ανταγωνιστικό περιβάλλον μεταξύ των φοιτητών και δίνουν χώρο για εποικοδομητική κριτική. Επιπλέον, οι φοιτητές αναπτύσσουν δεξιότητες αποτελεσματικής επικοινωνίας και παρουσίασης μέσω συζητήσεων στην τάξη, ομαδικών εργασιών και ατομικών παρουσιάσεων. Μια γραπτή τελική εξέταση διεξάγεται επίσης κατά την περίοδο των τελικών εξετάσεων."
+    ]
+  },
+  "en": {
+    "content": [
+      "Historical background, audiovisual, microphones and speakers, analogue to digital signal conversion, dithering, audio and music file formats, analogue and digital mixers / consoles, effect algorithms, sequencers and samplers, Digital Audio Workstations (DAW), mastering, music synthesis algorithms, music information retrieval, MIDI interfaces and Open Sound Control interactive systems, digital virtual instruments, algorithmic audio module design, human-machine interface in digital music environments, introduction to music information retrieval methodologies, digital signal processing systems. MATLAB and Pure Data examples for every chapter of the course."
+    ],
+    "outcomes": [
+      "The purpose of the course is to become familiar with modern methods of using computers in music signals and systems. The course focuses on the use of computers and computer science in the processing / creation of digital audio signals so that an integrated digital music platform can be constructed. Examples of digital audio design and sound processing systems will be presented. At the same time, laboratory exercises will be performed in the recording studio with the aim of applying the theory to systems consisting of software and hardware."
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform",
+      "Email communication",
+      "Utilization of Specialized Software (MATLAB (https://www.mathworks.com/products/matlab.html), PURE DATA (https://puredata.info))"
+    ],
+    "assessment_notes": [
+      "Evaluation method is based on two Projects: a) Midcourse and b) Final.",
+      "Both of the Projects include:",
+      [
+        "I. code 30%",
+        "II. Public Presentation 40%",
+        "III. Written Essay 30%"
+      ],
+      "Students have to upload both of the projects to the e-class in predefined deadlines."
+    ],
+    "bibliography": [
+      "Διονύσης Πολίτης \"Μουσική πληροφορική\", Κλειδάριθμος, 2007 (ISBN: 978-960-461-030-3)",
+      "Θεόδωρος Λώτης και Ταξιάρχης Διαμαντόπουλος \"Μουσική Πληροφορική & Μουσική με Υπολογιστές\", Ελληνικά Ακαδημαϊκά Ηλεκτρονικά Συγγράμματα και Βοηθήματα, 2015 (ISBN: 978-960-603-408-4)",
+      "T. Giannkopoulos, A. Pikrakis \"Introduction to Audio Analysis, A MATLAB Approach\" Academic Press, 2014 (ISBN: 978-0-08-099388-1)"
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Decision-making",
+      "Working independently",
+      "Team work",
+      "Criticism and self-criticism",
+      "Production of free, creative and inductive thinking"
+    ],
+    "teaching": [
+      "The theory is presented with power-point slides that are available in e-class. The programming examples are presented during lectures."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A021-%CE%9C%CE%BF%CF%85%CF%83%CE%B9%CE%BA%CE%AE%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A021-ComputerMusic.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: the English PDF appears to be an older version of the course outline"
+  ],
+  "differences": [
+    "content: the English PDF has a different course description (topic list with MATLAB and Pure Data) from the Greek one",
+    "outcomes: the English PDF gives a general purpose statement, the Greek a list of learning outcomes",
+    "workload: Greek totals 150 hours (lectures 39, tutorial 13, assignments 16, final project 56, presentation 8, exam 18), English totals 100 (lectures 39, midcourse project 23, final project 38)",
+    "assessment: written exam 50% / assignments 20% / final project 30% in Greek, midcourse essay 30% / final essay 70% in English",
+    "bibliography: the two PDFs list entirely different books",
+    "erasmus: the English PDF says NO, the Greek leaves it blank"
+  ]
+}

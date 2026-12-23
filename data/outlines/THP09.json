@@ -1,0 +1,149 @@
+{
+  "code": "ΘΠ09",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/D40/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Θεωρία (φυσική παρουσία)",
+        "en": "Lectures (in class)"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Tutorial (in class)"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για τις διαλέξεις",
+        "en": "Preparation for lectures"
+      },
+      "hours": 38
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για το φροντιστήριο",
+        "en": "Preparation for the tutorial"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Ατομική Μελέτη",
+        "en": "Individual study"
+      },
+      "hours": 34
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή Εξέταση",
+        "en": "Written examination"
+      },
+      "percent": 100
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει βασικά μαθηματικά μοντέλα λήψης αποφάσεων και παρουσιάζει αλγοριθμικές τεχνικές επίλυσής τους. Εστιάζει στο γραμμικό προγραμματισμό και στον αλγόριθμο simplex, στην δυϊκή θεωρία, στη μέγιστη ροή-ελάχιστη αποκοπή σε ένα δίκτυο. Παρουσιάζει τον αλγόριθμο Ford-Fulkerson. Επιπλέον εστιάζει στην επίλυση προβλημάτων επιχειρησιακής έρευνας με τη χρήση δυναμικού προγραμματισμού. Τέλος, εισάγει την έννοια των αναγωγών πολυωνυμικού χρόνου για να χαρακτηρίσει τη δυσκολία των προβλημάτων στα πλαίσια της NP-δυσκολίας."
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές στα βασικά μαθηματικά μοντέλα λήψης αποφάσεων και στις αλγοριθμικές τεχνικές επίλυσής τους.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "μοντελοποιεί πρακτικά προβλήματα ως προβλήματα γραμμικού προγραμματισμού",
+        "κατηγοριοποιεί δεδομένα προβλήματα σε κάποια βασική κλάση πολυπλοκότητας",
+        "αναγωρίζει τη δυσκολία βέλτιστης επίλυσης κάποιων πρακτικών προβλημάτων",
+        "περιγράφει τις βασικές αλγοριθμικές τεχνικές επίλυσης κάποιων μοντέλων όπως του γραμμικού προγραμματισμού ή των δίκτυων ροής",
+        "επιλύει προβλήματα χρησιμοποιώντας δυναμικό προγραμματισμό"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Λήψη αποφάσεων",
+      "Ομαδική εργασία",
+      "Σχεδιασμός και διαχείριση έργων",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (φυσική παρουσία)",
+    "technology": [
+      "Χρήση της ηλεκτρονικής πλατφόρμας e-class: περιγραφή μαθήματος, παροχή υλικού, ανακοινώσεις, επικοινωνία μέσω e-mail"
+    ],
+    "bibliography": [
+      "Βασίλης Κώστογλου, Επιχειρησιακή Έρευνα, 2η Έκδοση, Εκδ. Τζιόλα, Κωδ. 50655958, 2016 (Εύδοξος).",
+      "Jon Kleinberg, Eva Tardos, Σχεδιασμός Αλγορίθμων, Εκδ. Κλειδάριθμος, Κωδ. 13898 (Εύδοξος).",
+      "Σημειώσεις, Αλγοριθμική Επιχειρησιακή Έρευνα, 2016, 2η έκδοση, Β. Ζησιμόπουλος https://eclass.uoa.gr/modules/document/index.php?course=D40&openDir=/4c2b3151ye79",
+      "Διαφάνειες διαλέξεων, https://eclass.uoa.gr/modules/document/index.php?course=D40&openDir=/66fa6278qQSi"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course covers mathematical decision making models and presents algorithmic techniques for solving them. It focuses on Linear programming and the simplex algorithm, dual theory and transportation problems. In integer programming it describes branch and bound techniques for packing, covering and knapsack problems, and generalized linear programming for cutting stock problems. It describes techniques for algorithms evaluation (empirical evaluation, approximation ratio). It develops Local Search Algorithms and studies the Neighborhood Structure and Neighborhood search methods for the Traveling Salesman (k-OPT neighborhoods), max cut and graph bipartitioning problems."
+    ],
+    "outcomes": [
+      "Introduces students to key mathematical decision models and to algorithmic techniques to solve them.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "formulate practical problems as linear, integer or mixed integer programming models",
+        "recognize the difficulty of solving optimally some practical problems such as integer programming problems",
+        "use suitable algorithmic resolution techniques for some models such as linear programming or transportation",
+        "evaluate the performance of an algorithm and decide its suitability for solving a model",
+        "mention and describe the characteristics of the algorithms: simplex, vogel, Reduced Costs, branch and bound, Local Search"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform: course description, provision of material, announcements, assignment and upload",
+      "Contact via e-mail",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "teaching": [
+      "Use of slides in lectures. Support provided to familiarize with the GLPK package that solves large linear / integer programs. There are 2 individual assignments on modeling and the development of algorithmic techniques for NP-hard problems."
+    ],
+    "bibliography": [
+      "F.S. HILLIER and G.J. LIEBERMAN, Introduction to Operations Research, 8th ed., McGraw-Hill, New York, 2004",
+      "Γιάννης Κολέτσος - Δ. Στογιάννης, Εισαγωγή στην Επιχειρησιακή Έρευνα, 3η Έκδοση, Εκδ. Συμεών., Κωδ. 50656312, 2017 (Εύδοξος).",
+      "Βασίλης Κώστογλου, Επιχειρησιακή Έρευνα, 2η Έκδοση, Εκδ. Τζιόλα, Κωδ. 50655958, 2016 (Εύδοξος).",
+      "Notes, Algorithmic Operations Research, 2016, 2d ed, Β. Ζησιμόπουλος https://eclass.uoa.gr/modules/document/index.php?course=D40&openDir=/4c2b3151ye79",
+      "Slides, https://eclass.uoa.gr/modules/document/index.php?course=D40&openDir=/59cab0d9gRUH"
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Decision making",
+      "Teamwork",
+      "Project design and management",
+      "Promoting free, creative and inductive thinking"
+    ],
+    "assessment_notes": [
+      "Students are assessed with 2 assignments and a final written examination",
+      "Evaluation criteria are accessible to students through e-class"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A009-%CE%91%CE%BB%CE%B3%CE%BF%CF%81%CE%B9%CE%B8%CE%BC%CE%B9%CE%BA%CE%AE%20%CE%95%CF%80%CE%B9%CF%87%CE%B5%CE%B9%CF%81%CE%B7%CF%83%CE%B9%CE%B1%CE%BA%CE%AE%20%CE%88%CF%81%CE%B5%CF%85%CE%BD%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A009-AlgorithmicOperationsResearch.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "assessment: the English PDF says 2 individual assignments but its table counts 3"
+  ],
+  "differences": [
+    "assessment: written exam 100% in Greek, written exam 80% / 3 assignments 20% in English (the English prose says 2 assignments)",
+    "workload: Greek has lectures 39, tutorial 13, lecture preparation 38, tutorial preparation 26, individual study 34; English has lectures 39, tutorial 13, two assignments 26 + 26, final written exam 46",
+    "content: Greek covers max flow / min cut, Ford-Fulkerson, dynamic programming and NP-hardness; English covers transportation problems, branch and bound, cutting stock and local search",
+    "outcomes: the listed learning outcomes differ (for example, English has algorithm evaluation and local search; Greek has dynamic programming and complexity classes)",
+    "bibliography: the book lists differ (English adds Hillier and Lieberman and Koletsos and Stogiannis, and lacks Kleinberg and Tardos; the slides link differs)"
+  ]
+}

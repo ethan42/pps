@@ -1,0 +1,145 @@
+{
+  "code": "Κ23δ",
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D269/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο (φυσική παρουσία)",
+        "en": "Laboratory"
+      },
+      "hours": 36
+    },
+    {
+      "activity": {
+        "el": "Εξοικείωση με εργαλεία σχεδίασης",
+        "en": "Learning design tools"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Εκτέλεση Project (σε 3 φάσεις)",
+        "en": "Project execution (3 phases)"
+      },
+      "hours": 80
+    },
+    {
+      "activity": {
+        "el": "Μελέτη βιβλιογραφίας",
+        "en": "Literature study"
+      },
+      "hours": 15
+    },
+    {
+      "activity": {
+        "el": "Τελική Απαλλακτική Εργασία",
+        "en": "Independent Study"
+      },
+      "hours": 20
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Επίδοση Εργαστηρίου (3 ορόσημα και τεχνική αναφορά)",
+        "en": "Lab Performance (3 milestones and final report)"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Τελική εργασία - (παρουσίαση και τεχνική αναφορά)",
+        "en": "Term paper - presentation and report"
+      },
+      "count": 1,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Τα Ενσωματωμένα Συστήματα (ΕΣ) είναι \"συστήματα του κόσμου\" όπου συναντώνται και ολοκληρώνονται σε ένα αποδοτικό σύστημα ειδικού σκοπού με τον βέλτιστο τρόπο επεξεργαστές, αισθητήρες, περιφερειακά και λογισμικό. Το μάθημα καλύπτει τη συσχεδίαση Υλικού / Λογισμικού για αποδοτικά ΕΣ ως προς τη θεωρία αλλά και την εφαρμογή της στο εργαστήριο με τη χρήση κάρτας FPGA με ενσωματωμένο επεξεργαστή. Καλύπτει: Τεχνολογίες υλοποίησης ΕΣ (μικροελεγκτές, FPGAs, υβριδικές). Πυρήνες πνευματικής ιδιοκτησίας (IP cores) και τρόπους διασύσνδεσής τους, Systems on Chip, Networks on Chip. Ενσωματωμένο λογισμικό, τεχνικές διαχείρισης πολλαπλών διεργασιών, πυρήνες λειτουργικών συστημάτων πραγματικού χρόνου. Ιεραρχική σχεδίαση ενσωματωμένων συστημάτων με χρήση γλωσσών περιγραφής υλικού (VHDL). Τεχνικές αποδοτικής σύνθεσης υλικού, εργαλεία σύνθεσης. Τεχνικές ελαχιστοποίησης της κατανάλωσης ενέργειας. Σχεδίαση ενσωματωμένων συστημάτων που συνδυάζουν επεξεργαστές γενικού και ειδικού σκοπού στο ίδιο ολοκληρωμένο κύκλωμα (Multiprocessor Systems on Chip). Μοντελοποίηση και προσομοίωση ΕΣ. Παραδείγματα σχεδίασης ΕΣ για εφαρμογές στις τηλεπικοινωνίες, τη ψηφιακή επεξεργασία σημάτων και εικόνων, τη ρομποτική. Ασύρματα δίκτυα αισθητήρων, δικτυωμένα ΕΣ, Διαδίκτυο των Πραγμάτων (Internet of Things). Υπολογιστικά ΕΣ για τεχνητή νοημοσύνη. Στο Εργαστήριο: Σταδιακή σχεδίαση με χρήση VHDL και υλοποίηση σε FPGA προγραμματιζόμενου πολυεπεξεργαστικού ενσωματωμένου συστήματος σε ψηφίδα (System on Chip)."
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο), Στο εργαστήριο (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Τεχνικά Εγχειρίδια/Έγγραφα, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργαστήρια και Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου"
+    ],
+    "teaching": [
+      "Η Θεωρία παρουσιάζεται με προβολή διαφανειών και ανάλυση/συζήτηση σχετικής βιβλιογραφίας. Το Εργαστήριο οργανώνεται σε τρία στάδια-ορόσημα (milestones)) ώστε να ελέγχεται η σταδιακή πρόοδος όσο αναπτύσσεται το ΕΣ που \"χτίζεται\" βήμα-βήμα (αρχικά με προσομοίωση και κατόπιν με σύνθεση υλικού ανάπτυξη λογισμικού και υλοποίηση σε κάρτα FPGA). Οι φοιτητές/φοιτήτριες ασκούνται στο εργαστήριο ατομικά. Τους παρέχονται λεπτομερείς οδηγίες και επιμέρους στοιχεία της υλοποίησης σε όλα τα στάδια της ανάπτυξης υλικού/λογισμικού. Δίδεται η δυνατότητα εκπόνησης εργασίας ερευνητικού τύπου αντί τελικού διαγωνίσματος Θεωρίας σε θέμα που επιλέγεται σε συνεργασία με τον διδάσκοντα/την διδάσκουσα."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές/φοιτήτριες αξιολογούνται στο τέλος κάθε ορόσημου του project με προφορική εξέταση κατόπιν επίδειξης των αποτελεσμάτων τους στο εργαστήριο. Οφείλουν να ολοκληρώσουν ένα ορόσημο και να εξεταστούν επιτυχώς για να προχωρήσουν στο επόμενο. Η τελική απαλλακτική εργασία παρουσιάζεται στη τάξη κατά την εξεταστική περίοδο και ολοκληρώνεται με την κατάθεση γραπτής τεχνικής αναφοράς. Η εργασία και το εργαστήριο αξιολογούνται με διαβαθμισμένα κριτήρια που ανακοινώνονται στους φοιτητές."
+    ],
+    "bibliography": [
+      "Βασικό σύγγραμμα (Εύδοξος): «Σχεδιασμός Κυκλωμάτων με VHDL», V. Pedroni, Επιμέλεια: Γ. Θεοδωρίδης, Εκδόσεις Κλειδάριθμος, ISBN: 978-960-461-118-8.",
+      "Επικουρίκό σύγγραμμα: Marwedel, Peter, Embedded System Design, Embedded Systems Foundations of Cyber-Physical Systems, 2nd Edition, ISBN: 978-94-007-0256-1",
+      "Βιβλιογραφια και λεπτομερείς Διαφάνειες του μαθήματος διαθέσιμες στο eclass."
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές/φοιτήτριες στα ενσωματωμένα συστήματα και να τους εκπαιδεύσει στην αποδοτική σχεδίασή τους (υλικό και λογισμικό) με χρήση αναπτυξιακής κάρτας FPGA και εργαλείων σύνθεσης στο εργαστήριο.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος και του εργαστηρίου ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Αναφέρει τα ιδιαίτερα χαρακτηριστικά των αρχιτεκτονικών ΕΣ, πως αυτά εξελίχθησαν, ποιές είναι οι σύγχρονες τάσεις της τεχνιολογίας και της έρευνας σε αυτό το πολύ δυναμικό κλάδο της Πληροφορικής",
+        "Αξιολογεί αρχιτεκτονικές ΕΣ ως προς τις επιδόσεις και την αποδοτικότητά τους σε ενέργεια και επιφάνεια και την καταλληλότητά τους για διαφορερικές εφαρμογές",
+        "Σχεδιάζει, αναπτύσσει, προσομοιώνει και υλοποιεί ενσωματωμένα Systems on Chips σε FPGAs",
+        "Σχεδιάζει και εκτελεί ενσωματωμένο λογισμικό, αξιολογεί και βελτιώνει τις επιδόσεις του.",
+        "Χρησιμοποιεί με ευχέρεια εργαλεία σχεδίασης υλικού και ανάπτυξης λογισμικού για ενσωματωμένα συστήματα.",
+        "Ενσωματώνει έτοιμους πηρύνες υλικού (IP cores) μνήμης, GPIO, DMA κ.α. πάνω σε κατάλληλους διαύλους/διεπαφές."
+      ]
+    ]
+  },
+  "en": {
+    "content": [
+      "Embedded Systems (ES) are \"systems of the real world\" where sensors, processors, memories, peripherals and software are tightly integrated into an efficient special purpose system interacting with its environment. This course focuses on the Hardware / Software co-design of Embedded Systems as well as on their implementation in the laboratory using an FPGA development card with reconfigurable logic and a built-in ARM microprocessor. The course covers: ES design and implementation technologies (Microcontrollers, FPGAs, Hybrid). Intellectual Property (IP) cores and their interconnection, Systems-on-Chip, Networks-on-Chip. Embedded software, multi-processing management techniques, real-time operating system kernels. Hierarchical design of embedded systems using hardware description languages (VHDL) and hardware synthesis, high-level synthesis tools. Low power design and energy minimization techniques. Design of computational embedded systems combining a general purpose and special purpose processors into the same integrated circuit (Multiprocessor Systems on Chip). Modeling and simulation of ES. Examples of embedded systems in telecommunications, low power digital signal/image processing, robotics. Distributed ES: Wireless Sensor Networks, Internet of Things. ESs for artificial intelligence and biomedical applications. In the Laboratory: Phased design using VHDL and embedded software development of a System-on-Chip built around an ARM microprocessor and implemented using an FPGA development board."
+    ],
+    "outcomes": [
+      "Introduce students to embedded systems and train them in their efficient design (hardware), development (software) and implementation (integration) using an FPGA development board and synthesis tools in the lab.",
+      "Upon successful completion of the course (theory and lab), a student will be able to:",
+      [
+        "Mention the distinguishing features of ES architectures, how they have evolved, where the technology and research are heading in this very dynamic field of computer science and engineering",
+        "Evaluate ES architectures in terms of their performance, energy and area efficiency and suitability for different applications",
+        "Design, develop, simulate, implement and test Embedded Systems-on-Chip for FPGAs",
+        "Design, develop, run and debug embedded software applications, evaluate and improve their performance",
+        "Use hardware/ software development workflows and tools for embedded systems design and implementation",
+        "Integrate available IP cores for memory, GPIO, DMA etc. using suitable on-chip busses/interfaces."
+      ]
+    ],
+    "delivery": "In Class (Face to Face), In the Lab (face to face)",
+    "technology": [
+      "Support the learning process through the e-class platform. Specifically it is used for: Course Description, Materials distribution, Technical User Guides, Announcements, Calendar, Assignment and Submission of Assignments, Questionnaires, External Links",
+      "E-mail communication"
+    ],
+    "bibliography": [
+      "Basic textbook «Σχεδιασμός Κυκλωμάτων με VHDL», V. Pedroni, Επιμέλεια: Γ. Θεοδωρίδης, Εκδόσεις Κλειδάριθμος, ISBN: 978-960-461-118-8.",
+      "Alternative textbook: Marwedel, Peter, Embedded System Design, Embedded Systems Foundations of Cyber-Physical Systems, 2nd Edition, ISBN: 978-94-007-0256-1",
+      "Also discussed literature articles and detailed lecture transparencies are provided on eclass"
+    ],
+    "teaching": [
+      "The theory is presented in class using slides and related articles from the literature. The laboratory project is organized into three stages (milestones) to check continuous student progress as an embedded system-on-chip is gradually designed and built in the lab, initially using simulation and then hardware synthesis, software development and implementation (integration) using an FPGA development board. Students are practicing in the laboratory individually. Detailed instructions and implementation tips are provided at all stages of the hardware / software co-design in the lab. For the theory part, students can instead of the final exam choose to perform an independent research study on a related subtopic that they choose jointly with the instructor and write/present a term paper."
+    ],
+    "assessment_notes": [
+      "Students are evaluated in the lab at the end of each milestone of the project by oral examination after demonstration of their results. They have to complete a milestone and be tested successfully to proceed on to the next one. The term research paper results are presented to the class during the examinations period and are also summarized in a required technical report. The work in the class and the lab is evaluated with graduated criteria communicated to the student"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K23%CE%B4-%CE%91%CE%BD%CE%AC%CF%80%CF%84%CF%85%CE%BE%CE%B7%20%CE%A5%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D-%CE%9B%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%B3%CE%B9%CE%B1%20%CE%95%CE%BD%CF%83%CF%89%CE%BC%CE%B1%CF%84%CF%89%CE%BC%CE%AD%CE%BD%CE%B1%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K23%CE%B4-HardwareSoftwareCodesingForEmbeddedSystems.pdf"
+  },
+  "notes": [
+    "assessment: the table has no final theory exam, although the teaching text says the research paper is an alternative to it",
+    "outcomes: the Greek text has typos (e.g. 'τεχνιολογίας', 'διαφορερικές', 'πηρύνες')",
+    "workload: the 20-hour row is the optional final research assignment in Greek but is labelled Independent Study in English"
+  ]
+}

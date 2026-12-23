@@ -1,0 +1,180 @@
+{
+  "code": "ΥΣ14",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D53/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εκπόνηση Ομαδικής Εργασίας (ανά άτομο)",
+        "en": "Project development (per person)"
+      },
+      "hours": 60
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για την εξοικείωση με τις τεχνολογίες που διδάσκονται",
+        "en": "Study for the familiarization with web app technologies"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για τη γραπτή εξέταση / Υλοποίηση πρόσθετων προηγμένων απαιτήσεων",
+        "en": "Study for the final written examination / Implementation of additional advanced requirements"
+      },
+      "hours": 18
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 20
+    },
+    {
+      "method": {
+        "el": "Εργασία",
+        "en": "Project"
+      },
+      "count": 1,
+      "percent": 80
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα εστιάζει στον σχεδιασμό και την ανάπτυξη σύγχρονων εφαρμογών διαδικτύου με έμφαση στις εφαρμογές παγκόσμιου ιστού. Παρουσιάζει την αρχιτεκτονική και την υποδομή του παγκόσμιου ιστού και την αρχιτεκτονική εφαρμογών πελάτη/εξυπηρετητή (client/server) με έμφαση στην αρχιτεκτονική των εφαρμογών παγκόσμιου ιστού πολλών στρωμάτων. Τα θέματα που καλύπτονται περιλαμβάνουν τις ακόλουθες γνωστικές περιοχές και τεχνολογίες: Λειτουργία εξυπηρετητών / περιηγητών ιστού (Web Server / Web Browser). Πρωτόκολλο HTTP. Γλώσσες HTML/CSS και Javascript/Typescript. Συστήματα διαχείρισης σχεσιακών βάσεων δεδομένων στο διαδίκτυο (MySQL). Συστήματα NoSQL βάσεων δεδομένων (MongoDB). Τεχνολογίες νωτιαίου άκρου (Backend): Servlets, Υπηρεσίες Ιστού RESTful, Αντικειμενοσχεσιακή απεικόνιση (Object-Relational Mapping), Δεξαμενές συνδέσεων (Connection pooling). Τεχνολογίες μετωπιαίου άκρου (Frontend): Javascript, Typescript, Angular. Πρότυπα αρχιτεκτονικής εφαρμογών παγκόσμιου ιστού (Model 1, Model-View-Controller). Ασφάλεια στον παγκόσμιο ιστό (SSL/TLS και JSON Web Token). Εργασία σχεδιασμού και ανάπτυξης ολοκληρωμένης εφαρμογής παγκόσμιου ιστού και υποσυστήματος συστάσεων (recommender system)."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει τη λειτουργία των εξυπηρετητών και των περιηγητών ιστού και του πρωτοκόλλου HTTP",
+        "περιγράφει την αρχιτεκτονική και τη λειτουργία των εφαρμογών διαδικτύου πολλών στρωμάτων με έμφαση στις εφαρμογές παγκόσμιου ιστού",
+        "εγκαθιστά και χειρίζεται εξυπηρετητές παγκόσμιου ιστού (Apache Tomcat / TomEE) και συστήματα διαχείρισης σχεσιακών βάσεων δεδομένων στο διαδίκτυο (MySQL)",
+        "σχεδιάζει και αναπτύσσει ιστοσελίδες και συστατικά λογισμικού μετωπιαίου άκρου με τις γλώσσες HTML5, CSS, Javascript και Angular, τις οποίες θα έχει κατανοήσει",
+        "σχεδιάζει και αναπτύσσει συστατικά λογισμικού νωτιαίου άκρου (Servlets, Υπηρεσίες Ιστού RESTful, συστατικά αντικειμενοσχεσιακής απεικόνισης) με τη γλώσσα Java, την οποία θα έχει κατανοήσει",
+        "σχεδιάσει και αναπτύσσει εφαρμογές παγκόσμιου ιστού χρησιμοποιώντας τεχνολογίες νωτιαίου και μετωπιαίου άκρου",
+        "εξηγεί αλγορίθμους συστάσεων",
+        "χρησιμοποιεί τους αλγορίθμους συστάσεων και τα δεδομένα που συλλέγουν οι εφαρμογές παγκόσμιου ιστού για την ανάπτυξη υποσυστήματος εξατομικευμένων συστάσεων"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Δημιουργικότητα",
+      "Σχεδιασμός και διαχείριση έργων"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ομάδες χρηστών, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργασίες, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Χρήση ολοκληρωμένων περιβαλλόντων ανάπτυξης λογισμικού (IntelliJIdea / MySQL Workbench)"
+    ],
+    "teaching": [
+      "Πραγματοποιούνται διαλέξεις για την παρουσίαση της θεωρίας κατά τις οποίες χρησιμοποιούνται διαφάνειες. Τα προγραμματιστικά περιβάλλοντα, η χρήση των γλωσσών προγραμματισμού και των τεχνολογιών παγκόσμιου ιστού παρουσιάζονται σε εργαστήρια επίδειξης. Πραγματοποιούνται φροντιστήρια για την επίλυση αποριών και τεχνικών ζητημάτων που σχετίζονται με την ανάπτυξη των εφαρμογών. Πραγματοποιείται εργαστήριο για την εκμάθηση της χρήσης των περιβαλλόντων ανάπτυξης λογισμικού. Δίδεται εργασία σχεδίασης και ανάπτυξης εφαρμογής παγκόσμιου ιστού με υποσύστημα παροχής εξατομικευμένων συστάσεων σε ομάδες 2-3 ατόμων. Υποστήριξη εργασίας και επίλυση αποριών επί των τεχνολογιών με συζητήσεις στο eclass."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και τελική εργασία. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ η εργασία το προγραμματιστικό. Η εργασία εξετάζεται προφορικά και αξιολογείται βάσει διαβαθμισμένων κριτηρίων. Δίδεται η δυνατότητα ανάλυσης της αξιολόγησης της εργασίας και της γραπτής εξέτασης και αναβαθμολόγησης σε περίπτωση σφάλματος. Δίδεται η δυνατότητα απαλλαγής από τη γραπτή εξέταση με την υλοποίηση πρόσθετων προηγμένων απαιτήσεων στην προγραμματιστική εργασία."
+    ],
+    "bibliography": [
+      "R. Connoly, R. Hoar, Προγραμματισμός για το Web, Μ. Γκιούρδας, 2023.",
+      "H.M. Deitel, P.J. Deitel, JAVA Προγραμματισμός, 10η Έκδοση, Εκδόσεις Μ. Γκιούρδας, 2015.",
+      "Μ. Σαλαμπάσης, Εισαγωγή στον Προγραμματισμό Διαδικτυακών Εφαρμογών, Εκδόσεις Ρινοκέρος, 2023.",
+      "L. Shklar, R. Rosen, Web Application Architecture: Principles, Protocols and Practices, 2nd Edition, Wiley, 2009.",
+      "N.S. Williams, Professional Java for Web Applications, Wrox, 2014.",
+      "Διαδικτυακός οδηγός Angular (https://angular.io/guide)",
+      "Adam Freeman, Pro Angular 6, APress, 2018 (διαδικτυακό βιβλίο μέσω HEAL-link)",
+      "Διαφάνειες για το σύνολο των τεχνολογιών που διδάσκονται."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course focuses on the design and development of internet applications with emphasis on web applications. The course presents the architecture and the infrastructure of the World Wide Web as well as the architecture of client/server applications with emphasis on the architecture of multi-tier web applications. The covered topics include the following knowledge areas and technologies: Functionality of Web servers and browsers. HTTP protocol. HTML5/CSS languages. Javascript/Typescript languages. Relational Database Management Systems with internet access (MySQL) NoSQL database systems (MongoDB). Backend technologies: Servlets, RESTful Web Services, Object-relational mapping software frameworks, Connection Pooling. Frontend technologies: Javascript, Angular 5. Web Architectural Models (Model 1, Model-View Controller). Web Security (SSL/TLS, JSON Web Token). Programming Project: Design and Development of a complete Web Application including a subsystem for the provision of personalized recommendations."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe the functionality of web servers, web browsers and of the HTTP protocol.",
+        "Describe the architecture and functionality of multi-tier internet applications with emphasis on web applications.",
+        "Install and manage web servers (Apache Tomcat / TomEE) and RDBMS systems (MySQL).",
+        "Program backend software components (Servlets, RESTful Web Services, Object-relational mapping components) with the Java programming language.",
+        "Program web pages and frontend software components with HTML5, CSS, Javascript and Angular 5 languages.",
+        "Design and develop web applications through the use of backend and frontend technologies.",
+        "Utilize the data collected by web applications to develop a subsystem of personalized recommendations."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Course description, Material Provision, Announcements, Calendar, Student Teams, Assignments, Discussion forum, External links)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Utilization of Integrated Development Environments (IntelliJIdea / Eclipse / Netbeans / MySQL Workbench)."
+    ],
+    "teaching": [
+      "Theory is presented in lectures through pdf / powerpoint presentations. IDEs, programming languages and web technologies are presented in laboratory demonstrations. Tutorials are organized for the resolution of technical issues around the development of web applications and for responding to student questions. A project for the design and development of a web application including a recommender subsystem is assigned to student teams of 2-3 members. Support is provided for the implementation of the programming project through the discussion forum of the eclass platform."
+    ],
+    "assessment_notes": [
+      "Students are evaluated through a written examination and a programming project. Knowledge of the theoretical aspects of the course is assessed by the written examination. The programming aspects of the course are assessed through the programming project on the basis of graded criteria. Students are given the opportunity to request an analysis of their evaluation regarding both the written examination and the programming project. The evaluation is corrected in case of an error. Also, students have the possibility to be exempted from the written examination by implementing additional advanced requirements in the programming project."
+    ],
+    "bibliography": [
+      "R. Connoly, R. Hoar, Web Programming, Μ. Γκιούρδας, 2015.",
+      "H.M. Deitel, P.J. Deitel, JAVA Programming, 10th edition, Εκδόσεις Μ. Γκιούρδας, 2015.",
+      "L. Shklar, R. Rosen, Web Application Architecture: Principles, Protocols and Practices, 2nd Edition, Wiley, 2009.",
+      "N.S. Williams, Professional Java for Web Applications, Wrox, 2014.",
+      "Angular Development guise (https://angular.io/guide)",
+      "Powerpoint / pdf presentations are provided for all the technologies taught in the course."
+    ],
+    "skills": [
+      "Decision-making",
+      "Working independently",
+      "Team work",
+      "Creativity",
+      "Project planning and management"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A314-%CE%A4%CE%B5%CF%87%CE%BD%CE%BF%CE%BB%CE%BF%CE%B3%CE%AF%CE%B5%CF%82%20%CE%95%CF%86%CE%B1%CF%81%CE%BC%CE%BF%CE%B3%CF%8E%CE%BD%20%CE%94%CE%B9%CE%B1%CE%B4%CE%B9%CE%BA%CF%84%CF%8D%CE%BF%CF%85.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A314-InternetApplicationTechnologies.pdf"
+  },
+  "notes": [
+    "en: skills translated"
+  ],
+  "differences": [
+    "assessment: the number of projects is 1 in Greek, 2 in English",
+    "bibliography: the Salampasis and Freeman books are missing from the English PDF, and the Connolly and Hoar year is 2023 in Greek, 2015 in English",
+    "technology: the English PDF also lists Eclipse and Netbeans"
+  ]
+}

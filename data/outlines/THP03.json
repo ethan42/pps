@@ -1,0 +1,174 @@
+{
+  "code": "ΘΠ03",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D16/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ατομικές Εργασίες εξάσκησης",
+        "en": "Individual Assignments"
+      },
+      "hours": 50
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 48
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "method": {
+        "el": "Εργασίες",
+        "en": "Individual Assignments"
+      },
+      "count": 3,
+      "percent": 20
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει την ανάπτυξη και μελέτη αριθμητικών αλγορίθμων για υπολογισμούς Πινάκων. Οι υπολογισμοί Πινάκων αποτελούν τον βασικό πυρήνα των προβλημάτων στην Υπολογιστική Επιστήμη και την Τεχνολογία. Πιο συγκεκριμένα η δομή και τα θέματα της ύλης που καλύπτονται είναι τα ακόλουθα:",
+      [
+        "Ανάλυση Σφάλματος στους Αριθμητικούς Υπολογισμούς.",
+        "Αριθμητική Επίλυση Γραμμικών Συστημάτων. Άμεσες (Απαλοιφή Gauss, Gauss-Jordan, LU) και επαναληπτικές μέθοδοι (SOR, SSOR, PSD, Ημι-Επαναληπτικές και Συζυγών Διευθύνσεων).",
+        "Αριθμητικός Υπολογισμός Ιδιοτιμών και Ιδιοδιανυσμάτων (Jacobi, Givens, LR, QR, και Householder).",
+        "Πρόβλημα Ελαχίστων Τετραγώνων.",
+        "Αριθμητική Επίλυση Πολυωνυμικών Εξισώσεων (Bernoulli, Quotient-Difference, Muller, Steffensen, Graeffe’s και Bairstow) και Μη Γραμμικά Συστήματα (Newton και Newton-SOR).",
+        "Εισαγωγή στην Αριθμητική Επίλυση Μερικών Διαφορικών Εξισώσεων."
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Αναπτύσσει και υλοποιεί αριθμητικούς αλγορίθμους για την επίλυση επιστημονικών προβλημάτων.",
+        "Αξιολογεί και συγκρίνει την επίδοση αριθμητικών αλγορίθμων.",
+        "Αναπτύσσει και υλοποιεί επιστημονικό λογισμικό για την προσομοίωση προβλημάτων του φυσικού μας κόσμου σε MatLab/C.",
+        "Αξιολογεί τα αποτελέσματα της εκτέλεσης του προγράμματος MatLab/C που υλοποιεί με βάση τη θεωρία."
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού, Διαφάνειες, Ανακοινώσειςν, Μηνύματα, Ανάθεση/Κατάθεση εργασιών, Συζητήσεις για κάθε εργασία.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων http://opencources.uoa.gr/courses/D34/"
+    ],
+    "teaching": [
+      "Η διδασκαλία στηρίζεται στις διαλέξεις. Κατά τη διάρκεια των διαλέξεων επιλύονται και ασκήσεις για την πλήρη κατανόηση της θεωρίας. Οι διαλέξεις του προηγούμενου ακαδημαϊκού έτους είναι βιντεοσκοπημένες (βλ. Σύνδεσμοι). Η Θεωρία και το φροντιστήριο παρουσιάζονται με προβολή διαφανειών. Δίνονται τρείς (3) ατομικές Εργασίες (σχεδιασμός, ανάπτυξη και αξιολόγηση αλγορίθμων (υλοποίηση σε C ή\\και MatLab). Δίνεται η δυνατότητα συζητήσεων στο eclass ή στις ώρες γραφείου."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με μία τελική γραπτή εξέταση καθώς και με τις Εργασίες. Στην Γραπτή Εξέταση τα θέματα είναι ανάπτυξης.",
+      "Η Γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ οι Εργασίες το προγραμματιστικό. Οι εργασίες αξιολογούνται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές. Δίνεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Gene H. Golub, Charles F. Van Loan, ΘΕΩΡΙΑ ΚΑΙ ΥΠΟΛΟΓΙΣΜΟΙ ΜΗΤΡΩΩΝ, Επιστ. Επιμ. Γ. Εμίρης (Κωδ. Βιβλίου στον Εύδοξο: 50657620)",
+      "Ν. Μισυρλής, Εισαγωγή στην Αριθμητική Ανάλυση: Μια αλγοριθμική προσέγγιση, Εκδοτική ΕΚΠΑ, Αθήνα, 2017. (Κωδ. Βιβλίου στον Εύδοξο: 112696081)"
+    ],
+    "journals": [
+      "SIAM Journal of Numerical Analysis",
+      "Linear Algebra and its Applications, Elsevier"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course covers the design and analysis of numerical algorithms for Matrix computations. Matrix computations consist the core of problems in the Computational Science and Technology. In particular the syllabus of the course is the following",
+      [
+        "Error analysis for numerical computations.",
+        "Numerical solution of linear systems. Direct (Gaussian Elimination, Gauss-Jordan, LU Decomposition) and Iterative methods (SOR, SSOR, PSD, Semi-Iterative and Conjugate Gradient).",
+        "Numerical computation of Eigenvalues and Eigenvectors (Jacobi, Givens, LR, QR and Householder)",
+        "Least Squares Problem.",
+        "Numerical solution of Polynomial equations (Bernoulli, Quotient-Difference, Muller, Steffensen, Graffe’s and Bairstow) and Non Linear systems of equations (Newton and Newton-SOR).",
+        "Introduction to the numerical solution of Partial Differential equations."
+      ]
+    ],
+    "outcomes": [
+      "To introduce students to the development and implementation of numerical algorithms for the solution of scientific problems.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Develop and implement numerical algorithms for the solution of scientific problems",
+        "Evaluate and compare the efficiency of the numerical algorithms",
+        "Design and implement scientific software for the simulation of physical phenomena",
+        "Implement numerical algorithms in MatLab/C"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform. In particular, slide presentation of course and laboratory lectures, Discussions, Announcements, Task assignments and submissions, Student groups, Laboratory assignments, External Links of electronic books, notes, chapters, lectures, international Laboratories and Job announcements.",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "teaching": [
+      "The theory and the tutorials are presented by slides. Students are required to submit 4 individual assignments (design, development and evaluation of algorithms implemented in C and or MatLab. The students have the possibility of taking advice through discussions in eclass or during office hours."
+    ],
+    "bibliography": [
+      "Gene H. Golub, Charles F. Van Loan, Theory and Matrix Computations, John Hopkins University Press, 2015 (translated in greek, Publ. ).",
+      "Nikolaos Missirlis, Numerical Analysis: An algorithmic approach, Publication by National and Kapodistrian University of Athens, 2017. https://service.eudoxus.gr/search/#s/%CE%91%CF%81%CE%B9%CE%B8%CE%BC%CE%B7%CF%84%CE%B9%CE%BA%CE%AE%20%CE%91%CE%BD%CE%AC%CE%BB%CF%85%CF%83%CE%B7/0"
+    ],
+    "skills": [
+      "Decision-making",
+      "Working independently",
+      "Teamwork",
+      "Respect for diversity and multiculturalism",
+      "Exercising criticism and self-criticism",
+      "Creativity"
+    ],
+    "journals": [
+      "SIAM Journal of Numerical Analysis",
+      "Linear Algebra and its Applications, Elsevier"
+    ],
+    "assessment_notes": [
+      "The students are required to submit 4 individual assignments and take the final exam. The final exam is a problem solving type and covers the theoretical part of the course while the individual assignments require implementation of algorithms and cover the programming part. Students are eligible to access their written exam paper as well as their assignments and make comments on the evaluation."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A003-%CE%95%CF%80%CE%B9%CF%83%CF%84%CE%B7%CE%BC%CE%BF%CE%BD%CE%B9%CE%BA%CE%BF%CE%AF%20%CE%A5%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CE%BF%CE%AF.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A003-ScientificComputing.pdf"
+  },
+  "notes": [
+    "en: skills and journals translated"
+  ],
+  "differences": [
+    "assessment: 3 assignments in Greek, 4 in English (20% in both)",
+    "prerequisites: recommended course is K15 Numerical Analysis in Greek, K03 Linear Algebra in English"
+  ]
+}

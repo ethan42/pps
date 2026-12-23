@@ -1,0 +1,158 @@
+{
+  "code": "ΥΣ16α",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI610/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργασίες",
+        "en": "Assignments"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 18
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 40
+    },
+    {
+      "method": {
+        "el": "Εργασίες",
+        "en": "Assignments"
+      },
+      "count": 2,
+      "percent": 60
+    }
+  ],
+  "el": {
+    "content": [
+      "Ο σκοπός αυτού του μαθήματος είναι να εξετάσει τα βασικά συστατικά των σύγχρονων υπολογιστικών συστημάτων μεγάλης κλίμακας, με ιδιαίτερη έμφαση στα μεγάλα κέντρα δεδομένων (warehouse scale computers, data centers): εφαρμογές, προγραμματιστικά μοντέλα, λογισμικό (γενικές αρχές εικονικοποίησης, cloud computing, serverless computing, παρακολούθηση και διαχείριση πόρων), υλικό (επεξεργαστές, επιταχυντές, αρχιτεκτονικές συγκεκριμένου τομέα, δίκτυα επικοινωνίας, αποθήκευση), κατασκευή, παροχή ενέργειας, και ψύξη, επίδοση και ενεργειακή αποδοτικότητα, μοντελοποίηση, αξιοπιστία, αστοχίες, διόρθωση και ασφάλεια. Ιδιαίτερη έμφαση δίνεται τόσο στο λογισμικό, όσο και στο υλικό, αλλά και στη διασύνδεση τους."
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές και τις φοιτήτριες στα υπολογιστικά συστήματα μεγάλης κλίμακας, στα οποία εκτελούνται πληθώρα εφαρμογών που χρησιμοποιούμε ευρέως καθημερινά.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει τη γενική αρχιτεκτονική των σύγχρονων υπολογιστικών συστημάτων μεγάλης κλίμακας, τα κύρια συστατικά κομμάτια, καθώς και τη διασύνδεσή τους",
+        "περιγράφει τη βασική ιδέα και τις λεπτομέρειες υλοποίησης συστατικών του υλικού, του λογισμικού και του προγραμματιστικού μοντέλου",
+        "περιγράφει τις προκλήσεις που προκύπτουν σε σύγχρονα υπολογιστικά συστήματα, δίνοντας ιδιαίτερη έμφαση στους τομείς της επίδοσης, της διαχείρισης πόρων, της κατανάλωσης ενέργειας, της αξιοπιστίας και της ασφάλειας",
+        "αναλύει και να βελτιώνει την απόδοση υπολογιστικών συστημάτων υπό το πρίσμα διαφορετικών μέτρων",
+        "αναλύει, συνοψίζει και να εξηγεί σχετικές επιστημονικές δημοσιεύσεις"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο) με χρήση διαφανειών και πίνακα για τη θεωρία και τα παραδείγματα και τις ασκήσεις του μαθήματος.",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (χρησιμοποιούνται όλα τα εργαλεία που παρέχει η πλατφόρμα: Ανακοινώσεις, Εγγραφα, Ερωτηματολόγια, Εργασίες, Ομάδες Χρηστών, κλπ).",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Ζωντανή μετάδοση διαλέξεων.",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων."
+    ],
+    "bibliography": [
+      "Η διδασκαλία του μαθήματος βασίζεται στο βιβλίο «Αρχιτεκτονική Υπολογιστών: Μια Ποσοτική Προσέγγιση», των D.A. Patterson, και J.L. Hennessy, (μετάφραση και επιστημονική επιμέλεια στα ελληνικά: Δ.Γκιζόπουλος), Εκδόσεις Κλειδάριθμος, 2020. (τίτλος πρωτοτύπου: “Computer Architecture: A Quantitative Approach”, 6th Edition. Elsevier/Morgan Kaufmann).",
+      "Επίσης, χρησιμοποιείται υλικό από το βιβλίο \"The Datacenter as a Computer: Designing Warehouse-Scale Machines\", 3rd Edition. Synthesis Lectures on Computer Architecture. L. A. Barroso, U. Hölzle, P. Ranganathan. October 2018. https://www.morganclaypool.com/doi/10.2200/S00874ED3V01Y201809CAC046",
+      "Ακόμα, χρησιμοποιούνται εργασίες που έχουν δημοσιευθεί πρόσφατα σε κορυφαία συνέδρια αρχιτεκτονικής, μικροαρχιτεκτονικής και υπολογιστικών συστημάτων. Τέλος, δίνονται σημειώσεις και διαφάνειες από τους διδάσκοντες."
+    ],
+    "journals": [
+      "ACM/IEEE International Symposium on Computer Architecture",
+      "ACM/IEEE International Symposium on Microarchitecture",
+      "IEEE International Symposium on High Performance Computer Architecture",
+      "ACM International Conference on Architectural Support for Programming Languages and Operating Systems",
+      "USENIX Symposium on Operating Systems Design and Implementation",
+      "USENIX Annual Technical Conference",
+      "ACM Symposium on Operating Systems Principles",
+      "ACM European Conference on Computer Systems",
+      "ACM Symposium on Cloud Computing",
+      "ACM/IFIP International Middleware Conference",
+      "USENIX Symposium on Networked Systems Design and Implementation"
+    ]
+  },
+  "en": {
+    "content": [
+      "The aim of this course is to examine the basic components of modern large-scale computing systems, with particular emphasis on large data centres (warehouse scale computers, data centers): applications, programming models, software (general principles of virtualisation, cloud computing, serverless computing, resource monitoring and management), hardware (processors, accelerators, domain-specific architectures, communication networks, storage), construction, power supply and cooling, performance and energy efficiency, modelling, reliability, failures, repair and security. Particular emphasis is given both to software and to hardware, as well as to the interface between them."
+    ],
+    "outcomes": [
+      "To introduce students to large-scale computing systems, on which a multitude of applications that we use widely every day are executed.",
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "describe the general architecture of modern large-scale computing systems, the main components and their interconnection",
+        "describe the basic idea and the implementation details of components of the hardware, the software and the programming model",
+        "describe the challenges that arise in modern computing systems, with particular emphasis on the areas of performance, resource management, energy consumption, reliability and security",
+        "analyse and improve the performance of computing systems from the perspective of different metrics",
+        "analyse, summarise and explain related scientific publications"
+      ]
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Decision-making",
+      "Autonomous work",
+      "Production of new research ideas",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "delivery": "In class (face to face), using slides and the board for the theory, examples and exercises of the course.",
+    "technology": [
+      "Support of the learning process through the e-class platform (all tools provided by the platform are used: announcements, documents, questionnaires, assignments, user groups, etc.).",
+      "Communication by email.",
+      "Live streaming of lectures.",
+      "Access to recorded lectures."
+    ],
+    "bibliography": [
+      "The teaching of the course is based on the book «Αρχιτεκτονική Υπολογιστών: Μια Ποσοτική Προσέγγιση», by D.A. Patterson and J.L. Hennessy (Greek translation and scientific editing: Δ.Γκιζόπουλος), Εκδόσεις Κλειδάριθμος, 2020. (original title: “Computer Architecture: A Quantitative Approach”, 6th Edition. Elsevier/Morgan Kaufmann).",
+      "Material is also used from the book \"The Datacenter as a Computer: Designing Warehouse-Scale Machines\", 3rd Edition. Synthesis Lectures on Computer Architecture. L. A. Barroso, U. Hölzle, P. Ranganathan. October 2018. https://www.morganclaypool.com/doi/10.2200/S00874ED3V01Y201809CAC046",
+      "In addition, papers recently published at top conferences on architecture, microarchitecture and computing systems are used. Finally, notes and slides are provided by the instructors."
+    ],
+    "journals": [
+      "ACM/IEEE International Symposium on Computer Architecture",
+      "ACM/IEEE International Symposium on Microarchitecture",
+      "IEEE International Symposium on High Performance Computer Architecture",
+      "ACM International Conference on Architectural Support for Programming Languages and Operating Systems",
+      "USENIX Symposium on Operating Systems Design and Implementation",
+      "USENIX Annual Technical Conference",
+      "ACM Symposium on Operating Systems Principles",
+      "ACM European Conference on Computer Systems",
+      "ACM Symposium on Cloud Computing",
+      "ACM/IFIP International Middleware Conference",
+      "USENIX Symposium on Networked Systems Design and Implementation"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A316%CE%B1-%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CE%AC%20%CE%98%CE%AD%CE%BC%CE%B1%CF%84%CE%B1%20%CE%A5%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CF%8E%CE%BD%20%CE%A3%CF%85%CF%83%CF%84%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD%20%CE%9A%CE%B1%CE%B9%20%CE%95%CF%86%CE%B1%CF%81%CE%BC%CE%BF%CE%B3%CF%8E%CE%BD%20%CE%A5%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CE%AC%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1%20%CE%9C%CE%B5%CE%B3%CE%AC%CE%BB%CE%B7%CF%82%20%CE%9A%CE%BB%CE%AF%CE%BC%CE%B1%CE%BA%CE%B1%CF%82.pdf"
+  }
+}

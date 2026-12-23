@@ -1,0 +1,207 @@
+{
+  "code": "ΥΣ21",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI458/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Δραστηριότητες εργαστηρίου (εκπόνηση/ολοκλήρωση/υποβολή)",
+        "en": "Completion of lab activities"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Δραστηριότητα παρακολούθησης διδασκαλίας και σχολιασμός",
+        "en": "Observation and commentary on microteaching"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Μελέτη",
+        "en": "Study"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Σχεδιασμός μικροδιδασκαλίας σε δύο φάσεις, υλοποίηση, αυτό-αξιολόγηση, αναστοχασμός, ομότιμη αξιολόγηση",
+        "en": "Personal assignment (design of microteaching in 2 phases, performance, self-assessment, reflection)"
+      },
+      "hours": 68
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Δραστηριότητες",
+        "en": "Activities"
+      },
+      "count": 9,
+      "percent": 10
+    },
+    {
+      "method": {
+        "el": "Παρακολούθηση διδασκαλίας",
+        "en": "Observation of teaching"
+      },
+      "count": 1,
+      "percent": 20
+    },
+    {
+      "method": {
+        "el": "Εργασία",
+        "en": "Assignment"
+      },
+      "count": 1,
+      "percent": 70
+    }
+  ],
+  "el": {
+    "content": [
+      "Ο υποψήφιος εκπαιδευτικός, εκτός από δεξιότητες στον μαθησιακό σχεδιασμό, είναι σημαντικό να γνωρίζει τα χαρακτηριστικά και τις συνιστώσες της σχολικής τάξης και της σχολικής κοινότητας γενικότερα και να αναπτύξει δεξιότητες στην υλοποίηση διδασκαλίας. Στο πλαίσιο του μαθήματος εξετάζονται σχετικά θέματα όπως: Οι εκπαιδευτικοί και το έργο τους, Οργάνωση και διοίκηση της σχολικής τάξης, Η σχολική τάξη ως κοινότητα ενδιαφέροντος, Οργάνωση και λειτουργία των σχολικών μονάδων, Οργάνωση - Σχεδιασμός της διδασκαλίας, Διαπροσωπικές σχέσεις στην τάξη και διαχείριση τάξης, Η αξιολόγηση στην εκπαίδευση, Η καλλιέργεια της κριτικής και δημιουργικής σκέψης, Πλαίσιο σχεδιασμού και εφαρμογής μικροδιδασκαλίας, Υλοποίηση μικροδιδασκαλίας, Παρατήρηση, ανάλυση και αξιολόγηση της μικροδιδασκαλίας και διδασκαλίας σε πραγματικές συνθήκες τάξης."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "αναφέρει θέματα σχετικά με τη λειτουργία και τη διοίκηση του σχολείου",
+        "εξηγεί και να αποδέχεται τους παράγοντες που συμβάλλουν στην ανάπτυξη θετικού κλίματος στην τάξη",
+        "ονοματίζει και να εφαρμόζει τεχνικές για την ανάπτυξη της δημιουργικότητας",
+        "περιγράφει μοντέλα και μορφές αξιολόγησης στην εκπαίδευση",
+        "προσδιορίζει τρόπους για την επαγγελματική εξέλιξη του εκπαιδευτικού",
+        "ορίζει την έννοια και να αναφέρει τις αρχές της μικροδιδασκαλίας",
+        "δομεί, σχεδιάζει και πραγματοποιεί μία μικροδιδασκαλία",
+        "εφαρμόζει διδακτικές δεξιότητες",
+        "αυτό-αξιολογεί τη μικροδιδασκαλία του και τη μικροδιδασκαλία ομοτίμων",
+        "υιοθετεί ή μη σχόλια ανατροφοδότησης σχετικά με τη μικροδιδασκαλία του και να αιτιολογεί τις προτεινόμενες αλλαγές",
+        "αξιολογεί και σχολιάζει στοιχεία μίας διδασκαλίας και να προτείνει βελτιώσεις/αλλαγές"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασίας, Συζητήσεις για εργασία και δραστηριότητες εργαστηρίου",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Προβολή μικροδιδασκαλίας ή σχετικής ταινίας"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, βίντεο και διδακτικές τεχνικές για βιωματική μάθηση και ενεργοποίηση των μαθητών και ανάδειξη των εμπειριών τους όπως καταιγισμός ιδεών, ερωτο-αποκρίσεις, συζήτηση καθώς και δραστηριότητες για εισαγωγή σε σχετικά θέματα.",
+      "Το εργαστηριακό μέρος λαμβάνει χώρα σε εργαστήριο όπου οι μαθητές εμπλέκονται σε τεχνικές παιχνιδιού ρόλων και μελέτες περίπτωσης για την αντιμετώπιση διαφόρων καταστάσεων στο σχολείο, παρακολουθούν και σχολιάζουν μικροδιδασκαλίες, χρησιμοποιούν υπολογιστικά εκπαιδευτικά εργαλεία/περιβάλλοντα για την καλλιέργεια της δημιουργικότητας. Επισκέπτονται δημόσιο σχολείο και παρακολουθούν 2 ώρες διδασκαλία σε πραγματικές συνθήκες, συμπληρώνουν φόρμα παρατήρησης. Οι φοιτητές σχεδιάζουν μία μικροδιδασκαλία σε 2 φάσεις: το αρχικό σχέδιο υποβάλεται και σχολιάζεται, γίνεται αναθεώρηση του σχεδιασμού και στη συνέχεια υλοποιείται η μικροδιδασκαλία. Η μικροδιδασκαλία βιντεοσκοπείται και τηρείται στον ηλεκτρονικό φάκελο του φοιτητή. Ο φοιτητής αυτό-αξιολογείται και αναστοχάζεται στην ανατροφοδότηση που λαμβάνει. Επίσης, αξιολογεί μικροδιδασκαλίες ομοτίμων."
+    ],
+    "assessment_notes": [
+      "Στο μάθημα ακολουθείται διαμορφωτική αξιολόγηση στις δραστηριότητες του εργαστηρίου και στην εργασία-μικροδιδασκαλία. Οι φοιτητές λαμβάνουν ατομικά ανατροφοδότηση για κάθε δραστηριότητα που εκπονούν και υποβάλουν μέσω του eclass. Στην εργασία οι φοιτητές λαμβάνουν γραπτή ανατροφοδότηση υπό τη μορφή κλίμακας διαβαθμισμένων κριτηρίων (rubric) με ενσωματωμένα σχόλια τόσο από τη διδάσκουσα όσο και από ομότιμους."
+    ],
+    "bibliography": [
+      "Καψάλης, Γ. Αχ. & Βρεττός, Γ. (2002). Μικροδιδασκαλία και άσκηση διδακτικών δεξιοτήτων. Αθήνα: Ατραπός.",
+      "Φλουρής Γ. (2000). Η αρχιτεκτονική της διδασκαλίας και η διαδικασία της μάθησης. Αθήνα: Εκδόσεις Γρηγόρη."
+    ],
+    "journals": [
+      "Journal of Science Teacher Education",
+      "Teaching and teacher education",
+      "European Journal of Teacher Education",
+      "Review of educational research",
+      "Journal of Computers in Education"
+    ]
+  },
+  "en": {
+    "content": [
+      "The prospective teacher, besides skills in learning design, it is important to know the features and the main components of the classroom and school community and to develop skills in teaching. In the framework of the course related issues are studied such as: Teachers and their role, organization and management of the classroom, the classroom as a community of interest, organization and operation of school, design of teaching, interpersonal relationships in the classroom, evaluation in education, the cultivation of critical thinking and creative thinking, design of microteaching, application of microteaching, observation, analysis and evaluation of microteaching"
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "describe issues related to school operation and management",
+        "explain and appreciate the factors that contribute to the development of a positive climate in the classroom",
+        "name and apply techniques to develop creativity in school",
+        "describe models and forms of evaluation in education",
+        "define and explain the principles of micoteaching",
+        "structure, design and perform a microteaching",
+        "apply teaching skills",
+        "self-assess her/his microteaching",
+        "adopt or ignore feedback comments concerning her/his microteaching and justify the proposed changes",
+        "evaluate and comment on specific parts of a teaching"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform: course description, provision of material, announcements, messages, assignment/submission of activities, provision of feedback, discussions concerning the activities/assignments",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Utilization of Specialized Software during labs"
+    ],
+    "teaching": [
+      "The theoretical part of the course is taking place in a typical classroom using slides, videos and teaching methods that promote students active involvement and the elicitation of their prior knowledge such as brainstorming, Q & A, discussion and activities to introduce them in the subject.",
+      "The practical part is taking place in a lab where dedicated software is used. The students are engaged in role-play techniques and case studies aiming to acquire knowledge to treat various conditions in school, attend and comment on microteachings, use computer-based educational tools /environments to cultivate creativity, peer review microteaching designs. Students implement their own microteaching in 2 phases: the initial design is presented and discussed in the whole classroom, revisions are made and then microteaching is taking place. The microteaching is recorded and kept in the student’s digital portfolio. The student self-assesses her/his microteaching and reflects upon the feedback s/he receives."
+    ],
+    "bibliography": [
+      "Καψάλης, Γ. Αχ. & Βρεττός, Γ. (2002). Μικροδιδασκαλία και άσκηση διδακτικών δεξιοτήτων. Αθήνα: Ατραπός.",
+      "Φλουρής Γ. (2000). Η αρχιτεκτονική της διδασκαλίας και η διαδικασία της μάθησης. Αθήνα: Εκδόσεις Γρηγόρη."
+    ],
+    "journals": [
+      "Journal of Science Teacher Education",
+      "Teaching and teacher education",
+      "European Journal of Teacher Education",
+      "Review of educational research",
+      "Journal of Computers in Education"
+    ],
+    "skills": [
+      "Decision-making",
+      "Working independently",
+      "Team work",
+      "Respect for difference and multiculturalism",
+      "Criticism and self-criticism",
+      "Creativity"
+    ],
+    "assessment_notes": [
+      "In the framework of the course formative and summative assessment is followed. For each lab activity, feedback is provided to each student. As feedback to the microteaching, they receive oral comments by all participants and dedicated form filled by the educator. The feedback is provided through eclass."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A321-%CE%A3%CF%87%CE%BF%CE%BB%CE%B9%CE%BA%CE%AE%20%CE%A4%CE%AC%CE%BE%CE%B7%20%CE%BA%CE%B1%CE%B9%20%CE%9C%CE%B9%CE%BA%CF%81%CE%BF%CE%B4%CE%B9%CE%B4%CE%B1%CF%83%CE%BA%CE%B1%CE%BB%CE%AF%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A321-SchoolClassroomAndMicroteaching.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "assessment: the Greek table gives 20% to teaching observation, which the prose does not mention"
+  ],
+  "differences": [
+    "assessment: activities 10% / teaching observation 20% / assignment 70% in Greek, activities 20% / microteaching 80% in English",
+    "workload: lab activities 10, study 10, microteaching design 68 hours in Greek; 18, 20 and 50 hours in English",
+    "outcomes: the Greek lists an outcome on professional development of teachers that the English omits",
+    "teaching: the Greek mentions a visit to a public school to observe 2 hours of teaching; the English does not",
+    "assessment: the Greek says written rubric feedback from the instructor and peers; the English says oral comments by participants and a form filled by the educator",
+    "technology: showing a microteaching or related film is only in Greek; specialized lab software only in English",
+    "journals: only in the Greek PDF"
+  ]
+}
