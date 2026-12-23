@@ -117,7 +117,7 @@
     "website_id": 212
   },
   {
-    "id": "chalikias",
+    "id": "chalikias-georgios",
     "name": {
       "el": "Χαλικιάς Γεώργιος",
       "en": "Chalikias Georgios"
@@ -130,7 +130,7 @@
     "website_id": 3329
   },
   {
-    "id": "cheliotis",
+    "id": "cheliotis-dimitris",
     "name": {
       "el": "Χελιώτης Δημήτρης",
       "en": "Cheliotis Dimitris"
@@ -481,7 +481,7 @@
     "website_id": 210
   },
   {
-    "id": "mandilara",
+    "id": "mandilara-aikaterini",
     "name": {
       "el": "Μανδηλαρά Αικατερίνη",
       "en": "Mandilara Aikaterini"
@@ -808,7 +808,7 @@
     "profile_url": null
   },
   {
-    "id": "tympas",
+    "id": "tympas-aristotle",
     "name": {
       "el": "Τύμπας Αριστοτέλης",
       "en": "Tympas Aristotle"

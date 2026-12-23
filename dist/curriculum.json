@@ -118,7 +118,7 @@
       "website_id": 212
     },
     {
-      "id": "chalikias",
+      "id": "chalikias-georgios",
       "name": {
         "el": "Χαλικιάς Γεώργιος",
         "en": "Chalikias Georgios"
@@ -131,7 +131,7 @@
       "website_id": 3329
     },
     {
-      "id": "cheliotis",
+      "id": "cheliotis-dimitris",
       "name": {
         "el": "Χελιώτης Δημήτρης",
         "en": "Cheliotis Dimitris"
@@ -482,7 +482,7 @@
       "website_id": 210
     },
     {
-      "id": "mandilara",
+      "id": "mandilara-aikaterini",
       "name": {
         "el": "Μανδηλαρά Αικατερίνη",
         "en": "Mandilara Aikaterini"
@@ -809,7 +809,7 @@
       "profile_url": null
     },
     {
-      "id": "tympas",
+      "id": "tympas-aristotle",
       "name": {
         "el": "Τύμπας Αριστοτέλης",
         "en": "Tympas Aristotle"
@@ -3202,7 +3202,7 @@
         8
       ],
       "direction": null,
-      "notes": "Annual course described in prose (guide pp. 90-91); code assigned for this dataset."
+      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted."
     },
     {
       "code": "ΠΑ2",
@@ -3222,7 +3222,7 @@
         8
       ],
       "direction": null,
-      "notes": "Annual course described in prose (guide pp. 90-91); code assigned for this dataset."
+      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted."
     },
     {
       "code": "ΠΕ1",
@@ -3242,7 +3242,7 @@
         8
       ],
       "direction": null,
-      "notes": "Annual course described in prose (guide pp. 90-91); code assigned for this dataset."
+      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted."
     },
     {
       "code": "ΠΕ2",
@@ -3262,7 +3262,7 @@
         8
       ],
       "direction": null,
-      "notes": "Annual course described in prose (guide pp. 90-91); code assigned for this dataset."
+      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted."
     },
     {
       "code": "ΨΧ140",
@@ -3665,7 +3665,8 @@
     {
       "code": "ΘΠ17",
       "title": {
-        "el": "Αλγόριθμοι Βιοπληροφορικής"
+        "el": "Αλγόριθμοι Βιοπληροφορικής",
+        "en": "Algorithms in Bioinformatics"
       },
       "category": "optional",
       "hours": {
@@ -4257,6 +4258,36 @@
       "instructors": [
         "Ε. Ατλιδάκης"
       ]
+    },
+    {
+      "code": "ΥΣ16δ",
+      "title": {
+        "el": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Τεχνολογίες Γνώσεων",
+        "en": "Special Topics on Computing Systems and Computer Science Applications: Knowledge Technologies"
+      },
+      "category": "optional",
+      "hours": {
+        "theory": 3,
+        "tutorial": 0,
+        "lab": 0
+      },
+      "ects": 4.0,
+      "semester": [
+        7
+      ],
+      "direction": null,
+      "prerequisites": [
+        {
+          "code": "Κ29",
+          "type": "required"
+        },
+        {
+          "code": "ΥΣ02",
+          "type": "required"
+        }
+      ],
+      "offered_this_year": false,
+      "notes": "Provisional code, formerly ΥΣ16β. The guide lists only the ΥΣ16 family."
     },
     {
       "code": "ΥΣ16γ",

@@ -1,7 +1,8 @@
 {
   "code": "ΘΠ17",
   "title": {
-    "el": "Αλγόριθμοι Βιοπληροφορικής"
+    "el": "Αλγόριθμοι Βιοπληροφορικής",
+    "en": "Algorithms in Bioinformatics"
   },
   "category": "optional",
   "hours": {
