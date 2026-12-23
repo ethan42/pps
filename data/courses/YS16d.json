@@ -1,0 +1,30 @@
+{
+  "code": "ΥΣ16δ",
+  "title": {
+    "el": "Ειδικά Θέματα Υπολογιστικών Συστημάτων και Εφαρμογών: Τεχνολογίες Γνώσεων",
+    "en": "Special Topics on Computing Systems and Computer Science Applications: Knowledge Technologies"
+  },
+  "category": "optional",
+  "hours": {
+    "theory": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "ects": 4.0,
+  "semester": [
+    7
+  ],
+  "direction": null,
+  "prerequisites": [
+    {
+      "code": "Κ29",
+      "type": "required"
+    },
+    {
+      "code": "ΥΣ02",
+      "type": "required"
+    }
+  ],
+  "offered_this_year": false,
+  "notes": "Provisional code, formerly ΥΣ16β. The guide lists only the ΥΣ16 family."
+}
