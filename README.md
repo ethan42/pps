@@ -15,12 +15,14 @@ schema/                     JSON Schema (Draft 2020-12), one per entity type
   program.schema.json
   specialization.schema.json
   people.schema.json
+  course_ids.schema.json
   outline.schema.json
 data/                       Source of truth — hand-editable JSON
   program.json              Academic year, institution, directions, graduation rules
   specializations/S1..S6.json
   courses/<CODE>.json       One file per course → clean, line-level diffs
   outlines/<CODE>.json      What each course teaches and how (the ΕΘΑΕΕ form)
+  course_ids.json           A permanent ID per course, with its older codes
   people.json               Teaching staff, each linked to a di.uoa.gr profile
 sources/2026-27/            What each source says today, unedited
   assignments.json          Division spreadsheets: who teaches what (no workloads)
@@ -87,9 +89,21 @@ python -m venv venv && ./venv/bin/pip install jsonschema
   (required vs recommended), `specialization_roles` (mandatory `Υ` / basic `Β`
   per specialization), `offered_this_year`, `instructors`.
 
-Course `code` is the natural key; prerequisites and specialization roles reference
-it. `validate.py` enforces uniqueness and referential integrity beyond what JSON
+Files refer to courses by `code`, which can change from year to year. `validate.py` enforces uniqueness and referential integrity beyond what JSON
 Schema alone can express.
+
+## Permanent course IDs
+
+Codes change, and an old one may go to another course: `ΥΣ16β` was Knowledge
+Technologies until 2025-26 and is Reliable Software Systems now. To keep records across
+years, use the `id` (`DIT-0001`), which never changes and is never reused.
+`data/course_ids.json` holds them, and the published files carry `id` and
+`previous_codes`.
+
+- **New code for a course:** rename its files, change `code` in its row, and add
+  the old code to `previous_codes` with its last year.
+- **New course:** add a row with the next free number.
+- **Dropped course:** set its `code` to `null`. Never delete a row.
 
 ## Course outlines
 

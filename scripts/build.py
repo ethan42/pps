@@ -38,6 +38,10 @@ def main() -> None:
         "specializations": [load(p) for p in sorted((DATA / "specializations").glob("*.json"))],
         "courses": [load(p) for p in sorted((DATA / "courses").glob("*.json"))],
     }
+    ids = {row["code"]: row for row in load(DATA / "course_ids.json")}
+    for i, course in enumerate(bundle["courses"]):
+        row = {key: value for key, value in ids[course["code"]].items() if key != "code"}
+        bundle["courses"][i] = {"id": row.pop("id"), **course, **row}
     DIST.mkdir(exist_ok=True)
     out = DIST / "curriculum.json"
     write(out, bundle)
