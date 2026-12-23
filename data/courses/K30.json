@@ -21,6 +21,7 @@
     }
   ],
   "specialization_roles": {
+    "S3": "basic",
     "S4": "mandatory"
   },
   "instructors": [

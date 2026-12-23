@@ -119,24 +119,29 @@
   {
     "id": "chalikias",
     "name": {
-      "el": "Χαλικιάς Γ."
+      "el": "Χαλικιάς Γεώργιος",
+      "en": "Chalikias Georgios"
     },
     "named_as": [
       "Γ. Χαλικιάς",
       "ΧΑΛΙΚΙΑΣ"
     ],
-    "profile_url": null
+    "profile_url": "https://di.uoa.gr/staff/chalikias-georgios",
+    "website_id": 3329
   },
   {
     "id": "cheliotis",
     "name": {
-      "el": "Χελιώτης"
+      "el": "Χελιώτης Δημήτρης",
+      "en": "Cheliotis Dimitris"
     },
     "named_as": [
+      "Δ. Χελιώτης",
       "ΧΕΛΙΩΤΗΣ",
       "Χελιώτης"
     ],
-    "profile_url": null
+    "profile_url": "https://di.uoa.gr/staff/cheliotis-dimitris",
+    "website_id": 3330
   },
   {
     "id": "cotronis",
@@ -478,13 +483,15 @@
   {
     "id": "mandilara",
     "name": {
-      "el": "Μανδηλαρά Α."
+      "el": "Μανδηλαρά Αικατερίνη",
+      "en": "Mandilara Aikaterini"
     },
     "named_as": [
       "Α. Μανδηλαρά",
       "Μανδηλαρά"
     ],
-    "profile_url": null
+    "profile_url": "https://di.uoa.gr/staff/mandilara-aikaterini",
+    "website_id": 3332
   },
   {
     "id": "mathio",
@@ -803,13 +810,15 @@
   {
     "id": "tympas",
     "name": {
-      "el": "Τύμπας Α."
+      "el": "Τύμπας Αριστοτέλης",
+      "en": "Tympas Aristotle"
     },
     "named_as": [
       "Α. Τύμπας",
       "ΤΥΜΠΑΣ(ΜΥΘΕ)"
     ],
-    "profile_url": null
+    "profile_url": "https://di.uoa.gr/staff/tympas-aristotle",
+    "website_id": 3331
   },
   {
     "id": "vasilisnak",
