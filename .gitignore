@@ -6,3 +6,7 @@ __pycache__/
 # Pages build output and local-preview copy of the bundle
 _site/
 site/curriculum.json
+
+# Built from data/ on every deploy
+dist/outlines.json
+dist/courses/

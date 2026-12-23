@@ -1,0 +1,128 @@
+{
+  "code": "Κ22",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "http://www.di.uoa.gr/~ad/k22",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures (in person)"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Προγραμματιστικές Εργασίες (4)",
+        "en": "Programming Projects (4)"
+      },
+      "hours": 80
+    },
+    {
+      "activity": {
+        "el": "Ασκήσεις για Σπίτι (3)",
+        "en": "Homework Assignments (3)"
+      },
+      "hours": 6
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτές Εξετάσεις",
+        "en": "Study for written examinations"
+      },
+      "hours": 12
+    }
+  ],
+  "assessment": [],
+  "el": {
+    "content": [
+      "Ο σκοπός αυτού του μαθήματος είναι να εξετάσει τις βασικές ιδέες και αρχές των μοντέρνων Λειτουργικών Συστημάτων (ΛΣ): υπηρεσίες, προγράμματα και κλήσεις συστήματος, δομές πυρήνα, βασικές μέθοδοι εισόδου-εξόδου σε υπολογιστικά συστήματα, διαχωρισμός υπολογιστικών εργασιών πυρήνα και χώρο-χρήστη, οργάνωση διεργασιών στην μνήμη, χάρτες μνήμης, κοινά προσπελάσιμα τμήματα μνήμης, συγχρονισμός μεταξύ διεργασιών, τεχνικές διαχείρισης μνήμης, βασικές πολιτικές για κατανομή πόρων, συστήματα αρχείων, είσοδος και έξοδος, αδιέξοδα, υπολογιστικά νήματα και βασικές αρχές ασφάλειας Λειτουργικών Συστημάτων. Τα διάφορα κομμάτια ων ΛΣ θα συζητηθούν σε σχέση με τη λειτουργία, τη δομή και την υλοποίησή τους. Η φύση του μαθήματος απαιτεί αυτενέργεια, συνεχή προσωπική προσπάθεια και εργασία κατανεμημένη στη διάρκεια όλου του εξαμήνου."
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές στις αρχές δόμησης μοντέρνων Λειτουργικών Συστημάτων.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει και να διαχειρίζεται αλληλεπιδράσεις μεταξύ προγραμμάτων χρήστη και υπηρεσιών/πυρήνα ΛΣ",
+        "ορίζει, σχεδιάζει και προγραμματίζει υπηρεσίες με τη βοήθεια κλήσεων συστήματος σε Linux",
+        "ορίζει, σχεδιάζει και αναπτύσσει APIs για βιβλιοθήκες που δημιουργεί",
+        "ορίζει και υλοποιεί μηχανισμούς και πρωτόκολλα συγχρονισμού μεταξύ διεργασιών",
+        "σχεδιάζει, αναπτύσσει και αξιολογεί προγράμματα χρήστη που αφορούν στη χρήση μνήμης και διαχείριση μονάδων εισόδου/εξόδου",
+        "σχεδιάζει, αναπτύσσει και αξιολογεί προγράμματα συστήματος σε περιβάλλον Linux χρησιμοποιώντας C/C+ και σχετικές βιβλιοθήκες"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Προσαρμογή σε νέες καταστάσεις"
+    ],
+    "delivery": "Στο αμφιθέατρο - πρόσωπο με πρόσωπο.",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ιστοσελίδας του μαθήματος www.di.uoa.gr/~ad/k22 και ηλεκτρονικής πλατφόρμας www.piazza.com. Στην σελίδα του μαθήματος υπάρχει η Περιγραφή του Μαθήματος όπως και οι υποχρεώσεις των φοιτητών και παρέχονται στην διάρκεια του εξαμήνου όλες οι σχετικές Ανακοινώσεις για Ασκήσεις στο Σπίτι και Προγραμματιστικές Εργασίες, Κάλυψη υλικού από βιβλιογραφία, και σύνδεσμοι με σχετικό υλικό από τα θέματα που καλύπτονται στις διαλέξεις.",
+      "Η επικοινωνία γίνεται μέσω ηλεκτρονικής πλατφόρμας Piazza και ηλεκτρονικού ταχυδρομείου."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με 2 γραπτές εξετάσεις και εργασίες. Οι γραπτές εξετάσεις καλύπτουν το θεωρητικό Τμήμα της ύλης, ενώ οι εργασίες το προγραμματιστικό. Οι εργασίες αξιολογούνται με προφορική εξέταση. Πάντα δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Βασικό σύγγραμμα: A. Silberschatz, P.B. Galvin, G. Gagne, Operating System Concepts,9th Edition, John Wiley & Sons, Inc., 2013.",
+      "Επικουρικό σύγγραμμα: R. Arpaci-Dusseau and A. Arpaci-Dusseau, Operating Systems: Three Easy Pieces, Arpaci-Dusseau Books,LLC, 2016."
+    ]
+  },
+  "en": {
+    "content": [
+      "The objective of the course is to introduce the fundamental concepts and principles that modern Operating Systems use to both manage resources and help users develop effective applications. Classic concepts including batch processing, time sharing, kernel design, interfaces, system programs, system calls, services, multi-programming, process synchronization, shared memory, resource allocation schemes and pertinent policies, multi-threading, file system structures as well as basic security mechanisms are introduced. The study of the subject is balanced with programming and homework assignments throughout the semester. The course requires both independent and consistent effort from the student."
+    ],
+    "outcomes": [
+      "To introduce basic concepts and modules of contemporary Operating Systems and present the interaction and the policies used by these elements",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe and manage the interface between user programs and the OS and its services.",
+        "Define, design and implement basic services with the help of Unix system calls.",
+        "Designate, design and develop APIs for libraries created.",
+        "Explain and program inter-process communication mechanisms in Unix.",
+        "Design, implement, and evaluate programs pertinent to the use of memory and I/O services.",
+        "Define, design and develop system programs in the Unix environment while using C/C++ and pertinent libraries."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by class web page and Piazza.com class forum.",
+      "Posted class materials (www.di.uoa.gr/~ad/k22) include: course description and syllabus, slides, announcements, programming assignments, discussions on programming assignments, and pointers to external links."
+    ],
+    "bibliography": [
+      "Textbook: A. Silberschatz, P.B. Galvin, G. Gagne,Operating System Concepts,9th Edition, John Wiley & Sons, Inc., 2013.",
+      "Secondary Textbook: R. Arpaci-Dusseau and A. Arpaci-Dusseau,Operating Systems: Three Easy Pieces, Arpaci-Dusseau Books,LLC, 2016."
+    ],
+    "assessment_notes": [
+      "Students are evaluated via final written exam and programming assignments. Programming assignments are graded via oral exam. Re-grades of exam and assignments are possible."
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Autonomous work",
+      "Teamwork",
+      "Adaptation to new situations"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K22-%CE%9B%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%B9%CE%BA%CE%AC%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K22-OperatingSystems.pdf"
+  },
+  "notes": [
+    "assessment: the Greek PDF gives no percentages; the English table adds up to 104%",
+    "outcomes: the Greek says \"C/C+\", probably meaning C/C++",
+    "erasmus: the English PDF leaves it blank",
+    "prerequisites: empty in Greek; English lists K08 (and K14 recommended)",
+    "en: skills translated"
+  ],
+  "differences": [
+    "workload: Greek gives lectures 52, programming assignments 80, homework 6, exam study 12; English gives lectures 52, programming projects 56, homework 16, independent study 26",
+    "assessment: Greek gives no percentages (2 written exams and assignments); English gives midterm 17%, final 30%, programming assignments 48%, homework 9%",
+    "outcomes: Greek says Linux, English says Unix"
+  ]
+}

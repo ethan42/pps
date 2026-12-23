@@ -1,0 +1,197 @@
+{
+  "code": "Κ23α",
+  "kind": [
+    "specialization",
+    "skills"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D29/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 12
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 9
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 3
+    },
+    {
+      "activity": {
+        "el": "Εκπόνηση project",
+        "en": "Teamwork in a case study"
+      },
+      "hours": 200
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 26
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Προφορική εξέταση / επίδειξη / έλεγχος 1ου παραδοτέου εργασίας",
+        "en": "Oral examination/delivery of 1st phase software system"
+      },
+      "count": 1,
+      "share": {
+        "el": "—",
+        "en": "—"
+      }
+    },
+    {
+      "method": {
+        "el": "Προφορική εξέταση / επίδειξη / έλεγχος 2ου παραδοτέου εργασίας",
+        "en": "Oral examination/delivery of 2nd phase software system"
+      },
+      "count": 1,
+      "share": {
+        "el": "—",
+        "en": "—"
+      }
+    },
+    {
+      "method": {
+        "el": "Προφορική εξέταση / επίδειξη / έλεγχος 3ου παραδοτέου εργασίας",
+        "en": "Oral examination/delivery of 3rd phase software system"
+      },
+      "count": 1,
+      "percent": 100
+    },
+    {
+      "method": {
+        "el": "Προγραμματιστική εξέταση",
+        "en": "Programming evaluation"
+      },
+      "count": 1,
+      "share": {
+        "el": "Επιτυχία/αποτυχία",
+        "en": "Pass/fail"
+      }
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα συνίσταται σε μια εκτεταμένη υλοποίηση υποσυστήματος βάσεως δεδομένων που εστιάζει σε βελτιστοποίηση συγκεκριμένων λειτουργιών. Η προσέγγιση στοχεύει στη σταδιακή εξοικείωση στον προγραμματισμό με προδιαγραφές ορθότητας, ασφάλειας, αποτελεσματικότητας και ταχύτητας και ως μέλη ομάδας. Συγκεκριμένα, περιλαμβάνει υλοποίηση κατάλληλων δομών δεδομένων που βελτιστοποιούν τη ζητούμενη λειτουργία, συντήρηση του κώδικα σε σύστημα κατανεμημένου ελέγχου (git), κάλυψη της λειτουργίας του κώδικα με ελέγχους μονάδας (unit testing). Το θέμα που συνήθως καλύπτεται προκύπτει από τον προγραμματιστικό διαγωνισμό SIGMOD της προηγούμενης χρονιάς.",
+      "Μία ομάδα από επιλεγμένους, εθελοντές φοιτητές συμμετέχουν ως ομάδα του ΕΚΠΑ στον προγραμματιστικό διαγωνισμό SIGMOD της επόμενης χρονιάς, δεν παραδίδουν εργασία στο τυπικό μάθημα, και αξιολογείται η συμμετοχή και η αποτελεσματικότητα τους στη χρονική περίοδο του διαγωνισμού"
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "σχεδιάζει και υλοποιεί εφαρμογές και συστήματα λογισμικού χρησιμοποιώντας τη γλώσσα προγραμματισμού C ή C++",
+        "σχεδιάζει και υλοποιεί δομές δεδομένων για συστήματα βάσεων δεδομένων",
+        "χρησιμοποιεί σύστημα ελέγχου εκδόσεων λογισμικού",
+        "δημιουργεί ελέγχους μονάδας (unit testing) του κώδικά του",
+        "βελτιστοποιεί την απόδοση του κώδικά του χρησιμοποιώντας κατάλληλα εργαλεία",
+        "συνεργάζεται σε ομάδα για την ανάπτυξη λογισμικού",
+        "καταγράφει και αναλύει τις τεχνικές και λειτουργικές απαιτήσεις λογισμικού πληροφοριακών συστημάτων"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Σχεδιασμός και διαχείριση έργων",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο) και εξ αποστάσεως διαλέξεις",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class και piazza (Παροχή υλικού, Συζητήσεις, Ανακοινώσεις, Ανάθεση και Κατάθεση εργασιών, Ομάδες φοιτητών).",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Ζωντανή μετάδοση και καταγραφή διαλέξεων.",
+      "Ανάρτηση κώδικα σε σύστημα ελέγχου εκδόσεων λογισμικού (github)"
+    ],
+    "teaching": [
+      "Πραγματοποιούνται μία σειρά διαλέξεων (Θεωρία, Φροντιστήριο) όπου οι εισάγονται οι έννοιες, οι τεχνολογίες και τα περιβάλλοντα ανάπτυξης λογισμικού που θα χρησιμοποιηθούν για την εκπόνηση του project. Το project αφορά στην ανάπτυξη ενός συστήματος που βελτιστοποιεί τη λειτουργία πληροφοριακού συστήματος. Το θέμα στηρίζεται στον προγραμματιστικό διαγωνισμό SIGMOD του προηγούμενου έτους. Οι φοιτητές συνεργάζονται σε ομάδες των 2 έως 3 ατόμων, ανάλογα με τις απαιτήσεις του project."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται α) με την παράδοση μίας εργασίας (project) σε 3 φάσεις με προφορική εξέταση με επίδειξη της εφαρμογής στο εργαστήριο, στο τέλος κάθε φάσης και β) με μία τελική εξέταση προγραμματισμού στο εργαστήριο.",
+      "Ο τελικός βαθμός προκύπτει από την τελική αξιολόγηση της εργασίας. Η προφορική εξέταση των δύο πρώτων φάσεων χρησιμοποιείται για αξιολόγηση της προόδου των ομάδων. Οι ομάδες που δεν έχουν καλύψει τα ανακοινωθέντα απαραίτητα δεν συνεχίζουν. Μετά την ολοκλήρωση της εργασίας ακολουθεί προγραμματιστική εξέταση στην οποία όσοι αποτύχουν, αποτυγχάνουν και στο μάθημα. Οι επιτυχόντες της προγραμματιστικής εξέτασης αξιολογούνται με τον βαθμό της εργασίας τους."
+    ],
+    "bibliography": [
+      "Το μάθημα δεν διαθέτει στους φοιτητές/φοιτήτριες κάποιο συγκεκριμένο σύγγραμμα. Ο διδάσκων/ η διδάσκουσα προτείνει εκπαιδευτικούς πόρους στο διαδίκτυο και εγχειρίδια των τεχνολογιών, λογισμικών και περιβαλλόντων ανάπτυξης λογισμικού."
+    ]
+  },
+  "en": {
+    "content": [
+      "Extensive implementation of software systems, based on the contents of other courses, in three consecutive phases: a) Implementation of a simplified form of various internal layers of a Database Management System: block and record organization on disk, a static data structure on a file on disk (e.g., static hash table), a dynamic data structure on a file on disk (e.g., B+ tree), system catalogs, query processing for a simple database query language. b) Implementation of an application on top of some commercial Database Management System or the Internet or software based on some other technology, c) Adding multithreading support and other optimization features to the application of the previous phases. Emphasis is given in software development techniques, i.e. use of source control systems (git), unit testing, etc. The project concept is usually inspired from the previous SIGMOD programming contest.",
+      "A team of selected students take part as a NKUA team to the current year SIGMOD programming contest, and are evaluated based on their participation and effectiveness in the competition."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Design and implement applications and software systems using C or C++.",
+        "Design and implement data structures for database systems.",
+        "Use source control system for maintaining their code.",
+        "Create and maintain unit tests for their code",
+        "Optimize their code performance using software tools",
+        "Work as a team member developing software",
+        "Record and analyze the technical and functional requirements of information systems software"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Utilization of educational environments",
+      "Utilization of Specialized Software"
+    ],
+    "bibliography": [
+      "No specific textbook. The instructor suggests educational resources online as well as manuals of the technologies, software systems and software development tools used."
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Project planning and management",
+      "Adapting to new situations",
+      "Autonomous work",
+      "Teamwork",
+      "Production of new research ideas",
+      "Criticism and self-criticism",
+      "Creativity"
+    ],
+    "teaching": [
+      "A series of lectures and tutorials introduce the students to concepts, technologies and software development tools that will be used for the project. The project goal is to develop a system optimizing the operation of an information system. The project concept is inspired by the previous SIGMOD programming contest. Student teams of 2 or 3 persons are created, dedending on the project’s requirements."
+    ],
+    "assessment_notes": [
+      "The evaluation is performed (a) with the delivery of a software system in 3 phases, which is presented and orally examined in the lab, and (b) with an online programming evaluation in the lab",
+      "The final grade is the evaluation of the software system. The oral examination in the first two phases is used to provide feedback on the course of the development and to determine the progress of the team. Teams that have not met the minimum set requirements cannot continue. After delivering the final software system, the online programming evaluation is used to determine a pass/fail review of each student. Students who fail the programming evaluation, fail the class. Students who pass the programming evaluation, receive the software system grade."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K23%CE%B1-%CE%91%CE%BD%CE%AC%CF%80%CF%84%CF%85%CE%BE%CE%B7%20%CE%9B%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%B3%CE%B9%CE%B1%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%B1%CE%BA%CE%AC%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K23a-SoftwareDevelopmentForInformationSystems.pdf"
+  },
+  "notes": [
+    "assessment: only the third deliverable carries a percentage (100%); the first two and the programming exam have none",
+    "assessment: the English table labels the third deliverable '2nd phase'",
+    "technology: the English PDF keeps the form's placeholder instructions, which were removed, and omits piazza and github",
+    "en: skills translated"
+  ],
+  "differences": [
+    "delivery: Greek says face to face and remote lectures, English says face to face only"
+  ]
+}

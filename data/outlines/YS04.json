@@ -1,0 +1,225 @@
+{
+  "code": "ΥΣ04",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el",
+    "en"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/D50/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο (φυσική παρουσία)",
+        "en": "Laboratory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Μελέτη Βασικών Αρχών Ανάλυσης Συστημάτων",
+        "en": "Study of Analysis and Design Principles"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Μελέτη Διαγραμμάτων UML",
+        "en": "Study of UML Diagrams"
+      },
+      "hours": 15
+    },
+    {
+      "activity": {
+        "el": "Μελέτη θεωρίας και διαγραμμάτων Δομημένης Ανάλυσης και Δομημένου Σχεδιασμού",
+        "en": "Study the theory and tools of Structured Analysis and Structured Design"
+      },
+      "hours": 15
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία (2-3 άτομα)",
+        "en": "Project Assignment (2-3 students)"
+      },
+      "hours": 38
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Preparation for the exams"
+      },
+      "hours": 20
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Υποχρεωτική εργασία",
+        "en": "Project Assignment"
+      },
+      "count": 1,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Η ύλη του μαθήματος έχει δομηθεί ως ακολούθως:",
+      [
+        "Παραδοσιακές και σύγχρονες τεχνικές και μεθοδολογίες για ανάπτυξη συστημάτων.",
+        "Aνάλυση προβλήματος.",
+        "Tεχνικές για συλλογή απαιτήσεων.",
+        "Σύνταξη Προδιαγραφών Απαιτήσεων σύμφωνα με το πρότυπο ΙΕΕΕ.",
+        "Αντικειμενοστρεφής Ανάλυση και Σχεδιασμός: Αρχές της Unified Modeling Language (UML) και διαγράμματα για μοντελοποίηση δεδομένων, ανάλυση, σχεδιασμό και υλοποίηση συστημάτων (use case diagrams, class diagrams, state diagrams, activity diagrams, collaboration diagrams, sequence diagrams, deployment diagrams, διαγράμματα πακέτων).",
+        "Aνάλυση και Σχεδιασμός συστημάτων προσανατολισμένα στις διαδικασίες (Function - Oriented Analysis): Διαγράμματα Ροής Δεδομένων, Προδιαγραφές Διαδικασιών (Δομημένα αγγλικά, Πίνακες και δέντρα αποφάσεων, Λεξικό Δεδομένων).",
+        "Σύντομη αναφορά στην Ανάλυση δεδομένων και το Μοντέλο οντοτήτων συσχετίσεων.",
+        "Αναφορά σε Έλεγχο Απαιτήσεων.",
+        "Αρχιτεκτονικές Λογισμικού, Αρχές σχεδιασμού συστημάτων, σύζευξη και συνοχή των modules, δομημένο διάγραμμα, αρχές για σχεδιασμό δεδομένων και διεπαφής χρήστη.",
+        "Τεχνικές μετάβασης από την Ανάλυση Απαιτήσεων στον Σχεδιασμό.",
+        "Δημιουργία Δομημένου Διαγράμματος.",
+        "Δημιουργία Ψευδοκώδικα.",
+        "Αναφορά σε μεθοδολογίες Ανάλυσης και Σχεδιασμού Συστημάτων Λογισμικού.",
+        "Εργαλεία Computer Aided Software Engineering (CASE tools).",
+        "Πρότυπα Σχεδίασης."
+      ]
+    ],
+    "outcomes": [
+      "Οι στόχοι του μαθήματος είναι:",
+      [
+        "να κατανοήσουν οι φοιτητές τις έννοιες της Ανάλυσης και Σχεδίασης Συστημάτων Λογισμικού, τη σχέση τους με την Τεχνολογία Λογισμικού, τη θέση τους στον Κύκλο ζωής Λογισμικού και τη σπουδαιότητα και το ρόλο τους στην Ανάπτυξη Συστημάτων Λογισμικού",
+        "να μάθουν πώς να συλλέγουν και να αναλύουν τις απαιτήσεις και να σχεδιάζουν συστήματα λογισμικού ακολουθώντας τις τεχνικές (I) της Αντικειμενοστρεφούς Ανάλυσης και Σχεδιασμού και (ii) της Δομημένης Ανάλυσης και του Δομημένου Σχεδιασμού."
+      ],
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει τις φάσεις του κύκλου ζωής λογισμικού",
+        "διακρίνει τη διαφορά μεταξύ απαιτήσεων χρηστών και απαιτήσεων σχεδιασμού και να προσδιορίζει τη θέση τους στον κύκλο ζωής λογισμικού",
+        "διακρίνει τις διαφορές μεταξύ αντικειμενοστρεφούς ανάλυσης και σχεδιασμού συστημάτων λογισμικού και της δομημένης ανάλυσης και δομημένου σχεδιασμού",
+        "συλλέγει, να αναλύει και να αξιολογεί απαιτήσεις χρηστών για ανάπτυξη λογισμικού",
+        "αναπτύσσει προδιαγραφές απαιτήσεων και προδιαγραφές σχεδιασμού λογισμικού",
+        "διακρίνει την αρχιτεκτονική λογισμικού από τον λεπτομερή σχεδιασμό λογισμικού",
+        "σχεδιάζει διαγράμματα UML, διαγράμματα ροής δεδομένων, διαγράμματα αρχιτεκτονικής λογισμικού και δομημένα διαγράμματα",
+        "αξιολογεί την ορθότητα των προδιαγραφών απαιτήσεων και προδιαγραφών σχεδιασμού λογισμικού"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Εργασία σε διεθνές περιβάλλον",
+      "Εργασία σε διεπιστημονικό περιβάλλον",
+      "Παρaγωγή νέων ερευνητικών ιδεών",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργαστήρια και Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Εργαστήρια Χρήσης εργαλείων CASE για την κατασκευή διαγραμμάτων σχετικών με τις απαιτήσεων λογισμικού και προδιαγραφών σχεδιασμού.",
+      "Αξιοποίηση της πλατφόρμας Github για εργαστηριακές ασκήσεις εμπέδωσης."
+    ],
+    "teaching": [
+      "Η θεωρία παρουσιάζεται με προβολή διαφανειών και επίλυση ασκήσεων για την εμπέδωση της ύλης."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και τελική εργασία. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ η εργασία το εργαστηριακό.",
+      "Η εργασία αξιολογείται με διαβαθμισμένα κριτήρια που ανακοινώνονται στους φοιτητές και αναρτώνται στην πλατφόρμα e-class. Δίδεται η δυνατότητα επανεξέτασης και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "“Εισαγωγή στη UML: Συνοπτικός Οδηγός της Πρότυπης Γλώσσας Μοντελοποίησης Αντικειμένων», 3η Αμερικανική έκδοση, Εκδόσεις Κλειδάριθμος.",
+      "«Αντικειμενοστρεφής ανάπτυξη λογισμικού με τη UML», Συγγραφείς: Συγγραφείς: Γερογιάννης Β., Κακαρόντζας Γ., Καμέας Α., Σταμέλος Ι, Φιτσιλής Π., Εκδόσεις Κλειδάριθμος.",
+      "“Systems Analysis and Design: An Object-Oriented Approach with UML”, 5th Edition by A. Dennis, B. Haley Wixom and D. Tegarden, Wiley Pubs, ISBN-13: 978-1118804674.",
+      "“Analysis and Design of Information Systems”, by Arthur M. Langer, Springer, ISBN-13: 978-1846286544.",
+      "“Structured Analysis and System Specification”, by T. DeMarco and P. J. Plauger, Yourdon Press, ISBN-13: 978-0138543808.",
+      "“Structured Design: Fundamentals of a Discipline of Computer Program and Systems Design”, by E. Yourdon and L. Constantine, Yourdon Press, ISBN-13: 978-0138544713.",
+      "Σημειώσεις του μαθήματος στο e-class σε Δομημένη Ανάλυση και Δομημένο Σχεδιασμό."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course content has been structured as follows: Traditional and Modern Techniques and Methodologies for software development. Problem Analysis. Techniques for requirements capture. The IEEE standard for Requirements Specifications. Object-Oriented Analysis and Design: The Unified Modeling Language (UML); use case diagrams, class diagrams, state diagrams, activity diagrams, collaboration diagrams, sequence diagrams, deployment diagrams, packet diagrams. Function - Oriented Analysis and Design: Data Flow Diagrams, Process Specifications (Structured English, Decision Tables, Decision Tress, Data Dictionaries). Reference to Data Analysis and Entity Relationship Model. Reference to Requirements Testing. Software Architectures, Software Design, Principles of Software Design, Coupling and Cohesion. Structured Design, Structured Chart, Principles for Data Design and User Interface Design. Structure Chart. Transform and Transaction Analysis. Creation of Pseudocode. Reference to Methodologies for systems analysis and design. Computer Aided Software Engineering (CASE) tools."
+    ],
+    "outcomes": [
+      "The course objectives are: a) to enable students to understand the concepts of Analysis and Design of Software Systems, their relation to Software Engineering and Software Life Cycle, and their importance in software development and b) to learn how to capture, analyze and create requirements specifications and design specifications according to i) Object Oriented Analysis and Design and ii) Structured Analysis and Structured Design.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe the phases of software life cycle",
+        "Identify the difference between user requirements and design requirements and to define their place in the software life cycle",
+        "Identify the differences between object-oriented analysis and design and structured analysis and structured design of software systems",
+        "Capture, Analyse and Evaluate user requirements for software development",
+        "Develop software requirements specifications and software design specifications",
+        "Identify the difference between software architecture design and detailed software design",
+        "Create UML diagrams, Data Flow Diagrams, Software Architecture Diagrams and Structured Charts",
+        "Validate user requirements specifications",
+        "Verify software design specifications"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (specifically: course description, teaching material, announcements, diary, Course Assignments and Assignment Upload, Forums for Lab Work and Course Assignments, Questionnaires, External links)",
+      "Email communication",
+      "Laboratory for using Computer Aided Software Engineering (CASE) tools for developing diagrams for analysis and design software specifications."
+    ],
+    "bibliography": [
+      "«UML Distilled: A Brief Guide to the Standard Object Modeling Language», Martin Fowler, 3rd Edition, Addison Wesley.",
+      "«Αντικειμενοστρεφής ανάπτυξη λογισμικού με τη UML », Συγγραφείς: Συγγραφείς: Γερογιάννης Β., Κακαρόντζας Γ., Καμέας Α., Σταμέλος Ι, Φιτσιλής Π., Εκδόσεις Κλειδάριθμος",
+      "“ Systems Analysis and Design: An Object-Oriented Approach with UML ”, 5th Edition by A. Dennis, B. Haley Wixom and D. Tegarden, Wiley Pubs, ISBN-13: 978-1118804674",
+      "“ Analysis and Design of Information Systems ”, by Arthur M. Langer, Springer, ISBN-13: 978-1846286544",
+      "“ Structured Analysis and System Specification ”, by T. DeMarco and P. J. Plauger, Yourdon Press, ISBN-13: 978-0138543808",
+      "“ Structured Design: Fundamentals of a Discipline of Computer Program and Systems Design ”, by E. Yourdon and L. Constantine, Yourdon Press, ISBN-13: 978-0138544713",
+      "Course Notes on e-class on Structured Systems Analysis and Structured Design"
+    ],
+    "teaching": [
+      "The theoretical part of the course is taking place in a typical classroom using slides, videos and teaching methods that promote students active involvement and the elicitation of their prior knowledge such as brainstorming, Q & A, discussion and activities to introduce them in the subject.",
+      "The lab part is taking place in a Microsoft Windows lab where dedicated software is installed. The students are engaged in activities that give them the chance to familiarize themselves in the use of CASE tools for the creation of various diagrams for software analysis and design.",
+      "The students also are assigned a project that they carry out as a group of 2-3 students; the project work is compulsory and is related to the construction of diagrams related to the software requirements and design specifications.",
+      "The project work and the labs are supported by specialized Forums in e-class."
+    ],
+    "assessment_notes": [
+      "Evaluation of theory by written examination and by a project assignment (by teams of 2-3 students).",
+      "Feedback for the written examination.",
+      "In the project a rubric is given and feedback is provided accordingly with explanations in case of missing grades."
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Adaptation to new situations",
+      "Decision-making",
+      "Autonomous work",
+      "Teamwork",
+      "Working in an international environment",
+      "Working in an interdisciplinary environment",
+      "Production of new research ideas",
+      "Promotion of free, creative and inductive thinking"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A304-%CE%91%CE%BD%CE%AC%CE%BB%CF%85%CF%83%CE%B7_%CE%A3%CF%87%CE%B5%CE%B4%CE%AF%CE%B1%CF%83%CE%B7%20%CE%A3%CF%85%CF%83%CF%84%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD%20%CE%9B%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CE%B9%CE%BA%CE%BF%CF%8D.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_YS04-Analysis%20and%20Design%20of%20Software%20Systems.pdf"
+  },
+  "notes": [
+    "en: skills translated"
+  ],
+  "differences": [
+    "outcomes: English lists verification of design specifications as a separate outcome",
+    "technology: CASE laboratories described in both, the GitHub platform only in Greek",
+    "teaching: the English text is longer (labs, compulsory group project, e-class forums)",
+    "bibliography: the first main textbook is a UML guide from Kleidarithmos in Greek, Fowler UML Distilled (3rd edition, Addison Wesley) in English"
+  ]
+}

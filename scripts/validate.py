@@ -85,6 +85,21 @@ def main() -> int:
             if "hours" not in course:
                 errors.append(f"{code}: category '{course['category']}' requires hours")
 
+    # --- outlines: one per course at most, and only for our own courses ---
+    outline_validator = Draft202012Validator(load(SCHEMA / "outline.schema.json"))
+    outlined: set[str] = set()
+    for path in sorted((DATA / "outlines").glob("*.json")):
+        outline = load(path)
+        validate_against(outline_validator, outline, f"outlines/{path.name}", errors)
+        code = outline.get("code")
+        if code_to_file.get(code) != path.name:
+            errors.append(f"outlines/{path.name}: no course file of the same name has the code {code}")
+        outlined.add(code)
+        percents = [row.get("percent") for row in outline.get("assessment", [])]
+        if percents and None not in percents and abs(sum(percents) - 100) > 1 \
+                and not any(n.startswith("assessment") for n in outline.get("notes", [])):
+            errors.append(f"outlines/{path.name}: assessment adds up to {sum(percents):g}%; fix it or explain it in notes")
+
     # --- people: every instructor of our own courses must resolve to one person ---
     people_validator = Draft202012Validator(load(SCHEMA / "people.schema.json"))
     people = load(DATA / "people.json")
@@ -110,7 +125,7 @@ def main() -> int:
     for e in errors:
         print(f"ERROR {e}")
     print(
-        f"\nChecked {len(courses)} courses, {len(spec_ids)} specializations: "
+        f"\nChecked {len(courses)} courses, {len(outlined)} outlines, {len(spec_ids)} specializations: "
         f"{len(errors)} error(s), {len(warnings)} warning(s)."
     )
     return 1 if errors else 0

@@ -1,0 +1,180 @@
+{
+  "code": "ΘΠ19",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI307",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Study MPI Laboratory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ατομικές Εργασίες",
+        "en": "Individual Assignments"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 45
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Ατομικές Εργασίες",
+        "en": "Assignments"
+      },
+      "count": 3,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει τον σχεδιασμό, την ανάπτυξη και την αξιολόγηση παράλληλων αριθμητικών και μη αριθμητικών αλγορίθμων. Πιο συγκεκριμένα, καλύπτει την ακόλουθη ύλη:",
+      "Μέρος Ι: Παράλληλοι μη αριθμητικοί αλγόριθμοι. Εισαγωγή, Παράλληλες Αρχιτεκτονικές, Μεθοδολογία Ανάπτυξης Παράλληλων Αλγορίθμων, Απόδοση Παράλληλων Συστημάτων, Παράλληλη Επιλογή, Παράλληλη Συγχώνευση, Παράλληλη ταξινόμηση, Παράλληλη Αναζήτηση, Παράλληλοι Αλγόριθμοι Γραφημάτων, Παράλληλοι Αλγόριθμοι Δυναμικού Προγραμματισμού, Παράλληλοι Αλγόριθμοι Υπολογιστικής Γεωμετρίας.",
+      "Μέρος ΙΙ: Παράλληλοι αριθμητικοί αλγόριθμοι. Εισαγωγή, Παράλληλοι Υπολογισμοί Πινάκων (Ανάστροφος Πίνακα, Πολ/μός Πίνακα με διάνυσμα, Πολ/μός Πινάκων), Παράλληλες Άμεσες Μέθοδοι για την επίλυση Γραμμικών Συστημάτων (Παράλληλη Απαλοιφή Gauss, Παράλληλη Gauss-Jordan, Παράλληλη Huard, Παράλληλη LU, Παράλληλη WZ), Παράλληλες Επαναληπτικές Μέθοδοι για την επίλυση Γραμμικών Συστημάτων, Εφαρμογή: Παράλληλη Αριθμητική Λύση Μερικών Διαφορικών Εξισώσεων (Red-Black SOR, Πολυχρωματική SOR, Local SOR) Παράλληλες Μέθοδοι Υπολογισμού Ιδιοτιμών-Ιδιοδιανυσμάτων. Συστολικοί Αλγόριθμοι.",
+      "Επίσης, στο φροντιστήριο καλύπτονται και βασικά στοιχεία του MPI που είναι τα απολύτως απαραίτητα για την υλοποίηση των παράλληλων αλγορίθμων του μαθήματος."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "αναφέρει τις βασικές τεχνικές σχεδιασμού και ανάπτυξης παράλληλων αλγορίθμων για τις διαφορετικές παράλληλες αρχιτεκτονικές",
+        "εξηγεί και εφαρμόζει την μέθοδο σύγκρισης της απόδοσης δύο παράλληλων αλγορίθμων",
+        "σχεδιάζει και αναπτύσσει παράλληλους αποδοτικούς αλγορίθμους για διάφορες παράλληλες αρχιτεκτονικές",
+        "αξιολογεί και συγκρίνει την επίδοση δυο διαφορετικών αλγορίθμων για την αριθμητική επίλυση του ίδιου προβλήματος",
+        "σχεδιάζει και αναπτύσσει έναν αριθμητικό αλγόριθμο για ένα πρόβλημα αρχικών ή συνοριακών τιμών που περιλαμβάνει μια Συνήθη ή Μερική Διαφορική Εξίσωση",
+        "υλοποιεί παράλληλους αλγορίθμους σε MPI",
+        "δημιουργεί επιστημονικό λογισμικό για την προσομοίωση προβλημάτων του φυσικού μας κόσμου"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας eclass. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Διαφάνειες, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργαστήρια και Εργασίες, Εξωτερικοί Σύνδεσμοι σε ηλεκτρονικά βιβλία, σημειώσεις, κεφάλαια, Διεθνή Εργαστήρια και Εύρεση Εργασίας.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Χρησιμοποίηση του MPI/OpenMP",
+      "http://opencourses.uoa.gr/courses/DI108/"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με τρείς (3) ατομικές εργασίες και την τελική γραπτή εξέταση. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ οι εργασίες το προγραμματιστικό. Οι εργασίες αξιολογούνται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές. Στην Γραπτή Εξέταση τα θέματα είναι ανάπτυξης."
+    ],
+    "bibliography": [
+      "Πάντζιου Γρ., Μάμαλης Β., Τομαράς Αλ. Εισαγωγή στον Παράλληλο Υπολογισμό, Εκδόσεις Νέων Τεχνολογιών, 2013 (Κωδ. Βιβλίου στον Εύδοξο: 33134125)",
+      "Μάργαρης Αθανάσιος, Εισαγωγή στην Παράλληλη Επεξεργασία, ΕΚΔΟΣΕΙΣ Α. ΤΖΙΟΛΑ & ΥΙΟΙ Α.Ε., 2024 (Κωδ. Βιβλίου στον Εύδοξο: 133030593)"
+    ],
+    "journals": [
+      "Parallel Computing",
+      "SIAM Journal on Scientific Computing",
+      "International Journal of Computer Mathematics"
+    ],
+    "teaching": [
+      "Η θεωρία και το φροντιστήριο παρουσιάζονται με προβολή διαφανειών. Δίνονται τρεις (3) ατομικές προγραμματιστικές Εργασίες οι οποίες περιλαμβάνουν σχεδιασμό, ανάπτυξη και αξιολόγηση αλγορίθμων (υλοποίηση σε MPI ή/και OpenMP). Δίνεται η δυνατότητα συζητήσεων στο eclass ή/και στις ώρες γραφείου."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course introduces the concept of design and analysis of parallel numerical and non numerical algorithms. In particular, covers the following subjects:",
+      "Part Ι: Parallel Non Numerical Algorithms. Introductory concepts, Parallel Architectures, Methods of design and development of Parallel Algorithms, Efficiency of Parallel algorithms, Parallel Selection, Parallel Merge, Parallel Sorting and Searching, Parallel Graph Algorithms, Parallel Algorithms of Computational Geometry. Part II: Parallel numerical algorithms. Introductory concepts, Parallel matrix computations (parallel transpose of a matrix, parallel matrix vector multiplication, parallel matrix multiplication), Parallel direct methods for solving linear systems (parallel Gaussian Elimination, parallel Gauss-Jordan, parallel Huard, Parallel LU, parallel WZ), Parallel Iterative methods for solving linear systems with application to the solution of Partial Differential equations (Red-Black SOR, multicolor SOR, Local SOR), Parallel methods for computing the eigenpair of a matrix. Systolic algorithms.",
+      "Also, during the tutorials students are introduced to the basics of MPI for the implementation of the parallel algorithms of the course."
+    ],
+    "outcomes": [
+      "To introduce students to the basic techniques of design and development parallel algorithms for the different parallel architectures.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe the basic techniques for the development of parallel algorithms.",
+        "Compare the efficiency of two parallel algorithms.",
+        "Design and develop efficient parallel algorithms for various parallel architectures.",
+        "Evaluate the suitability of a parallel algorithm for a given problem.",
+        "Implement parallel algorithms using MPI."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform. In particular, slide presentation of course and laboratory lectures, Discussions, Announcements, Task assignments and submissions, Student groups, Laboratory assignments, External Links of electronic books, notes, chapters, lectures, international Laboratories and Job announcements.",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Utilization of MPI"
+    ],
+    "teaching": [
+      "The theory and the tutorials are presented by slides. Students are required to submit 2 individual assignments which require the design, development and evaluation of algorithms implemented in MPI. The students have the possibility of taking advice through discussions in eclass or during office hours."
+    ],
+    "assessment_notes": [
+      "The students are required to submit 2 individual assignments and take the final exam. The final exam is a problem solving type and covers the theoretical part of the course while the individual assignments require implementation of algorithms and cover the programming part. Students are eligible to access their written exam paper as well as their assignments and make comments on the evaluation."
+    ],
+    "bibliography": [
+      "Pantziou G, Mamalis B and Tomaras A., Introduction to Parallel Computing, New Technologies Publ., 2013.",
+      "Gene H. Golub, Charles F. Van Loan, Theory and Matrix Computations, John Hopkins University Press, 2015 (translated in greek, Pedio Publ.)."
+    ],
+    "skills": [
+      "Decision-making",
+      "Working independently",
+      "Teamwork",
+      "Respect for diversity and multiculturalism",
+      "Exercising criticism and self-criticism",
+      "Creativity"
+    ],
+    "journals": [
+      "Parallel Computing",
+      "SIAM Journal on Scientific Computing",
+      "International Journal of Computer Mathematics"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A019-%CE%A0%CE%B1%CF%81%CE%AC%CE%BB%CE%BB%CE%B7%CE%BB%CE%BF%CE%B9%20%CE%91%CE%BB%CE%B3%CF%8C%CF%81%CE%B9%CE%B8%CE%BC%CE%BF%CE%B9.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A019-Parallel%20Algorithms.pdf"
+  },
+  "notes": [
+    "en: skills and journals translated",
+    "technology: the Greek PDF lists an opencourses link for course DI108 while the course page is DI307"
+  ],
+  "differences": [
+    "assessment: 3 individual assignments in Greek, 2 in English (30% in both)",
+    "teaching: assignments use MPI and/or OpenMP in Greek, MPI only in English",
+    "bibliography: the second book is Margaris, Introduction to Parallel Processing (2024) in Greek, Golub and Van Loan, Matrix Computations in English"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "code": "ΘΠ18",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D185/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ατομικές Εργασίες",
+        "en": "Individual assignments"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 45
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "method": {
+        "el": "Ατομικές Εργασίες",
+        "en": "Individual assignments"
+      },
+      "count": 3,
+      "percent": 20
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα ανήκει στην ευρύτερη περιοχή των Επιστημονικών Υπολογισμών (Scientific Computing). Αξίζει να σημειωθεί ότι είναι μια ανερχόμενη περιοχή καθόσον έχει εφαρμογές σε πολλές επιστήμες. Πρόσφατα έχουν αρχίσει και δημιουργούνται πανεπιστημιακά τμήματα με αυτόν τον τίτλο.",
+      "Η αριθμητική προσομοίωση αποτελεί σημαντικό εργαλείο για τη μελέτη των επιστημονικών προβλημάτων που προκύπτουν από πολλές επιστήμες όπως Φυσική, Χημεία, Γεωλογία, Βιολογία, Οικονομικά κ.α. Τα περισσότερα από αυτά τα προβλήματα καταλήγουν στην επίλυση ενός συστήματος Συνήθων ή Μερικών Διαφορικών εξισώσεων το οποίο μπορεί να επιλυθεί μόνον με αριθμητικές μεθόδους. Ο στόχος είναι να αποκτήσει ο φοιτητής τις απαραίτητες γνώσεις προκειμένου να είναι σε θέση όχι μόνο να αναπτύξει τον πλέον αποδοτικό αλγόριθμο αλλά και το αντίστοιχο λογισμικό για τη μελέτη επιστημονικών προβλημάτων με προσομοίωση.",
+      "Το μάθημα καλύπτει την ανάπτυξη και μελέτη των βασικών μεθόδων για την αριθμητική επίλυση των Συνήθων και των Μερικών Διαφορικών Εξισώσεων. Πιο συγκεκριμένα, καλύπτει την ακόλουθη ύλη:",
+      "Μέρος Ι Αριθμητικές μέθοδοι για την επίλυση Συνήθων Διαφορικών Εξισώσεων: μέθοδοι Euler, Taylor, Σφάλματα αποκοπής και στρογγύλευσης, Συμβατότητα, Σύγκλιση και Ευστάθεια. Runge-Kutta τάξης ακρίβειας δύο, τρία και τέσσερα, Σφάλματα και Ευστάθεια. Μέθοδοι Πολλαπλού βήματος: Adams-Bashforth, Πρόβλεψης-Διόρθωσης, Συμβατότητα, Σύγκλιση και Δυσκαμψία. Προβλήματα συνοριακών τιμών: Μέθοδος των πεπερασμένων διαφορών.",
+      "Μέρος ΙΙ Εισαγωγή στις πεπερασμένες διαφορές. Αριθμητική επίλυση Παραβολικών Εξισώσεων: Άμεσες Μέθοδοι, Μέθοδος Crank-Nicolson, Σύγκλιση, Ευστάθεια. Δυδιάστατες Παραβολικές Εξισώσεις: Άμεσες Μέθοδοι, Επαναληπτικές Μέθοδοι (ADI), Τρισδιάστατες Παραβολικές Εξισώσεις, Αριθμητική επίλυση Ελλειπτικών Εξισώσεων, Επαναληπτικές Μέθοδοι, Αριθμητική επίλυση Υπερβολικών Εξισώσεων, Άμεσες Μέθοδοι, Επαναληπτικές Μέθοδοι."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "σχεδιάζει και αναπτύσσει ένα αριθμητικό αλγόριθμο για ένα πρόβλημα αρχικών ή συνοριακών τιμών που περιλαμβάνει μια Συνήθη ή Μερική Διαφορική Εξίσωση",
+        "αξιολογεί και συγκρίνει την επίδοση δύο διαφορετικών αλγορίθμων για την αριθμητική επίλυση του ίδιου προβλήματος",
+        "αναπτύσσει επιστημονικό λογισμικό για την προσομοίωση προβλημάτων του φυσικού μας κόσμου"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Διαφάνειες, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργαστήρια και Εργασίες, Εξωτερικοί Σύνδεσμοι σε ηλεκτρονικά βιβλία, σημειώσεις, κεφάλαια, Διεθνή Εργαστήρια και Εύρεση Εργασίας.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων http://opencourses.uoa.gr/courses/DI108/"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με μία τελική γραπτή εξέταση και με τις ατομικές εργασίες. Στην Γραπτή Εξέταση τα θέματα είναι ανάπτυξης."
+    ],
+    "bibliography": [
+      "Προτεινόμενα συγγράμματα (Εύδοξος):.",
+      "Μιχαήλ Βραχάτης, Αριθμητική Ανάλυση: Συνήθεις Διαφορικές Εξισώσεις, Κλειδάριθμος, 2012. (Κωδ. Βιβλίου στον Εύδοξο: 12867996)",
+      "Μισυρλής, Εισαγωγή στην Αριθμητική Ανάλυση: Μια αλγοριθμική προσέγγιση, Εκδοτική ΕΚΠΑ, Αθήνα, 2017. (Κωδ. Βιβλίου στον Εύδοξο: 112696081)"
+    ],
+    "journals": [
+      "SIAM journal of Numerical Analysis",
+      "Linear Algebra and its Applications, Elsevier"
+    ],
+    "teaching": [
+      "Η Θεωρία και το φροντιστήριο παρουσιάζονται με προβολή διαφανειών.",
+      "Δίνονται 3 ατομικές Εργασίες οι οποίες περιλαμβάνουν τον σχεδιασμό, την ανάπτυξη και αξιολόγηση αλγορίθμων (υλοποίηση σε C ή\\και MatLab).",
+      "Δίνεται η δυνατότητα συζητήσεων στο eclass ή στις ώρες γραφείου."
+    ]
+  },
+  "en": {
+    "content": [
+      "The subject of the course is quite broad for one semester since the area of Scientific Computing is developing very fast as it has a lot of applications in many sciences. Numerical simulation is a significant tool for the study of scientific problems which arise in sciences like Physics, Chemistry, Geology, Biology, Economics etc. Most of these problems end up with the solution of a system of Ordinary or Partial Differential equations which can only be solved numerically. The goal is the student to obtain the necessary knowledge in order to be able to develop not only the most efficient numerical algorithm but also its corresponding software for the study of scientific problems by simulation.",
+      "The course covers the study of numerical solution methods for Ordinary and Partial Differential equations which consist the core of the Scientific Computations. Special emphasis is given on the practical application. In particular the syllabus consists of the following:",
+      "Part I Numerical methods for the solution of Ordinary Differential Equations: methods of Euler, Taylor, Truncation and roundoff errors, Consistency, Convergence and Stability. Second, third and fourth order Runge – Kutta methods, Errors and Stability. Multiple step methods: Adams-Bashforth, Predictor-Corrector, Consistency, Convergence and Stiffness. Boundary Value Problems: Method of finite differences.",
+      "Part II Introduction to finite differences. Numerical solution of Parabolic Equations: One dimensional Parabolic equations, Direct methods, Crank-Nicolson, Convergence, Stability. Two dimensional Parabolic equations: Direct methods, Iterative methods (ADI). Three dimensional Parabolic equations. Numerical solution of Elliptic equations: Iterative methods (SOR, SSOR). Numerical solution of Hyperbolic equations: Direct and Iterative methods."
+    ],
+    "outcomes": [
+      "To introduce students to the development and implementation of numerical algorithms for the solution of ordinary and partial differential equations.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Design and develop a numerical algorithm for an initial or a boundary value problem which involves an ordinary or a partial differential equation",
+        "Evaluate and compare the efficiency of two different algorithms for the numerical solution of the same problem",
+        "Develop scientific software for the simulation of physical phenomena"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform. In particular, slide presentation of course and laboratory lectures, Discussions, Announcements, Task assignments and submissions, Student groups, Laboratory assignments, External Links of electronic books, notes, chapters, lectures, international Laboratories and Job announcements.",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures http://opencourses.uoa.gr/courses/DI108/"
+    ],
+    "teaching": [
+      "The theory and the tutorials are presented by slides. Students are required to submit 4 individual assignments which require the design, development and evaluation of algorithms implemented in C and /or MatLab. The students have the possibility of taking advice through discussions in eclass or during office hours."
+    ],
+    "bibliography": [
+      "M. Vraxatis, Numerical Analysis: Ordinary Differential Equations, Kleidarithmos, 2012. https://service.eudoxus.gr/search/#s/%CE%92%CF%81%CE%B1%CF%87%CE%B1%CF%84%CE%B7%CF%82/0",
+      "Nikolaos Missirlis, Numerical Analysis: An algorithmic approach, Publication by National and Kapodistrian University of Athens, 2017. https://service.eudoxus.gr/search/#s/%CE%91%CF%81%CE%B9%CE%B8%CE%BC%CE%B7%CF%84%CE%B9%CE%BA%CE%AE%20%CE%91%CE%BD%CE%AC%CE%BB%CF%85%CF%83%CE%B7/0"
+    ],
+    "assessment_notes": [
+      "The students are required to submit 4 individual assignments and take the final exam. The final exam is a problem solving type and covers the theoretical part of the course while the individual assignments require implementation of algorithms and cover the programming part. Students are eligible to access their written exam paper as well as their assignments and make comments on the evaluation."
+    ],
+    "skills": [
+      "Decision-making",
+      "Autonomous work",
+      "Teamwork",
+      "Respect for diversity and multiculturalism",
+      "Criticism and self-criticism",
+      "Creativity"
+    ],
+    "journals": [
+      "SIAM journal of Numerical Analysis",
+      "Linear Algebra and its Applications, Elsevier"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A018-%CE%A0%CF%81%CE%BF%CE%B7%CE%B3%CE%BC%CE%AD%CE%BD%CE%BF%CE%B9%20%CE%95%CF%80%CE%B9%CF%83%CF%84%CE%B7%CE%BC%CE%BF%CE%BD%CE%B9%CE%BA%CE%BF%CE%AF%20%CE%A5%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CE%BF%CE%AF.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A018-AdvancedScientificComputing.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: journals translated"
+  ],
+  "differences": [
+    "workload: Greek lists laboratory 13 h, individual assignments 40 h and independent study 45 h, English has no laboratory and lists individual assignments 50 h and independent study 48 h",
+    "assessment: Greek gives 3 individual assignments, English 4"
+  ]
+}

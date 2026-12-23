@@ -1,0 +1,169 @@
+{
+  "code": "Κ18",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D22/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήρια (φυσική παρουσία)",
+        "en": "Tutorials"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία #1",
+        "en": "Group assignment #1"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία #2",
+        "en": "Group assignment #2"
+      },
+      "hours": 25
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία #3",
+        "en": "Group assignment #3"
+      },
+      "hours": 25
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Study for the written exam"
+      },
+      "hours": 28
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written exam"
+      },
+      "percent": 60
+    },
+    {
+      "method": {
+        "el": "Ασκήσεις",
+        "en": "Assignments"
+      },
+      "percent": 40
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει θέματα των εσωτερικών στρωμάτων ενός συστήματος βάσεων δεδομένων, δηλ., το «φυσικό» επίπεδο, με διαχείριση μνήμης, ευρετήρια, επεξεργασία τελεστών. Συγκεκριμένα, καλύπτει έναν αριθμό από βασικά θέματα που αφορούν την οργάνωση και αποθήκευση δεδομένων σε εξωτερικές μονάδες αποθήκευσης, κατά βάση δίσκους. Τα συγκεκριμένα θέματα που συζητούνται περιλαμβάνουν την έννοια του αρχείου, περιφερειακά συστήματα αποθήκευσης και τα φυσικά χαρακτηριστικά τους, διάταξη και ταξινόμηση αρχείων που βρίσκονται σε δίσκους, πρωτεύουσα (primary) οργάνωση αρχείων, δευτερεύουσες (secondary) οργανώσεις αρχείων, στατικές και δυναμικές δομές δεδομένων, ISAM, στατικός και δυναμικός κατακερματισμός (hashing), Β+ δένδρα και πολυδιάστατες δομές δεδομένων (π.χ., R-δένδρα).",
+      "Επίσης, εξετάζονται θέματα σχεσιακής άλγεβρας, επεξεργασίας επερωτήσεων δεδομένων και τελεστών σχεσιακής άλγεβρας, αλγορίθμων που χρησιμοποιούνται, και του αντίστοιχου κόστους, με ή χωρίς τη χρήση ευρετηρίων. Επιπλέον, το μάθημα πραγματεύεται την έννοια της δοσοληψίας, έλεγχο συνδρομικότητας (ταυτόχρονης προσπέλασης) και ανάκαμψη από βλάβες."
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές/τριες στην υλοποίηση συστημάτων βάσεων δεδομένων (ΒΔ).",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Ορίζει αιτήματα ανάκτησης - ερωτήματα προς μια ΒΔ και να επεξεργάζεται τα δεδομένα της με τη γλώσσα ερωτημάτων SQL",
+        "Υλοποιεί τεχνικές και μεθόδους για τη διαχείριση δεδομένων (external sorting, disk–resident data structures) σε σχεσιακές βάσεις δεδομένων",
+        "Υλοποιεί αλγόριθμους για αναζήτηση δεδομένων σε σχεσιακές βάσεις δεδομένων",
+        "Προγραμματίζει εφαρμογές πάνω από κάθε ΒΔ με τη γλώσσα προγραμματισμού Python",
+        "Προσδιορίζει αιτήματα ανάκτησης με Σχεσιακή Άλγεβρα και Σχεσιακό Λογισμό"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργαστήρια και Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Εργαστήρια Επίδειξης"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές/τριες αξιολογούνται με γραπτή εξέταση και υποχρεωτική εργασία που αποτελείται από τμήματα. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ οι 2 ή 3 ασκήσεις της εργασίας το σχεδιαστικό και προγραμματιστικό. Οι εργασίες γίνονται από ομάδες 2 ατόμων. Αξιολογούνται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές/τριες. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης.",
+      "Ο τελικός βαθμός προκύπτει από την γραπτή τελική εξέταση (60%) και από τις ασκήσεις (40%)."
+    ],
+    "bibliography": [
+      "Elmasri, R., & Navathe, S. B. (2016). Θεμελιώδεις αρχές συστημάτων βάσεων δεδομένων (7η έκδοση). ΔΙΑΥΛΟΣ Α.Ε. ΕΚΔΟΣΕΙΣ ΒΙΒΛΙΩΝ."
+    ],
+    "journals": [
+      "ACM Transactions on Database Systems",
+      "IEEE Transactions on Knowledge and Data Engineering"
+    ]
+  },
+  "en": {
+    "content": [
+      "Introduction to Database Management Systems, differences from File Management Systems, physical characteristics of external storage units (mostly disks), data organization on disks, the concept of a file, buffer management, primary file organizations, secondary file organizations, static and dynamic data structures, ISAM, B+ trees, static and dynamic hashing, external file sorting, relational algebra, processing of relational-algebra operators and corresponding algorithms, processing cost according to the type of index used, optimization of relational algebra queries, the concept of transaction, concurrency control, crash recovery"
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, the student will have achieved the following learning goals:",
+      [
+        "Have a good understanding of the internal software structure of a Database Management System.",
+        "Have a good understanding of the algorithms behind the memory hierarchy and its behavior, indexing, query processing and optimization, and concurrency control.",
+        "Have first-level hands-on experience in implementing static and dynamic index structures."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Discussions, Announcements, Task assignments)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "bibliography": [
+      "«Θεμελιώδεις Αρχές Συστημάτων Βάσεων Δεδομένων», R. Elmasri και S. Navathe (μετάφραση Μ. Χατζόπουλος), πέμπτη έκδοση, εκδόσεις Δίαυλος.",
+      "«Συστήματα Διαχείρισης Βάσεων Δεδομένων», R. Ramakrishnan και J. Gehrke, δεύτερη έκδοση, εκδόσεις Πολιτεία."
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Adapting to new situations",
+      "Decision-making",
+      "Working independently",
+      "Team work"
+    ],
+    "assessment_notes": [
+      "Students are assessed by a written examination and a compulsory assignment made up of parts. The written examination covers the theoretical part of the material, while the 2 or 3 exercises of the assignment cover design and programming. The assignments are done by teams of 2. They are graded using graded criteria and the results are announced to the students. Complaints and regrading are possible.",
+      "The final grade is derived from the final written examination (60%) and from the exercises (40%)."
+    ],
+    "journals": [
+      "ACM Transactions on Database Systems",
+      "IEEE Transactions on Knowledge and Data Engineering"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K18-%CE%A5%CE%BB%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7%20%CE%A3%CF%85%CF%83%CF%84%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD%20%CE%92%CE%AC%CF%83%CE%B5%CF%89%CE%BD%20%CE%94%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CF%89%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K18-ImplementationOfDatabaseManagementSystems.pdf"
+  },
+  "notes": [
+    "assessment: no table in the Greek PDF, percentages taken from the prose",
+    "en: skills translated",
+    "en: assessment_notes translated"
+  ],
+  "differences": [
+    "assessment: written exam 60% / exercises 40% in Greek, 50% / 50% in English",
+    "assessment: 2 or 3 exercises in Greek; the English table lists 3 exercises",
+    "workload: Greek has lectures 39, tutorials 13, three group assignments 20+25+25 and exam study 28; English has lectures 39, tutorial 0, laboratory 6, teamwork 65, individual exercises 10 and independent study 30",
+    "bibliography: Greek lists Elmasri and Navathe 7th edition (2016) only; English lists the 5th edition and also Ramakrishnan and Gehrke",
+    "journals: only in the Greek PDF"
+  ]
+}

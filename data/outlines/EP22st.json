@@ -1,0 +1,161 @@
+{
+  "code": "ΕΠ22στ",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI682/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστηριακές Ασκήσεις",
+        "en": "Tutorials"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη και επίλυση ασκήσεων",
+        "en": "Independent study & problem solving"
+      },
+      "hours": 48
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 40
+    },
+    {
+      "method": {
+        "el": "Εργασίες και Παρουσίαση",
+        "en": "Assignments and presentation"
+      },
+      "count": "1-2",
+      "percent": 60
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα \"Βαθιά Μάθηση\" εστιάζει στις προηγμένες τεχνολογίες και αρχιτεκτονικές βαθιάς μάθησης που διαμορφώνουν το σύγχρονο τοπίο της τεχνητής νοημοσύνης. Στοχεύει στην κατανόηση θεωρητικών θεμελίων, την πρακτική υλοποίηση προηγμένων μοντέλων και την ηθική ανάπτυξη συστημάτων τεχνητής νοημοσύνης. Το περιεχόμενο του μαθήματος περιλαμβάνει θεμελιώδεις αρχές όπως γραφήματα υπολογισμού (computation graphs), συναρτήσεις ενεργοποίησης, αλγόριθμους βελτιστοποίησης και τεχνικές κανονικοποίησης (regularization). Καλύπτει κλασικές αρχιτεκτονικές βαθιών νευρωνικών δικτύων (CNNs, RNNs κτλ), αρχιτεκτονικές για δεδομένα που έχουν δομή γράφων (GNNs), καθώς και σύγχρονες αρχιτεκτονικές όπως μετασχηματιστές (Transformers), οπτικούς μετασχηματιστές (Vision Transformers) και θεμελιακά μοντέλα (Foundation models). Επιπλέον, εισάγονται τεχνικές αυτό-επιβλεπόμενης μάθησης (self-supervised learning) και αντιθετικής μάθησης (contrastive learning) για αναπαραστάσεις από μη-επισημασμένα δεδομένα καθώς και τεχνικές πολυτροπικής μάθησης (multimodal learning). Το μάθημα περιλαμβάνει επίσης παραγωγικά μοντέλα όπως αυτοκωδικοποιητές (AEs, VAEs), παραγωγικά αντιπαλικά δίκτυα (GANs) και μοντέλα διάχυσης (Diffusion models). Εξετάζονται μέθοδοι τανυστών για την ερμηνεία και βελτιστοποίηση μοντέλων. Τέλος, συζητούνται ηθικές προκλήσεις και θέματα δεοντολογίας στην ανάπτυξη συστημάτων τεχνητής νοημοσύνης."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Κατανοεί τις θεωρητικές και πρακτικές αρχές των βαθιών νευρωνικών δικτύων, συμπεριλαμβανομένων των αρχιτεκτονικών, της βελτιστοποίησης και των εφαρμογών",
+        "Αναπτύσσει και εκπαιδεύει προχωρημένα μοντέλα βαθιάς μάθησης για προβλήματα του πραγματικού κόσμου χρησιμοποιώντας σύγχρονα εργαλεία και τεχνικές",
+        "Κατανοεί και εφαρμόζει μεθόδους αυτό-επιβλεπόμενη μάθησης (self-supervised learning) για μάθηση αναπαραστάσεων από μη-επισημασμένα δεδομένα",
+        "Σχεδιάζει και υλοποιεί παραγωγικά (GenAI) συστήματα τεχνητής νοημοσύνης",
+        "Αναπαράγει ερευνητικά αποτελέσματα στον τομέα της βαθιάς μάθησης",
+        "Αναγνωρίζει και αντιμετωπίζει ηθικές προκλήσεις στην ανάπτυξη συστημάτων τεχνητής νοημοσύνης, εφαρμόζοντας αρχές δεοντολογίας και υπευθυνότητας"
+      ]
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Συζητήσεις",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, διαδραστικές παρουσιάσεις και οπτικοποιήσεις. Χρησιμοποιούνται διδακτικές τεχνικές για την ενεργό συμμετοχή των φοιτητών όπως επίλυση προβλημάτων, ανάλυση παραδειγμάτων από πραγματικές εφαρμογές, συζήτηση πρόσφατων ερευνητικών δημοσιεύσεων.",
+      "Το φροντιστηριακό μέρος περιλαμβάνει την υλοποίηση προηγμένων μοντέλων βαθιάς μάθησης σε Python με χρήση PyTorch και εξειδικευμένων βιβλιοθηκών μέσω διαδραστικών Jupyter notebooks. Οι φοιτητές και οι φοιτήτριες εξασκούνται στην εφαρμογή σύγχρονων τεχνικών βαθιάς μάθησης μέσω καθοδηγούμενων tutorials που περιλαμβάνουν υλοποίηση αλγορίθμων, πειραματική αξιολόγηση και ανάλυση αποτελεσμάτων. Τα tutorials παρέχουν βήμα-προς-βήμα οδηγίες και παραδείγματα κώδικα, ενώ παρέχεται συστηματική καθοδήγηση για την κατανόηση της υλοποίησης και την επίλυση τεχνικών προβλημάτων."
+    ],
+    "bibliography": [
+      "Ian Goodfellow, Yoshua Bengio, Aaron Courville \"Βαθιά Μάθηση\", Εκδόσεις Κλειδάριθμος ΕΠΕ, 2024 (Κωδικός Εύδοξος: 122075017)"
+    ],
+    "journals": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "Journal of Machine Learning Research (JMLR)",
+      "International Conference on Machine Learning (ICML) Proceedings",
+      "Neural Information Processing Systems (NeurIPS) Proceedings",
+      "International Conference on Learning Representations (ICLR) Proceedings",
+      "arXiv.org (cs.LG, cs.AI categories)",
+      "Papers With Code (https://paperswithcode.com/)"
+    ],
+    "assessment_notes": [
+      "Η αξιολόγηση του μαθήματος πραγματοποιείται μέσω γραπτής εξέτασης που περιλαμβάνει θεωρητικές ερωτήσεις, αναλυτικές ασκήσεις και προβλήματα σχεδιασμού προηγμένων συστημάτων βαθιάς μάθησης. Επιπλέον, οι φοιτητές εκπονούν εργασίες, η οποίες περιλαμβάνουν υλοποίηση αλγορίθμων βαθιάς μάθησης, πειραματική αξιολόγηση και παρουσίαση αποτελεσμάτων. Η αξιολόγηση βασίζεται στην κατανόηση των βασικών εννοιών, την ικανότητα εφαρμογής προχωρημένων τεχνικών, την ποιότητα της υλοποίησης και την καινοτομία της προσέγγισης."
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης",
+      "Λήψη αποφάσεων",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Επίδειξη κοινωνικής, επαγγελματικής και ηθικής υπευθυνότητας"
+    ]
+  },
+  "en": {
+    "content": [
+      "The \"Deep Learning\" course focuses on advanced deep learning technologies and architectures that shape the modern landscape of artificial intelligence. It aims at understanding theoretical foundations, practical implementation of advanced models, and ethical development of artificial intelligence systems.",
+      "The course content includes fundamental principles such as computation graphs, activation functions, optimization algorithms, and regularization techniques. It covers classical deep neural network architectures (CNNs, RNNs, etc.), architectures for graph-structured data (GNNs), as well as modern architectures such as Transformers, Vision Transformers, and Foundation models. Additionally, self-supervised learning and contrastive learning techniques for representations from unlabeled data are introduced, as well as multimodal learning techniques. The course also includes generative models such as autoencoders (AEs, VAEs), generative adversarial networks (GANs), and diffusion models. Tensor methods for model interpretation and optimization are examined. Finally, ethical challenges and ethics issues in developing artificial intelligence systems are discussed."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "Understand the theoretical and practical principles of deep neural networks, including architectures, optimization, and applications",
+        "Develop and train advanced deep learning models for real-world problems using modern tools and techniques",
+        "Understand and apply self-supervised learning methods for learning representations from unlabeled data",
+        "Design and implement generative AI systems",
+        "Reproduce research results in the field of deep learning",
+        "Recognize and address ethical challenges in developing artificial intelligence systems, applying principles of ethics and responsibility"
+      ]
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, using necessary technologies",
+      "Working independently",
+      "Production of free, creative and inductive thinking",
+      "Decision making",
+      "Production of new research ideas",
+      "Showing social, professional and ethical responsibility."
+    ],
+    "delivery": "Face-to-face",
+    "technology": [
+      "Support of learning process through e-class platform",
+      "Course description, provision of files/multimedia",
+      "Announcements, Messages, Discussions",
+      "Email communication"
+    ],
+    "assessment_notes": [
+      "The course evaluation is conducted through written examination that includes theoretical questions, analytical exercises and problems of designing advanced deep learning systems. Additionally, students complete assignments which include implementation of deep learning algorithms, experimental evaluation and presentation of results. The evaluation is based on understanding of basic concepts, ability to apply advanced techniques, quality of implementation and innovation of approach."
+    ],
+    "bibliography": [
+      "Ian Goodfellow, Yoshua Bengio, Aaron Courville \"Deep Learning\", Kleidarithmos Publications, 2024 (Eudoxus Code: 122075017)"
+    ],
+    "journals": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "Journal of Machine Learning Research (JMLR)",
+      "International Conference on Machine Learning (ICML) Proceedings",
+      "Neural Information Processing Systems (NeurIPS) Proceedings",
+      "International Conference on Learning Representations (ICLR) Proceedings",
+      "arXiv.org (cs.LG, cs.AI categories)",
+      "Papers With Code (https://paperswithcode.com/)"
+    ],
+    "teaching": [
+      "The theoretical part of the course is delivered using visual aids such as slides, interactive presentations and visualisations. Teaching techniques are used to encourage the active participation of students, such as problem solving, analysis of examples from real applications and discussion of recent research publications.",
+      "The tutorial part includes the implementation of advanced deep learning models in Python using PyTorch and specialised libraries through interactive Jupyter notebooks. Students practise applying modern deep learning techniques through guided tutorials that include implementation of algorithms, experimental evaluation and analysis of results. The tutorials provide step-by-step instructions and code examples, and systematic guidance is offered for understanding the implementation and solving technical problems."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/%CE%95%CE%A022%CF%83%CF%84-%CE%92%CE%B1%CE%B8%CE%B9%CC%81%CE%B1%20%CE%9C%CE%B1%CC%81%CE%B8%CE%B7%CF%83%CE%B7-GRE.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_EP22st_Special%20Topics%20in%20Communications%20and%20Signal%20Processing.pdf"
+  },
+  "notes": [
+    "en: teaching translated"
+  ],
+  "differences": [
+    "skills: the English PDF lists general skills; the Greek PDF lists none"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "code": "ΘΠ21",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://di.uoa.gr/~prondo/semantics.html",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures (attendance)"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για τις επόμενες διαλέξεις",
+        "en": "Study for upcoming lectures"
+      },
+      "hours": 28
+    },
+    {
+      "activity": {
+        "el": "Ατομική Εργασία και Παρουσίαση",
+        "en": "Individual assignment and presentation"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Study for the written examination"
+      },
+      "hours": 30
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 60
+    },
+    {
+      "method": {
+        "el": "Ατομική Εργασία",
+        "en": "Individual assignment"
+      },
+      "count": 1,
+      "percent": 40
+    }
+  ],
+  "el": {
+    "content": [
+      "Δηλωτική, αξιωματική και μηχανική σημασιολογία. Ρόλος της σημασιολογίας στη σχεδίαση και ανάπτυξη σύγχρονων γλωσσών προγραμματισμού. Σημασιολογία διαδικαστικών γλωσσών. Πλήρεις σχέσεις μερικής διάταξης (cpos). Μονοτονικές και Συνεχείς Συναρτήσεις. Θεώρημα Σταθερού Σημείου του Kleene. Σημασιολογία συναρτησιακών γλωσσών με αναδρομικούς ορισμούς και συναρτήσεις υψηλής τάξης. Σημασιολογία λογικών προγραμμάτων. Μοντέλα Herbrand. Πλήρη πλέγματα και θεώρημα σταθερού σημείου των Knaster-Tarski. Θεώρημα ελάχιστου μοντέλου Herbrand. Σημασιολογία της Άρνησης στο Λογικό Προγραμματισμό. Στρωματοποιημένα και τοπικά στρωματοποιημένα προγράμματα. Καλώς - θεμελιωμένη σημασιολογία (well-founded semantics). Σημασιολογία σταθερού μοντέλου (stable model semantics). Λογικός προγραμματισμός υψηλής τάξης. Θεωρία άπειρων παιγνίων και εφαρμογές στη σημασιολογία γλωσσών προγραμματισμού."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "ορίζει βασικές έννοιες της Σημασιολογίας Γλωσσών Προγραμματισμού και να εξηγεί με παραδείγματα τις σχετικές έννοιες",
+        "διακρίνει τις διάφορες κατηγορίες σημασιολογίας",
+        "ορίζει με ακρίβεια τη σημασιολογία απλών χαρακτηριστικών μιας γλώσσας προγραμματισμού",
+        "αποδεικνύει την ορθότητα μετασχηματισμών με τη χρήση σημασιολογίας",
+        "υπολογίζει τη σημασιολογία λογικών και συναρτησιακών προγραμμάτων"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ιστοσελίδας του μαθήματος. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Εξωτερικοί Σύνδεσμοι, κοκ.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Υπάρχει δυνατότητα τηλεμετάδοσης."
+    ],
+    "teaching": [
+      "Η Θεωρία υποστηρίζεται από προβολή διαφανειών. Γίνεται επίσης εκτενής χρήση του πίνακα. Δίνεται έμφαση σε ασκήσεις, τόσο στη Θεωρία, όσο και στο φροντιστήριο. Εκπονούνται ατομικές εργασίες ή σε ομάδες των 2."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και ατομική εργασία που περιλαμβάνει παρουσίαση στην τάξη."
+    ],
+    "bibliography": [
+      "R. D. Tennent, Semantics of Programming Languages, Prentice Hall, 1991",
+      "J. W. Lloyd, Foundations of Logic Programming, Springer-Verlag, 1987."
+    ]
+  },
+  "en": {
+    "content": [
+      "Denotational, axiomatic and operational semantics. The role of semantics in the design and development of modern programming languages. Semantics of imperative languages. Complete partial orders (cpos). Monotonic and continuous functions. Kleene's Fixed Point Theorem. Semantics of functional languages with recursive definitions and higher-order functions. Semantics of logic programs. Herbrand models. Complete lattices and the Knaster-Tarski fixed point theorem. The minimum Herbrand model theorem. Semantics of negation in logic programming. Stratified and locally stratified programs. Well-founded semantics. Stable model semantics. Higher-order logic programming. Theory of infinite games and applications to the semantics of programming languages."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "define basic concepts of the semantics of programming languages and explain the related concepts with examples",
+        "distinguish the various categories of semantics",
+        "define precisely the semantics of simple features of a programming language",
+        "prove the correctness of transformations using semantics",
+        "compute the semantics of logic and functional programs"
+      ]
+    ],
+    "skills": [
+      "Decision making",
+      "Working independently",
+      "Team work",
+      "Respect for difference and multiculturalism",
+      "Production of new research ideas",
+      "Creativity"
+    ],
+    "delivery": "In class (face-to-face)",
+    "technology": [
+      "Support of the learning process through the course website. In particular: course description, provision of material, external links, etc.",
+      "Communication by email.",
+      "Remote broadcasting is available."
+    ],
+    "teaching": [
+      "The theory is supported by slide presentations. Extensive use is also made of the board. Emphasis is placed on exercises, both in the theory lectures and in the tutorial. Assignments are carried out individually or in groups of 2."
+    ],
+    "assessment_notes": [
+      "Students are assessed by a written examination and an individual assignment that includes a presentation in class."
+    ],
+    "bibliography": [
+      "R. D. Tennent, Semantics of Programming Languages, Prentice Hall, 1991",
+      "J. W. Lloyd, Foundations of Logic Programming, Springer-Verlag, 1987."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A021-%CE%A3%CE%B7%CE%BC%CE%B1%CF%83%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%AF%CE%B1%20%CE%93%CE%BB%CF%89%CF%83%CF%83%CF%8E%CE%BD%20%CE%A0%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CE%BF%CF%8D.pdf"
+  }
+}

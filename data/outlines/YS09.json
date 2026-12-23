@@ -1,0 +1,238 @@
+{
+  "code": "ΥΣ09",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI661/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις+Φροντιστήρια",
+        "en": "Lectures"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Ομαδικές εργασίες",
+        "en": "Team project (5-7 students)"
+      },
+      "hours": 67
+    },
+    {
+      "activity": {
+        "el": "Μελέτη",
+        "en": "Individual study"
+      },
+      "hours": 31
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Ομαδική εργασία",
+        "en": "Team project"
+      },
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Κύκλος Ζωής του Λογισμικού",
+      [
+        "Καταγραφή και ανάλυση απαιτήσεων",
+        "Σχεδιασμός",
+        "Υλοποίηση",
+        "Επαλήθευση και επικύρωση",
+        "Εγκατάσταση, έλεγχος, παραμετροποίηση και ολοκλήρωση λογισμικού στο παραγωγικό του περιβάλλον",
+        "Συντήρηση και επέκταση"
+      ],
+      "Μεθοδολογίες και Μοντέλα ανάπτυξης λογισμικού",
+      [
+        "Μοντέλο Καταρράκτη (waterfall)",
+        "Ακολουθιακή διαδικασία (sequential)",
+        "Επαναληπτική διαδικασία (iterative)",
+        "Αυξητική διαδικασία (incremental)",
+        "Ευέλικτη διαδικασία (agile)",
+        "Ταχεία Πρωτοτυποίηση (Rapid prototyping)",
+        "Ενοποιημένη διαδικασία (Unified Process)",
+        "«Ακραίος Προγραμματισμός» (Extreme Programming)",
+        "Ανάπτυξη βασισμένη σε ελέγχους (Test-driven Development)",
+        "Συνεχής παράδοση (Continuous Delivery)",
+        "Ανάπτυξη / Λειτουργία («DevOps»)"
+      ],
+      "Ανάλυση απαιτήσεων",
+      [
+        "Ανάλυση και μοντελοποίηση απαιτήσεων",
+        "Σύνταξη προδιαγραφών και παραδοτέων"
+      ],
+      "Σχεδιασμός Λογισμικού",
+      [
+        "Βασικές αρχές",
+        "Αντικειμονοστρεφής σχεδιασμός συστημάτων",
+        "Έμφαση στα συστατικά λογισμικού"
+      ],
+      "Γλώσσα μοντελοποίησης UML",
+      [
+        "Διαγράμματα κλάσεων",
+        "Διαγράμματα ακολουθιών",
+        "Διαγράμματα δραστηριοτήτων",
+        "Διαγράμματα σεναρίων χρήσης",
+        "κτλ."
+      ],
+      "Πρότυπα Σχεδίασης (Design Patterns)",
+      [
+        "Κατασκευαστικά πρότυπα",
+        "Δομικά πρότυπα",
+        "Πρότυπα συμπεριφοράς"
+      ],
+      "Αρχιτεκτονική Λογισμικού",
+      [
+        "Αρχιτεκτονικός σχεδιασμός σύνθετων κατανεμημένων συστημάτων",
+        "Έμφαση σε εφαρμογές διαδικτύου"
+      ],
+      "Σχεδιασμός διεπαφής χρήστη",
+      [
+        "Εμπειρία χρήσης: Ευχρηστία, διαδραστικότητα και αποκρισιμότητα",
+        "Σύγχρονες μεθοδολογίες ανάπτυξης διεπαφής χρήστη",
+        "Πρότυπα σχεδίασης Model-View-Controller, Model-View-ViewModel και Observable",
+        "Εφαρμογές μιας σελίδας",
+        "Ασύγχρονες τεχνικές"
+      ],
+      "Διοίκηση και Διαχείριση Έργου Λογισμικού",
+      [
+        "Διοίκηση έργου (γενικά)",
+        "Εισαγωγή και βασικές έννοιες",
+        "Εκτίμηση κόστους έργου",
+        "Διοίκηση ομάδας ανάπτυξης λογισμικού",
+        "Συνήθεις ρόλοι σε μια ομάδα ανάπτυξης λογισμικού",
+        "Αλληλεπιδράσεις μεταξύ ρόλων",
+        "Καλές διεθνείς πρακτικές"
+      ],
+      "Τεχνικές και Εργαλεία Διοίκησης, Παρακολούθησης και Ελέγχου της Ανάπτυξης Λογισμικού",
+      [
+        "Έλεγχος εκδόσεων (Version Control)",
+        "Αυτοματισμός διαδικασίας «χτισίματος» λογισμικού (Build automation)",
+        "Σενάρια ελέγχου",
+        "Συνεχής ολοκλήρωση",
+        "Αξιοπιστία λογισμικού",
+        "Η έννοια του «τεχνικού/σχεδιαστικού χρέους»."
+      ],
+      "Διαχείριση συστατικών του λογισμικού",
+      [
+        "Συστατικά λογισμικού και αλληλεξαρτήσεις τους",
+        "Αποθήκες συστατικών λογισμικού",
+        "Διαχείριση εκδόσεων λογισμικού",
+        "Μέθοδοι αρίθμησης εκδόσεων"
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Εξηγεί τον κύκλο ζωής του λογισμικού, τις επιμέρους φάσεις του και τις διαφορετικές μεθοδολογίες ανάπτυξης λογισμικού.",
+        "Περιγράφει, κατηγοριοποιεί, μοντελοποιεί και αναλύει τις απαιτήσεις ενός έργου λογισμικού.",
+        "Διακρίνει, συγκρίνει ή/και να επιλέγει τα βασικά σχεδιαστικά και αρχιτεκτονικά πρότυπα που απαρτίζουν μια σύνθετη εφαρμογή λογισμικού.",
+        "Σχεδιάζει, προδιαγράφει και αναπτύσσει σύνθετο λογισμικό με βάση τις βέλτιστες διεθνείς πρακτικές.",
+        "Οργανώνει, επιμερίζει και αξιολογεί τις επιμέρους εργασίες που είναι απαραίτητες να λάβουν χώρα για την επιτυχή ανάπτυξη ενός σύνθετου έργου λογισμικού."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Σχεδιασμός και διαχείριση έργων",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Χρήση της πλατφόρμας e-class",
+      "Επικοινωνία με email",
+      "Ζωντανή μετάδοση διαλέξεων και καταγραφή",
+      "Χρήση software repositories για την εκπαιδευτική διαδικασία"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές θα αξιολογηθούν βάσει της απόδοσής τους σε μια ομαδική εργασία και στις γραπτές εξετάσεις τους.",
+      "Ο τελικός βαθμός θα υπολογίζεται με τα ακόλουθα ποσοστά:",
+      [
+        "70% Ομαδική εργασία",
+        "30% Γραπτή εξέταση"
+      ],
+      "Οι φοιτητές θα πρέπει να έχουν επιτυχείς βαθμολογίες και στα δύο παραπάνω."
+    ],
+    "bibliography": [
+      "ΤΕΧΝΟΛΟΓΙΑ ΛΟΓΙΣΜΙΚΟΥ: ΘΕΩΡΙΑ ΚΑΙ ΠΡΑΞΗ, 2η Έκδοση, PFLEEGER, Εκδόσεις Κλειδάριθμος",
+      "ΒΑΣΙΚΕΣ ΑΡΧΕΣ ΤΕΧΝΟΛΟΓΙΑΣ ΛΟΓΙΣΜΙΚΟΥ, 8η Έκδοση, SOMMERVILLE, Εκδόσεις Κλειδάριθμος",
+      "ΤΕΧΝΟΛΟΓΙΑ ΛΟΓΙΣΜΙΚΟΥ, 8η Έκδοση, PRESSMAN, Εκδόσεις Τζιόλα"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course offers an introduction to the field of Software Engineering, highlighting the various software design, quality and management issues that occur during the development of large software projects, while presenting the current state of the art in addressing these issues. Specifically, the course covers software life-cycle phases and their management methodologies, focusing on (a) the agile methodology in general and Scrum in particular, (b) the DevOps methodology and specifically the issues underlying version control, build automation and test automation. The course also deals with software design and architecture, discussing analysis and modeling of requirements, object-oriented design and architectural patterns, emphasizing the architectural choices that arise from the CAP theorem. Finally, the course also presents the latest techniques used in the development of Web-based user interfaces."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Explain the software life-cycle, its phases and the methodologies used to manage them.",
+        "Describe, classify, model and analyze software requirements.",
+        "Classify, compare and/or select the basic design and architectural patterns that build a complex software application.",
+        "Design, specify and develop large software using best practices.",
+        "Organize, manage and evaluate the tasks required to build a large software application."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Units, Announcements, Documents, Texts, Student teams, Discussions).",
+      "Email communication.",
+      "Live transmission of lectures.",
+      "Ability to track recorded lectures.",
+      "Utilization of software code repositories in the course’s laboratory and team projects."
+    ],
+    "bibliography": [
+      "Software Engineering: Theory and Practice, 2nd Edition, PFLEEGER, Kleidarithmos publishing (in Greek)",
+      "Software Engineering, 8th Edition, SOMMERVILLE, Kleidarithmos publishing (in Greek)",
+      "Software Engineering, 8th Edition, PRESSMAN, Tziola publishing (in Greek)",
+      "The course also offers an extended reading list available at its website."
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technology",
+      "Adapting to new situations",
+      "Decision-making",
+      "Working independently",
+      "Team work",
+      "Production of new research ideas",
+      "Project planning and management",
+      "Criticism and self-criticism",
+      "Production of free, creative and inductive thinking"
+    ],
+    "assessment_notes": [
+      "The written examination contains multiple choice tests, quick response questions and a test development – problem solving question. The team project involves group work with intermediary milestones that receive direct feedback from the instructor as well as a public presentation at its completion."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A309-%CE%A4%CE%B5%CF%87%CE%BD%CE%BF%CE%BB%CE%BF%CE%B3%CE%AF%CE%B1%20%CE%9B%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CE%B9%CE%BA%CE%BF%CF%8D.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A309-Software%20Engineering.pdf"
+  },
+  "notes": [
+    "en: skills translated"
+  ],
+  "differences": [
+    "assessment: team project 70% / written exam 30% in Greek, 50% / 50% in English",
+    "assessment: the English table lists 1 written examination and 2 team projects; the Greek text mentions one team project",
+    "workload: team assignments 67 and study 31 hours in Greek; laboratory 13, team project 60 and individual study 25 hours in English"
+  ]
+}

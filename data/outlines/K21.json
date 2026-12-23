@@ -1,0 +1,224 @@
+{
+  "code": "Κ21",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI625/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures (attendance)"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Tutorial (attendance)"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη ασκήσεων",
+        "en": "Independent Study of exercises"
+      },
+      "hours": 48
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη θεωρίας και εργαστηρίου",
+        "en": "Independent Study of theory"
+      },
+      "hours": 42
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 8
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Ασκήσεις Εργαστηρίου",
+        "en": "Laboratory examination"
+      },
+      "count": 8,
+      "percent": 25
+    },
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 75
+    }
+  ],
+  "el": {
+    "content": [
+      "Το περιεχόμενο του μαθήματος χωρίζεται στα ακόλουθα τρία (3) θεματικά μέρη, ύλη των οποίων διδάσκεται και στο προγραμματιστικό περιβάλλον Matlab και Python μέσω οκτώ (8) εργαστηριακών ασκήσεων:",
+      "Μέρος 1ο - Βασικές Έννοιες και Εργαλεία",
+      [
+        "Δομικά στοιχεία συστημάτων επικοινωνιών",
+        "Διάδοση σημάτων και κανάλια επικοινωνίας",
+        "Φασματική ανάλυση σημάτων και συστημάτων",
+        "Στοχαστικές διαδικασίες"
+      ],
+      "Μέρος 2ο - Αναλογικές Επικοινωνίες",
+      [
+        "Γενικά περί των αναλογικών επικοινωνιών, πομποί και δέκτες.",
+        "Διαμόρφωση πλάτους (AM: amplitude modulation), φάσης (PM: phase modulation) και συχνότητας (FM: frequency modulation).",
+        "Ηλεκτρονικές διατάξεις διαμόρφωσης κι αποδιαμόρφωσης.",
+        "Θόρυβος κι ανάλυση της επίδρασής του στη διαμόρφωση πλάτους.",
+        "Μετατροπή αναλογικού σήματος σε ψηφιακό κι αντίστροφα, θεώρημα δειγματοληψίας και κριτήριο Nyquist.",
+        "Κβάντιση, κωδικοποίηση PCM (pulse code modulation), DPCM (differential PCM) και Δέλτα."
+      ],
+      "Μέρος 3ο - Βασικά Στοιχεία Ψηφιακών Επικοινωνιών",
+      [
+        "Γενικά περί ψηφιακών συστημάτων επικοινωνιών",
+        "Το κανάλι του προσθετικού λευκού θορύβου Gauss (AWGN: additive white Gaussian noise)",
+        "Ψηφιακός δέκτης, αποδιαμόρφωση και βέλτιστη ανίχνευση σε κανάλι AWGN",
+        "Βασικές ψηφιακές διαμορφώσεις και μελέτη της συμπεριφοράς τους",
+        "Ασκηση 1: Εισαγωγή στο Matlab και Python",
+        "Ασκηση 2: Ταξινόμηση σημάτων και μελέτη σημάτων συνεχούς χρόνου",
+        "Ασκηση 3: Γραμμικά συστήματα συνεχούς χρόνου",
+        "Ασκηση 4: Τυχαία σήματα",
+        "Ασκηση 5: Διαμόρφωση ΑΜ",
+        "Ασκηση 6: Διαμόρφωση FM",
+        "Ασκηση 7: Δειγματοληψία και κβάντιση",
+        "Ασκηση 8: Προσομοίωση ολοκληρωμένου συστήματος επικοινωνιών"
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει τα βασικά δομικά στοιχεία ενός συστήματος επικοινωνιών,",
+        "κατανοεί τα βασικές αρχές διάδοσης σημάτων στα διαφορετικά κανάλια επικοινωνιών,",
+        "ορίζει τις διάφορες κατηγορίες σημάτων και μετασχηματισμών για τηλεπικοινωνιακά συστήματα,",
+        "κατανοεί την έννοια τις στοχαστικής διαδικασίας και των χαρακτηριστικών αυτής,",
+        "αναφέρει τα βασικά χαρακτηριστικά των αναλογικών επικοινωνιών και να ορίσει τις διαμορφώσεις πλάτους (AM) και γωνίας (PM και FM),",
+        "κατανοεί τον θόρυβο και πως επηρεάζει την επίδοση ενός τηλεπικοινωνιακού συστήματος,",
+        "δίνει μια γενική περιγραφή της μετατροπής αναλογικού σήματος σε ψηφιακό ορίζοντας τη διαδικασία δειγματοληψίας (θεώρημα Nyquist ), την κβάντιση και την κωδικοποίηση,",
+        "δίνει μια γενική περιγραφή των κριτηρίων αξιολόγησης συστημάτων και των χαρακτηριστικών του πομπού, του καναλιού και του δέκτη, περιγράφει τη λειτουργία των αναλογικών επικοινωνιακών συστημάτων και των σχετικών βασικών ηλεκτρονικών διατάξεων,",
+        "περιγράφει τη βασική λειτουργία ψηφιακών επικοινωνιακών συστημάτων και βασικών ψηφιακών διαμορφώσεων."
+      ],
+      "Με την επιτυχή ολοκλήρωση του εργαστηρίου του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "δίνει μια γενική περιγραφή του περιβάλλοντος του Matlab και του Python",
+        "ορίζει την αναπαράσταση και επεξεργασία σημάτων συνεχούς και διακριτού χρόνου και να ερμηνεύει τη γραφική απεικόνιση τους",
+        "ορίζει γραμμικά συστήματα συνεχούς χρόνου",
+        "ορίζει τη διαδικασία δημιουργίας τυχαίων σημάτων και θορύβου",
+        "υλοποιεί και να μελετά τις διαμορφώσεις πλάτους (AM) και γωνίας (PM και FM)",
+        "περιγράφει τη διαδικασία δειγματοληψίας και κβάντισης",
+        "προσομοιώνει ένα ολοκληρωμένο σύστημα επικοινωνιών"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη και στο εργαστήριο (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Παροχή εκπαιδευτικού υλικού, Συζητήσεις, Ανακοινώσεις)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και με βάση την επίδοση τους στις ασκήσεις του εργαστηρίου. Η γραπτή εξέταση περιλαμβάνει τη λύση διαβαθμισμένων ασκήσεων. Τα αποτελέσματα της εξέτασης ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα να δουν τα λάθη στο γραπτό τους και να ζητήσουν αναβαθμολόγηση."
+    ],
+    "bibliography": [
+      "J. Proakis, M. Salehi, Συστήματα Τηλεπικοινωνιών, 2η Έκδοση, ΕΚΔΟΣΕΙΣ ΦΟΥΝΤΑΣ, 2015",
+      "Γ. Καραγιαννίδης, Κ. Παππή, Τηλεπικοινωνιακά Συστήματα, 4η Έκδοση, ΕΚΔΟΣΕΙΣ ΤΖΙΟΛΑ, 2017.",
+      "S. Haykin, M. Moher, Συστήματα Επικοινωνιών, 5η Έκδοση, ΕΚΔΟΣΕΙΣ ΠΑΠΑΣΩΤΗΡΙΟΥ, 2009.",
+      "Α. Κανάτας, Εισαγωγή στις Τηλεπικοινωνίες, ΕΚΔΟΣΕΙΣ ΤΖΙΟΛΑ, 2017.",
+      "H. Taub, D. L. Schilling, Αρχές Τηλεπικοινωνιακών Συστημάτων, 3η Έκδοση, ΕΚΔΟΣΕΙΣ ΤΖΙΟΛΑ, 2006."
+    ],
+    "teaching": [
+      "Η Θεωρία του μαθήματος παρουσιάζεται με προβολή διαφανειών στο αμφιθέατρο. Στο φροντιστήριο επιλύονται ασκήσεις που αποτελούν εφαρμογές της διδαχθείσας θεωρίας. To εργαστήριο λαμβάνει χώρα σε ειδικά διαμορφωμένη αίθουσα με 29 desktop computers εξοπλισμένους με το λογισμικό μαθηματικού προγραμματισμού Matlab και Python. Υποστήριξη εργασιών με συζητήσεις στο eclass."
+    ]
+  },
+  "en": {
+    "content": [
+      "Introduction to Communications Systems, Review of fundamental principles of Signals Theory, Random Processes and Noise, Analog Processes (Amplitude and Frequency Modulation), Analog to Digital and Digital to Analog Signal Conversion, An introduction to Digital Communication Systems, Laboratory Simulation of Communication Systems in Matlab"
+    ],
+    "outcomes": [
+      "Course objectives:",
+      [
+        "to provide an overview of random process and its characteristics",
+        "to provide an overview of noise and describe the main characteristics of white, Gaussian and bandpass noise",
+        "to introduce the main principles of amplitude and phase modulation and to familiarize students with their application to analog communication systems",
+        "to present the procedure of the analog-to-digital and digital-to-analog signal conversion as well as the process of signal sampling (Nyquist theorem), signal quantization and coding",
+        "to provide an overview of the characteristics of the transmitter, the channel and the receiver"
+      ],
+      "After the successful completion of the course the student could:",
+      [
+        "Describe the basic principles of analog communication systems",
+        "Explain the process of analog-to-digital and digital-to-analog signal conversion",
+        "interpret the basic concepts of digital communication systems operating in the presence of additive white Gaussian noise"
+      ],
+      "Laboratory objectives:",
+      [
+        "to provide an overview of the Matlab environment",
+        "to provide the representation and process of continuous- and discrete-time signals in Matlab",
+        "to familiarize students with the formulation of linear continuous-time signals",
+        "to provide the process of random processes creation and noise in Matlab",
+        "to provide computer simulation of signal sampling and signal quantization in Matlab",
+        "to provide computer simulation of amplitude and frequency modulation"
+      ],
+      "After the successful completion of the laboratory the student could:",
+      [
+        "write functions and m files in Matlab",
+        "create signals and interpret their graphical representation",
+        "explain the Analog-to-Digital and Digital-to-Analog Signal Conversion"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Provision of educational content, Announcements, Discussions)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "teaching": [
+      "The theory is presented with power-point slides that are available in the e-class. More solution of more than 50 exercises are explained during the tutorials."
+    ],
+    "bibliography": [
+      "G. Karagiannidis and K. Pappi “Communicational Systems”, A. Tziolas, 4th edition 2017 (in Greek)",
+      "H. Taub and D. L. Schilling “Principles of Telecommunication Systems”, A. Tziolas, 3rd edition 2017 (in Greek)"
+    ],
+    "assessment_notes": [
+      "The evaluation method is based on a written examination with exercises of variable difficulty. After the marks have been announced, all students can review the marking on their written examinations and ask for a re-evaluation of their exam."
+    ],
+    "skills": [
+      "Decision making",
+      "Autonomous work",
+      "Production of new research ideas",
+      "Promoting free, creative and inductive thinking"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K21-%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1%20%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CF%8E%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K21-CommunicationsSystems.pdf"
+  },
+  "notes": [
+    "en: skills translated"
+  ],
+  "differences": [
+    "assessment: laboratory exercises (8) 25% / written exam 75% in Greek; written exam 80% / laboratory examination 20% in English",
+    "content: Greek details three parts and 8 lab exercises (Matlab and Python); English gives a short summary (Matlab only)",
+    "outcomes: the listed learning outcomes differ",
+    "bibliography: 5 books in Greek, 2 in English"
+  ]
+}

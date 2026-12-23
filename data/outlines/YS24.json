@@ -1,0 +1,222 @@
+{
+  "code": "ΥΣ24",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D400/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Δραστηριότητες εργαστηρίου (εκπόνηση/ολοκλήρωση/κατάθεση)",
+        "en": "Laboratory activities (preparation/completion/submission)"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "1η εργασία",
+        "en": "1st assignment"
+      },
+      "hours": 15
+    },
+    {
+      "activity": {
+        "el": "2η εργασία",
+        "en": "2nd assignment"
+      },
+      "hours": 45
+    },
+    {
+      "activity": {
+        "el": "Παρουσιάσεις",
+        "en": "Presentations"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Ομότιμη αξιολόγηση",
+        "en": "Peer assessment"
+      },
+      "hours": 15
+    }
+  ],
+  "assessment": [],
+  "el": {
+    "content": [
+      [
+        "Εκπαίδευση από Απόσταση και Μεικτή Μάθηση",
+        "Δομές υποστήριξης της η-μάθησης και χαρακτηριστικά των βασικών δομικών στοιχείων της η-μάθησης",
+        "Τεχνολογίες και Μοντέλα υποστήριξης της η-μάθησης",
+        "Τεχνολογικά Εργαλεία Μαθησιακής Σχεδίασης και Σεναριογράφησης",
+        "Συστήματα Διαχείρισης Μαθημάτων/Μάθησης",
+        "Συνεργατική μάθηση & Συνεργατικά περιβάλλοντα μάθησης υποστηριζόμενα από υπολογιστή (CSCL) και οργάνωση συνεργατικών δραστηριοτήτων",
+        "Σχεδιασμός Agile",
+        "Σχεδίαση και χρήση εργαλείων επικοινωνίας με προσαρμοστικά χαρακτηριστικά",
+        "Περιβάλλοντα Διαχείρισης τάξης και υποστήριξης της μεικτής μάθησης",
+        "Η αξιολόγηση στην η-μάθηση: Μορφές και Εργαλεία",
+        "Αρχές Σχεδίασης Υπολογιστικών Μαθησιακών Περιβαλλόντων που υποστηρίζουν εναλλακτικές μεθόδους αξιολόγησης",
+        "Αρχιτεκτονική προσαρμοστικών εκπαιδευτικών περιβαλλόντων & Τεχνολογίες Προσαρμογής",
+        "Ανοικτό Μοντέλο Εκπαιδευόμενου",
+        "Σύγχρονες τάσεις: MOOCs, Flipped classroom, Communities of Inquiry"
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει την έννοια της Εκπαίδευσης από Απόσταση, τα κύρια χαρακτηριστικά της και τους δυνατούς τρόπους εφαρμογής της",
+        "διακρίνει τις έννοιες Ανοικτή Εκπαίδευση, Εκπαίδευση από Απόσταση, Δια βίου μάθηση, Εκπαίδευση Ενηλίκων, Μεικτή Μάθηση, η-μάθηση",
+        "προσδιορίζει τα χαρακτηριστικά των βασικών συνιστωσών (εκπαιδευτικό υλικό, εκπαιδευτής, εκπαιδευόμενος) στην η-μάθηση",
+        "αναφέρει τεχνολογίες και χαρακτηριστικά Διαδικτυακών Μαθησιακών Περιβαλλόντων",
+        "χρησιμοποιεί σύγχρονα περιβάλλοντα διαχείρισης μαθημάτων/μάθησης",
+        "σχεδιάζει συνεργατικά πλαίσια μάθησης αξιοποιώντας CSCL περιβάλλοντα",
+        "εφαρμόζει τη μέθοδο Agile στον σχεδιασμό συνεργατικών περιβαλλόντων μάθησης",
+        "εξηγεί τα δομικά στοιχεία της αρχιτεκτονικής ενός προσαρμοστικού μαθησιακού περιβάλλοντος και να σχολιάζει τις τεχνολογίες προσαρμογής",
+        "δίνει παραδείγματα της σύγχρονης τάσης στην ΕαΑ και στην ηλεκτρονική μάθηση",
+        "αναγνωρίζει διαφορετικές μορφές και εργαλεία αξιολόγησης, και να εφαρμόζει τις σχεδιαστικές αρχές εναλλακτικών μορφών στο πλαίσιο μαθησιακών καταστάσεων αξιοποιώντας διαφορετικές τεχνολογίες",
+        "σχεδιάζει η-μαθήματα αξιοποιώντας σύγχρονα Διαδικτυακά Μαθησιακά Περιβάλλοντα και σύγχρονα μοντέλα e-learning",
+        "προτείνει τεχνολογίες για την υιοθέτηση του e-learning σε διαφορετικά πλαίσια εφαρμογής"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Λήψη αποφάσεων"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασίας, Συζητήσεις για εργασία και δραστηριότητες εργαστηρίου",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Εργαστήρια εκπόνησης δραστηριοτήτων"
+    ],
+    "teaching": [
+      "Το μάθημα πραγματοποιείται σε εργαστήριο ώστε οι φοιτητές να έχουν τη δυνατότητα να εκπονούν διάφορες δραστηριότητες παράλληλα με την παρουσίαση και επεξεργασία διαφόρων θεμάτων. Χρησιμοποιούνται εποπτικά μέσα όπως διαφάνειες, βίντεο και διδακτικές τεχνικές για ενεργοποίηση των μαθητών και ανάδειξη των εμπειριών τους όπως καταιγισμός ιδεών, ερωτο-αποκρίσεις, συζήτηση καθώς και δραστηριότητες για εισαγωγή σε σχετικά θέματα. Στο πλαίσιο των δραστηριοτήτων, οι φοιτητές χρησιμοποιούν συγκεκριμένα εκπαιδευτικά περιβάλλοντα και εργαλεία, εκπονούν δραστηριότητες σε διαφορετικά διαδικτυακά μαθησιακά περιβάλλοντα. Οι φοιτητές εκπονούν δύο εργασίες. Η πρώτη αφορά στον σχεδιασμό ενός συνεργατικού περιβάλλοντος μάθησης αξιοποιώντας σύγχρονα CSCL περιβάλλοντα. Η δεύτερη εργασία αφορά στον σχεδιασμό online μαθησιακών περιβαλλόντων. Οι εργασίες παρουσιάζονται στην ολομέλεια και εφαρμόζεται ομότιμη αξιολόγηση."
+    ],
+    "assessment_notes": [
+      "Στο μάθημα ακολουθείται διαμορφωτική αξιολόγηση στις δραστηριότητες του εργαστηρίου και στις εργασίες. Οι φοιτητές λαμβάνουν ανατροφοδότηση είτε ατομικά είτε ομαδικά. Στη 2η εργασία οι φοιτητές λαμβάνουν προφορικά σχόλια μετά την παρουσίαση της εργασίας στην ολομέλεια και λαμβάνουν γραπτή ανατροφοδότηση υπό τη μορφή κλίμακας διαβαθμισμένων κριτηρίων (rubric) με ενσωματωμένα σχόλια τόσο από τους ομότιμους όσο και από τη διδάσκουσα."
+    ],
+    "bibliography": [
+      "Λιοναράκης, Α. (2006). Ανοικτή και εξ Αποστάσεως Εκπαίδευση – Στοιχεία Θεωρίας και Πράξης, Εκδόσεις Προπομπός.",
+      "Τζιμογιάννης Αθ. (2019). Ηλεκτρονική μάθηση - Θεωρητικές προσεγγίσεις και εκπαιδευτικοί σχεδιασμοί. Εκδόσεις Κριτική.",
+      "Α., Σοφός, Απόστολος, Κ., & Παράσχου, Β. (2015). Online Εξ Αποστάσεως Εκπαίδευση Από τη Θεωρία στην Πράξη. Σύνδεσμος Ελληνικών Ακαδημαϊκών Βιβλιοθηκών. https://repository.kallipos.gr/handle/11419/182",
+      "Δημητριάδης, Στ., Καραγιαννίδης, Χ., Πομπόρτσης, Αν., & Τσιάτσος, Θρ. (2007). Ευέλικτη μάθηση με χρήση τεχνολογιών πληροφορίας και επικοινωνιών. Εκδ. Τζιόλα",
+      "Αβούρης, Ν., Καραγιαννίδης, Χ., & Κόμης, Β. (επιμ.) (2008). Συνεργατική Τεχνολογία, Συστήματα και Μοντέλα Συνεργασίας για Εργασία, Μάθηση Κοινότητες Πρακτικής και Δημιουργία Γνώσης. Εκδ. Κλειδάριθμος, Αθήνα.",
+      "Courau,S. (2000). Τα βασικά εργαλεία του εκπαιδευτή ενηλίκων. Εκδόσεις Μεταίχμιο.",
+      "Keegan, D., (2001). Οι βασικές αρχές της ανοικτής και εξ αποστάσεως εκπαίδευσης. Αθήνα: Μεταίχμιο.",
+      "Bates, T. (2019). Teaching in a Digital Age – Second Edition- Guidelines for designing teaching and learning. https://pressbooks.bccampus.ca/teachinginadigitalagev2/"
+    ],
+    "journals": [
+      "Computers & Education",
+      "Internet and Higher Education",
+      "International Journal of Educational Technology in Higher Education",
+      "Distance Education",
+      "Journal of Computer Assisted Learning",
+      "Educational Technology & Society",
+      "Review of Educational Research",
+      "Interactive Learning Environments",
+      "International Journal of Artificial Intelligence in Education",
+      "The International review research in open and distance learning"
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Distance Education and Blended Learning",
+        "E-learning support structures and characteristics of the basic structural elements of e-learning",
+        "Technologies and models supporting e-learning",
+        "Technological tools for learning design and scenario authoring",
+        "Course/Learning Management Systems",
+        "Collaborative learning & Computer-Supported Collaborative Learning (CSCL) environments and organisation of collaborative activities",
+        "Agile design",
+        "Design and use of communication tools with adaptive features",
+        "Classroom management environments and support of blended learning",
+        "Assessment in e-learning: forms and tools",
+        "Design principles for computer-based learning environments that support alternative assessment methods",
+        "Architecture of adaptive educational environments & adaptation technologies",
+        "Open Learner Model",
+        "Current trends: MOOCs, Flipped classroom, Communities of Inquiry"
+      ]
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "describe the concept of Distance Education, its main characteristics and the possible ways of applying it",
+        "distinguish between the concepts of Open Education, Distance Education, Lifelong Learning, Adult Education, Blended Learning and e-learning",
+        "identify the characteristics of the basic components (educational material, instructor, learner) in e-learning",
+        "name technologies and characteristics of online learning environments",
+        "use modern course/learning management systems",
+        "design collaborative learning settings using CSCL environments",
+        "apply the Agile method to the design of collaborative learning environments",
+        "explain the structural elements of the architecture of an adaptive learning environment and comment on adaptation technologies",
+        "give examples of current trends in Distance Education and e-learning",
+        "recognise different forms and tools of assessment, and apply the design principles of alternative forms in learning situations using different technologies",
+        "design e-courses using modern online learning environments and modern e-learning models",
+        "propose technologies for adopting e-learning in different application contexts"
+      ]
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Autonomous work",
+      "Teamwork",
+      "Practising criticism and self-criticism",
+      "Decision making"
+    ],
+    "delivery": "Face to face",
+    "technology": [
+      "Support of the learning process through the e-class platform. Specifically: course description, provision of material, announcements, messages, assignment and submission of laboratory activities, feedback on activities, assignment and submission of coursework, discussions on coursework and laboratory activities",
+      "Communication by email",
+      "Live streaming of lectures",
+      "Access to recorded lectures",
+      "Laboratories for carrying out activities"
+    ],
+    "teaching": [
+      "The course takes place in a laboratory so that students can carry out various activities alongside the presentation and discussion of various topics. Visual aids such as slides and videos are used, together with teaching techniques that engage students and draw out their experiences, such as brainstorming, questions and answers and discussion, as well as activities introducing related topics. As part of the activities, students use specific educational environments and tools and carry out activities in different online learning environments. Students complete two assignments. The first concerns the design of a collaborative learning environment using modern CSCL environments. The second assignment concerns the design of online learning environments. The assignments are presented in plenary and peer assessment is applied."
+    ],
+    "assessment_notes": [
+      "The course follows formative assessment in the laboratory activities and the assignments. Students receive feedback either individually or in groups. In the 2nd assignment, students receive oral comments after presenting their work in plenary, and written feedback in the form of a graded criteria scale (rubric) with embedded comments from both peers and the instructor."
+    ],
+    "bibliography": [
+      "Λιοναράκης, Α. (2006). Ανοικτή και εξ Αποστάσεως Εκπαίδευση – Στοιχεία Θεωρίας και Πράξης, Προπομπός Publications.",
+      "Τζιμογιάννης Αθ. (2019). Ηλεκτρονική μάθηση - Θεωρητικές προσεγγίσεις και εκπαιδευτικοί σχεδιασμοί. Κριτική Publications.",
+      "Α., Σοφός, Απόστολος, Κ., & Παράσχου, Β. (2015). Online Εξ Αποστάσεως Εκπαίδευση Από τη Θεωρία στην Πράξη. Σύνδεσμος Ελληνικών Ακαδημαϊκών Βιβλιοθηκών. https://repository.kallipos.gr/handle/11419/182",
+      "Δημητριάδης, Στ., Καραγιαννίδης, Χ., Πομπόρτσης, Αν., & Τσιάτσος, Θρ. (2007). Ευέλικτη μάθηση με χρήση τεχνολογιών πληροφορίας και επικοινωνιών. Τζιόλα",
+      "Αβούρης, Ν., Καραγιαννίδης, Χ., & Κόμης, Β. (eds.) (2008). Συνεργατική Τεχνολογία, Συστήματα και Μοντέλα Συνεργασίας για Εργασία, Μάθηση Κοινότητες Πρακτικής και Δημιουργία Γνώσης. Κλειδάριθμος, Αθήνα.",
+      "Courau,S. (2000). Τα βασικά εργαλεία του εκπαιδευτή ενηλίκων. Μεταίχμιο Publications.",
+      "Keegan, D., (2001). Οι βασικές αρχές της ανοικτής και εξ αποστάσεως εκπαίδευσης. Αθήνα: Μεταίχμιο.",
+      "Bates, T. (2019). Teaching in a Digital Age – Second Edition- Guidelines for designing teaching and learning. https://pressbooks.bccampus.ca/teachinginadigitalagev2/"
+    ],
+    "journals": [
+      "Computers & Education",
+      "Internet and Higher Education",
+      "International Journal of Educational Technology in Higher Education",
+      "Distance Education",
+      "Journal of Computer Assisted Learning",
+      "Educational Technology & Society",
+      "Review of Educational Research",
+      "Interactive Learning Environments",
+      "International Journal of Artificial Intelligence in Education",
+      "The International review research in open and distance learning"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A324-%CE%A3%CF%87%CE%B5%CE%B4%CE%AF%CE%B1%CF%83%CE%B7%20%26%20%CE%A7%CF%81%CE%AE%CF%83%CE%B7%20%CE%A0%CE%B5%CF%81%CE%B9%CE%B2%CE%B1%CE%BB%CE%BB%CF%8C%CE%BD%CF%84%CF%89%CE%BD%20%CE%B7-%CE%9C%CE%AC%CE%B8%CE%B7%CF%83%CE%B7%CF%82.pdf"
+  },
+  "notes": [
+    "assessment: the table gives counts and shares (10: 10%, 1: 35%, 1: 55%) but no method names, so it was left out"
+  ]
+}

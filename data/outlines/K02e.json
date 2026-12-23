@@ -1,0 +1,211 @@
+{
+  "code": "Κ02ε",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI375/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 12
+    },
+    {
+      "activity": {
+        "el": "Εργαστηριακές Ασκήσεις",
+        "en": "Laboratory exercises"
+      },
+      "hours": 14
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ατομικές εργασίες",
+        "en": "Individual assignments"
+      },
+      "hours": 17
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτή εξέταση",
+        "en": "Preparation for the written examination"
+      },
+      "hours": 4
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 10
+    },
+    {
+      "method": {
+        "el": "Εργαστηριακή Εργασία",
+        "en": "Laboratory assignment"
+      },
+      "count": 3,
+      "percent": 90
+    }
+  ],
+  "el": {
+    "content": [
+      "Το περιεχόμενο του μαθήματος αφορά τη σχεδίαση ψηφιακών κυκλωμάτων και την υλοποίησή τους σε τεχνολογία Field Programmable Gate Arrays (FPGAs) με τη χρήση των κατάλληλων εργαλείων λογισμικού της XILINX (WebPACK edition του Vivado Design Suite), εφαρμόζοντας στην πράξη τις βασικές αρχές που διέπουν την λειτουργία των ψηφιακών συστημάτων (αριθμητικά συστήματα, λογικές πύλες, άλγεβρα Boole, συνδυαστικά και σύγχρονα ακολουθιακά συστήματα, μνήμες).",
+      "Ο φοιτητής/τρια σχεδιάζει ψηφιακά κυκλώματα με τη χρήση της γλώσσας περιγραφής υλικού VHDL με βάση συγκεκριμένες παραμέτρους (προδιαγραφές και περιορισμούς του προς σχεδίαση συστήματος). Οι παράμετροι αυτοί αφορούν στη δημιουργία κατάλληλων περιορισμών χρονισμού (timing constraints) και I/O (I/O constraints), την σύνθεση (synthesis) και υλοποίηση (implementation) του ψηφιακού κυκλώματος, τον προγραμματισμό της κάρτας FPGA και προφανώς την επαλήθευση της ορθής σχεδίασης (verification) σε όλα τα διαδοχικά επίπεδα σχεδίασης (πηγαίος κώδικας VHDL, post synthesis, post place & route) με προσομοίωση (simulation), την αποσφαλμάτωση (debug) καθώς και την επαλήθευση της λειτουργικότητας στο υλικό (FPGA validation).",
+      "Τα ψηφιακά κυκλώματα που θα σχεδιαστούν και θα υλοποιηθούν είναι αντίστοιχης διδακτικής σημασίας και πολυπλοκότητας με αυτά που διδάσκονται στο προπτυχιακό μάθημα κορμού της Λογικής Σχεδίασης (K02). Η αναπτυξιακή κάρτα που χρησιμοποιείται στην εκπαιδευτική διαδικασία είναι η κάρτα Zedboard της Xilinx που φιλοξενεί ένα FPGA της σειράς Zynq 7000 της Xilinx.",
+      "Το μάθημα περιλαμβάνει τις ακόλουθες ενότητες:",
+      [
+        "Τεχνολογίες υλοποίησης Ψηφιακών Συστημάτων – Εισαγωγή στις τεχνολογίες FPGA της Xilinx",
+        "Μεθοδολογία και ροή σχεδίασης με FPGAs",
+        "Διαδικασία download, αδειοδότησης (licensing) και εγκατάστασης του λογισμικού σχεδίασης FPGA της XILINX. Γνωριμία με την αναπτυξιακή κάρτα.",
+        "Βασικές έννοιες μοντελοποίησης λογικών εξισώσεων με VHDL",
+        "Βασικές έννοιες λειτουργικής επαλήθευσης με μοντέλα δοκιμής (VHDL Testbenches)",
+        "Βασικά συνδυαστικά κυκλώματα (αποκωδικοποιητές, κωδικοποιητές, πολυπλέκτες) με VHDL",
+        "Βασικές αριθμητικές πράξεις (πρόσθεση, αφαίρεση, σύγκριση, πολλαπλασιασμός) με VHDL",
+        "Βασικά στοιχεία αποθήκευσης (latches, flip-flops, καταχωρητές, καταχωρητές ολίσθησης) με VHDL",
+        "Υλοποίηση μετρητών με VHDL",
+        "Υλοποίηση μνημών με VHDL",
+        "Σχεδίαση και υλοποίηση Μηχανές Πεπερασμένων Καταστάσεων (FSMs) με VHDL",
+        "Εφαρμογή περιορισμών χρονισμού (timing constraints) και σχεδίαση για timing closure"
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "αναφέρει τις βασικές αρχές και έννοιες που διέπουν τα ψηφιακά συστήματα (δυαδικό σύστημα, άλγεβρα Boole, συνδυαστικά κυκλώματα, ακολουθιακά κυκλώματα)",
+        "σχεδιάζει και να υλοποιεί ψηφιακά κυκλώματα με τη χρήση της γλώσσας περιγραφής υλικού VHDL",
+        "σχεδιάζει και να υλοποιεί ψηφιακά κυκλώματα σε τεχνολογία FPGAs με τη χρήση των εργαλείων λογισμικού της XILINX",
+        "περιγράφει τις διαδικασίες της σύνθεσης, της επαλήθευσης της ορθής σχεδίασης και της υλοποίησης σε τεχνολογίες FPGAs"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία",
+      "Δημιουργικότητα",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο) Στην τάξη με χρήση διαφανειών (PowerPoint) και πίνακα για το θεωρητικό μέρος του μαθήματος (γλώσσα περιγραφής υλικού VHDL) Στο εργαστήριο για την σχεδίαση και υλοποίηση των κυκλωμάτων στις αναπτυξιακές κάρτες FPGA (με τη χρήση της VHDL)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση εργασιών εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Εργαστήρια εκπόνησης δραστηριοτήτων",
+      "Χρήση εξειδικευμένου λογισμικού (Xilinx Vivado) και υλικού (αναπτυξιακές κάρτες (Xilinz Zedboard Zynq 7000series)"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, και επίδειξη λειτουργίας προγραμμάτων σε φορητό υπολογιστή.",
+      "Το εργαστηριακό μέρος λαμβάνει χώρα σε εργαστήριο Linux με αναπτυξιακές κάρτες FPGA. Στους φοιτητές παρουσιάζεται το διαθέσιμο υλικό και με συγκεκριμένα περιβάλλοντα ανάπτυξης λογισμικού υλοποιούν ψηφιακά κυκλώματα προγραμματίζοντας τις FPGA κάρτες.",
+      "Οι φοιτητές εκπονούν τρεις ατομικές εργαστηριακές εργασίες, ενώ εξετάζονται επίσης γραπτά σε ερωτήσεις απλής ή πολλαπλής επιλογής, όπου καλούνται να αποδείξουν επάρκεια σε βασικά θέματα ψηφιακής σχεδίασης και γλώσσας περιγραφής υλικού (VHDL)."
+    ],
+    "assessment_notes": [
+      "Το μάθημα αξιολογείτε μέσω εργαστηριακών εργασιών αλλά και γραπτής εξέτασης. Η τελευταία (3η) εργαστηριακή εργασία εξετάζεται και προφορικά.",
+      "Η γλώσσα εξέτασης είναι τα ελληνικά"
+    ],
+    "bibliography": [
+      "Ψηφιακή Σχεδίαση. Ενσωματωμένα Συστήματα με VHDL, Peter J. Ashenden, Επιστημονική Επιμέλεια – Μετάφραση: Μ. Ψαράκης, Ν. Κρανίτης, Δ. Γκιζόπουλος, Έκδοση 1η, 2010, Εκδόσεις Νέων Τεχνολογιών",
+      "Σχεδιασμός Κυκλωμάτων με τη VHDL, V.A. Pedroni, Έκδοση 1η, 2008, Εκδόσεις Κλειδάριθμος"
+    ],
+    "journals": [
+      "IEEE Transactions on Circuits and Systems I: Regular Papers",
+      "IEEE Transactions on Circuits and Systems Magazine",
+      "IEEE Computer-Aided Design of Integrated Circuits and Systems",
+      "ACM Transactions on Design & Test of Computers",
+      "IEEE Embedded Systems Letters"
+    ]
+  },
+  "en": {
+    "content": [
+      "This course is about digital circuits design and implementation using Field Programmable Gate Arrays (FPGAs) technologies using CAD tools from Xilinx (Vivado Design Suite WebPACK edition).",
+      "In details, the course is about digital circuits design using the VHDL hardware description language, under specific timing and I/O constraints, synthesis, implementation and bitstream generation targeting specific FPGA target technology, as well as, verification at all levels of development (VHDL source code, post synthesis, post place & route) using simulation, debug and FPGA validation using a proper FPGA development board.",
+      "The digital circuits to be designed and implemented are of similar academic importance and complexity to those taught in the undergraduate course of Logic Design (K02).",
+      "The development board that will be used in the training process is the Xilinx Zedboard hosting a Xilinx Zynq 7000 series FPGA.",
+      "The course includes the following sections:",
+      [
+        "Digital system implementation technologies - Introduction to Xilinx FPGA technology",
+        "Methodology and FPGA development flow",
+        "Downloading, licensing and installation of Xilinx FPGA development tools. Introduction to development board (Zedboard)",
+        "Basic concepts of modeling with VHDL",
+        "Basic verification using VHDL testbenches",
+        "Basic combinational circuits (decoders, encoders, multiplexers, etc.) with VHDL",
+        "Basic arithmetic operations (addition, subtractions, comparisons, multiplications, etc.) with VHDL",
+        "Basic state elements (latches, flip-flops, registers, shift registers) with VHDL",
+        "Counters with VHDL",
+        "Memories with VHDL",
+        "Finite State Machines with VHDL",
+        "Timing constraints and design for timing closure",
+        "Design using Xilinx IP cores"
+      ]
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Design and implement digital circuits using VHDL hardware description language",
+        "Design and implement digital circuits targeting FPGA technologies using Xilinx software tools",
+        "Understand the synthesis, verification and implementation processes targeting FPGAs"
+      ]
+    ],
+    "delivery": "In the classroom using PowerPoint slide presentations for the theoretical part of the course (VHDL hardware description language). In the laboratory for the design and implementation of circuits on the FPGA development board.",
+    "technology": [
+      "Learning process supported by the e-class platform (Hardware delivery, Announcements)",
+      "Email communication",
+      "Utilization of Specialized Software"
+    ],
+    "bibliography": [
+      "Digital Design (VHDL): An Embedded Systems Approach Using VHDL, Peter J. Ashenden, (In Greek by M.Psarakis, N. Kranitis and D. Gizopoulos), 1st Edition, 2010, New Technologies Publications",
+      "Circuit Design with VHDL, V.A. Pedroni, 1st Edition, 2008, Kleidarithmos Publications"
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Autonomous work",
+      "Creativity",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "journals": [
+      "IEEE Transactions on Circuits and Systems I: Regular Papers",
+      "IEEE Transactions on Circuits and Systems Magazine",
+      "IEEE Computer-Aided Design of Integrated Circuits and Systems",
+      "ACM Transactions on Design & Test of Computers",
+      "IEEE Embedded Systems Letters"
+    ],
+    "teaching": [
+      "The theoretical part of the course is taught using visual aids such as slides, and demonstrations of programs on a laptop.",
+      "The laboratory part takes place in a Linux laboratory with FPGA development boards. Students are introduced to the available hardware and, using specific software development environments, implement digital circuits by programming the FPGA boards.",
+      "Students complete three individual laboratory assignments and also take a written examination with single-choice or multiple-choice questions, in which they are asked to demonstrate proficiency in basic topics of digital design and of the hardware description language (VHDL)."
+    ],
+    "assessment_notes": [
+      "The course is assessed through laboratory assignments as well as a written examination. The last (3rd) laboratory assignment is also examined orally.",
+      "The language of examination is Greek."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K02%CE%B5-%CE%95%CF%81%CE%B3%CE%B1%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BF%20%CE%9B%CE%BF%CE%B3%CE%B9%CE%BA%CE%AE%CF%82%20%CE%A3%CF%87%CE%B5%CE%B4%CE%AF%CE%B1%CF%83%CE%B7%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K02%CE%B5-LogicDesignLab.pdf"
+  },
+  "notes": [
+    "content: the English PDF has an extra topic, 'Design using Xilinx IP cores'",
+    "en: skills translated",
+    "en: teaching translated",
+    "en: assessment_notes translated (the English PDF has only form instructions there)",
+    "en: journals translated"
+  ],
+  "differences": [
+    "workload: Greek lists 60 h (lectures 12, laboratory 14, independent study 13, individual assignments 17, exam preparation 4), English 52 h (lectures 12, laboratory 14, independent study 26)",
+    "assessment: written exam 10% / three laboratory assignments 90% in Greek, one laboratory examination 100% in English"
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "code": "ΘΠ04",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI611/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Seminars"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργασίες",
+        "en": "Assignments"
+      },
+      "hours": 65
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 28
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Εργασίες",
+        "en": "Assignments"
+      },
+      "count": 4,
+      "percent": 50
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει την αρχιτεκτονική παράλληλων συστημάτων καθώς επίσης και τον προγραμματισμό τους, μέσω της σχεδίασης, της ανάπτυξης και της αξιολόγησης παράλληλων εφαρμογών. Εισαγωγή στην παράλληλη υπολογιστική (ανάγκη και προκλήσεις). Παράλληλο υλικό (συστήματα SIMD, MIMD, GPUs, δίκτυα διασύνδεσης, συνοχή και συνέπεια κρυφής μνήμης, συστήματα κοινόχρηστης και κατανεμημένης μνήμης). Παράλληλο λογισμικό (διεργασίες, πολυεργασίες, νήματα, συγχρονισμός και επικοινωνία σε κοινό χώρο διευθύνσεων και μέσω ανταλλαγής μηνυμάτων). Μέτρα επιτάχυνσης, επίδοσης, κλιμάκωσης. Ανάπτυξη παράλληλων προγραμμάτων (μεθοδολογία σχεδιασμού και αξιολόγησης παράλληλων εφαρμογών). Παραλληλία δεδομένων (data parallelism) και εργασιών (task parallelism). Προγραμματισμός συστημάτων κοινόχρηστης μνήμης με Pthreads και OpenMP, προγραμματισμός συστημάτων κατανεμημένης μνήμης με MPI, προγραμματισμός καρτών γραφικών (CUDA), και υβριδικός συνδυασμός τους."
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές και τις φοιτήτριες στις παράλληλες αρχιτεκτονικές και στον παράλληλο προγραμματισμό.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "εξηγεί τα βασικά συστατικά της οργάνωσης του υλικού και λογισμικού των παράλληλων συστημάτων",
+        "αναφέρει τις σημαντικές σύγχρονες τεχνικές αύξησης της απόδοσης των μικροεπεξεργαστών μέσω παραλληλίας εντολών και δεδομένων, καθώς επίσης και τα πλεονεκτήματα και μειονεκτήματα που προσφέρουν",
+        "περιγράφει την ιδέα και τις βασικές λεπτομέρειες υλοποίησης της πολυνημάτωσης (fine-grain, coarse-grain, simultaneous multithreading), των διανυσματικών αρχιτεκτονικών, των εντολών SIMD, των μονάδων επεξεργασίας γραφικών, των πολυπύρηνων επεξεργαστών, και των δικτύων διασύνδεσης",
+        "εξηγεί και επιλύει προβλήματα ορθότητας και επίδοσης που σχετίζονται με τη παράλληλη επεξεργασία",
+        "ορίζει και χρησιμοποιεί τα μέτρα της επιτάχυνσης και αποδοτικότητας ως κριτήρια επιδόσεων παράλληλων εφαρμογών",
+        "χρησιμοποιεί τους διάφορους μηχανισμούς συγχρονισμού και επικοινωνίας λαμβάνοντας υπόψη την υλοποίηση τους και τον αντίκτυπό τους στην επίδοση παράλληλων εφαρμογών",
+        "προγραμματίζει σύγχρονα παράλληλα συστήματα",
+        "σχεδιάζει, αναπτύσσει και αξιολογεί παράλληλες εφαρμογές με τη χρήση Pthreads, OpenMP, MPI και CUDA, καθώς και με υβριδικό συνδυασμό τους"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Λήψη αποφάσεων",
+      "Ομαδική εργασία",
+      "Σχεδιασμός και διαχείριση έργων",
+      "Παράγωγή νέων ερευνητικών ιδεών",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (πρόσωπο με πρόσωπο) με χρήση διαφανειών και πίνακα για τη θεωρία και τα παραδείγματα και ασκήσεις του μαθήματος.",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (χρησιμοποιούνται όλα τα εργαλεία που παρέχει η πλατφόρμα: Ανακοινώσεις, Εγγραφα, Ερωτηματολόγια, Εργασίες, Ομάδες Χρηστών, κλπ).",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Ζωντανή μετάδοση διαλέξεων.",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων."
+    ],
+    "bibliography": [
+      "Η διδασκαλία του μαθήματος βασίζεται στο βιβλίο \"Εισαγωγή στον Παράλληλο Προγραμματισμό\", του Peter S. Pacheco, (μετάφραση και επιστημονική επιμέλεια στα ελληνικά: Δ.Γκιζόπουλος), Εκδόσεις Κλειδάριθμος, 2015. (τίτλος πρωτότυπου: \"An introduction to Parallel Programming\", 1st Edition, Elsevier/Morgan Kaufmann).",
+      "\"Παράλληλα συστήματα και προγραμματισμός\", του Βασιλείου Δημακόπουλου, Εκδόσεις Κάλλιπος (http://hdl.handle.net/11419/3209)",
+      "\"Αρχιτεκτονική Υπολογιστών: Μια ποσοτική προσέγγιση\", των John L. Hennessy και David A. Patterson, (μετάφραση και επιστημονική επιμέλεια στα ελληνικά: Δ.Γκιζόπουλος), Εκδόσεις Κλειδάριθμος, 2020. (τίτλος πρωτότυπου: \"Computer Architecture: A Quantitative Approach\", 6th Edition, Morgan Kaufmann).",
+      "\"Προγραμματισμός Μαζικά Παράλληλων Επεξεργαστών\", των David B. Kirk και Wen-mei W. Hwu, Εκδόσεις Κλειδάριθμος, 2010. (μετάφραση και επιστημονική επιμέλεια στα ελληνικά: Δ.Γκιζόπουλος), Εκδόσεις Κλειδάριθμος, 2010. (τίτλος πρωτότυπου: \"Programming Massively Parallel Processors: A Hands-on Approach\", 1st Edition, Morgan Kaufmann).",
+      "Τέλος, δίνονται σημειώσεις και διαφάνειες για παράλληλο προγραμματισμό στα περιβάλλοντα Pthreads, OpenMP, MPI, CUDA."
+    ],
+    "journals": [
+      "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+      "International Conference on Parallel Processing",
+      "ACM International Conference on Supercomputing",
+      "International Conference on High Performance Computing",
+      "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+      "ACM/IEEE International Conference on Parallel Architectures and Compilation Techniques",
+      "IEEE International Parallel & Distributed Processing Symposium",
+      "ACM Symposium on Parallelism in Algorithms and Architectures",
+      "ACM International Symposium on High-Performance Parallel and Distributed Computing",
+      "International European Conference on Parallel and Distributed Computing",
+      "International Workshop on Languages and Compilers for Parallel Computing",
+      "International Workshop on OpenMP"
+    ]
+  },
+  "en": {
+    "content": [
+      "Covers the spectrum parallel architectures, parallel APIs, parallel application development and evaluation. Presents Flynn Classification and elaboration on MIMD architectures shared (UMA, NUMA, cc-NUMA) and distributed memory. GPUs as HPC. Measures of speed-up, efficiency, cost, Amdahl and Gustafson Laws. Foster design methodology, data and domain parallelism. Parallel programming APIs MPI, openMp, CUDA and hybrid combinations. Parallel Programming techniques for HPC applications. Profiling tools for evaluating and improving performance."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Classify architectures according toFlynn. Identify MIMD shared memory (UMA, NUMA, cc-NUMA) and distributed memory architectures.",
+        "Define measures of speed-up, efficiency, cost and scalability as criteria of performance.",
+        "Explain and apply Amdahl and Gustafson laws.",
+        "Design, develop and evaluate parallel applications in MPI, OpenMp, CUDA and their hybrid combinations.",
+        "Execute and debug parallel applications on HPC clusters",
+        "Use profiling tools for improving application performance."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Teaching material; Discussions on project, laboratories, etc; Announcements; Task assignments; Student groups)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Programming Seminars"
+    ],
+    "bibliography": [
+      "Basic Book Peter S. Pacheco, Introduction to Parallel Programming (Greek edition)",
+      "Supportive Book Drimakopoulos V parallel systems and programming (on-line) http://hdl.handle.net/11419/3209",
+      "Notes, presentaions, tutorials on Parallel programming and tools"
+    ],
+    "journals": [
+      "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+      "International Conference on Parallel Processing",
+      "ACM International Conference on Supercomputing",
+      "International Conference on High Performance Computing",
+      "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+      "ACM/IEEE International Conference on Parallel Architectures and Compilation Techniques",
+      "IEEE International Parallel & Distributed Processing Symposium",
+      "ACM Symposium on Parallelism in Algorithms and Architectures",
+      "ACM International Symposium on High-Performance Parallel and Distributed Computing",
+      "International European Conference on Parallel and Distributed Computing",
+      "International Workshop on Languages and Compilers for Parallel Computing",
+      "International Workshop on OpenMP"
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Decision-making",
+      "Team work",
+      "Project planning and management",
+      "Production of new research ideas",
+      "Production of free, creative and inductive thinking"
+    ],
+    "assessment_notes": [
+      "Evaluation of theory by written examination and programming by a project (teams of 2-3).",
+      "Grade Feedback is given in the written examination at the level of questions. In the project a rubric is given and feedback is provided accordingly with explanations in case of missing grades."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A004-%CE%A0%CE%B1%CF%81%CE%AC%CE%BB%CE%BB%CE%B7%CE%BB%CE%B1%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A004-ParallelSystems.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "assessment_notes: the prose appears only in the English PDF",
+    "bibliography: the Kirk and Hwu entry repeats the publisher and year in the Greek PDF",
+    "workload: Greek rows add up to 145, the PDF says 150",
+    "en: journals translated"
+  ],
+  "differences": [
+    "assessment: written exam 50% / assignments (4) 50% in Greek, written exam 30% / final work (project) 70% in English",
+    "workload: Greek has assignments 65 and independent study 28 hours; English has MPI, OpenMP and CUDA lab study 15+10+10, tools 8, programming assignment 35, independent study 20",
+    "bibliography: the Hennessy and Patterson book and the Kirk and Hwu book are missing from the English PDF"
+  ]
+}

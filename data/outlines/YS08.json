@@ -1,0 +1,191 @@
+{
+  "code": "ΥΣ08",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/D54/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures (physical presence)"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Seminars (physical presence)"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ομαδική εργασία #1",
+        "en": "Group project #1 (team of 2-3)"
+      },
+      "hours": 12
+    },
+    {
+      "activity": {
+        "el": "Ομαδική εργασία #2",
+        "en": "Group project #2 (team of 2-3)"
+      },
+      "hours": 28
+    },
+    {
+      "activity": {
+        "el": "Ομαδική εργασία #3",
+        "en": "Group project #3 (team of 2-3)"
+      },
+      "hours": 38
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτή εξέταση",
+        "en": "Independent Study"
+      },
+      "hours": 20
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Ομαδική εργασία #1",
+        "en": "Group project #1"
+      },
+      "count": 1,
+      "percent": 10
+    },
+    {
+      "method": {
+        "el": "Ομαδική εργασία #2",
+        "en": "Group project #2"
+      },
+      "count": 1,
+      "percent": 16
+    },
+    {
+      "method": {
+        "el": "Ομαδική εργασία #3",
+        "en": "Group project #3"
+      },
+      "count": 1,
+      "percent": 24
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει ένα πλήθος από βασικά θέματα που αφορούν στο σχεδιασμό, την ανάπτυξη και την αξιολόγηση διαδραστικών (ή αλληλεπιδραστικών) υπολογιστικών συστημάτων με επίκεντρο τον άνθρωπο - χρήστη. Το περιεχόμενο του μαθήματος περιλαμβάνει: Εισαγωγή, Ιστορική Αναδρομή, Επισκόπηση γνωστικής περιοχής Επικοινωνίας Ανθρώπου-Μηχανής και σχεδίασης διαδραστικών συστημάτων. Χαρακτηριστικά του ανθρώπου που αφορούν στην επικοινωνία του με τους υπολογιστές: αισθήσεις και αισθητήρια όργανα, όραση και οπτική αντίληψη, ακοή, κίνηση, προσοχή και μνήμη, αναπαράσταση και οργάνωση γνώσης, κανόνες Gestalt, μεταφορές (αναλογίες). Μοντελοποίηση του ανθρώπου ως χρήστη υπολογιστικού συστήματος: γνωσιακά μοντέλα, νοητικά μοντέλα, μοντέλα αλληλεπίδρασης (μοντέλα GOMS και KLM). Χαρακτηριστικά του υπολογιστή που αφορούν στην επικοινωνία του με τους ανθρώπους, θέματα εργονομίας, σχεδίαση διαλόγου, σχεδίαση οθόνης. Βασικές αρχές και κανόνες χρηστικότητας (κατά Nielsen, κ.ά.) για τη σχεδίαση και αξιολόγηση διεπαφών και διαδικτυακών διεπαφών. Κύκλος ανάπτυξης και ζωής λογισμικού επικοινωνίας ανθρώπου μηχανής, μεθοδολογίες σχεδιασμού με επίκεντρο τον χρήστη (User Centered Design): περσόνες, ανάλυση απαιτήσεων και καταγραφή προδιαγραφών, Ιεραρχική Ανάλυση Εργασιών (Hierarchical Task Analysis), πρωτοτυποποίηση χαμηλής και υψηλής πιστότητας, σχεδιασμός wireframes και εικονογραφημένων σεναρίων (storyboards) διεπαφών. Μηχανική χρηστικότητας. Εργαλεία και περιβάλλοντα ανάπτυξης διαδικτυακών διεπαφών: HTML, Javascript, PhP, React. Τεχνικές αξιολόγησης διαδραστικών συστημάτων. Οπτικοποίηση Δεδομένων. Μελλοντικές τάσεις: εικονική πραγματικότητα, καινοτόμες διεπαφές."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "αναφέρει όλες σχεδόν τις βασικές δραστηριότητες του κύκλου ζωής λογισμικού (δηλαδή το σχεδιασμό, την ανάπτυξη και την αξιολόγηση) μιας διαδραστικής διεπαφής",
+        "αναλύει, να συσχετίζει με πραγματικές διεπαφές και να αξιολογεί μέσω Ευρετικής Αξιολόγησης (Heuristic Evaluation) μια διεπαφή με τη χρήση των βασικών κανόνων ευχρηστίας διεπαφών, διατυπωμένους από τον J. Nielsen και άλλους ερευνητές",
+        "αναγνωρίζει τα βασικά χαρακτηριστικά του ανθρώπου που επηρεάζουν την αλληλεπίδρασή του με τους υπολογιστές, τους κανόνες Gestalt και τα μοντέλα GOMS και KLM",
+        "σχεδιάζει «περσόνες» και σενάρια χρήσης μιας διεπαφής",
+        "αναλύει τις απαιτήσεις χρηστών και να καταγράφει τις αντίστοιχες προδιαγραφές ενός διαδραστικού συστήματος",
+        "δημιουργεί σκελετούς πλοήγησης (sitemaps), πρωτότυπα χαμηλής και υψηλής πιστότητας (low fidelity & high fidelity wireframes) και εικονογραφημένα σενάρια (storyboards)",
+        "προσδιορίζει τα βασικά σημεία σχεδιασμού διεπαφών για φορητές συσκευές και τις αρχές του αποκριτικού σχεδιασμού (responsive design)",
+        "αναπτύσσει ολοκληρωμένες διαδικτυακές εφαρμογές, με HTML, Javascript, PhP",
+        "καθορίζει τα βασικά βήματα οπτικοποίησης δεδομένων και να σχεδιάζει διαδραστικές οπτικοποιήσεις."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Σχεδιασμός και διαχείριση έργων",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασίας, Συζητήσεις για εργασία και δραστηριότητες εργαστηρίου",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Εργαστήρια εκπόνησης δραστηριοτήτων"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται σε αίθουσα διδασκαλίας αξιοποιώντας εποπτικά μέσα όπως διαφάνειες και βίντεο. Το φροντιστηριακό μέρος λαμβάνει χώρα σε αίθουσα διαλέξεων ή/και εργαστήριο H/Y και οι φοιτητές/τριες εμπλέκονται σε δραστηριότητες που σχετίζονται με την εκπόνηση των εργασιών.",
+      "Οι φοιτητές/τριες εκπονούν υποχρεωτική ομαδική εργασία, σε ομάδες 2-3 ατόμων. Η Εργασία αποτελείται από τρία τμήματα-ασκήσεις. Τα τμήματα της εργασίας αποτελούν μια συνέχεια, πραγματευόμενα κάθε φορά κι ένα στάδιο της προς ανάπτυξη διεπαφής: 1. Ευρετική αξιολόγηση (Heuristic Evaluation) μιας διαδικτυακής διεπαφής με τη χρήση διατυπωμένων κανόνων ευχρηστίας. 2. Σχεδιασμός μιας διαδικτυακής διεπαφής με α. Δημιουργία σεναρίων χρήσης με «περσόνες», β. Ανάλυση απαιτήσεων - καταγραφή προδιαγραφών, γ. Δημιουργία σκελετών πλοήγησης και εικονογραφημένων σεναρίων 3. Υλοποίηση (προγραμματισμός) διαδικτυακής εφαρμογής. Παρέχεται υποστήριξη για την εργασία μέσω εργαστηρίων και με συζητήσεις στο e-class."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές/τριες αξιολογούνται με γραπτή εξέταση και υποχρεωτική εργασία που αποτελείται από τρία τμήματα. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ οι ασκήσεις της εργασίας το σχεδιαστικό και προγραμματιστικό. Οι εργασίες αξιολογούνται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές/τριες. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης"
+    ],
+    "bibliography": [
+      "Αβούρης, Ν., Κατσάνος, Χ., Τσέλιος, Ν., & Μουστάκας, Κ. (2016). Εισαγωγή στην Επικοινωνία Ανθρώπου-Υπολογιστή. Πάτρα: Εκδόσεις Πανεπιστημίου Πατρών. (Σύνδεσμος στον Εύδοξο: https://service.eudoxus.gr/search/#a/id:59366672/0)",
+      "Shneiderman, B., & Plaisant, C. (2010). Σχεδίαση διεπαφής χρήστη: Στρατηγικές για αποτελεσματική επικοινωνία ανθρώπου - υπολογιστή. Μετάφραση: Γιώργος Καλπάκης. (Σ. Κατσαβούνης, Ed.) (1st ed.). Θεσσαλονίκη: Εκδόσεις Τζιόλα."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course covers the principles of human-computer interaction and the user-centered design, development and evaluation of user interfaces. Specifically, topics include an overview of human information processing subsystems (visual, aural and tactile perception, memory, attention, and problem solving); the Gestalt principles; metaphors and analogies; predictive models for interface design (GOMS, KLM); interaction design concepts and elements (e.g. Fitts’ Law); human factors and ergonomics; basic concepts in heuristic evaluation with known heuristics (e.g. by Nielsen); user centered iterative design life cycle: personas, user needs analysis and functional specifications Hierarchical Task Analysis, low and high fidelity prototyping, wireframes, storyboards; Usability engineering and usability evaluation techniques; User interface development tools and frameworks: HTML, Javascript, PhP. Information Visualization; Future and innovative interfaces such as virtual and augmented reality."
+    ],
+    "outcomes": [
+      "To introduce students to the field of human-computer interaction (HCI) and the design, development and evaluation of user interfaces.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Analyze user interfaces and perform Heuristic Evaluation using heuristics proposed by J. Nielsen and other researchers and practitioners.",
+        "Recognize the basic characteristics of human perception and memory, and how these impact interaction with computers, using the Gestalt design principles, and human modeling and prediction methods such as GOMS and KLM.",
+        "Define user “personas” and describe the user’s flow of tasks in use case scenarios.",
+        "Elicit and analyze user requirements and define the respective functional specifications of an interactive system.",
+        "Create sitemaps, low fidelity & high fidelity wireframes and storyboards for web-based user interfaces.",
+        "Recognize the basic design elements for mobile user interfaces and the principles of responsive design.",
+        "Develop complete web applications using HTML, Javascript, PhP or other frameworks.",
+        "Define the basic information visualization steps and design interactive visualizations."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported through the use of the e-class platform (Teaching material; Announcements; Discussions on projects and laboratory assignments; Task assignments; Student groups; External links and related resources)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to view recorded lectures",
+      "Programming support via laboratory seminars"
+    ],
+    "teaching": [
+      "The theoretical part of the syllabus is carried out through lectures in class, using multiple media. Several practical hands-on activities in the form of seminars complement the lectures and provide support for the mandatory project. The course includes a semester-long team project, in groups of 2-3, which consists of three parts: 1. The Heuristic Evaluation of an existing website using Nielsen’s usability heuristics, 2. Redesign of the evaluated web interface by a) user scenarios with personas, b) Hierarchical Task Analysis, User Needs Analysis and Functional Specifications, c) Low fidelity wireframes, prototypes, and storyboards, and 3. Web interface development. The project teams are supported through seminars and e-class discussions."
+    ],
+    "bibliography": [
+      "Avouris, Ν., Katsanos, C., Tselios, Ν., & Moustakas, Κ. (2016). Introduction to Human Computer Interaction. Patra: University of Patras Press. In Greek.",
+      "Shneiderman, B., Plaisant, C., Cohen, M., & Jacobs, S. (2009). Designing the User Interface: Strategies for Effective Human-Computer Interaction (5 edition). Addison Wesley. Translated in Greek.",
+      "Notes, presentations, tutorials on programming and tools are provided on e-class."
+    ],
+    "assessment_notes": [
+      "Evaluation of theory by written examination and design and programming by a compulsory project consisting of 3 parts. Grade Feedback is given in the written examination at the level of questions. In the project a rubric is given and feedback is provided accordingly with explanations in case of missing grades."
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Autonomous work",
+      "Teamwork",
+      "Project planning and management",
+      "Criticism and self-criticism",
+      "Creativity"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A308-%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AF%CE%B1%20%CE%91%CE%BD%CE%B8%CF%81%CF%8E%CF%80%CE%BF%CF%85%20%CE%9C%CE%B7%CF%87%CE%B1%CE%BD%CE%AE%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A308-HumanComputerInteraction.pdf"
+  },
+  "notes": [
+    "en: skills translated"
+  ],
+  "differences": [
+    "erasmus: offered to Erasmus students in Greek, not offered in English"
+  ]
+}

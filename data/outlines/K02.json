@@ -1,0 +1,201 @@
+{
+  "code": "Κ02",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D13/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorials"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Μικρές ατομικές εργασίες εξάσκησης",
+        "en": "Short individual practice assignments"
+      },
+      "hours": 18
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 80
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written exam"
+      },
+      "count": 1,
+      "percent": 100
+    }
+  ],
+  "el": {
+    "content": [
+      "Ο φοιτητής αρχικά διδάσκεται πώς να διαχειρίζεται την πολυπλοκότητα των ψηφιακών συστημάτων και ποιες είναι οι βασικές αρχές της λογικής σχεδίασης (αριθμητικά συστήματα και λογικές πύλες), ενώ ενημερώνεται για τις σύγχρονες τάσεις και προκλήσεις της ψηφιακής σχεδίασης με ιστορική αναδρομή στα ψηφιακά ολοκληρωμένα κυκλώματα και στις τεχνολογίες των ψηφιακών συστημάτων με έμφαση στην πιο πρόσφατη CMOS τεχνολογία.",
+      "Στην συνέχεια, ο φοιτητής διδάσκεται τις αρχές και τις πρακτικές της συνδυαστικής λογικής, ξεκινώντας από τις εξισώσεις Boole, την άλγεβρα Boole και τα λογικά κυκλώματα δύο και πολλών επιπέδων, και τη χρήση των πυλών XOR, NAND, NOR, προχωρώντας στην ελαχιστοποίηση εξισώσεων Boole με τη χρήση χαρτών Karnaugh και την αξιοποίηση αδιάφορων τιμών, συνεχίζοντας στα σημαντικά δομικά στοιχεία της συνδυαστικής λογικής (πολυπλέκτες, αποπλέκτες, αποκωδικοποιητές, κωδικοποιητές) και ολοκληρώνοντας την ενότητα με τον χρονισμό (καθυστέρηση διάδοσης, καθυστέρηση μόλυνσης και μεταβατικοί παλμοί).",
+      "Ύστερα, ο φοιτητής διδάσκεται τις αρχές και τις πρακτικές της ακολουθιακής λογικής, ξεκινώντας από τα βασικά ακολουθιακά κυκλώματα (τους μανδαλωτές (latches), τα φλιπ-φλοπ (flip-flop) και τους καταχωρητές), προχωρώντας στα πιο σύνθετα σύγχρονα ακολουθιακά κυκλώματα και τις μηχανές πεπερασμένων καταστάσεων Moore και Mealy, και ολοκληρώνοντας με την απλή ανάλυση χρονισμού των ψηφιακών συστημάτων. Περισσότερες και σε μεγαλύτερο βάθος τεχνικές για τη βελτίωση των επιδόσεων των υπολογιστών, και εν γένει των ψηφιακών συστημάτων, θα διδαχθεί στα μαθήματα της Αρχιτεκτονικής Υπολογιστών Ι και της Σχεδίασης Ψηφιακών Συστημάτων.",
+      "Κατόπιν, ο φοιτητής διδάσκεται τις γλώσσες περιγραφής υλικού (HDL) για προσομοίωση και σύνθεση. Στο συγκεκριμένο μάθημα παρουσιάζεται μόνο η βασική ιδέα του προγραμματισμού σε γλώσσα περιγραφής υλικού ΗDL με έμφαση στις κυρίαρχες γλώσσες SytemVerilog και VHDL, ενώ εκτενής αναφορά στο πως χρησιμοποιούνται οι γλώσσες HDL στην πράξη γίνεται αρχικά στο Εργαστήριο Λογικής Σχεδίασης και πιο ολοκληρωμένα και σε μεγαλύτερο βάθος στο μάθημα της Σχεδίασης Ψηφιακών Συστημάτων.",
+      "Τέλος, ο φοιτητής διδάσκεται όλα τα βασικά κυκλώματα που θα χρησιμοποιήσει στη συνέχεια ως εφαλτήριο για την ολοκληρωμένη και λεπτομερή παρουσίαση της διαδικασίας σχεδίασης ενός σύγχρονου και ιδιαίτερα δημοφιλούς επεξεργαστή αρχιτεκτονικής RISC στα πλαίσια των μαθημάτων της Αρχιτεκτονικής Υπολογιστών Ι και της Σχεδίασης Ψηφιακών Συστημάτων. Η ενότητα ξεκινάει με τα κυκλώματα αριθμητικής (αθροιστές, αφαιρέτες, συγκριτές, μονάδα ALU, ολισθητές και περιστροφείς), συνεχίζει με τα ακολουθιακά δομικά στοιχεία (μετρητές, καταχωρητές ολίσθησης, αλυσίδες σάρωσης) και ολοκληρώνεται με τις διατάξεις μνήμης (ROM, RAM, DRAM, SRAM, αρχεία καταχωρητών) και τις διατάξεις λογικής (PLA, FPGA).",
+      "Το μάθημα καλύπτει τα ακόλουθα θέματα:",
+      [
+        "Εισαγωγή, διαχείριση πολυπλοκότητας και τεχνολογία ψηφιακών συστημάτων.",
+        "Αριθμητικά συστήματα, δεκαδικοί, δυαδικοί και δεκαεξαδικοί αριθμοί, αναπαραστάσεις θετικών και αρνητικών αριθμών, και αριθμητικές πράξεις.",
+        "Λογικές πύλες, ψηφιακά ολοκληρωμένα κυκλώματα και τεχνολογία CMOS.",
+        "Αρχές συνδυαστικής λογικής, εξισώσεις Boole, άλγεβρα Boole και λογικά κυκλώματα δύο επιπέδων.",
+        "Χρήση πυλών XOR, NAND, NOR και πολυεπίπεδη συνδυαστική λογική.",
+        "Ελαχιστοποίηση εξισώσεων Boole με τη χρήση χαρτών Karnaugh και την αξιοποίηση αδιάφορων τιμών.",
+        "Δομικά στοιχεία συνδυαστικής λογικής (πολυπλέκτες, αποπλέκτες, αποκωδικοποιητές, κωδικοποιητές).",
+        "Χρονισμός συνδυαστικής λογικής (καθυστέρηση διάδοσης, καθυστέρηση μόλυνσης και μεταβατικοί παλμοί).",
+        "Μανδαλωτές (latches), φλιπ-φλοπ (flip-flop) και καταχωρητές.",
+        "Σχεδίαση σύγχρονης λογικής και μηχανές πεπερασμένων καταστάσεων Moore και Mealy.",
+        "Απλή ανάλυση χρονισμού ψηφιακών συστημάτων.",
+        "Γλώσσες περιγραφής υλικού (HDL) για προσομοίωση και σύνθεση.",
+        "Κυκλώματα αριθμητικής (αθροιστές, αφαιρέτες, συγκριτές, μονάδα ALU, ολισθητές και περιστροφείς).",
+        "Ακολουθιακά δομικά στοιχεία (μετρητές, καταχωρητές ολίσθησης, αλυσίδες σάρωσης).",
+        "Διατάξεις μνήμης (ROM, RAM, DRAM, SRAM, αρχεία καταχωρητών).",
+        "Διατάξεις λογικής (PLA, FPGA)."
+      ]
+    ],
+    "outcomes": [
+      "Να μυηθούν βήμα-βήμα οι αμύητοι φοιτητές, χωρίς την αναγκαιότητα κάποιας πρότερης γνώσης, αρχικά στα αριθμητικά συστήματα και στις λογικές πύλες, κατόπιν στη συνδυαστική λογική και τέλος στην ακολουθιακή λογική με έμφαση στα ψηφιακά δομικά στοιχεία (αριθμητικές μονάδες, διατάξεις μνήμης και διατάξεις λογικής).",
+      "Η μύηση συμπεριλαμβάνει τη βασική ιδέα του προγραμματισμού σε γλώσσα περιγραφής υλικού (HDL), που είναι σήμερα ο καθιερωμένος τρόπος σχεδίασης ψηφιακών συστημάτων.",
+      "Το ιδιαίτερο τελετουργικό μύησης στην ψηφιακή σχεδίαση, που ακολουθείται στο παρόν μάθημα, αφορά όλους τους φοιτητές που ενδιαφέρονται να εντρυφήσουν στην ανάπτυξη του υλικού και του λογισμικού υπολογιστικών συστημάτων, τηλεπικοινωνιακών και δικτυακών συστημάτων, και συστημάτων ψηφιακής επεξεργασίας σήματος και πληροφοριών, και γενικότερα στην επιστήμη και τεχνολογία των υπολογιστών.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει τις αρχές και πρακτικές της συνδυαστικής και ακολουθιακής λογικής",
+        "σχεδιάζει όλες τις βασικές μονάδες ενός ψηφιακού συστήματος στο επίπεδο της λογικής σχεδίασης",
+        "αναλύει το συγχρονισμό των ψηφιακών συστημάτων στην απλοποιημένη του μορφή",
+        "περιγράφει τις σύγχρονες διατάξεις μνήμης και λογικής",
+        "εξηγεί τη βασική ιδέα του προγραμματισμού σε γλώσσα περιγραφής υλικού (HDL)"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (πρόσωπο με πρόσωπο), με χρήση διαφανειών και πίνακα για τη θεωρία και τα παραδείγματα και ασκήσεις του μαθήματος.",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (χρησιμοποιούνται όλα τα εργαλεία που παρέχει η πλατφόρμα: Ανακοινώσεις, Εγγραφα, Ερωτηματολόγια, Εργασίες, Ομάδες Χρηστών, κλπ).",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων."
+    ],
+    "bibliography": [
+      "Με την έναρξη των μαθημάτων ο φοιτητής λαμβάνει σε ηλεκτρονική μορφή όλες τις διαφάνειες των παραδόσεων οργανωμένες κατά τέτοιον τρόπο, ώστε να μυηθεί όχι μόνο στη λογική σχεδίαση, αλλά και στη διαδικασία της μάθησης και στην ανάπτυξη συλλογισμών. Οι διαφάνειες των παραδόσεων χρησιμοποιούνται από τους φοιτητές κατά τη διάρκεια των παραδόσεων σαν \"σημειωματάριο\" στο οποίο μπορούν να σημειώνουν τυχούσες απορίες ή διευκρινίσεις καθώς και τη λύση επιλεγμένων ασκήσεων. Στο τέλος των παραδόσεων ο φοιτητής, που παρακολούθησε το μάθημα, θα έχει στα χέρια του ένα ολοκληρωμένο εκπαιδευτικό υλικό, που δημιουργήθηκε με τη δική του συμμετοχή και αυτενέργεια. Το υλικό αυτό θα είναι η βάση της προετοιμασίας του για την τελική αξιολόγησή του.",
+      "Η διδασκαλία του μαθήματος βασίζεται στο βιβλίο «Ψηφιακή Σχεδίαση και Αρχιτεκτονική Υπολογιστών, Έκδοση ARM», των Sarah L. Harris και David Money Harris, (επιστημονική επιμέλεια στα ελληνικά: Α.Πασχάλης), Κλειδάριθμος, 2019. (τίτλος πρωτοτύπου: “Digital Design and Computer Architecture, ARM Edition”, Elsevier/Morgan Kaufmann, 2016)."
+    ],
+    "journals": [
+      "IEEE Transactions on Circuits and Systems for Video Technology",
+      "IEEE Transactions on Circuits and Systems I: Regular Papers",
+      "IEEE Transactions on Circuits and Systems II: Express Briefs",
+      "IEEE Circuits and Systems Magazine",
+      "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "IEEE Transactions on Computers",
+      "ACM Transactions on Design Automation of Electronic Systems",
+      "IEEE Design & Test of Computers",
+      "IEEE Embedded Systems Letters",
+      "IEEE Journal of Emerging and Selected Topics in Circuits and Systems",
+      "IEEE Transactions on Emerging Topics on Computing",
+      "IEEE Micro",
+      "IEEE Transactions on Very Large Scale Integration (VLSI) Systems"
+    ]
+  },
+  "en": {
+    "content": [
+      "Students are first taught how to manage the complexity of digital systems and what the basic principles of logic design are (number systems and logic gates), while they are informed about current trends and challenges in digital design, with a historical overview of digital integrated circuits and digital system technologies, emphasising the most recent CMOS technology.",
+      "Next, students are taught the principles and practices of combinational logic, starting from Boolean equations, Boolean algebra and two-level and multilevel logic circuits, and the use of XOR, NAND and NOR gates, proceeding to the minimisation of Boolean equations using Karnaugh maps and the exploitation of don't-care values, continuing with the important building blocks of combinational logic (multiplexers, demultiplexers, decoders, encoders) and completing the unit with timing (propagation delay, contamination delay and glitches).",
+      "Then, students are taught the principles and practices of sequential logic, starting from the basic sequential circuits (latches, flip-flops and registers), proceeding to more complex synchronous sequential circuits and Moore and Mealy finite state machines, and concluding with simple timing analysis of digital systems. Further and more in-depth techniques for improving the performance of computers, and of digital systems in general, are taught in the courses Computer Architecture I and Digital Systems Design.",
+      "Subsequently, students are taught hardware description languages (HDL) for simulation and synthesis. This course presents only the basic idea of programming in a hardware description language (HDL), with emphasis on the dominant languages SystemVerilog and VHDL, while the practical use of HDLs is covered extensively first in the Logic Design Laboratory and more completely and in greater depth in the Digital Systems Design course.",
+      "Finally, students are taught all the basic circuits that they will later use as a springboard for the complete and detailed presentation of the design process of a modern and very popular RISC architecture processor in the courses Computer Architecture I and Digital Systems Design. The unit starts with arithmetic circuits (adders, subtractors, comparators, ALU, shifters and rotators), continues with sequential building blocks (counters, shift registers, scan chains) and concludes with memory arrays (ROM, RAM, DRAM, SRAM, register files) and logic arrays (PLA, FPGA).",
+      "The course covers the following topics:",
+      [
+        "Introduction, management of complexity and digital system technology.",
+        "Number systems; decimal, binary and hexadecimal numbers; representations of positive and negative numbers; and arithmetic operations.",
+        "Logic gates, digital integrated circuits and CMOS technology.",
+        "Principles of combinational logic, Boolean equations, Boolean algebra and two-level logic circuits.",
+        "Use of XOR, NAND and NOR gates and multilevel combinational logic.",
+        "Minimisation of Boolean equations using Karnaugh maps and exploitation of don't-care values.",
+        "Combinational building blocks (multiplexers, demultiplexers, decoders, encoders).",
+        "Timing of combinational logic (propagation delay, contamination delay and glitches).",
+        "Latches, flip-flops and registers.",
+        "Synchronous logic design and Moore and Mealy finite state machines.",
+        "Simple timing analysis of digital systems.",
+        "Hardware description languages (HDL) for simulation and synthesis.",
+        "Arithmetic circuits (adders, subtractors, comparators, ALU, shifters and rotators).",
+        "Sequential building blocks (counters, shift registers, scan chains).",
+        "Memory arrays (ROM, RAM, DRAM, SRAM, register files).",
+        "Logic arrays (PLA, FPGA)."
+      ]
+    ],
+    "outcomes": [
+      "To initiate newcomers step by step, without requiring any prior knowledge, first into number systems and logic gates, then into combinational logic and finally into sequential logic, with emphasis on digital building blocks (arithmetic units, memory arrays and logic arrays).",
+      "The initiation includes the basic idea of programming in a hardware description language (HDL), which is today the established way of designing digital systems.",
+      "The particular initiation ritual into digital design followed in this course concerns all students who are interested in delving into the development of hardware and software for computing systems, telecommunication and network systems, and digital signal and information processing systems, and more generally into computer science and technology.",
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "describe the principles and practices of combinational and sequential logic",
+        "design all the basic units of a digital system at the logic design level",
+        "analyse the synchronisation of digital systems in its simplified form",
+        "describe modern memory and logic arrays",
+        "explain the basic idea of programming in a hardware description language (HDL)"
+      ]
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, using the necessary technologies",
+      "Decision-making",
+      "Working independently",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "delivery": "In class (face to face), using slides and the blackboard for the theory and the examples and exercises of the course.",
+    "technology": [
+      "Support of the learning process through the e-class electronic platform (all the tools provided by the platform are used: announcements, documents, questionnaires, assignments, user groups, etc.).",
+      "Communication via e-mail.",
+      "Recorded lectures are available for viewing."
+    ],
+    "bibliography": [
+      "At the start of the course, students receive in electronic form all the lecture slides, organised in such a way as to initiate them not only into logic design but also into the process of learning and the development of reasoning. Students use the lecture slides during lectures as a \"notebook\" in which they can note any questions or clarifications, as well as the solutions to selected exercises. At the end of the lectures, students who have attended the course will have in their hands complete educational material, created through their own participation and initiative. This material will be the basis of their preparation for the final assessment.",
+      "The teaching of the course is based on the book «Ψηφιακή Σχεδίαση και Αρχιτεκτονική Υπολογιστών, Έκδοση ARM», by Sarah L. Harris and David Money Harris (scientific editor of the Greek edition: Α.Πασχάλης), Κλειδάριθμος, 2019. (Original title: “Digital Design and Computer Architecture, ARM Edition”, Elsevier/Morgan Kaufmann, 2016)."
+    ],
+    "journals": [
+      "IEEE Transactions on Circuits and Systems for Video Technology",
+      "IEEE Transactions on Circuits and Systems I: Regular Papers",
+      "IEEE Transactions on Circuits and Systems II: Express Briefs",
+      "IEEE Circuits and Systems Magazine",
+      "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "IEEE Transactions on Computers",
+      "ACM Transactions on Design Automation of Electronic Systems",
+      "IEEE Design & Test of Computers",
+      "IEEE Embedded Systems Letters",
+      "IEEE Journal of Emerging and Selected Topics in Circuits and Systems",
+      "IEEE Transactions on Emerging Topics on Computing",
+      "IEEE Micro",
+      "IEEE Transactions on Very Large Scale Integration (VLSI) Systems"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K02-%CE%9B%CE%BF%CE%B3%CE%B9%CE%BA%CE%AE%20%CE%A3%CF%87%CE%B5%CE%B4%CE%AF%CE%B1%CF%83%CE%B7.pdf"
+  },
+  "notes": [
+    "content: the PDF writes 'SytemVerilog' (SystemVerilog); the English translation uses the correct name"
+  ]
+}

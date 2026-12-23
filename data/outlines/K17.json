@@ -1,0 +1,193 @@
+{
+  "code": "Κ17",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/D469/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures (in class)"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial (in class)"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Εργασία 1 (ατομική ή ομαδική)",
+        "en": "Assignment 1 (individual)"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Εργασία 2 (ατομική ή ομαδική)",
+        "en": "Assignment 2 (individual)"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Εργασία 3 (ατομική ή ομαδική)",
+        "en": "Assignment 3 (individual)"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Ατομική Μελέτη",
+        "en": "Final written exam"
+      },
+      "hours": 44
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή Εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Εργασίες",
+        "en": "Assignments"
+      },
+      "count": 3,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα εισάγει τις έννοιες της σχεδίασης και ανάλυσης του αλγόριθμου και παρουσιάζει τα βασικά μαθηματικά εργαλεία που χρησιμοποιούνται για την αποτίμηση της απόδοσής του. Περιγράφει θεμελιώδεις δομές δεδομένων που θα χρησιμοποιηθούν στο μάθημα: ξένα σύνολα (union-find) και σωροί (heapify). Παρουσιάζει αλγόριθμους γραφημάτων, όπως διάσχιση κατά πλάτος (BFS) και κατά βάθος (DFS). Εστιάζει στις τρεις βασικές μεθόδους σχεδίασης αλγορίθμων: διαίρει-και-κυρίευε, άπληστη επιλογή, και δυναμικός προγραμματισμός. Αναλύει τα χαρακτηριστικά κάθε μεθόδου και αναδεικνύει τα πρακτικά προβλήματα που επιλύονται αποτελεσματικά από κάθε μέθοδο. Ορίζει τα προβλήματα απόφασης και τις κλάσεις πολυπλοκότητας P και NP. Περιγράφει την έννοια της αναγωγής πολυωνυμικού χρόνου και προσδιορίζει τα NP-πλήρη και NP-δύσκολα προβλήματα."
+    ],
+    "outcomes": [
+      "Εισάγει τους φοιτητές στις βασικές τεχνικές σχεδίασης αλγορίθμων. Εφοδιάζει τους φοιτητές με εργαλεία αποτίμησης της απόδοσης των αλγορίθμων και επιλογής του καταλληλότερου αλγόριθμου για την επίλυση ενός πρακτικού προβλήματος. Βοηθά τους φοιτητές να εκτιμήσουν το ρόλο των αλγόριθμων στην επιστήμη των υπολογιστών.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο/η φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει αλγόριθμους σε ψευδογλώσσα",
+        "προσδιορίζει την ασυμπτωτική εκτίμηση του χρόνου εκτέλεσης ενός αλγόριθμου",
+        "συγκρίνει δύο αλγόριθμους ως προς την απόδοσή τους",
+        "αξιολογεί την καταλληλότητα ενός αλγόριθμου για ένα πρόβλημα",
+        "χρησιμοποιεί τις βασικές αλγοριθμικές τεχνικές επίλυσης προβλημάτων",
+        "αναγνωρίζει τη δυσκολία επίλυσης πρακτικών προβλημάτων με αποδοτικό τρόπο",
+        "δίνει παραδείγματα προβλημάτων που χαρακτηρίζονται εύκολα και προβλημάτων που χαρακτηρίζονται δύσκολα",
+        "περιγράφει τις 3 μεθόδους σχεδίασης αλγορίθμων: Διαίρει-και-κυρίευε, Άπληστης Επιλογής και Δυναμικού Προγραμματισμού",
+        "ελέγχει αποδοτικά εάν ένα γράφημα είναι συνεκτικό και να βρίσκει βέλτιστα τις συνεκτικές συνιστώσες",
+        "δίνει παραδείγματα προβλημάτων που είναι NP-πλήρη"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία",
+      "Ομαδική Εργασία",
+      "Σχεδιασμός και διαχείριση έργων",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Χρήση της Πλατφόρμας e-class: περιγραφή μαθήματος, παροχή υλικού, ανακοινώσεις, ανάθεση και κατάθεση εργασιών",
+      "Επικοινωνία μέσω email"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές/φοιτήτριες αξιολογούνται με 3 εργασίες και μία τελική γραπτή εξέταση."
+    ],
+    "bibliography": [
+      "Th. H. Cormen, CH. E. Leiserson, R. L. Rivest and C. Stein, Introduction to algorithms, MIT-Press, 2009, 3rd edition, MIT Press, http://mitpress.mit.edu/algorithms/ (Εύδοξος).",
+      "Jon Kleinberg & Eva Tardos, Algorithm Design, Addison – Wesley, 2006 (Εύδοξος).",
+      "S. Dasgupta, C. H. Papadimitriou & U. V. Vazirani, Algorithms, McGraw-Hill, 2008 (Εύδοξος).",
+      "Διαφάνειες διαλέξεων, https://eclass.uoa.gr/modules/document/index.php?course=D469&openDir=/4c2b32c4rt6n"
+    ],
+    "journals": [
+      "Journal of the ACM",
+      "Transactions on Algorithms",
+      "Algorithmica",
+      "Theoretical Computer Science"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course introduces the concepts of algorithm design and analysis and presents the basic mathematical tools used to evaluate its performance. It describes the union and find technique and presents the fundamental techniques of search in graphs, BFS and DFS. The course focuses on the three basic methods of algorithm design, \"divide and conquer\", greedy algorithms and dynamic programming. It analyzes the characteristics of each method and highlights the practical problems that are effectively solved by each method. It defines the decision problems and the classes P and NP. It describes the concept of the reduction and identifies NP-complete and NP-hard problems."
+    ],
+    "outcomes": [
+      "Introduces students to basic algorithm design techniques. Provides students with tools for evaluating the performance of algorithms and choosing the most appropriate algorithm to solve a practical problem. Aids students to appreciate the role of algorithms in computer science.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "describe algorithms in pseudocode",
+        "specify the asymptotic evaluation of the running time of an algorithm",
+        "compare the performance of two algorithms",
+        "assess the suitability of an algorithm for a problem",
+        "use the basic algorithmic problem-solving techniques",
+        "recognize the difficulty of resolving efficiently some practical problems",
+        "give examples of problems that are characterized as easy and problems that are characterized as difficult",
+        "describe the three algorithm design methods: \"divide and conquer\", greediness and dynamic programming.",
+        "give specific examples for each method: merge sort, quick sort, activity selection, shortest paths, 0-1 knapsack, longest paths in DAG's, longest common subsequence",
+        "efficiently check connectivity in a graph and find optimally connected components",
+        "give examples of problems that are NP-complete"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform: course description, provision of material, announcements, assignments and upload",
+      "Contact via e-mail",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "teaching": [
+      "Use of slides in lectures. There are 3 individual assignments focusing on 1) asymptotic complexity, 2) the \"divide and conquer\" technique and greedy algorithms, and 3) dynamic programming."
+    ],
+    "bibliography": [
+      "Th. H. Cormen, CH. E. Leiserson, R. L. Rivest and C. Stein, Introduction to algorithms, MIT-Press, 2009, 3rd edition, MIT Press, http://mitpress.mit.edu/algorithms/ (Eudoxus).",
+      "Jon Kleinberg & Eva Tardos, Algorithm Design, Addison – Wesley, 2006 (Eudoxus).",
+      "S. Dasgupta, C. H. Papadimitriou & U. V. Vazirani, Algorithms, McGraw-Hill, 2008 (Eudoxus)",
+      "notes, Algorithms and Complexity, 2016, https://eclass.uoa.gr/modules/document/index.php?course=D469&openDir=/4c2b32c4z3e6",
+      "slides, https://eclass.uoa.gr/modules/document/index.php?course=D469&openDir=/4c2b32c4rt6n"
+    ],
+    "assessment_notes": [
+      "Students are assessed with 3 assignments and a final written exam.",
+      "Evaluation criteria are accessible to students through e-class."
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Autonomous work",
+      "Teamwork",
+      "Project planning and management",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "journals": [
+      "Journal of the ACM",
+      "Transactions on Algorithms",
+      "Algorithmica",
+      "Theoretical Computer Science"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K17-%CE%91%CE%BB%CE%B3%CF%8C%CF%81%CE%B9%CE%B8%CE%BC%CE%BF%CE%B9%20%CE%BA%CE%B1%CE%B9%20%CE%A0%CE%BF%CE%BB%CF%85%CF%80%CE%BB%CE%BF%CE%BA%CF%8C%CF%84%CE%B7%CF%84%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K17-AlgorithmsAndComplexity.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: journals translated"
+  ],
+  "differences": [
+    "assessment: written exam 70% / assignments 30% in Greek; 85% / 15% in English",
+    "workload: the Greek table calls the assignments individual or group work, the English individual; the last row is individual study in Greek, final written exam in English (hours are the same)",
+    "content: the Greek also mentions union-find and heaps (heapify)",
+    "outcomes: English adds specific examples for each design method (merge sort, quicksort, knapsack etc.)",
+    "bibliography: English also lists course notes from 2016",
+    "prerequisites: same two courses, marked as recommended only in Greek"
+  ]
+}

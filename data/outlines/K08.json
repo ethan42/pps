@@ -1,0 +1,162 @@
+{
+  "code": "Κ08",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": true,
+  "url": "http://cgi.di.uoa.gr/~k08",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για την επόμενη διάλεξη",
+        "en": "Preparation for next lecture"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Μελέτη και επίλυση ατομικών εργασιών",
+        "en": "Individual exercises"
+      },
+      "hours": 54
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για γραπτή εξέταση",
+        "en": "Preparation for final exams"
+      },
+      "hours": 30
+    }
+  ],
+  "assessment": [],
+  "el": {
+    "content": [
+      "Δείκτες και συνδεδεμένες αναπαραστάσεις στη γλώσσα προγραμματισμού C. Αναδρομή. Ενότητες και Αφαιρετικοί Τύποι Δεδομένων. Στοίβες. Ουρές. Εισαγωγή στην Ανάλυση Αλγορίθμων. Λίστες και Συμβολοσειρές. Δένδρα, σωροί, δένδρα εκφράσεων. Δένδρα δυαδικής αναζήτησης. AVL δένδρα. Δένδρα αναζήτησης m δρόμων, δένδρα 2-3, δένδρα 2-3-4. Β-δένδρα. Κόκκινα-μαύρα δένδρα. Κατακερματισμός. Σύνολα ξένα μεταξύ τους. Γράφοι και αλγόριθμοι για γράφους. Ταξινόμηση."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση:",
+      [
+        "Να αναπτύσσει προγράμματα τα οποία περιλαμβάνουν αφηρημένους τύπους δεδομένων",
+        "Να αναπτύσσει αναδρομικά προγράμματα",
+        "Να επιλύει προβλήματα με τη χρήση των κατάλληλων δομών δεδομένων",
+        "Να υπολογίζει την πολυπλοκότητα των αλγορίθμων που χρησιμοποίησε",
+        "Να αναλύει την απόδοση που έχουν διάφορες δομές δεδομένων για την επίλυση δοθέντων προβλημάτων"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση δομών δεδομένων",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Διαλέξεις πρόσωπο με πρόσωπο.",
+    "technology": [
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων μέσω του delos.uoa.gr",
+      "Χρήση του e-class για υποβολή εργασιών",
+      "Αξιοποίηση εκπαιδευτικών περιβαλλόντων με χρήση ηλεκτρονικής πλατφόρμας μαθήματος (https://piazza.com) για επίλυση αποριών, συζήτηση για τις εργασίες και την ύλη του μαθήματος και ανακοινώσεις του διδάσκοντα."
+    ],
+    "assessment_notes": [
+      "Η γλώσσα αξιολόγησης είναι τα Ελληνικά. Οι δοκιμασίες του μαθήματος είναι:",
+      [
+        "3 Εργασίες: 3*1.6 = 4.8 μονάδες",
+        "10 Εργαστήρια: 9*0.2 = 1.8 μονάδες + 0.2 μονάδες το μπόνους 10ο εργαστήριο",
+        "Τελική εξέταση: 3.4 μονάδες"
+      ]
+    ],
+    "bibliography": [
+      "Thomas A. Standish: Data Structures, Algorithms and Software Principles in C, Addison-Wesley. 1995.",
+      "Robert Sedgewick: Αλγόριθμοι σε C, Εκδόσεις Κλειδάριθμος, 2006.",
+      "Michael T. Goodrich, Roberto Tamassia: Δομές Δεδομένων & Αλγόριθμοι σε JAVA, Εκδόσεις Δίαυλος, 2013",
+      "Λεπτομερείς διαφάνειες από τις διαλέξεις.",
+      "Άλλο σχετικό υλικό που βρίσκεται στην ιστοσελίδα του μαθήματος."
+    ]
+  },
+  "en": {
+    "content": [
+      "Basic programming knowledge using the C language (pointers, structures, linked data representations). Recursion. Modularity and data abstraction. Stacks. Queues. Algorithm analysis. Lists and strings. Trees and expression trees. Heaps. Binary search trees. AVL trees. M-way trees. 2-3 trees. 2-3-4 trees. B-trees. Red black trees. Hashing. Disjoint sets. Graphs and graph algorithms. Sorting."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "develop modular programs that use abstract data types",
+        "develop recursive programs",
+        "solve problems by using the appropriate data structures",
+        "compute the complexity of used algorithms",
+        "analyze the performance of various data structures to solve given problems"
+      ]
+    ],
+    "bibliography": [
+      "Thomas A. Standish: Data Structures, Algorithms and Software Principles in C, Addison-Wesley. 1995.",
+      "Robert Sedgewick: Algorithms in C",
+      "Michael T. Goodrich, Roberto Tamassia: Data Structures and Algorithms in JAVA",
+      "Slides from lectures",
+      "Relevant material from the Web page of the course"
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, using data structures",
+      "Adaptation to new situations",
+      "Decision-making",
+      "Autonomous work",
+      "Teamwork",
+      "Exercising criticism and self-criticism",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Utilization of educational platform https://piazza.com for answering student questions and making announcements etc."
+    ],
+    "assessment_notes": [
+      "The language of assessment is Greek. The course assessments are:",
+      [
+        "3 assignments: 3*1.6 = 4.8 points",
+        "10 laboratories: 9*0.2 = 1.8 points + 0.2 points for the bonus 10th laboratory",
+        "Final examination: 3.4 points"
+      ]
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K08-%CE%94%CE%BF%CE%BC%CE%AD%CF%82%20%CE%94%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CF%89%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CE%A4%CE%B5%CF%87%CE%BD%CE%B9%CE%BA%CE%AD%CF%82%20%CE%A0%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CE%BF%CF%8D.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K08-DataStructures.pdf"
+  },
+  "notes": [
+    "assessment: the Greek PDF gives points (with a bonus), not percentages, so no rows were filled",
+    "en: skills translated",
+    "en: assessment_notes translated"
+  ],
+  "differences": [
+    "assessment: Greek gives points out of 10 (assignments 4.8, laboratories 1.8 plus 0.2 bonus, final exam 3.4); English gives written exam 50%, exercises 40%, laboratory 10%",
+    "technology: the Greek also mentions e-class for submitting assignments"
+  ]
+}

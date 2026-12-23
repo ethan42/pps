@@ -1,0 +1,131 @@
+{
+  "code": "ΕΠ19",
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D75/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures (attendance)"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο (φυσική παρουσία)",
+        "en": "Laboratory (attendance)"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη και ανάπτυξη απαντήσεων στις Ασκήσεις",
+        "en": "Independent study and formulation of answers’ report for the exercises"
+      },
+      "hours": 45
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη θεωρίας",
+        "en": "Independent Study of the theory"
+      },
+      "hours": 53
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Εργαστηριακές Ασκήσεις",
+        "en": "Laboratory Exercises"
+      },
+      "count": 15,
+      "percent": 30
+    },
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    }
+  ],
+  "el": {
+    "content": [
+      "Βασικά χαρακτηριστικά σημάτων ομιλίας. Μηχανισμοί και πρότυπα παραγωγής ομιλίας. Ακοή και αντίληψη ομιλίας. Μέθοδοι ψηφιακής ανάλυσης σημάτων ομιλίας. Η μέθοδος της κωδικοποίησης γραμμικής πρόβλεψης. Ψηφιακή κωδικοποίηση ομιλίας. Μέθοδοι σύνθεσης ομιλίας. Μετατροπή κειμένου σε ομιλία. Μέθοδοι αναγνώρισης ομιλίας. Επεξεργασία Φυσικής Γλώσσας στην μετατροπή κειμένου σε ομιλία και στην αναγνώριση ομιλίας. Η ομιλία στην επικοινωνία ανθρώπου - μηχανής. Εφαρμογές της επεξεργασίας ομιλίας στα συστήματα πληροφορικής και επικοινωνιών."
+    ],
+    "delivery": "Στην τάξη και στο Εργαστήριο (πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Παροχή βασικού & συμπληρωματικού εκπαιδευτικού υλικού, Ανακοινώσεις, Ανάθεση και κατάθεση εργασιών, Πληροφορίες Μαθήματος).",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Αξιοποίηση λογισμικών στο εργαστήριο:",
+      "PRAAT: doing phonetics by computer http://www.fon.hum.uva.nl/praat/",
+      "SFS: Speech File System https://www.phon.ucl.ac.uk/resource/sfs/"
+    ],
+    "bibliography": [
+      "Γ. Κουρουπέτρογλου «Μαθήματα Επεξεργασίας Ομιλίας», Αθήνα 2005, Σημειώσεις (διαθέσιμες μέσω του το e-class)",
+      "L. Rabiner “Ψηφιακή Επεξεργασία Φωνής: Θεωρία και Εφαρμογές”, Εκδόσεις Πασχαλίδης, 2011"
+    ],
+    "outcomes": [
+      "Να εξοικειώσει τους φοιτητές στις κύριες μεθόδους ανάλυσης σημάτων ομιλίας, μετατροπής κειμένου σε ομιλία και αυτόματης αναγνώρισης ομιλίας με σκοπό την πρακτική εφαρμογή τους κατά την Επικοινωνία Ανθρώπου–Μηχανής με Ομιλία, τα Διαλογικά Συστήματα Αλληλεπίδρασης με Ομιλία, τους Φωνητικούς Browsers, τα Voice Portals, τα ενσωματωμένα συστήματα με φωνή και τα βοηθήματα Ατόμων με Αναπηρία.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Εξηγεί και να περιγράφει τους κύριους μηχανισμούς και τα πρότυπα παραγωγής και αντίληψης ομιλίας και τα βασικά χαρακτηριστικά των σημάτων ομιλίας",
+        "Αναγνωρίζει και περιγράφει τις κύριες μεθοδολογίες και αρχιτεκτονικές αναγνώρισης ομιλίας και τις σχετικές μεθόδους επεξεργασίας φυσικής γλώσσας",
+        "Αναγνωρίζει και περιγράφει τις βασικές μεθόδους σύνθεσης ομιλίας και μετατροπής κειμένου σε ομιλίας με τις σχετικές μεθόδους επεξεργασίας φυσικής γλώσσας, καθώς και την εξέλιξή τους",
+        "Σχεδιάζει, αναπτύσσει και αξιολογεί εφαρμογές σύνθεσης και αναγνώρισης ομιλίας και μετατροπής κειμένου σε ομιλίας",
+        "Χρησιμοποιεί εφαρμογές επεξεργασίας και ανάλυσης σημάτων ομιλίας"
+      ]
+    ],
+    "teaching": [
+      "Η Θεωρία παρουσιάζεται με προβολή διαφανειών οι οποίες είναι διαθέσιμες στο eclass. Τα προγραμματιστικά περιβάλλοντα παρουσιάζονται στο εργαστήριο. Κατά την εξάσκηση στο εργαστήριο κάθε φοιτητής αντιστοιχεί σε έναν σταθμό εργασίας και εργάζεται ανεξάρτητα από τους υπόλοιπους. Η παρουσία των φοιτητών στις εργαστηριακής ασκήσεις είναι υποχρεωτική και επιτρέπεται μόνο μία απουσία."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται: α) με βάση τις 15 εργαστηριακές ασκήσεις που καταθέτουν στο eclass σε καθορισμένες προθεσμίες και β) με γραπτή εξέταση η οποία περιλαμβάνει διαβαθμισμένα θέματα. Τα αποτελέσματα της εξέτασης ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα να δουν τα λάθη στο γραπτό τους και να κάνουν αναβαθμολόγηση. Για να μετρήσει ο βαθμός των ασκήσεων θα πρέπει ο φοιτητής να γράψει στις γραπτές εξετάσεις τουλάχιστον 5 (με άριστα το 10)."
+    ]
+  },
+  "en": {
+    "content": [
+      "Basic characteristics of speech signals. Mechanisms and models of speech production. Hearing and perception of speech. Methodologies for Digital analysis of speech signals. The Linear Prediction Coding method. Digital coding of speech. Text to speech conversion. Speech recognition methods. Natural language processing in text-to-speech and in speech recognition. Speech in human-computer interaction. Applications of speech processing in information and telecommunication systems."
+    ],
+    "outcomes": [
+      "The course objectives include: the familiarisation of the students with the main methodologies for the analysis of the speech signal, text-to-speech conversion, and automatic speech recognition aiming to apply them in practice in speech-based Human-Computer Interaction, Spoken Dialogue Interactive Systems, Voice browsers, voice portals, emended systems with speech and Assistive Technologies for the disabled.",
+      "After the successful competition of the course the student will be able to:",
+      [
+        "Explain and describe the main mechanisms and models of speech production and speech perception as well as the basic characteristics of the speech signals",
+        "Recognize and describe the main methodologies and architectures for speech recognition and the related natural language processing methods",
+        "Recognize and describe the basic methods for speech synthesis and text-to-speech conversion along with the related natural language processing methods as well as their evolution",
+        "Design, develop and evaluate speech synthesis, text-to-speech and recognition applications",
+        "Use speech signals’ analysis and processing applications"
+      ]
+    ],
+    "delivery": "In Class and in the Laboratory (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (provision of basic and supplementary educational content, Announcements, assignment and delivery of exercises).",
+      "Email communication.",
+      "Utilization of Specialized Software in the Lab.:",
+      "PRAAT: doing phonetics by computer http://www.fon.hum.uva.nl/praat/",
+      "SFS: Speech File System https://www.phon.ucl.ac.uk/resource/sfs/"
+    ],
+    "teaching": [
+      "The theory is presented with power-point slides that are available in the e-class. The programming environments are presented in the laboratory. In the Lab each student is working in an individual workstation and independently from the other students. The attendance of the students in the laboratory exercises is mandatory and only one absence is permitted."
+    ],
+    "assessment_notes": [
+      "Evaluation method is based: a) on the 15 laboratory reports the students have uploaded to the e-class in predefined deadlines and b) on a written examination based on questions with variable difficulty. Students can access the errors on their written examinations and ask for a regrading. The grade of the exercises is taken into account in the final evaluation in the case the student achieves a grade of 5 (in the scale of 10)."
+    ],
+    "bibliography": [
+      "G. Kouroupetroglou «Lessons of Speech Processing», Athens 2005, Lecture Notes in Greek (available through the e-class)",
+      "L. Rabiner “Digital Speech Processing: Theory and Applications”, Paschalidis Editions, Greek translation, 2011"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A019-%CE%95%CF%80%CE%B5%CE%BE%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%20%CE%9F%CE%BC%CE%B9%CE%BB%CE%AF%CE%B1%CF%82%20%CE%BA%CE%B1%CE%B9%20%CE%A6%CF%85%CF%83%CE%B9%CE%BA%CE%AE%CF%82%20%CE%93%CE%BB%CF%8E%CF%83%CF%83%CE%B1%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_EP19-Speech%20and%20Natural%20Language%20Processing.pdf"
+  },
+  "notes": [
+    "skills: the PDF has no general competences section"
+  ]
+}

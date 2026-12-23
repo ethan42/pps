@@ -1,0 +1,203 @@
+{
+  "code": "ΕΠ05",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D425/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 36
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 3
+    },
+    {
+      "activity": {
+        "el": "φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Μελέτη βιβλιογραφίας",
+        "en": "Bibliography analysis"
+      },
+      "hours": 5
+    },
+    {
+      "activity": {
+        "el": "Ατομική εργασία ή πρόοδος",
+        "en": "Individual assignment or midterm test"
+      },
+      "hours": 36
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτή εξέταση",
+        "en": "Preparation for the written exam"
+      },
+      "hours": 60
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written exam"
+      },
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "method": {
+        "el": "Εργασία ή πρόοδος",
+        "en": "Assignment or midterm test"
+      },
+      "count": 2,
+      "percent": 20
+    }
+  ],
+  "el": {
+    "content": [
+      "Αποτελεί μάθημα Εφαρμοσμένου Ηλεκτρομαγνητισμού σε συμφωνία με τις απαιτήσεις επιστημόνων και μηχανικών που δραστηριοποιούνται στο χώρο της Πληροφορικής και Τηλεπικοινωνιών. Με τη διδασκαλία του συγκεκριμένου μαθήματος ο φοιτητής/τρια εξοικειώνεται με τη χρήση των βασικών αρχών και των εξισώσεων του ηλεκτρομαγνητισμού σε τεχνολογίες τηλεπικοινωνιών και κατανοεί τα βασικά ηλεκτρομαγνητικά μεγέθη και τις ιδιότητες, που χρησιμοποιούνται στην πράξη στις τηλεπικοινωνίες. Έχοντας ως υπόβαθρο αυτό που έχει δημιουργηθεί στο μάθημα Κ12 Ηλεκτρομαγνητισμός - Οπτική, μαθαίνει να χρησιμοποιεί τη βασική Ηλεκτρομαγνητική θεωρία από την οπτική γωνία του Μηχανικού και οδηγείται στην επίλυση του προβλήματος της Ηλεκτρομαγνητικής ακτινοβολίας και των κεραιών. Το περιεχόμενο του μαθήματος περιλαμβάνει τα ακόλουθα:",
+      "ΕΝΟΤΗΤΑ 1 ΔΙΑΔΟΣΗ ΗΛΕΚΤΡΟΜΑΦΝΗΤΙΚΩΝ ΚΥΜΑΤΩΝ",
+      [
+        "Στοιχεία Διανυσματικής Ανάλυσης, θεωρήματα Gauss και Stokes, Βασικά στοιχεία Μιγαδικής Ανάλυσης, Πηγές Ηλεκτρομαγνητικών Πεδίων.",
+        "Διαφορική μορφή εξισώσεων του Maxwell., κατάστρωση της κυματικής εξίσωσης από τις εξισώσεις του Maxwell. Αρμονική Χρονική Μεταβολή των Ηλεκτρομαγνητικών Πεδίων και φασiθέτες (phasors επίλυση της κυματικής εξίσωσης στον ελεύθερο χώρο..",
+        "Ομοιόμορφα Επίπεδα Κύματα, διάδοση Ηλεκτρομαγνητικών Κυμάτων στον ελεύθερο Χώρο, σε ομογενή Διηλεκτρικά με και χωρίς Απώλειες. Οριακές Συνθήκες σε διεπιφάνειες.",
+        "Πόλωση Η/Μ Κυμάτων, Ανάκλαση και διάθλαση ΗΜ κυμάτων, προσδιορισμός συντελεστών ανάκλασης –διέλευσης, γωνία Brewster."
+      ],
+      "ΕΝΟΤΗΤΑ 2: ΣΤΟΙΧΕΙΑ ΚΕΡΑΙΩΝ",
+      [
+        "Εισαγωγή στις Κεραίες, και στα Πεδία Ακτινοβολίας, βαθμωτό και διανυσματικό Δυναμικό, επίλυση εξισώσεων Helmholtz. Εφαρμογή ακτινοβολία του Δίπολου Hertz. Περιοχές Ακτινοβολίας των Κεραιών, Προσέγγιση Μακρινού Πεδίου, Μεθοδολογία Υπολογισμού του Πεδίου Ακτινοβολίας τυχαίας Κεραίας",
+        "Βασικές Παράμετροι Κεραιών, Η κεραία ως στοιχείο κυκλώματος",
+        "Τύποι κεραιών (Γραμμική διπολική κεραία αυθαίρετου μήκους, Δίπολο λ/2, Μικρό κυκλικό πλαίσιο, κεραίες ανοίγματος, συστοιχίες κεραιών, κεραίες microstrip, έξυπνες κεραίες) χαρακτηριστικά και χρήσεις."
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει τους φυσικούς νόμους του ηλεκτρομαγνητισμού με κατάλληλα μαθηματικά εργαλεία",
+        "αναφέρει τις βασικές αρχές διάδοσης των ηλεκτρομαγνητικών κυμάτων",
+        "διακρίνει τύπους κυμάτων αναδεικνύοντας τις βασικές τους ιδιότητες",
+        "αναγνωρίζει τις κεραίες ως τη διεπαφή των συστημάτων με τα μέσα μετάδοσης",
+        "ταξινομεί τους διαφόρους τύπους κεραιών και να αντιλαμβάνονται τη χρήση τους",
+        "συνδέει τα ηλεκτρομαγνητικά πεδία με χρήσιμα τηλεπικοινωνιακά μεγέθη",
+        "χρησιμοποιεί τις αρχές της ηλεκτρομαγνητικής θεωρίας στην επίλυση τηλεπικοινωνιακών προβλημάτων και εφαρμογών",
+        "εφαρμόζει τις απλουστευτικές υποθέσεις στις ΗΜ εξισώσεις που ισχύουν στις τηλεπικοινωνίες",
+        "αξιοποιεί πρακτικά τα παραπάνω σε προβλήματα των κεραιών",
+        "σχεδιάζει και να συνθέτει κεραίες",
+        "υπολογίζει μεγέθη που χρησιμοποιούνται στα ασύρματα συστήματα",
+        "σχεδιάζει βασικές ασύρματες ζεύξεις"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Δημιουργικότητα",
+      "επίλυση προβλημάτων",
+      "Ομαδική εργασία",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων - Ασκήσεων, Ανατροφοδότηση δραστηριοτήτων, Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων. Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων, Εργαστήριο επίδειξης"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, βίντεο, εκπαιδευτικά applets ενώ η ενεργοποίηση των φοτητών/τριων με τη συμμετοχή στην επίλυση προβλημάτων"
+    ],
+    "assessment_notes": [
+      "Η αξιολόγηση περιλαμβάνει: Την παράδοση Εργασίας (δυο σειρές ασκήσεων, μια ανά ενότητα) ή δυο προόδους ποτ περιλαμβάνουν ερωτήματα πολλαπλής επιλογής που απαιτούν κριτική ικανότητα αλλά και υπολογισμούς. Την τελική ή ανακεφαλαιωτική αξιολόγηση, που γίνεται με γραπτές εξετάσεις, (με ανοικτές σημειώσεις), που περιλαμβάνουν ερωτήσεις κλειστού ή ανοιχτού τύπου και Επίλυση Προβλημάτων. Η αξιολόγηση γίνεται στην Ελληνική Γλώσσα."
+    ],
+    "bibliography": [
+      "Εφαρμοσμένος Ηλεκτρομαγνητισμός, L. C. Shen, J. A. Kong, Εκδόσεις ΙΩΝ, 2003",
+      "Κεραίες - Ανάλυση και Σχεδίαση, C.A. Balanis, Εκδόσεις ΙΩΝ, 2005",
+      "Ασύρματες Επικοινωνίες», Κωδικός Βιβλίου στον Εύδοξο: 68393538, Έκδοση: 2η έκδ./2017, Συγγραφείς: Κανάτας Αθανάσιος, Πάντος Γεώργιος, ISBN: 978-960-491-112-7, Τύπος: Σύγγραμμα, Διαθέτης (Εκδότης): Α. ΠΑΠΑΣΩΤΗΡΙΟΥ & ΣΙΑ Ι.Κ.Ε."
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Elements of vector analysis",
+        "Maxwell equations in differential and integral form",
+        "Wave Equation",
+        "Poynting Vector and power of waves",
+        "Complex representation of fields. Harmonic fields. Plane waves",
+        "Polarization of waves.",
+        "Reflection and reflection of plane waves",
+        "Basic antenna parameters",
+        "Radiation of Hertz dipole",
+        "Linear antennas.",
+        "Typical antennae",
+        "Analysis and synthesis of elements of Array Antennas"
+      ]
+    ],
+    "outcomes": [
+      "The course is a fundamental applied electromagnetics course for computer and telecom scientists and engineers. By teaching this lesson, the student becomes familiar with the use of basic principles and equations of electromagnetism in telecommunication problems. She/he understands the basic electromagnetic magnitudes and properties used in practice in telecommunications. Based on what has been taught in the course Electromagnetism - Optics, she learns to use the basic Electromagnetic theory from the perspective of the Engineer and leads to solve the problem of Electromagnetic Radiation and Antennas. Upon successful completion of the course, students will be able to:",
+      [
+        "use the principles of electromagnetic theory to solve problems. Such problems are par excellence those related to the propagation of waves (eg transmission media) and their sources.",
+        "use simplistic assumptions in the HM equations that usually apply to telecommunications",
+        "connect the electromagnetic field with useful telecommunication sizes",
+        "examine simple wave forms by highlighting their basic properties and finally apply practically the above to the antennae",
+        "Differentiate the various types of antennae and understand their use"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Discussions, Announcements, Task assignments, Student groups)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Utilization of Specialized Software - applets"
+    ],
+    "bibliography": [
+      "Σημειώσεις, Θ. Σφηκόπουλος",
+      "Εφαρμοσμένος Ηλεκτρομαγνητισμός, L. C. Shen, J. A. Kong, Εκδόσεις ΙΩΝ, 2003",
+      "Κεραίες - Ανάλυση και Σχεδίαση, C.A. Balanis, Εκδόσεις ΙΩΝ, 2005"
+    ],
+    "skills": [
+      "Decision making",
+      "Independent work",
+      "Creativity",
+      "Problem solving",
+      "Teamwork",
+      "Respect for diversity and multiculturalism",
+      "Criticism and self-criticism"
+    ],
+    "teaching": [
+      "The theoretical part of the course is delivered using visual aids such as slides, videos and educational applets, while students are actively engaged through participation in problem solving"
+    ],
+    "assessment_notes": [
+      "The evaluation includes: the final - recapitulative written examination, including closed or open-ended questions and problems. The evaluation is done in the Greek language"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A005-%CE%9A%CF%8D%CE%BC%CE%B1%CF%84%CE%B1%2C%20%CE%9A%CF%85%CE%BC%CE%B1%CF%84%CE%BF%CE%B4%CE%B7%CE%B3%CE%BF%CE%AF%2C%20%CE%9A%CE%B5%CF%81%CE%B1%CE%AF%CE%B5%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A005-WavesWaveguidesAndAntennas.pdf"
+  },
+  "notes": [
+    "en: skills and teaching translated",
+    "content: Greek heading has a typo (ΗΛΕΚΤΡΟΜΑΦΝΗΤΙΚΩΝ)",
+    "assessment_notes: the English text describes only the written exam"
+  ],
+  "differences": [
+    "assessment: written exam 80% / assignment or midterm 20% in Greek; written exam 60%, progress exercises 10%, laboratory 20%, small project 10% in English",
+    "assessment: 2 assignments or midterms in Greek; 3 progress exercises, 2 laboratory items and 1 small project in English",
+    "workload: lectures 36, laboratory 3, tutorial 10, individual assignment or midterm 36 hours in Greek; lectures 39, tutorial 13, laboratory 13, small individual exercises 20 hours in English"
+  ]
+}

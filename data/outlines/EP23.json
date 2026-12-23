@@ -1,0 +1,167 @@
+{
+  "code": "ΕΠ23",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI666/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Ενδιάμεση προγραμματιστική εργασία",
+        "en": "Intermediate programming project"
+      },
+      "hours": 35
+    },
+    {
+      "activity": {
+        "el": "Τελική προγραμματιστική εργασία",
+        "en": "Final programming project"
+      },
+      "hours": 35
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία τελικής εξέτασης",
+        "en": "Preparation for final exam"
+      },
+      "hours": 30
+    }
+  ],
+  "assessment": [],
+  "el": {
+    "content": [
+      [
+        "Μαθηματικά θεμέλια μηχανικής όρασης.",
+        "Προβολική γεωμετρία, σχηματισμός εικόνας και στερεοσκοπία.",
+        "Βασικές έννοιες ψηφιακής εικόνας και πράξεις γειτονιάς.",
+        "Εξαγωγή χαρακτηριστικών και ανίχνευση ακμών.",
+        "Ανίχνευση γωνιών και πυραμίδες πολυκλίμακας.",
+        "Χώρος κλίμακας, ανιχνευτές blob και τοπικοί διανυσματικοί περιγραφείς χαρακτηριστικών.",
+        "Προηγμένα τοπικά χαρακτηριστικά και διανυσματικές αναπαραστάσεις εικόνας.",
+        "Βασικές έννοιες μηχανικής μάθησης.",
+        "Εισαγωγή στην παραδοσιακή αναγνώριση εικόνας.",
+        "Οπτική ροή.",
+        "Εισαγωγή στα νευρωνικά δίκτυα και στη βιβλιοθήκη PyTorch.",
+        "Συνελικτικά Νευρωνικά Δίκτυα.",
+        "Νευρωνικός μηχανισμός προσοχής και αρχιτεκτονική Transformer.",
+        "Ανίχνευση αντικειμένων.",
+        "Σημασιολογική κατάτμηση εικόνων.",
+        "Αυτεπίβλεπτη μάθηση αναπαραστάσεων και οπτικογλωσσικές αναπαραστάσεις.",
+        "Σύνθεση εικόνων με παραγωγική μάθηση."
+      ]
+    ],
+    "outcomes": [
+      "Ο στόχος του μαθήματος είναι η εξοικείωση των φοιτητών με τις σύγχρονες μεθόδους ανάλυσης εικόνας και μηχανικής όρασης, δίνοντάς τους τη δυνατότητα να υλοποιήσουν αυτές τις μεθόδους. Με την επιτυχή ολοκλήρωση του μαθήματος ο/η φοιτητής/ φοιτήτρια θα είναι σε θέση να:",
+      [
+        "(Γνώση) Εξηγεί και αντιπαραβάλλει τις κεντρικές έννοιες και στάδια της μηχανικής όρασης, τοποθετώντας τις επιμέρους μεθόδους σε μία συνεκτική αλληλουχία σταδίων επεξεργασίας, καθώς και να εξηγεί τις κεντρικές έννοιες της πρόσκτησης και σχηματισμού ψηφιακής εικόνας μέσω προοπτικής προβολής.",
+        "(Δεξιότητα) Εφαρμόζει γραμμικά και μη γραμμικά φίλτρα, να διατυπώνει αυστηρά τη συνέλιξη/συσχέτιση και να υλοποιεί αντίστοιχους τελεστές σε πραγματικές εικόνες μέσω της γλώσσας προγραμματισμού Python.",
+        "(Γνώση / Δεξιότητα) Ανιχνεύει δομές ενδιαφέροντος (ακμές, γωνίες, blobs) σε πολλαπλές κλίμακες, να κατασκευάζει πυραμίδες εικόνας και να αξιοποιεί περιγραφείς SIFT/HOG/ ORB σε προβλήματα αντιστοίχισης ή αναγνώρισης εικόνων, αξιοποιώντας τη βιβλιοθήκη OpenCV, καθώς και να περιγράφει λεπτομερώς τη λειτουργία, το σκεπτικό και τις αρχές των εν λόγω αλγορίθμων.",
+        "(Ικανότητα) Αναπτύσσει αλγορίθμους οπτικής ροής για την εκτίμηση κίνησης και την ανάλυση βίντεο.",
+        "(Ικανότητα) Σχεδιάζει συστήματα ταξινόμησης εικόνας χρησιμοποιώντας διανυσματικές αναπαραστάσεις τύπου BoVW και παραδοσιακούς ταξινομητές.",
+        "(Δεξιότητα) Εφαρμόζει, εκπαιδεύει, παραμετροποιεί και αξιολογεί σύγχρονες αρχιτεκτονικές νευρωνικών δικτύων (π.χ., CNN, ViT) σε προβλήματα μηχανικής όρασης, αξιοποιώντας τη βιβλιοθήκη PyTorch.",
+        "(Γνώση/Δεξιότητα) Περιγράφει σύγχρονες μεθόδους αυτεπίβλεπτης μάθησης αναπαραστάσεων (π.χ., SimCLR, BYOL, DINO, MAE), οπτικογλωσσικές αναπαραστάσεις (CLIP) και παραγωγικές αρχιτεκτονικές σύνθεσης εικόνας (π.χ., GANs, DMs), διακρίνοντας τα πλεονεκτήματα και τα ενδεχόμενα προβληματικά ή λεπτά σημεία εφαρμογής της κάθε μεθόδου σε νέα σύνολα εικόνων."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών.",
+      "Λήψη αποφάσεων.",
+      "Αυτόνομη εργασία."
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω του e-class.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Αξιοποίηση γλώσσας προγραμματισμού Python."
+    ],
+    "assessment_notes": [
+      "Το μάθημα θα αξιολογηθεί με δύο συμπληρωματικούς τρόπους:",
+      [
+        "Α) Μια ατομική γραπτή εξέταση, η οποία θα πραγματοποιηθεί στην εξεταστική περίοδο του εξαμήνου.",
+        "Β) Δύο ατομικές προγραμματιστικές ομάδες ασκήσεων, οι οποίες θα παραδοθούν στο μέσον και στο τέλος του εξαμήνου. Θα βαθμολογηθούν μέσω ατομικής, ολιγόλεπτης και εκ του σύνεγγυς (πρόσωπο - με - πρόσωπο) εξέτασης του κάθε φοιτητή/φοιτήτριας επί του παραδοτέου του/της, το οποίο θα συμπεριλαμβάνει κώδικα και γραπτή αναφορά. Η εξέταση θα συνοδεύεται από συζήτηση για τα προκύπτοντα ζητήματα και τον τρόπο υλοποίησης."
+      ],
+      "Ο τελικός βαθμός ανά φοιτητή/φοιτήτρια θα προκύψει με πρόσθεση των βαθμών Α και Β."
+    ],
+    "bibliography": [
+      "Όραση υπολογιστών, 2η Έκδοση, R. Szeliski, Εκδ. Φούντας, 2022.",
+      "Μηχανική Μάθηση, Κ. Διαμαντάρας και Δ. Μπότσης, εκδ. Κλειδάριθμος, 2019.",
+      "Επεξεργασία και ανάλυση εικόνων, Γ. Τζιρίτας και Ν. Κομοντάκης, Κάλλιπος Ανοικτές Ακαδημαϊκές Εκδόσεις, 2023."
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Mathematical foundations of computer vision.",
+        "Projective geometry, image formation, and stereoscopy.",
+        "Basic concepts of digital images and neighborhood (local) operations.",
+        "Feature extraction and edge detection.",
+        "Corner detection and multi-scale pyramids.",
+        "Scale space, blob detectors, and local feature descriptors.",
+        "Advanced local features and vector representations of images.",
+        "Basic concepts of machine learning.",
+        "Introduction to traditional image recognition.",
+        "Optical flow.",
+        "Introduction to neural networks and the PyTorch library.",
+        "Convolutional Neural Networks.",
+        "The attention mechanism and the Transformer architecture.",
+        "Object detection.",
+        "Semantic image segmentation.",
+        "Self-supervised representation learning and vision-language representations.",
+        "Image synthesis with generative modeling."
+      ]
+    ],
+    "outcomes": [
+      "The aim of the course is to familiarize students with modern methods in image analysis and computer vision, enabling them to implement these methods. Upon successful completion, the student will be able to:",
+      [
+        "(Knowledge) Explain and contrast the core concepts and stages of computer vision, situating individual methods within a coherent processing pipeline; and explain the central ideas of image acquisition and image formation via perspective projection.",
+        "(Skill) Apply linear and nonlinear filters, formally define convolution and correlation, and implement the corresponding operators on real images using the Python programming language.",
+        "(Knowledge/Skill) Detect structures of interest (edges, corners, blobs) across multiple scales, construct image pyramids, and use SIFT/HOG/ORB descriptors for image matching or recognition problems with the OpenCV library; also describe in detail the operation, rationale, and underlying principles of these algorithms.",
+        "(Competence) Develop optical flow algorithms for motion estimation and video analysis.",
+        "(Competence) Design image classification systems using Bag-of-Visual-Words (BoVW) vector representations and classical classifiers.",
+        "(Skill) Apply, train, tune, and evaluate modern neural-network architectures (e.g., CNNs, ViT) on computer-vision tasks using the PyTorch library.",
+        "(Knowledge/Skill) Describe modern self-supervised representation-learning methods (e.g., SimCLR, BYOL, DINO, MAE), vision-language representations (e.g., CLIP), and generative architectures for image synthesis (e.g., GANs, diffusion models), distinguishing the advantages and potential pitfalls or subtle application issues of each method on new image datasets."
+      ]
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technology.",
+      "Decision-making.",
+      "Working independently."
+    ],
+    "delivery": "Face-to-face",
+    "technology": [
+      "Support of the learning process through e-class",
+      "Contact through e-mail",
+      "Use of Python programming language"
+    ],
+    "assessment_notes": [
+      "The course will be assessed in two complementary ways:",
+      [
+        "A) An individual final exam, held during the semester’s examination period.",
+        "B) Two individual programming problem sets, to be submitted at mid-semester and at the end of the semester. They will be graded via a brief, in-person oral examination of each student on their deliverable, which will include code and a written report. The examination will be accompanied by a discussion of the issues encountered and the implementation approach."
+      ],
+      "The final grade for each student will be the sum of the A and B components."
+    ],
+    "bibliography": [
+      "Computer Vision, 2nd Edition, R. Szeliski, Ed. Fountas, 2022 (Greek).",
+      "Machine Learning, K. Diamantaras and D. Botsis, Ed. Kleidarithmos, 2019.",
+      "Image Processing and Analysis, G. Tziritas and N. Komodakis, Kallipos, 2023."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A023_%CE%91%CE%BD%CE%AC%CE%BB%CF%85%CF%83%CE%B7%20%CE%95%CE%B9%CE%BA%CF%8C%CE%BD%CE%B1%CF%82%20%CE%BA%CE%B1%CE%B9%20%CE%A4%CE%B5%CF%87%CE%BD%CE%B7%CF%84%CE%AE%20%CE%8C%CF%81%CE%B1%CF%83%CE%B7.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A023-Image%20Analysis%20and%20Computer%20Vision.pdf"
+  },
+  "notes": [
+    "assessment: neither PDF gives percentages (two components A and B are summed, weights not stated)"
+  ]
+}

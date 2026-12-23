@@ -1,0 +1,179 @@
+{
+  "code": "ΥΣ20",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/PHS404/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Ανάγνωση άρθρων και κεφαλαίων για συγγραφή εργασιών στο μάθημα",
+        "en": "Reading articles and chapters for writing in-class assignments"
+      },
+      "hours": 61
+    },
+    {
+      "activity": {
+        "el": "Συγγραφή εργασιών στο μάθημα",
+        "en": "Writing in-class assignments"
+      },
+      "hours": 13
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Ατομικές εβδομαδιαίες εργασίες",
+        "en": "Individual weekly assignments"
+      },
+      "count": 13,
+      "percent": 100
+    }
+  ],
+  "el": {
+    "content": [
+      "Ενότητες Μαθήματος:",
+      [
+        "Υπολογισμός και τηλεπικοινωνίες πριν τη νεωτερικότητα, υπολογισμός και τηλεπικοινωνίες στη νεωτερικότητα πριν την ηλεκτρονική εποχή",
+        "Η μακρά παράδοση των στρατιωτικών τεχνολογιών υπολογισμού και τηλεπικοινωνιών για τον έλεγχο πυρός (βλητική)",
+        "Η ανάδυση κι εδραίωση της διάκρισης ψηφιακού-αναλογικού & της διάκρισης υλισμικού-λογισμικού, από τα mainframes στο PC",
+        "Το διαδίκτυο, ο παγκόσμιος ιστός, τα μέσα κοινωνικής δικτύωσης, οι πλατφόρμες",
+        "Εισαγωγή στην ιστορία του επιγραμμικού (on line) υπολογισμού στην βιομηχανία (ρύθμιση, έλεγχος, αυτοματισμός) και τις τηλεπικοινωνίες (πολυπλεξία, φόρτιση), με βάση τη σύνδεση αρνητικής ανατροφοδοσίας (negative feedback)",
+        "Η ιστορία της κυβερνητικής και της ρομποτικής",
+        "Η ιστορία της τεχνητής νοημοσύνης, των αλγορίθμων, των μεγάλων δεδομένων",
+        "Η Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών στην Ελλάδα",
+        "Ζητήματα κοινωνικού φύλου στην Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών",
+        "Η ιστορία τη σχέσης υπολογιστικής τεχνολογίας και περιβάλλοντος, η ιστορία της σχέσης υπολογιστικής τεχνολογίας και υπαρξιακών κινδύνων-απειλών",
+        "Ηθική της Πληροφορικής και των Τηλεπικοινωνιών, Ηθική της Τεχνητής Νοημοσύνης: Η ιστορία τους",
+        "Η Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών στον δημόσιο χώρο (Δημόσια Ιστορία)",
+        "Η Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών στην εικονική πραγματικότητα (Ψηφιακή Ιστορία)"
+      ],
+      "Φιλοσοφία Μαθήματος:",
+      "Μάθημα εισαγωγής στην ιστορία ενός επιστημονικού και τεχνολογικού πεδίου που διαδραματίζει κομβικό ρόλο στην διαμόρφωση του συνόλου της σύγχρονης επιστήμης και τεχνολογίας, το οποίο είναι γνωστό ως Τεχνολογίες Πληροφορικής και Τηλεπικοινωνιών. Περιλαμβάνει, μεταξύ άλλων, την Ιστορία της Υπολογιστικής Επιστήμης και Τεχνολογίας, την Ιστορία της Επιστήμης και της Τεχνολογίας της Τηλεπικοινωνίας (και γενικότερα της Επικοινωνίας), την Ιστορία του Αυτοματισμού, την Ιστορία της Ηλεκτρονικής. Καλύπτεται ένα εύρος προσεγγίσεων στην Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών, από την Ιστορία της Επιστήμης και της Τεχνολογίας μέχρι την Πολιτισμική και Επιχειρηματική Ιστορία. Η έμφαση δίνεται στην ιστορική περίοδο της Νεωτερικότητας (Νεότεροι Χρόνοι), περιλαμβάνεται όμως στο μάθημα και μια ενότητα στην οποία γίνονται συγκρίσεις με άλλες ιστορικές περιόδους. Η υποπερίοδος που αντιστοιχεί στις μεταπολεμικές και πρόσφατες δεκαετίες βρίσκεται στο επίκεντρο του μαθήματος. Αφιερώνεται όμως μία ενότητα και σε προηγούμενες υποπεριόδους της Νεωτερικότητας, καθώς το μάθημα αξιοποιεί πρόσφατη έρευνα που έχει καταδείξει ότι η ανάπτυξη επιστημών και τεχνολογιών υπολογισμού και επικοινωνίας ήταν απαραίτητη για την εισαγωγή και εδραίωση της Νεωτερικότητας, τόσο κατά την υποπερίοδο του Εμπορικού Καπιταλισμού όσο και κατά την υποπερίοδο του Βιομηχανικού Καπιταλισμού.",
+      "Η συνήθης έμφαση στην επιστημονική ανακάλυψη και την τεχνική εφεύρεση εξισορροπείται στο μάθημα από ιστοριογραφικές προσεγγίσεις που έχουν αναδείξει τη σημασία καινοτομιών και άλλων αλλαγών κατά τη διαδικασία προσαρμογής-οικειοποίσης της τεχνολογίας σε ένα συγκεκριμένο κοινωνικό πλαίσιο χρήσης. Οι επιστημονικές θεωρίες και πρακτικές, όπως και τα εργαλεία, οι μηχανισμοί, οι μηχανές, οι συσκευές και οι άλλες τεχνικές διατάξεις συνδέονται στο μάθημα με την ιστορία χρήσεων στο πλαίσιο εργασίας αλλά και ψυχαγωγίας, επιστημονικής αλλά και καλλιτεχνικής δραστηριότητας. Αξιοποιώντας συμβολές κορυφαίων ιστορικών της επιστήμης και της τεχνολογίας, το μάθημα αντιμετωπίζει κριτικά την δημοφιλή ιδεολογία περί ουδετερότητας της τεχνολογίας, δίνοντας βάρος στην ιστορία της συνδιαμόρφωσης επιστημονικών-τεχνικών και κοινωνικών σχέσεων. Στο πλαίσιο αυτό, κορυφαίες επιστημονικές-τεχνικές διακρίσεις και οι έννοιες που προκύπτουν από αυτές -όπως η διάκριση μεταξύ ψηφιακού-αναλογικού που εισάγεται την δεκαετία του 1940 και η διάκριση υλισμικού-λογισμικού που εισάγεται την δεκαετία του 1960- συνδέονται με την ιστορία κοινωνικών σχέσεων. Αντί της αναχρονιστικής υπόθεσης περί γραμμικής εξέλιξης των υπολογιστών από τη δεκαετία του 1940 μέχρι σήμερα, το μάθημα εισάγει σε ιστορίες –όπως αυτή του εκτεταμένου πειραματισμού με την επιστήμη και τεχνική υπολογισμού με βάση τον καταμερισμού χρόνου (time sharing) της δεκαετίας του 1960 ή το εικονοτηλέφωνο (picturephone) της δεκαετίας του 1970—που αναδεικνύουν την πολυπλοκότητα της ιστορικής εμπειρίας αλλά και το ιστορικό βάθος προσεγγίσεων που υποστηρίζουν τεχνολογίες όπως αυτές του διαδικτύου, του παγκόσμιου ιστού και των μέσων κoινωνικής δικτύωσης. Το κέντρο βάρους του μαθήματος βρίσκεται στην ιστορία της Ευρώπης και των ΗΠΑ. Περιλαμβάνεται όμως και μία ενότητα εισαγωγής στην Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών στην Ελλάδα."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος, ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "αξιοποιεί την Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών για την καλύτερη πλαισίωση ζητημάτων που συνδέονται με τον σχεδιασμό και τη χρήση σύγχρονων τεχνολογιών πληροφορικής και τηλεπικοινωνιών",
+        "τοποθετεί την Ιστορία της Πληροφορικής και των Τηλεπικοινωνιών στο πλαίσιο της ευρύτερης ιστορίας αυτών των τεχνολογικών πεδίων στη Νεωτερικότητα",
+        "αξιοποιεί ένα εύρος κλάδων της ιστορίας για την καλύτερη κατανόηση της Ιστορίας της Πληροφορικής και των Τηλεπικοινωνιών, από την Ιστορία της Επιστήμης και την Ιστορία της Τεχνολογίας μέχρι κλάδους όπως η Πολιτισμική Ιστορία και η Επιχειρηματική Ιστορία",
+        "αντιπαρέρχεται με κριτικό τρόπο αναχρονιστικές υποθέσεις περί γραμμικής εξέλιξης της Ιστορίας της Πληροφορικής και των Τηλεπικοινωνιών",
+        "αντιπαραβάλει ερμηνείες δευτερογενών πηγών και αξιοποιεί ένα εύρος πρωτογενών πηγών, κειμενικών και άλλων (υλικά τεκμήρια, οπτικοακουστικό υλικό)",
+        "παρεμβαίνει κριτικά στις διαδικασίες διαμόρφωσης της Ιστορίας της Πληροφορικής και των Τηλεπικοινωνιών τόσο στο πλαίσιο της Δημόσιας Ιστορίας όσο και της Ψηφιακής Ιστορίας"
+      ]
+    ],
+    "skills": [
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Εργασία σε διεπιστημονικό περιβάλλον",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Σεβασμός στο φυσικό περιβάλλον",
+      "Επίδειξη κοινωνικής, επαγγελματικής και ηθικής υπευθυνότητας και ευαισθησίας σε θέματα φύλου",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/Κατάθεση εργασίας",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Πρόσβαση σε ψηφιακά μουσεία και ψηφιοποιημένα αρχεία ιστορίας",
+      "Σύνδεση με καλεσμένες/καλεσμένους ομιλήτριες/ομιλητές"
+    ],
+    "assessment_notes": [
+      "Ατομικές εβδομαδιαίες εργασίες που γράφονται κατά τη διάρκεια του μαθήματος, βασισμένες σε ανάγνωση άρθρων και κεφαλαίων στην ιστορία που καλύπτει το μάθημα και στη συζήτησή τους στο μάθημα. Σύνολο: 13 εργασίες (100% του βαθμού)"
+    ],
+    "bibliography": [
+      "Paul Ceruzzi, Ιστορία της Υπολογιστικής Τεχνολογίας: Από τον ENIAC έως το Διαδίκτυο, Μετάφραση: Νανά Μυριαγκού, Επιμέλεια: Αλέξανδρος Μάμαλης, Κάτοπτρο, 2006.",
+      "Patrice Flichy, Η Ιστορία της Σύγχρονης Επικοινωνίας: Δημόσια Σφαίρα και Ιδιωτικός Βίος, Μετάφραση: Ιωάννης Οικονόμου, Επιμέλεια: Αλέξανδρος Μάμαλης, Κάτοπτρο, 2004.",
+      "David A. Mindell, Τα ρομπότ μας, οι εαυτοί μας: H ρομποτική και οι μύθοι της αυτονομίας, Μετάφραση: Μπέλλα Σπυροπούλου, Επιστημονική Επιμέλεια & Πρόλογος: Τέλης Τύμπας, Angelus Novus, 2024.",
+      "Τέλης Τύμπας, Αναλογική Εργασία, Ψηφιακό Κεφάλαιο: Ιστορία των Τεχνολογιών Υπολογισμού και Αυτοματισμού στην Ενέργεια και την Επικοινωνία, Angelus Novus, 2018."
+    ],
+    "journals": [
+      "Technology and Culture",
+      "ISIS",
+      "ICON: Journal of the International Committee for the History of Technology",
+      "History of Technology",
+      "History and Technology",
+      "ΙΕΕΕ Annals of the History of Computing"
+    ]
+  },
+  "en": {
+    "content": [
+      "Course units:",
+      [
+        "Computing and telecommunications before modernity; computing and telecommunications in modernity before the electronic era",
+        "The long tradition of military computing and telecommunication technologies for fire control (ballistics)",
+        "The emergence and consolidation of the digital-analogue distinction and of the hardware-software distinction, from mainframes to the PC",
+        "The internet, the World Wide Web, social media, platforms",
+        "Introduction to the history of on-line computing in industry (regulation, control, automation) and telecommunications (multiplexing, charging), based on the negative feedback connection",
+        "The history of cybernetics and robotics",
+        "The history of artificial intelligence, algorithms and big data",
+        "The history of informatics and telecommunications in Greece",
+        "Gender issues in the history of informatics and telecommunications",
+        "The history of the relationship between computing technology and the environment; the history of the relationship between computing technology and existential risks and threats",
+        "Ethics of informatics and telecommunications, ethics of artificial intelligence: their history",
+        "The history of informatics and telecommunications in the public sphere (Public History)",
+        "The history of informatics and telecommunications in virtual reality (Digital History)"
+      ],
+      "Course philosophy:",
+      "An introductory course on the history of a scientific and technological field that plays a pivotal role in shaping the whole of contemporary science and technology, known as Information and Telecommunication Technologies. It includes, among others, the history of computer science and technology, the history of the science and technology of telecommunication (and of communication more generally), the history of automation and the history of electronics. A range of approaches to the history of informatics and telecommunications is covered, from the history of science and technology to cultural and business history. The emphasis is on the historical period of modernity (modern times), but the course also includes a unit in which comparisons are made with other historical periods. The sub-period corresponding to the post-war and recent decades is at the centre of the course. One unit is nevertheless devoted to earlier sub-periods of modernity, as the course draws on recent research showing that the development of sciences and technologies of computing and communication was necessary for the introduction and consolidation of modernity, both during the sub-period of Commercial Capitalism and during the sub-period of Industrial Capitalism.",
+      "The usual emphasis on scientific discovery and technical invention is balanced in the course by historiographical approaches that have highlighted the importance of innovations and other changes during the process of adapting and appropriating technology within a specific social context of use. Scientific theories and practices, as well as tools, mechanisms, machines, devices and other technical apparatus, are linked in the course to the history of their uses in the context of work as well as entertainment, of scientific as well as artistic activity. Drawing on contributions by leading historians of science and technology, the course critically addresses the popular ideology of the neutrality of technology, giving weight to the history of the co-shaping of scientific-technical and social relations. In this context, major scientific-technical distinctions and the concepts arising from them - such as the distinction between digital and analogue introduced in the 1940s and the distinction between hardware and software introduced in the 1960s - are linked to the history of social relations. Instead of the anachronistic assumption of a linear evolution of computers from the 1940s to the present, the course introduces histories - such as that of the extensive experimentation with computing science and technique based on time sharing in the 1960s, or the picturephone of the 1970s - that reveal the complexity of historical experience, as well as the historical depth of approaches that support technologies such as those of the internet, the World Wide Web and social media. The centre of gravity of the course lies in the history of Europe and the USA. It also includes, however, an introductory unit on the history of informatics and telecommunications in Greece."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "use the history of informatics and telecommunications to better frame issues connected with the design and use of contemporary information and telecommunication technologies",
+        "place the history of informatics and telecommunications within the broader history of these technological fields in modernity",
+        "draw on a range of branches of history for a better understanding of the history of informatics and telecommunications, from the history of science and the history of technology to branches such as cultural history and business history",
+        "critically counter anachronistic assumptions of a linear evolution of the history of informatics and telecommunications",
+        "compare interpretations of secondary sources and use a range of primary sources, textual and other (material evidence, audiovisual material)",
+        "intervene critically in the processes of shaping the history of informatics and telecommunications, within both Public History and Digital History"
+      ]
+    ],
+    "skills": [
+      "Adapting to new situations",
+      "Working in an interdisciplinary environment",
+      "Respect for difference and multiculturalism",
+      "Respect for the natural environment",
+      "Showing social, professional and ethical responsibility and sensitivity to gender issues",
+      "Production of free, creative and inductive thinking"
+    ],
+    "delivery": "In class (face to face)",
+    "technology": [
+      "Learning process supported by the e-class platform. Specifically: course description, provision of material as files/multimedia, announcements, messages, assignment/submission of coursework",
+      "Email communication",
+      "Access to digital museums and digitised historical archives",
+      "Connection with invited guest speakers"
+    ],
+    "assessment_notes": [
+      "Individual weekly assignments written during class, based on reading articles and chapters on the history covered by the course and on discussing them in class. Total: 13 assignments (100% of the grade)"
+    ],
+    "bibliography": [
+      "Paul Ceruzzi, Ιστορία της Υπολογιστικής Τεχνολογίας: Από τον ENIAC έως το Διαδίκτυο, Translation: Νανά Μυριαγκού, Editing: Αλέξανδρος Μάμαλης, Κάτοπτρο, 2006.",
+      "Patrice Flichy, Η Ιστορία της Σύγχρονης Επικοινωνίας: Δημόσια Σφαίρα και Ιδιωτικός Βίος, Translation: Ιωάννης Οικονόμου, Editing: Αλέξανδρος Μάμαλης, Κάτοπτρο, 2004.",
+      "David A. Mindell, Τα ρομπότ μας, οι εαυτοί μας: H ρομποτική και οι μύθοι της αυτονομίας, Translation: Μπέλλα Σπυροπούλου, Scientific editing & foreword: Τέλης Τύμπας, Angelus Novus, 2024.",
+      "Τέλης Τύμπας, Αναλογική Εργασία, Ψηφιακό Κεφάλαιο: Ιστορία των Τεχνολογιών Υπολογισμού και Αυτοματισμού στην Ενέργεια και την Επικοινωνία, Angelus Novus, 2018."
+    ],
+    "journals": [
+      "Technology and Culture",
+      "ISIS",
+      "ICON: Journal of the International Committee for the History of Technology",
+      "History of Technology",
+      "History and Technology",
+      "ΙΕΕΕ Annals of the History of Computing"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A320-%CE%99%CF%83%CF%84%CE%BF%CF%81%CE%AF%CE%B1%20%CF%84%CE%B7%CF%82%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE%CF%82%20%CE%BA%CE%B1%CE%B9%20%CF%84%CF%89%CE%BD%20%CE%A4%CE%B7%CE%BB%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CF%8E%CE%BD.pdf"
+  }
+}

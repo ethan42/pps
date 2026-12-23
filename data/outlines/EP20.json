@@ -1,0 +1,228 @@
+{
+  "code": "ΕΠ20",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D76/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργαστηριακό μέρος",
+        "en": "Laboratory"
+      },
+      "hours": 14
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη θεωρητικού μέρους",
+        "en": "Independent study of the theory part"
+      },
+      "hours": 45
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη εργαστηριακού μέρους",
+        "en": "Study for the Lab"
+      },
+      "hours": 22
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία γραπτής εξέτασης",
+        "en": "Study for the exams"
+      },
+      "hours": 30
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση (θεωρία)",
+        "en": "Written examination (theory)"
+      },
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "method": {
+        "el": "Γραπτή εξέταση (εργαστήριο)",
+        "en": "Written examination (laboratory)"
+      },
+      "count": 1,
+      "percent": 20
+    }
+  ],
+  "el": {
+    "content": [
+      "Εισαγωγή στην εξέλιξη των δημόσιων τηλεπικοινωνιακών δικτύων σταθερής πρόσβασης. Δομή Δημόσιων Τηλεπικοινωνιακών Δικτύων. Αρχές και τρόποι μετάδοσης. Αρχές και τρόποι μεταγωγής. Αρχές και τρόποι σηματοδοσίας.",
+      "Βασικές αρχές ψηφιακής μετάδοσης και ιεραρχίες. Δίκτυα PSTN και ISDN. Οι τεχνολογίες ATM και MPLS στη μεταγωγή των τηλεπικοινωνιακών δικτύων",
+      "Το διαδίκτυο και η επίδρασή του στο τηλεπικοινωνιακό δίκτυο. Τεχνολογία Ethernet σε δίκτυα MAN Ρύθμιση και ανταγωνισμός στην τηλεπικοινωνιακή αγορά. Απελευθέρωση της αγοράς και Πολιτικές για την ανάπτυξη της ευρυζωνικότητας. Σχετικές ρυθμιστικές αρχές και κανονιστικές παρεμβάσεις.",
+      "Ευρυζωνικές τεχνολογίες και Δίκτυα Πρόσβασης Ευρείας Ζώνης. Οι τεχνολογίες xDSL. Αναλυτική μελέτη των τεχνολογιών DSL (ADSL, VDSL) και των περιορισμών τους σε απόσταση και ταχύτητα. Δομή και στοιχεία των δικτύων πρόσβασης, κόμβοι οπτικών ινών και σημεία διασύνδεσης.",
+      "Κύριες αρχιτεκτονικές δικτύων οπτικών ινών, όπως FTTx (Fiber to the Home, Node, ή Cabinet), και οι τεχνολογίες που τα υποστηρίζουν.",
+      "Τεχνολογίες οπτικών ινών (FTTH, GPON, EPON). Αρχιτεκτονικές P2P και P2MP",
+      "Περιγραφή άλλων τεχνολογιών για σταθερή ευρυζωνικότητα, πχ. DOCSIS, FWA",
+      "Τυποποιήσεις και πρωτόκολλα",
+      "Η ασφάλεια στα ευρυζωνικά δίκτυα. VPN και κρυπτογράφηση",
+      "Νέες Τεχνολογίες και Τάσεις, όπως το Wi-Fi 6, τα mesh networks, και οι εξελίξεις σε οπτικά δίκτυα (π.χ., 10G-PON, 25G-PON).",
+      "Τάσεις στην ενσωμάτωση των σταθερών ευρυζωνικών δικτύων με τα δίκτυα κινητής τηλεφωνίας (π.χ., σύγκλιση 5G και FTTH).",
+      "Εργαστηριακές ασκήσεις προσομοίωσης Τηλεπικοινωνιακών δικτύων με χρήση προσομοιωτή δικτύων OMNET++ και υποδείγματα στον GNS3."
+    ],
+    "outcomes": [
+      "Το μάθημα παρουσιάζει τις εξελίξεις στο τηλεπικοινωνιακό τοπίο και οικοσύστημα συνδέοντας τεχνικές έννοιες τηλεπικοινωνιακών συστημάτων και δικτύων με τρέχοντα θέματα ρύθμισης, διοίκησης και οικονομικής των τηλεπικοινωνιακών υποδομών. Το μάθημα στοχεύει να παρουσιάσει στους φοιτητές τις τρέχουσες τεχνολογικές, ρυθμιστικές και οικονομικές εξελίξεις στο τηλεπικοινωνιακό πεδίο. Ξεκινώντας από την ιστορική εξέλιξη των τηλεπικοινωνιακών δικτύων και καταλήγοντας στις σύγχρονες εξελίξεις στις τεχνολογίες οπτικής ίνας FTTC και FTTH, στόχος αποτελεί η εξοικείωση του φοιτητή με ότι μπορεί να αντιμετωπίσει σε έναν σύγχρονο τηλεπικοινωνιακό οργανισμό. Με την ολοκλήρωση του μαθήματος, ο φοιτητής θα έχει μια εις βάθος κατανόηση των τεχνολογιών και των υποδομών που χρησιμοποιούνται στα σταθερά ευρυζωνικά δίκτυα, καθώς και του τεχνικού, επιχειρηματικού και κανονιστικού οικοσυστήματος που σχετίζεται με τα τηλεπικοινωνιακά δίκτυα.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Εξηγεί την εξέλιξη των δημόσιων τηλεπικοινωνιακών δικτύων και τον τρόπο υλοποίησής τους",
+        "Διακρίνει τη δομή ενός δημόσιου τηλεπικοινωνιακού δικτύου και να αναφέρει τις τεχνικές μετάδοσης",
+        "Προσδιορίζει τις μεθόδους και τις αρχές που εφαρμόζονται για τον σχεδιασμό και τη λειτουργία των τηλ/κων δικτύων",
+        "Περιγράφει τις τρέχουσες τεχνολογίες που χρησιμοποιούνται για την παροχή ηλεκτρονικών επικοινωνιών σε οικιακούς και επιχειρησιακούς χρήστες",
+        "Ορίζει τις αρχιτεκτονικές που έχουν χρησιμοποιηθεί και χρησιμοποιούνται για την παροχή ευρυζωνικών υπηρεσιών με βάση το χάλκινο καλώδιο (FTTC/VDSL) και την οπτική ίνα (FTTH) και αναγνωρίζει/ερμηνεύει τα προβλήματα στην ανάπτυξη τους",
+        "Εκτιμά τις δυνατότητες και τους περιορισμούς ανά τεχνολογία στα δίκτυα πρόσβασης και κορμού",
+        "Πειραματίζεται μέσω του εργαστηρίου με νέα εργαλεία προσομοίωσης και σε τεχνολογίες MPLS και Gigabit Ethernet",
+        "Συνδυάζει τεχνολογίες και αρχιτεκτονικές για το σχεδιασμό ένα δίκτυο ευρυζωνικής πρόσβασης",
+        "Κατηγοριοποιεί τις τρέχουσες τηλεπικοινωνιακές υπηρεσίες, τις δυνατότητές τους, τους περιορισμούς τους και τη μελλοντική τους εξέλιξη",
+        "Αποτιμά τις βασικές πολιτικές για την προώθηση των ευρυζωνικών τηλεπικοινωνιακών δικτύων",
+        "Εξηγεί τις ρυθμιστικές και κανονιστικές προκλήσεις στη τηλεπικοινωνιακή αγορά και τους φορείς που σχετίζονται με αυτές",
+        "Αποτιμά τις συνέπειες της απελευθέρωσης της αγοράς και τα προβλήματα που αυτή επιλύει",
+        "Διακρίνει τις διαφορετικές ανεξάρτητες αρχές, που συσχετίζονται με τις τηλεπικοινωνίες και τον ευρύτερο χώρο των επικοινωνιών και το ρόλο τους",
+        "Χρησιμοποιεί τη γνώση και την κατανόηση που θα αποκτήσει στο επαγγελματικό περιβάλλον της τηλεπικοινωνιακής αγοράς",
+        "Αναπτύσσει επιχειρήματα για την πιθανή επίλυση προβλημάτων που μπορεί να αντιμετωπίσει στο τηλεπικοινωνιακό οικοσύστημα",
+        "Κοινοποιεί πληροφορίες, προβλήματα και λύσεις τόσο σε ειδικευμένο όσο και σε μη – ειδικευμένο με τις τηλεπικοινωνίες και τα τηλεπικοινωνιακά δίκτυα κοινό"
+      ]
+    ],
+    "skills": [
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Εργασία σε διεθνές περιβάλλον",
+      "Εργασία σε διεπιστημονικό περιβάλλον",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Άσκηση κριτικής",
+      "Ευρεία αντίληψη του τεχνολογικού περιβάλλοντος",
+      "Δυνατότητα προσαρμογής σε τεχνολογικές αλλαγές"
+    ],
+    "delivery": "Στην τάξη (πρόσωπο με πρόσωπο(",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασίας, Συζητήσεις για εργασία και δραστηριότητες εργαστηρίου",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων",
+      "Εργαστήρια Εξοικείωσης με τεχνολογικές τηλεπικοινωνιακές πλατφόρμες"
+    ],
+    "teaching": [
+      "Τόσο το θεωρητικό όσο και το εργαστηριακό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες και ασκήσεις για τη καλύτερη μάθηση και ενεργοποίηση των μαθητών και ανάδειξη των εμπειριών τους όπως ερωτο-αποκρίσεις, συζήτηση καθώς και δραστηριότητες για εισαγωγή σε σχετικά θέματα.",
+      "Το εργαστηριακό μέρος περιλαμβάνει προγραμματιστικά περιβάλλοντα που παρουσιάζονται σε εργαστήρια προσομοίωσης. Δίδονται εργαστηριακές ασκήσεις σε εργαλεία προσομοίωσής. Υποστήριξη εργαστηρίων με συζητήσεις στο e-class."
+    ],
+    "assessment_notes": [
+      "Η γλώσσα αξιολόγησης είναι η ελληνική.",
+      "Η μέθοδος αξιολόγησης είναι διαμορφωτική και συμπερασματική",
+      "Η βασική μέθοδος εξέτασης είναι οι γραπτές εξετάσεις στην οποία υπάρχουν ερωτήσεις/θέματα τόσο σύντομης απάντησης όσο και ανάπτυξης. Επίσης περιλαμβάνουν θέματα τόσο από τη θεωρία/διάλεξη όσο και από την πρακτική/εργαστήριο. Η βαθμολόγηση είναι ενιαία."
+    ],
+    "bibliography": [
+      "Δίκτυα Πρόσβασης Νέας Γενιάς, Χ. Βασιλόπουλος κλπ. Εκδ. Κλειδάριθμος",
+      "Δίκτυα Ευρείας Ζώνης, Τεχνολογίες και Εφαρμογές με έμφαση στο Διαδίκτυο, Ι. Βενιέρης, Εκδ. Τζιόλα",
+      "Broadband Network Architectures: Designing and Deploying Triple-Play Services: Designing and Deploying Triple-Play Services”, Hellberg, Greene & Boyes, ISBN-10: 0132300575, Prentice Hall."
+    ],
+    "journals": [
+      "IEEE Communications Magazine",
+      "IEEE Network",
+      "IEEE Access",
+      "IEEE Transactions in Networking",
+      "IEEE Communications Surveys and Tutorials",
+      "IEEE Journal on Selected Areas in Communications",
+      "IEEE Transactions on Communications",
+      "IEEE Open Journal of the Communications Society",
+      "Telecommunications Systems",
+      "Telecommunications Policy",
+      "Telematics and Informatics",
+      "Information Economics and Policy"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course covers issues related to the design and implementation of Telecommunication Networks as well as current issues of administrative and financial regulation of telecommunication infrastructures. The following are presented in more detail: The structure of Public Telecommunication Networks, the principles of multiplexing, the basic Transmission Systems and the Synchronous Digital Hierarchy (SDH). The principles, the basic devices and the most important switching techniques and systems with emphasis on Digital Switching are also presented. Also, issues related to Switching Systems and Signaling Control, Intelligent Telecommunication Networks (IN) and their services are addressed. In addition, the evolution and the technologies of modern access networks are presented: from the ISDN network (services, basic features, architecture, signaling) to the packet switching public telecommunication networks (ATMs, MPLS).",
+      "The challenges posed by the migration to Ethernet and IP telephony technologies are presented in detail. Analytical issues of NGA networks with particular emphasis on xDSL-based networks and FTTH (FTTH)",
+      "The above are related to issues related to the liberalization of the Telecommunication Market, Telecommunication Policies and Regulation as well as basic concepts of Administration and Economic Telecommunication Networks and Infrastructures.",
+      "The laboratory part works as a simulation laboratory of Telecommunication networks using OMNET+ network simulator and models in GNS3."
+    ],
+    "outcomes": [
+      "The course presents the developments in the telecommunications, connecting technical concepts of telecommunication systems and networks with current issues of regulation, management and economic infrastructure of telecommunication.",
+      "The course aims to present to the students the current technological, regulatory and economic field of telecommunication. Starting with the development of telecommunications networks and ending with the latest advances in FTTC and FTTH optical fiber technologies, the course familiarize students with what they can face in a modern telecommunications organization.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Distinguish the structure of a public telecommunications network and knows the transmission techniques",
+        "Identify the methods and principles that apply to the design and operation of the telecommunication networks.",
+        "Define new architectures in trunk and access networks and understands the problems in their development",
+        "Evaluate the limits per technology in access networks",
+        "Design a broadband access network",
+        "Estimate the consequences of market liberalization and the problems it solves",
+        "Identify the different independent authorities that are associated with telecommunications and the communications extended area."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Discussions, Announcements, Task assignments, Student groups)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Exhibition Lab exercises"
+    ],
+    "bibliography": [
+      "(Next Generation Access Networks) Δίκτυα Πρόσβασης Νέας Γενιάς, Χ. Βασιλόπουλος κλπ. Εκδ. Κλειδάριθμος",
+      "(Broadband Networks) Δίκτυα Ευρείας Ζώνης, Τεχνολογίες και Εφαρμογές με έμφαση στο Διαδίκτυο, Ι. Βενιέρης, Εκδ. Τζιόλα",
+      "Broadband Network Architectures: Designing and Deploying Triple-Play Services: Designing and Deploying Triple- Play Services”, Hellberg, Greene & Boyes, ISBN -10: 0132300575, Prentice Hall."
+    ],
+    "teaching": [
+      "Theory is presented with slide projection. Software topics are presented in simulation laboratories. Laboratory exercises are given in simulation tools. Support for workshops with discussions in e-class."
+    ],
+    "skills": [
+      "Adapting to new situations",
+      "Working in an international environment",
+      "Working in an interdisciplinary environment",
+      "Working independently",
+      "Teamwork",
+      "Exercising criticism",
+      "Broad understanding of the technological environment",
+      "Ability to adapt to technological change"
+    ],
+    "journals": [
+      "IEEE Communications Magazine",
+      "IEEE Network",
+      "IEEE Access",
+      "IEEE Transactions in Networking",
+      "IEEE Communications Surveys and Tutorials",
+      "IEEE Journal on Selected Areas in Communications",
+      "IEEE Transactions on Communications",
+      "IEEE Open Journal of the Communications Society",
+      "Telecommunications Systems",
+      "Telecommunications Policy",
+      "Telematics and Informatics",
+      "Information Economics and Policy"
+    ],
+    "assessment_notes": [
+      "The evaluation includes: the final - recapitulative written examination, including closed or open-ended questions and problems. The evaluation is done in the Greek language. Participation in the exam requires the presence in the laboratory and the written examination includes both theoretical lectures and the laboratory. Complaints and retrains Allowable."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A020-%CE%A4%CE%B7%CE%BB%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CE%B1%CE%BA%CE%AC%20%CE%94%CE%AF%CE%BA%CF%84%CF%85%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A020-TelecommunicationNetworks_0.pdf"
+  },
+  "notes": [
+    "en: skills and journals translated (both sections empty in the English PDF)",
+    "delivery: the Greek PDF has a stray '(' at the end"
+  ],
+  "differences": [
+    "assessment: Greek has written exam on theory 80% and on laboratory 20%; English has a single written examination 100%",
+    "workload: Greek has lectures 39, laboratory 14, theory study 45, lab study 22, exam preparation 30; English has lectures 39, OMNET lab 12, GNS3 lab 4, lab study 15, exam study 20, independent study 60 (both total 150)",
+    "assessment: only the English PDF says laboratory presence is required to take the exam"
+  ]
+}

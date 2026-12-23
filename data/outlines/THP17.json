@@ -1,0 +1,135 @@
+{
+  "code": "ΘΠ17",
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D46/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 0
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία σε μελέτη περίπτωσης",
+        "en": "Group case study project"
+      },
+      "hours": 33
+    },
+    {
+      "activity": {
+        "el": "Μικρές ατομικές εργασίες εξάσκησης",
+        "en": "Short individual practice assignments"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 45
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Ασκήσεις",
+        "en": "Exercises"
+      },
+      "count": 5,
+      "percent": 60
+    },
+    {
+      "method": {
+        "el": "Τελική εργασία",
+        "en": "Final project"
+      },
+      "count": 1,
+      "percent": 40
+    }
+  ],
+  "el": {
+    "content": [
+      "DNA, Αμινοξέα, πρωτεϊνες. Βασικά δόγματα και Γενετικός κώδικας. Δομή μορίων και πρωτεϊνών (πρωτοταγής, δευτεροταγής, τριτοταγής). Δυναμικός προγραμματισμός για την στοίχιση ακολουθιών και την πρόβλεψη δευτεροταγούς δομής RNA. Σύκριση και ταίριασμα γονιδιακών ακολουθιών και 3Δ δομών. Γεωμετρία και πίνακες αποστάσεων για την πρόβλεψη δομής από δεδομένα NMR. Εμβύθιση βεβαρυμένων γράφων σε Ευκλείδειους χώρους. Διαγράμματα Voronoi και Delaunay, εφαρμογή στα α-σχήματα για την περιγραφή της μοριακής επιφάνειας. Ευκλείδειοι μετασχηματισμοί για τις μοριακές διαμορφώσεις. Πειραματικές μέθοδοι για την πρόβλεψη της δομής (Κρυσταλλογραφία ακτίνων Χ, Μαγνητικός συντονισμός πυρήνων). Βάσεις βιολογικών δεδομένων και αναζήτηση σε αυτές. Οπτικοποίηση δομών και άντληση πληροφορίας."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Γνωρίζει τις βασικές γνωσεις βιοπληροφορικής και τις βασικές έννοιες στη δομική μοριακή βιολογία",
+        "Να χρησιμοποιεί αλγόριθμους για την στοίχιση αλληλουχιών και 3Δ δομών",
+        "Να εφαρμόζει αλγόριθμους για την εμβύθιση γράφων που αναπαριστούν μόρια και τις αποστάσεις των δεσμών",
+        "Να χρησιμοποιεί γεωμετρικούς αλγόριθμους για την αναπαρασταση της μοριακής επιφάνειας",
+        "Να χρησιμοποιεί μηχανική μάθηση για την οργάνωση βιολογικων δεδομένων και την εξαγωγή πληροφορίας (αναζήτηση, συσταδοποίηση, πρόβλεψη)"
+      ]
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Παροχή υλικού, Συζητήσεις, Ανακοινώσεις, Ανάθεση εργασιών, Ομάδες φοιτητών)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "bibliography": [
+      "Bioinformatics Algorithms (Pevzner): https://www.bioinformaticsalgorithms.org/ (Μετάφραση Κλειδάριθμος)",
+      "Durbin et al. Cambridge U Press (Μετάφραση εκδ. Πεδίο)",
+      "Σημειώσεις και Διαφάνειες από τον διδάσκοντα."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με ενδιάμεσες εργασίες και μία τελική εργασία. Οι ενδιάμεσες εργασίες καλύπτουν το θεωρητικό και προγραμματιστικό τμήμα της ύλης ενώ κατά την τελική εργασία οι φοιτητές επιλέγουν να εμβαθύνουν στο κομμάτι που τους ενδιαφέρει περισσότερο. Η εργασία αξιολογείται με διαβαθμισμένα κριτήρια που ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης.",
+      "Για να περάσει κάποιος το μάθημα πρέπει να συγκεντρώσει 50% στις εργασίες, και 50% στην τελική εργασία. Για το \"άριστα\" χρειάζεται να αριστεύσει και στα 2."
+    ]
+  },
+  "en": {
+    "content": [
+      "DNA, amino acids, proteins. Central dogmas and the genetic code. Structure of molecules and proteins (primary, secondary, tertiary). Dynamic programming for sequence alignment and RNA secondary structure prediction. Comparison and matching of gene sequences and 3D structures. Geometry and distance matrices for structure prediction from NMR data. Embedding of weighted graphs in Euclidean spaces. Voronoi and Delaunay diagrams, application to α-shapes for describing the molecular surface. Euclidean transformations for molecular conformations. Experimental methods for structure prediction (X-ray crystallography, nuclear magnetic resonance). Biological databases and searching them. Structure visualisation and information extraction."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "Know the fundamentals of bioinformatics and the basic concepts of structural molecular biology",
+        "Use algorithms for the alignment of sequences and 3D structures",
+        "Apply algorithms for embedding graphs that represent molecules and bond distances",
+        "Use geometric algorithms to represent the molecular surface",
+        "Use machine learning to organise biological data and extract information (search, clustering, prediction)"
+      ]
+    ],
+    "delivery": "In class (face to face)",
+    "technology": [
+      "Learning process supported by the e-class platform (provision of material, discussions, announcements, assignments, student groups)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to follow recorded lectures"
+    ],
+    "assessment_notes": [
+      "Students are assessed through intermediate assignments and one final project. The intermediate assignments cover the theoretical and programming parts of the material, while in the final project students choose to study in more depth the part that interests them most. The project is assessed using graded criteria that are announced to students. Complaints and re-grading are possible.",
+      "To pass the course, a student must obtain 50% in the assignments and 50% in the final project. An \"excellent\" grade requires excelling in both."
+    ],
+    "bibliography": [
+      "Bioinformatics Algorithms (Pevzner): https://www.bioinformaticsalgorithms.org/ (Translation: Kleidarithmos)",
+      "Durbin et al. Cambridge U Press (Translation: Pedio publications)",
+      "Notes and slides by the instructor."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A016%CE%B4-%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CE%AC%20%CE%98%CE%AD%CE%BC%CE%B1%CF%84%CE%B1%20%CE%98%CE%A0%20%CE%91%CE%BB%CE%B3%CF%8C%CF%81%CE%B9%CE%B8%CE%BC%CE%BF%CE%B9%20%CE%94%CE%BF%CE%BC%CE%B9%CE%BA%CE%AE%CF%82%20%CE%92%CE%B9%CE%BF%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE%CF%82.pdf"
+  }
+}

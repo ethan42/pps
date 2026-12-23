@@ -1,0 +1,245 @@
+{
+  "code": "Κ15",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D16/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο MatLab",
+        "en": "MatLab laboratory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Μελέτη Εργαστηρίου MatLab",
+        "en": "Study for the MatLab laboratory"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Ατομικές Εργασίες εξάσκησης",
+        "en": "Individual practice assignments"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Μελέτη Τελικής Γραπτής Εξέτασης",
+        "en": "Study for the final written examination"
+      },
+      "hours": 15
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 60
+    },
+    {
+      "method": {
+        "el": "Θεωρητικές Ασκήσεις",
+        "en": "Theory exercises"
+      },
+      "count": 3,
+      "percent": 20
+    },
+    {
+      "method": {
+        "el": "Εργαστηριακές Ασκήσεις",
+        "en": "Laboratory exercises"
+      },
+      "count": 3,
+      "percent": 20
+    }
+  ],
+  "el": {
+    "content": [
+      "Θεωρία",
+      "Το μάθημα καλύπτει τον σχεδιασμό και την ανάλυση αριθμητικών αλγορίθμων για την επίλυση επιστημονικών προβλημάτων. Πιο συγκεκριμένα καλύπτεται η ύλη της Αριθμητικής Γραμμικής Άλγεβρας και της Θεωρίας Αριθμητικής Προσέγγισης.",
+      [
+        "Bασικά στοιχεία θεωρίας σφαλμάτων.",
+        "Αριθμητικός υπολογισμός ριζών μη γραμμικών εξισώσεων. Παρουσιάζονται η μέθοδος της Διχοτόμησης και της Εσφαλμένης Θέσης. Αναπτύσσεται η θεωρία του σταθερού σημείου και η μέθοδος του Newton-Raphson.",
+        "Αριθμητική επίλυση γραμμικών συστημάτων με άμεσες και επαναληπτικές μεθόδους. Παρουσιάζονται οι μέθοδοι απαλοιφής του Gauss και Gauss-Jordan μαζί με τους αντίστοιχους αλγόριθμους και τις πολυπλοκότητές τους καθώς και οι επαναληπτικές μέθοδοι του Jacobi, Gauss-Seidel και SOR με τις αντίστοιχες επιταχυντικές τους μορφές (JOR, EGS, ESOR). Η μέθοδος Simplex παρουσιάζεται σαν εφαρμογή της μεθόδου Gauss-Jordan.",
+        "Η μέθοδος των δυνάμεων με τις διάφορες μορφές της για τον υπολογισμό της κατά μέτρο μεγαλύτερης/μικρότερης ιδιοτιμής και του αντίστοιχου ιδιοδιανύσματος ενός πίνακα.",
+        "Μελετάται το πρόβλημα της προσέγγισης μιας συνάρτησης με την μέθοδο της παρεμβολής. Παρουσιάζονται οι μέθοδοι του Lagrange και Newton καθώς και των Aitken και Neville.",
+        "Παρουσιάζεται η μέθοδος των ελαχίστων τετραγώνων για την προσέγγιση ενός πλήθους σημείων με την επέκτασή της με την χρήση ορθογωνίων πολυωνύμων.",
+        "Αριθμητική Παραγώγιση. Έχοντας προσδιορίσει το πολυώνυμο παρεμβολής είναι σχετικά εύκολο να υπολογιστούν οι παράγωγοί του. Με την μέθοδο αυτή βρίσκονται διάφοροι τύποι αριθμητικής παραγώγισης με τα αντίστοιχα σφάλματά τους. Στο σημείο αυτό γίνεται αναφορά στην μέθοδο των προσδιοριστέων συντελεστών η οποία είναι μια εναλλακτική μέθοδος για την εύρεση τύπων αριθμητικής παραγώγισης",
+        "Αριθμητική ολοκλήρωση. Χρησιμοποιείται το πολυώνυμο παρεμβολής για την εύρεση διαφόρων τύπων αριθμητικής ολοκλήρωσης (Τραπεζίου, Simpson) καθώς και των αντίστοιχων σφαλμάτων. Στο παρόν σημείο γίνεται αναλυτική παρουσίαση της μεθόδου των προσδιοριστέων συντελεστών για την παραγωγή τύπων αριθμητικής ολοκλήρωσης και την εύρεση των αντίστοιχων σφαλμάτων. Η ενότητα τελειώνει με την παρουσίαση της ολοκλήρωσης Romberg και Gauss.",
+        "Αριθμητική επίλυση συνήθων διαφορικών εξισώσεων. Αναπτύσσεται η μέθοδος του Euler και της σειράς Taylor για την αριθμητική επίλυση ενός προβλήματος αρχικών τιμών και ευρίσκονται τα ολικά σφάλματα αποκοπής και στρογγύλευσης των εν λόγω μεθόδων. Τέλος, παρουσιάζεται η αριθμητική επίλυση ενός προβλήματος συνοριακών τιμών."
+      ],
+      "Εργαστήριο",
+      [
+        "Εισαγωγή στο MATLAB/Octave. Παρουσιάζεται μια εισαγωγή για τις δυνατότητες που μας προσφέρει το MATLAB/Octave εστιάζοντας τόσο στην ευκολία που μας παρέχει με το χειρισμό πινάκων όσο και στις απεικονιστικές του δυνατότητες.",
+        "Εισαγωγή στις επαναληπτικές δομές καθώς και στις δομές ελέγχου με προοπτική την χρήση τους στις αριθμητικές μεθόδους που θα υλοποιηθούν κατά την διάρκεια του μαθήματος.",
+        "Παρουσίαση του τρόπου χρήσης συναρτήσεων και αρχείων.",
+        "Παρουσίαση του τρόπου χρήσης διαφόρων ενσωματωμένων συναρτήσεων της MATLAB/Octave καθώς και τεχνικές προγραμματισμού για την βέλτιστη διανυσματοποίηση του κώδικα.",
+        "Παρουσίαση αριθμητικών μεθόδων με τη χρήση της MATLAB/Octave και συζήτηση των εξαγόμενων αποτελεσμάτων με βάση τη θεωρία."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Βασικός στόχος του μαθήματος είναι να εισάγει τους φοιτητές και τις φοιτήτριες στην ανάπτυξη και υλοποίηση αριθμητικών αλγορίθμων για την επίλυση επιστημονικών προβλημάτων.",
+        "Κύριος στόχος του εργαστηρίου είναι η συστηματική προσέγγιση και κατάρτιση καθώς και η καλλιέργεια στους φοιτητές και στις φοιτήτριες της ικανότητας σύλληψης και απόδοσης των εννοιών του μαθήματος."
+      ],
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "αναγνωρίζει, αναλύει και εκτιμά την επίδραση σφάλματος στους αριθμητικούς υπολογισμούς",
+        "αναγνωρίζει, συγκρίνει και προτείνει αριθμητικούς αλγορίθμους για την επίλυση επιστημονικών προβλημάτων",
+        "αξιολογεί και συγκρίνει την επίδοση αριθμητικών αλγορίθμων",
+        "αναπτύσσει και υλοποιεί επιστημονικό λογισμικό για την προσομοίωση προβλημάτων του φυσικού μας κόσμου σε MatLab/Octave",
+        "αξιολογεί τα αποτελέσματα της εκτέλεσης του προγράμματος MatLab/Octave που υλοποιεί με βάση τη θεωρία"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Δημιουργικότητα"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας eclass. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού, Διαφάνειες, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασιών, Συζητήσεις για εργασία και δραστηριότητες εργαστηρίου και θεωρίας.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων http://opencources.uoa.gr/courses/DI12/",
+      "Χρήση του λογισμικού της Matlab/Octave."
+    ],
+    "teaching": [
+      [
+        "Η διδασκαλία στηρίζεται στις διαλέξεις και στο Εργαστήριο. Κατά τη διάρκεια των διαλέξεων γίνεται και φροντιστήριο. Οι διαλέξεις του προηγούμενου ακαδημαϊκού έτους είναι βιντεοσκοπημένες (βλ. Σύνδεσμοι).",
+        "Δίνονται τρία (3) σύνολα ατομικών Θεωρητικών ασκήσεων για την μελέτη και εμπέδωση της θεωρίας με συγκεκριμένες προθεσμίες παράδοσης τα οποία παραδίδονται διαδοχικά στην eclass.",
+        "Τα φροντιστήρια και εργαστήρια στοχεύουν στην ενίσχυση των γνώσεων και των δεξιοτήτων καθώς και στην απόκτηση ευχέρειας σε έννοιες που σχετίζονται με το μάθημα. Αυτό επιτυγχάνεται με την υποδειγματική επίλυση πολλών ασκήσεων κατά τη διάρκεια των διαλέξεων της θεωρίας.",
+        "Επίσης, κατά τη διάρκεια του εργαστηρίου, αφού αναπτυχθούν θέματα σχετικά με το Matlab και τη χρήση του στην υλοποίηση των αριθμητικών μεθόδων που παρουσιάζονται σε κάθε κεφάλαιο, δίνεται μια σειρά ασκήσεων (ανά κεφάλαιο) οι οποίες συζητούνται και ολοκληρώνονται αποκλειστικά κατά τη διάρκεια της διδακτικής ώρας του εργαστηρίου.",
+        "Παράλληλα, κατά τη διάρκεια του εξαμήνου, δίνονται και τρία (3) σύνολα Εργαστηριακών ασκήσεων για ατομική μελέτη και εξάσκηση, με συγκεκριμένες προθεσμίες υποβολής, τα οποία παραδίδονται στην eclass."
+      ]
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με μία τελική γραπτή εξέταση και με τις ατομικές εργασίες (Θεωρητικές και Εργαστηριακές) σύμφωνα με τον ακόλουθο πίνακα ποσόστωσης..",
+      "Η Γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης ,και το Εργαστήριο του MatLab/Octave με θέματα ανάπτυξης. Οι εργασίες αξιολογούνται με διαβαθμισμένα κριτήρια και οι φοιτητές, αν το ζητήσουν, λαμβάνουν γραπτό σχολιασμό για το Γραπτό και τις Ασκήσεις που εκπονούν και υποβάλουν μέσω της eclass."
+    ],
+    "bibliography": [
+      "Ν. Μισυρλής, Εισαγωγή στην Αριθμητική Ανάλυση: Μια αλγοριθμική προσέγγιση, Εκδοτική ΕΚΠΑ, Αθήνα, 2017.. (Κωδ. Βιβλίου στον Εύδοξο:112696081)",
+      "Γ. Δ. Ακρίβης και Β.Α Δουγαλής, Εισαγωγή στην Αριθμητική Ανάλυση, ΙΤΕ-Πανεπιστημιακές Εκδόσεις Κρήτης, Ηράκλειο, 1998."
+    ],
+    "journals": [
+      "SIAM journal of Numerical Analysis",
+      "Linear Algebra and its Applications",
+      "Numerische Mathematik"
+    ]
+  },
+  "en": {
+    "content": [
+      "Theory",
+      "The course covers the design and analysis of numerical algorithms for solving scientific problems. In particular, it covers the material of Numerical Linear Algebra and of Numerical Approximation Theory.",
+      [
+        "Basic elements of error theory.",
+        "Numerical computation of the roots of non-linear equations. The bisection method and the method of false position are presented. Fixed-point theory and the Newton-Raphson method are developed.",
+        "Numerical solution of linear systems by direct and iterative methods. The Gauss and Gauss-Jordan elimination methods are presented, together with the corresponding algorithms and their complexities, as well as the iterative methods of Jacobi, Gauss-Seidel and SOR with their corresponding accelerated forms (JOR, EGS, ESOR). The Simplex method is presented as an application of the Gauss-Jordan method.",
+        "The power method in its various forms for computing the eigenvalue of largest/smallest absolute value of a matrix and the corresponding eigenvector.",
+        "The problem of approximating a function by interpolation is studied. The methods of Lagrange and Newton, as well as those of Aitken and Neville, are presented.",
+        "The least squares method for approximating a set of points is presented, along with its extension using orthogonal polynomials.",
+        "Numerical differentiation. Once the interpolating polynomial has been determined, it is relatively easy to compute its derivatives. With this method various numerical differentiation formulas are found, with their corresponding errors. At this point reference is made to the method of undetermined coefficients, which is an alternative method for finding numerical differentiation formulas",
+        "Numerical integration. The interpolating polynomial is used to derive various numerical integration formulas (trapezoidal, Simpson) and the corresponding errors. At this point the method of undetermined coefficients is presented in detail for deriving numerical integration formulas and finding the corresponding errors. The unit ends with the presentation of Romberg and Gauss integration.",
+        "Numerical solution of ordinary differential equations. The Euler and Taylor series methods are developed for the numerical solution of an initial value problem, and the total truncation and rounding errors of these methods are found. Finally, the numerical solution of a boundary value problem is presented."
+      ],
+      "Laboratory",
+      [
+        "Introduction to MATLAB/Octave. An introduction to the capabilities of MATLAB/Octave is presented, focusing both on the ease it offers in handling matrices and on its visualisation capabilities.",
+        "Introduction to loop and control structures, with a view to their use in the numerical methods that will be implemented during the course.",
+        "Presentation of how to use functions and files.",
+        "Presentation of how to use various built-in MATLAB/Octave functions, as well as programming techniques for optimal vectorisation of code.",
+        "Presentation of numerical methods using MATLAB/Octave and discussion of the results obtained on the basis of the theory."
+      ]
+    ],
+    "outcomes": [
+      [
+        "The main aim of the course is to introduce students to the development and implementation of numerical algorithms for solving scientific problems.",
+        "The main aim of the laboratory is a systematic approach and training, as well as cultivating in students the ability to grasp and express the concepts of the course."
+      ],
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "recognise, analyse and estimate the effect of error on numerical computations",
+        "recognise, compare and propose numerical algorithms for solving scientific problems",
+        "evaluate and compare the performance of numerical algorithms",
+        "develop and implement scientific software for simulating problems of the physical world in MatLab/Octave",
+        "evaluate, on the basis of the theory, the results of running the MatLab/Octave program they implement"
+      ]
+    ],
+    "skills": [
+      "Decision-making",
+      "Autonomous work",
+      "Teamwork",
+      "Respect for diversity and multiculturalism",
+      "Exercising criticism and self-criticism",
+      "Creativity"
+    ],
+    "delivery": "In class (face to face)",
+    "technology": [
+      "Support of the learning process through the eclass platform. In particular: course description, provision of material, slides, announcements, messages, assignment/submission of laboratory activities, feedback on activities, assignment/submission of coursework, discussions on coursework and on laboratory and theory activities.",
+      "Communication by email",
+      "Live streaming of lectures",
+      "Access to recorded lectures http://opencources.uoa.gr/courses/DI12/",
+      "Use of the Matlab/Octave software."
+    ],
+    "teaching": [
+      [
+        "Teaching is based on lectures and the laboratory. Tutorial sessions are also held during the lectures. The lectures of the previous academic year have been video-recorded (see Links).",
+        "Three (3) sets of individual theory exercises are given for studying and consolidating the theory, with specific deadlines, and are submitted successively on eclass.",
+        "The tutorials and laboratories aim to strengthen knowledge and skills and to build fluency in concepts related to the course. This is achieved through the model solution of many exercises during the theory lectures.",
+        "In addition, during the laboratory, after topics on Matlab and its use in implementing the numerical methods presented in each chapter have been developed, a series of exercises is given (per chapter), which are discussed and completed exclusively during the laboratory teaching hour.",
+        "In parallel, during the semester, three (3) sets of laboratory exercises are also given for individual study and practice, with specific submission deadlines, and are submitted on eclass."
+      ]
+    ],
+    "assessment_notes": [
+      "Students are assessed by one final written examination and by individual assignments (theory and laboratory), according to the following weighting table.",
+      "The written examination covers the theoretical part of the material, and the MatLab/Octave laboratory with essay questions. The assignments are assessed with graded criteria and students, if they request it, receive written comments on the written examination and on the exercises they complete and submit through eclass."
+    ],
+    "bibliography": [
+      "Ν. Μισυρλής, Εισαγωγή στην Αριθμητική Ανάλυση: Μια αλγοριθμική προσέγγιση, Εκδοτική ΕΚΠΑ, Αθήνα, 2017.. (Κωδ. Βιβλίου στον Εύδοξο:112696081)",
+      "Γ. Δ. Ακρίβης και Β.Α Δουγαλής, Εισαγωγή στην Αριθμητική Ανάλυση, ΙΤΕ-Πανεπιστημιακές Εκδόσεις Κρήτης, Ηράκλειο, 1998."
+    ],
+    "journals": [
+      "SIAM journal of Numerical Analysis",
+      "Linear Algebra and its Applications",
+      "Numerische Mathematik"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K15-%CE%91%CF%81%CE%B9%CE%B8%CE%BC%CE%B7%CF%84%CE%B9%CE%BA%CE%AE%20%CE%91%CE%BD%CE%AC%CE%BB%CF%85%CF%83%CE%B7.pdf"
+  }
+}

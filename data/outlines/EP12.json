@@ -1,0 +1,168 @@
+{
+  "code": "ΕΠ12",
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D71/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Σεμινάρια",
+        "en": "Seminars"
+      },
+      "hours": 12
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία σε μελέτη περίπτωσης",
+        "en": "Teamwork in a case study"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Μελέτη & ανάλυση βιβλιογραφίας",
+        "en": "Study & analysis of literature"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 30
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "count": 4,
+      "percent": 20
+    },
+    {
+      "method": {
+        "el": "Τελική εργασία",
+        "en": "Final work"
+      },
+      "count": 1,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Η φωτονική είναι προαιρετικό μάθημα του 8ου εξαμήνου σπουδών, που σκοπό έχει την περαιτέρω εξοικείωση και εμβάθυνση στην τεχνολογία οπτικών επικοινωνιών, καθώς και την εισαγωγή των φοιτητών σε σύγχρονες μεθόδους φωτονικής ολοκλήρωσης και επεξεργασίας του οπτικού σήματος. Μετά την εισαγωγή στις βασικές αρχές της φωτονικής τεχνολογίας, η ύλη του μαθήματος αναφέρεται στην μελέτη των φωτοπηγών laser και LED, συνεχίζει με τους οπικοηλεκτρονικούς διαμορφωτές και φωτοφωρατές που υλοποιούν τους πομπούς και δέκτες αντίστοιχα των τηλεπικοινωνιακών συστημάτων, αναφέρεται στην ολογραφία και τις εφαρμογές της και τέλος εισάγει τους φοιτητές στις τεχνολογίες αιχμής της φωτονικής ολοκλήρωσης και της αμιγώς οπτικής επεξεργασίας σήματος. Καλύπτεται έτσι μια ευρεία περιοχή βασικών και εξειδικευμένων οπτικοηλεκτρονικών τηλεπικοινωνιακών τεχνικών, και δίνεται η δυνατότητα στον/στην φοιτητή/τρια να παρακολουθήσει και να εμβαθύνει στις πιο σύγχρονες τεχνικές υλοποίησης τηλεπικοινωνιακών συστημάτων και οπτικής επεξεργασίας σήματος, έχοντας αποκτήσει ένα ικανοποιητικό γνωστικό υπόβαθρο ανάλυσης και σχεδιασμού αυτών των διατάξεων και συστημάτων."
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Παροχή υλικού, Ανακοινώσεις, Ανάθεση εργασιών, Ομάδες φοιτητών)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Αξιοποίηση εκπαιδευτικών περιβαλλόντων: OptiPerformer (https://optiwave.com/resources/academia/download-area/)"
+    ],
+    "bibliography": [
+      "N. Θεοφάνους «Οπτρονική» Εκδόσεις Γ.Β. Βασδέκης",
+      "B. E. A. Saleh and M. C. Teich, Fundamentals of Photonics, New York: John Wiley and Sons, Inc., 1991. ISBN: 0 - 471-83965-6.",
+      "Paul E. Green «Δίκτυα Οπτικών Ινών » ISNB: 960-7510-00-3",
+      "K. Pettermann “ Laser Diode Modulation and Noise ” ISNB:0-7923-1204-X",
+      "Ζευγώλης Δημήτριος, «Εφαρμοσμένη οπτική με θέματα οπτικοηλεκτρονικής και Laser» ISNB: 978-960-418-140-7",
+      "J. Wilson, J. Hawkes «ΟΠΤΟΗΛΕΚΤΡΟΝΙΚΗ: Μια Εισαγωγή» Εκδόσεις ΕΜ"
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "γνωρίζει την αρχή λειτουργίας, τις παραμέτρους και χρήσεις των βασικών οπτικοηλεκτρονικών εξαρτημάτων και διατάξεων για τηλεπικοινωνίες.",
+        "γνωρίζει τα χαρακτηριστικά και τις επιδόσεις των σύγχρονων τηλεπικοινωνιακών lasers και LEDs. Επίσης να αξιολογεί τα συστήματα άμεσης διαμόρφωσης και φώρασης και να κατανεί τους περιορισμούς των.",
+        "γνωρίζει την αρχή λειτουργίας, να διακρίνει τα είδη των ηλεκτροπτικών διαμορφωτών και να τους κατατάσσει ως προς τα χαρκτηριστικά τους.",
+        "γνωρίζει την αρχή λειτουργίας, να διακρίνει τα είδη των φωτοφωρατών και να τους κατατάσσει ως προς τα χαρκτηριστικά τους.",
+        "γνωρίζει τις βασικές τεχνολογίες κατασκευής φωτονικών ολοκληρωμένων κυκλωμάτων, τα πλεονεκτήματα και μειονεκτήματα της καθεμιάς, καθώς και αντιπροσωπευτικές εφαρμογές τους.",
+        "κατανοοεί τις αρχές της ολογραφίας και να γνωρίζει τις βασικές μεθόδους καταγραφής και αναπαραγωγής των ολογραμμάτων.",
+        "γνωρίζει τις βασικές αρχές της συμβολομετρίας και την αρχή λειτουργίας του Mach Zehnder συμβολομέτρου, να γνωρίζει και να προτείνει χρήσεις των συμβολομέτρων στις οπτικές τηλεπικοινωνίες.",
+        "γνωρίζει τις αρχές και τα φαινόμενα που αναφέρονται στην οπτική κυματοδήγηση.",
+        "κατανοοεί τις αρχές επεξεργασίας οπτικού σήματος, καθώς και τις επιμέρους ενεργές και παθητικές διατάξεις που χρησιμοποιούνται για το σκοπό αυτό.",
+        "να εξοικειωθεί με το πρόγραμμα προσομοίωσης του εργαστηρίου, να γνωρίζει τις βασικές τεχνικές σχεδιασμού, να πραγματοποιοεί προσομοιώσεις και να εξάγει τα επιθυμητά αποτελέσματα – γραφήματα. Επίσης θα πρέπει να είναι ικανός/ή να αξιολογεί τα αποτελέσματα των προσομοιώσεων και να τα συγκρίνει με θεωρητικά δεδομένα."
+      ]
+    ],
+    "assessment_notes": [
+      [
+        "Τελικές γραπτές εξετάσεις (50% του συνολικού βαθμού).",
+        "Εξαμηνιαία εργασία στην οποίο ατομικά ο κάθε φοιτητής θα αναδείξει μία τεχνολογία αιχμής της φωτονικής βασισμένος σε πρόσφατα επιστημονικά άρθρα και θα παρουσιάσει σε ακροατήριο (30% του συνολικού βαθμού).",
+        "Εργαστηριακές ασκήσεις (20% του συνολικού βαθμού)."
+      ]
+    ]
+  },
+  "en": {
+    "content": [
+      "Photonics is an elective 8th semester course designed to further familiarize and deepen in optical communication technology, as well as introduce students to modern methods of photonic integration and all optical signal processing. After the introduction to the basic principles of photonic technology, the course refers to the study of lasers and LEDs, continues with the opioelectronic modulators and photoreceivers that implement the transmitters and receivers of optical communication systems, refers to holography and applications and finally introduces students to state-of-the-art technologies of photonic integration and all optical signal processing. In this way covers a wide range of basic and specialized optoelectronic telecommunication techniques, giving the student the opportunity to observe and deepen the most up-to-date techniques of telecommunication systems and optical signal processing and gaining a thorough background in designing and analysis of devices and systems."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Understand the operating principle, parameters and usages of basic optoelectronic components and devices for telecommunications.",
+        "Understand the features and performance metrics of modern telecommunication lasers and LEDs. Also evaluate intensity modulation/direct detection systems and understand their limitations.",
+        "Understand the operating principle, distinguishe the types of optoelectronic modulators and classifies them according to their characteristics.",
+        "Understand the principle of operation distinguishe the types of photodetectors and classifies them according to their characteristics.",
+        "Understand the basic technologies of photonic integration technologies, the advantages and disadvantages of each, as well as their representative applications.",
+        "Understand the principles of holography and know the basic methods of recording and reproducing holograms.",
+        "Understand the basic principles of interferometry and the principle of Mach Zehnder interferometer and propose usages of interferometers in optical telecommunications.",
+        "Understand the principles and phenomena related to optical waveguides.",
+        "Understand the principles of optical signal processing as well as the individual active and passive devices used for this purpose.",
+        "Be familiar with the laboratory simulation program, know the basic design techniques, perform simulations and extract the desired results - graphs. He/she should also be able to evaluate the results of the simulations and compare them with theoretical ones."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Hardware delivery, Announcements, Task assignments, Student groups)",
+      "Email communication",
+      "Utilization of educational environments: OptiPerformer (https://optiwave.com/resources/academia/download-area/)"
+    ],
+    "bibliography": [
+      "N. Θεοφάνους «Οπτρονική» Εκδόσεις Γ.Β. Βασδέκης",
+      "B. E. A. Saleh and M. C. Teich, Fundamentals of Photonics, New York: John Wiley and Sons, Inc., 1991. ISBN: 0-471-83965-6.",
+      "Paul E. Green «Δίκτυα Οπτικών Ινών» ISNB: 960 -7510-00-3",
+      "K. Pettermann “Laser Diode Modulation and Noise” ISNB:0 -7923-1204-X",
+      "Ζευγώλης Δημήτριος, «Εφαρμοσμένη οπτική με θέματα οπτικοηλεκτρονικής και Laser» ISNB: 978-960-418-140-7",
+      "J. Wilson, J. Hawkes «ΟΠΤΟΗΛΕΚΤΡΟΝΙΚΗ: Μια Εισαγωγή» Εκδόσεις ΕΜ"
+    ],
+    "assessment_notes": [
+      [
+        "Written examination (50% of total grade).",
+        "Final work in which each student will individually highlight a state-of-the-art photonics technology based on recent scientific articles and presents it to an audience (30% of the total grade).",
+        "Laboratory exercises (20% of total grade)."
+      ]
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A012-%CE%A6%CF%89%CF%84%CE%BF%CE%BD%CE%B9%CE%BA%CE%AE.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A012-Photonics.pdf"
+  },
+  "notes": [
+    "skills: the PDF has no general competences section",
+    "assessment: the table also lists progress exams and exercises at 0%, left out"
+  ]
+}

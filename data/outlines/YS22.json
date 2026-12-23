@@ -1,0 +1,226 @@
+{
+  "code": "ΥΣ22",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI481/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Μελέτη και ανάλυση βιβλιογραφίας και πηγών για τις εργασίες",
+        "en": "Study and analysis of literature and sources for the assignments"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Συγγραφή ατομικών εργασιών",
+        "en": "Writing of individual assignments"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Μελέτη και ανάλυση βιβλιογραφίας και πηγών για την συμμετοχή στην τελική γραπτή εξέταση",
+        "en": "Study and analysis of literature and sources for the final written examination"
+      },
+      "hours": 41
+    }
+  ],
+  "assessment": [],
+  "el": {
+    "content": [
+      "Το μάθημα \"Ψηφιακή Προσβασιμότητα και Υποστηρικτικές Τεχνολογίες Πληροφορικής\" καλύπτει ένα διεπιστημονικό φάσμα θεματικών που σχετίζονται με την ένταξη των ατόμων με αναπηρία στον ψηφιακό κόσμο και την αξιοποίηση τεχνολογιών για βελτίωση της προσβασιμότητας και της αποκατάστασης της δραστηριότητας και συμμετοχής τους.",
+      "Το περιεχόμενό του είναι το εξής:",
+      [
+        "Εισαγωγή στην Ψηφιακή Προσβασιμότητα",
+        "Θεωρητική επισκόπηση των ορισμών και των βασικών εννοιών προσβασιμότητας.",
+        "Ορισμοί, κατηγορίες αναπηριών (π.χ. κινητικές, αισθητηριακές, γνωστικές) και μετρικές τους.",
+        "Στόχοι της ψηφιακής προσβασιμότητας και οι ομάδες-στόχος.",
+        "Ανάλυση των επιπτώσεων που έχει η ψηφιακή προσβασιμότητα στην κοινωνική ένταξη των ατόμων με αναπηρία.",
+        "Ο ρόλος της τεχνολογίας στην ενίσχυση της αυτονομίας και της ανεξαρτησίας των ατόμων με αναπηρία.",
+        "Ζητήματα νομικά, οικονομικά, ηθικής και κοινωνικής ευθύνης που σχετίζονται με την ανάπτυξη προσβάσιμων προϊόντων.",
+        "Αρχές και Μεθοδολογίες Προσβάσιμου Σχεδιασμού",
+        "Θεμελιώδεις αρχές προσβάσιμου και συμπεριληπτικού σχεδιασμού (Σχεδιασμός για Όλους, Καθολικός Σχεδιασμός για τη Μάθηση, κ.α.).",
+        "Τεχνικές βελτίωσης προσβασιμότητας σε ιστοσελίδες και εφαρμογές.",
+        "Δημιουργία προσβάσιμων διεπαφών χρήστη και περιεχομένου.",
+        "Πρότυπα και Κανονισμοί Προσβασιμότητας",
+        "Ελληνικοί, Ευρωπαϊκοί και διεθνείς κανονισμοί και πρωτοβουλίες (π.χ. Ευρωπαϊκή Πράξη για την Προσβασιμότητα, Πρωτοβουλία για την Προσβασιμότητα του Ιστού).",
+        "Παρουσίαση των διεθνών προτύπων (π.χ. Οδηγίες για την Προσβασιμότητα του Περιεχομένου του Ιστού - WCAG).",
+        "Υποστηρικτική Τεχνολογία",
+        "Κατηγορίες και παραδείγματα υποστηρικτικής τεχνολογίας.",
+        "Λειτουργία και παραδείγματα υποστηρικτικών συσκευών και λογισμικών.",
+        "Ενσωμάτωση υποστηρικτικών τεχνολογιών σε συστήματα πληροφορικής.",
+        "Αξιολόγηση Προσβασιμότητας",
+        "Εργαλεία αξιολόγησης προσβασιμότητας για ιστότοπους και ιστοσελίδες.",
+        "Τεχνικές δοκιμών προσβασιμότητας και ανατροφοδότησης από χρήστες με αναπηρία.",
+        "Αξιολόγηση προσβάσιμου λογισμικού και εφαρμογών προσβασιμότητας.",
+        "Μελέτες περίπτωσης και πρακτικά παραδείγματα ενσωμάτωσης προσβασιμότητας σε ψηφιακά προϊόντα.",
+        "Ερευνητικές Τάσεις και Καινοτομίες",
+        "Επισκόπηση των νέων ερευνητικών κατευθύνσεων και καινοτομιών στον τομέα της ψηφιακής προσβασιμότητας και της υποστηρικτικής τεχνολογίας.",
+        "Μελέτες περίπτωσης και εφαρμογές νέων τεχνολογιών για τη βελτίωση της προσβασιμότητας (π.χ. εξελίξεις στη διεπαφή εγκεφάλου-υπολογιστή και τη χρήση της επαυξημένης πραγματικότητας για άτομα με αναπηρία)."
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή παρακολούθηση του μαθήματος ο φοιτητής/ η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "παραθέτει τις βασικές κατηγορίες αναπηριών με βάση τις επιπτώσεις στη λειτουργικότητα των ατόμων με αναπηρία",
+        "διατυπώνει βασικούς ορισμούς, έννοιες και πρότυπα (π.χ. WCAG) της ψηφιακής προσβασιμότητας και της Καθολικής Σχεδίασης",
+        "κατονομάζει τις υποστηρικτικές τεχνολογίες πληροφορικής που διευκολύνουν την ψηφιακή προσβασιμότητα και την αποκατάσταση των ατόμων με αναπηρία",
+        "διακρίνει την περιστολή δραστηριότητας και τους περιορισμούς συμμετοχής των ατόμων με αναπηρία στους κύριους τομείς της ζωής (π.χ. εκπαίδευση, εργασία, διασκέδαση, κοινωνικές σχέσεις)",
+        "εξηγεί τη σημασία και την αλληλεπίδραση της ψηφιακής προσβασιμότητας και της υποστηρικτικής τεχνολογίας",
+        "αντιστοιχίζει τους περιορισμούς λειτουργικότητας των ατόμων με αναπηρία σε κατάλληλες υποστηρικτικές τεχνολογίες πληροφορικής",
+        "εντοπίζει εργαλεία ελέγχου και βέλτιστες πρακτικές που διασφαλίζουν ότι πληρούνται τα καθιερωμένα πρότυπα προσβασιμότητας",
+        "αξιολογεί τον βαθμό συμμόρφωσης ψηφιακού περιεχομένου με τα διεθνή πρότυπα προσβασιμότητας",
+        "δημιουργεί προσβάσιμες διεπαφές, εφαρμογές και περιεχόμενο (έγγραφα, πολυμέσα και ιστοσελίδες) που ανταποκρίνονται στις ανάγκες διαφορετικών χρηστών, προωθώντας την ισότιμη συμμετοχή",
+        "επιθεωρεί συστήματα ψηφιακής τεχνολογίας εντοπίζοντας αδυναμίες στην προσβασιμότητα και προτείνουν επιδιορθώσεις ή βελτιώσεις",
+        "εντάσσει μαθητές με αναπηρία και ειδικές εκπαιδευτικές ανάγκες στην εκπαιδευτική διαδικασία προετοιμάζοντας προσβάσιμο εκπαιδευτικό υλικό και προτείνοντας εύλογες προσαρμογές και τεχνολογικές λύσεις πληροφορικής για την υποστήριξή τους"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Εργασία σε διεπιστημονικό περιβάλλον",
+      "Σεβασμός στη διαφορετικότητα",
+      "Επίδειξη κοινωνικής, επαγγελματικής και ηθικής υπευθυνότητας και ευαισθησίας σε θέματα αναπηρίας",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο διδασκαλία και επίδειξη Υποστηρικτικών Τεχνολογιών στην αίθουσα διδασκαλίας",
+    "technology": [
+      "Υποστήριξη εκπαιδευτικής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (περιγραφή και περίγραμμα μαθήματος, ανακοινώσεις, ηλεκτρονικό ταχυδρομείο, εκπαιδευτικό υλικό, ανάθεση/κατάθεση εργασιών, πολυμέσα, πρόσθετες online πηγές)",
+      "Χρήση ψηφιακών διαφανειών και βίντεο κατά τις διαλέξεις.",
+      "Ζωντανή μετάδοση και μερική καταγραφή των παραδόσεων μέσω του συστήματος Delos.",
+      "Αξιοποίηση αποθετηρίων λογισμικού: Λογισμικό υποστηρικτικής τεχνολογίας για σταθερούς υπολογιστές (http://athena.uoa.gr/) και για φορητές συσκευές (http://mobileathena.uoa.gr/)",
+      "Μεγάλος αριθμός προϊόντων υλικού και λογισμικού Πληροφορικής στην κατηγορία των εφαρμογών προσβασιμότητας και της υποστηρικτικής τεχνολογίας επιδεικνύονται σε πραγματική λειτουργία ζωντανά κατά τη διάρκεια της διδασκαλίας (π.χ. εργαλεία ελέγχου προσβασιμότητας, σύνθεση ομιλίας, αναγνώριση ομιλίας, συστήματα επαυξητικής και εναλλακτικής επικοινωνίας, συστήματα αυτόματης μετάφρασης και υποτιτλισμού, συστήματα ψηφιακής μεγέθυνσης, αναγνώστες οθόνης, ανανεώσιμες διατάξεις Braille, εκτυπωτές Braille, εικονικά πληκτρολόγια, προβλεπτικά συστήματα, χειριστήρια, ιχνόσφαιρες, επιφάνειες αφής, διεπαφές εγκεφάλου-υπολογιστή, συστήματα ελέγχου του υπολογιστή με διακόπτες, με χειρονομίες, με τη ματιά, με κινήσεις της κεφαλής, με κινήσεις του προσώπου, κ.α.)"
+    ],
+    "teaching": [
+      "Κατά τη διάρκεια των διαλέξεων αξιοποιούνται εποπτικά μέσα όπως διαφάνειες, βίντεο και διδακτικές τεχνικές για βιωματική μάθηση, ενεργοποίηση των φοιτητών και ανάδειξη των εμπειριών τους, όπως καταιγισμός ιδεών, ερωτήσεις-αποκρίσεις, συζήτηση, επιδείξεις λογισμικού και συσκευών προσβασιμότητας και υποστηρικτικής τεχνολογίας σε πραγματική λειτουργία.",
+      "Στο πλαίσιο των εργασιών που ανατίθενται στους φοιτητές σε τακτά χρονικά διαστήματα κατά τη διάρκεια του εξαμήνου, ασκούνται στην αξιολόγηση προσβασιμότητας ιστοσελίδων, στην δημιουργία προσβάσιμου περιεχομένου και εγγράφων, στην έρευνα, εξεύρεση, χρήση και αξιολόγηση λογισμικού προσβασιμότητας και υποστηρικτικής τεχνολογίας, στη μελέτη των επιλογών προσβασιμότητας που είναι ενσωματωμένες σε ευρείας χρήσης προσωπικές συσκευές (υπολογιστές, έξυπνα τηλέφωνα, ταμπλέτες), κ.α.",
+      "Ζητείται από τους φοιτητές να μελετήσουν και να αναλύσουν τη βιβλιογραφία που διατίθεται στο e-class, καθώς και πρόσθετες online πηγές για την συγγραφή των εργασιών τους, αλλά και την προετοιμασία τους για την τελική γραπτή εξέταση.",
+      "Οι φοιτητές ενθαρρύνονται κατά τη διάρκεια των διαλέξεων, αλλά και με σχετική ανακοίνωση να συμμετάσχουν στο τέλος του εξαμήνου στην αξιολόγηση του μαθήματος μέσω του συστήματος ερωτηματολογίων https://survey.uoa.gr/. Η συμμετοχή των φοιτητών γίνεται με τον ηλεκτρονικό ιδρυματικό τους λογαριασμό. Τα ερωτηματολόγια είναι ανώνυμα. Κατά τη συμμετοχή τους δεν καταγράφεται κανένα στοιχείο που να τους προσδιορίζει."
+    ],
+    "assessment_notes": [
+      "Η αξιολόγηση γίνεται στην Ελληνική γλώσσα. Η συνολική αξιολόγηση διαμορφώνεται από τις δύο επιμέρους:",
+      "Α) Ενδιάμεση αξιολόγηση μέσω βαθμολόγησης των 4 ατομικών εργασιών που ανατίθενται κατά τη διάρκεια του εξαμήνου. Οι εργασίες συνεισφέρουν ισοδύναμα στη συνολική βαθμολογία. Οι βαθμοί των εργασιών ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα εκτενούς ανατροφοδότησης σε περίπτωση απώλειας βαθμών, καθώς και η δυνατότητα αναβαθμολόγησης κατόπιν αιτήματος μέσω ηλεκτρονικής αλληλογραφίας. Τα κριτήρια αξιολόγησης των εργασιών προσδιορίζονται στις εκφωνήσεις των εργασιών στο e-class, όπου έχουν πρόσβαση οι φοιτητές.",
+      "Β) Αξιολόγηση στην εξεταστική περίοδο, μέσω τελικής γραπτής εξέτασης, η οποία περιλαμβάνει ερωτήσεις πολλαπλής επιλογής με μοναδική σωστή απάντηση, με πολλαπλές σωστές απαντήσεις, ερωτήσεις Σωστό/Λάθος, ερωτήσεις συμπλήρωσης κενού και ερωτήσεις αντιστοίχισης. Η εξέταση γίνεται χωρίς ανοιχτά βιβλία και σημειώσεις. Τα αποτελέσματα της εξέτασης ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα να δουν τα λάθη στο γραπτό τους και να ζητήσουν αναβαθμολόγηση. Τα κριτήρια αξιολόγησης της τελικής γραπτής εξέτασης αναφέρονται ρητά τόσο στην περιγραφή της διαδικασίας αξιολόγησης στο περίγραμμα του μαθήματος στο e-class, όσο και στο ίδιο το εξεταστικό δοκίμιο της τελικής γραπτής εξέτασης που μοιράζεται κατά την έναρξη της εξέτασης.",
+      "Οι φοιτητές ενημερώνονται από το πρώτο μάθημα και από την περιγραφή στο e-class ότι:",
+      [
+        "Για τη συμμετοχή στις εξετάσεις απαιτείται η παράδοση όλων των ατομικών εργασιών στο e-class.",
+        "Για να προσμετρήσουν οι βαθμοί των εργασιών θα πρέπει ο βαθμός στις εξετάσεις να είναι τουλάχιστον 5 (με άριστα το 10).",
+        "Οι βαθμοί των εργασιών διατηρούνται, τόσο για την επαναληπτική εξεταστική του Σεπτεμβρίου, όσο και για τυχόν εμβόλιμες εξεταστικές που θα προσφερθούν από το Τμήμα για τους επί πτυχίω φοιτητές."
+      ]
+    ],
+    "bibliography": [
+      "Γ. Κουρουπέτρογλου και Ε. Φλωριάς: \"Επιστημονικά Σύμβολα κατά Braille στον Ελληνικό Χώρο - Εφαρμογή σε Συστήματα Πληροφορικής για Τυφλούς\", έκδοση Κέντρου Εκπαίδευσης και Αποκατάστασης Τυφλών (ΚΕΑΤ)",
+      "Γ. Κουρουπέτρογλου, Κ. Ξιπτερίδης και Ε. Μιτσόπουλος: \"Τεχνικές πρόσβασης σε υπολογιστικά περιβάλλοντα\", Πανεπιστήμιο Αθηνών",
+      "Γ. Κουρουπέτρογλου και Σ. Λιάλιου: \"Συμβολικά Συστήματα Εναλλακτικής Διαπροσωπικής Επικοινωνίας\", Πανεπιστήμιο Αθηνών",
+      "Γ. Κουρουπέτρογλου και Σ. Λιάλιου: \"Εναλλακτική και Επαυξητική Διαπροσωπική Επικοινωνία Ατόμων με Αναπηρία\", Πανεπιστήμιο Αθηνών",
+      "M. Hersh, M. Johnson: \"Assistive Technology for Visually Impaired and Blind People\". Κωδικός στον Εύδοξο: 73229756",
+      "S. Harper, Y. Yesilada: \"Web Accessibility\". Κωδικός στον Εύδοξο: 91696393",
+      "M. Halsey: \"The Windows 10 Accessibility Handbook\". Κωδικός στον Εύδοξο: 73267517",
+      "G. Lancioni, N. Singh: \"Assistive Technologies for People with Diverse Abilities\". Κωδικός στον Εύδοξο: 73229753"
+    ],
+    "journals": [
+      "ACM Transactions on Accessible Computing (ACM)",
+      "Universal Access in the Information Society (Springer Nature)",
+      "Technology and Disability (IOS press)",
+      "IEEE Transactions on Neural Systems and Rehabilitation Engineering (IEEE)",
+      "IEEE Transactions on Haptics (IEEE)",
+      "Assistive Technology (Taylor & Francis)",
+      "Journal of Enabling Technologies (Emerald Publishing)"
+    ]
+  },
+  "en": {
+    "content": [
+      "Dimensions of user differentiation. User needs analysis for persons with sensory (vision, hearing, touch), motor (locomotion, dexterity, reaching/stretching) and cognitive (mental functions, interpersonal communication) disability. Modelling and metrics of disability based on the standards of the World Health Organisation. The principles of Universal Design. The 80/20 rule (Pareto principle). Techniques, devices and software for accessible interaction - Computer based Assistive Technologies. The rules of Fitts and Hick. Application of Universal Design on accessible multimedia content. Component-based life cycle of accessible software applications. Universal Design for Learning. International standards for accessibility and usability. The Web Accessibility Initiative of the World Wide Web Consortium (W3C). Web Content Accessibility Guidelines. Legal obligations for the web content accessibility. Development of accessible websites. Tools for the assessment and evaluation of websites' accessibility."
+    ],
+    "outcomes": [
+      "The course objectives include:",
+      [
+        "Understanding the role of computer-based Assistive Technologies for persons with impairments and/or students with special learning needs,",
+        "understanding of the various aspects of e-accessibility in computer systems and the web content for persons with impairments as well as understanding of the corresponding principles, tools and standards",
+        "preparation of the university students to work with professionally, developmental and research issues of computer-based Assistive Technologies and Universal Design for Persons with Impairments"
+      ],
+      "After the successful competition of the course the student could show knowledge and skills in:",
+      [
+        "disability models and metrics,",
+        "analysis of user requirements for Persons with Impairments,",
+        "definitions, classification and functional specifications of computer-based Assistive Technologies for persons with impairments,",
+        "Principles and methods of Universal Design,",
+        "International standards for e-accessibility,",
+        "Developments of accessible websites and accessible web content",
+        "Website accessibility assessment tools."
+      ]
+    ],
+    "delivery": "In Class and in Laboratory (Face to Face)",
+    "technology": [
+      "Learning process supported by the eClass platform (basic and supplementary educational material delivery, announcements, task assignments and submissions, project assignment and submission, course information, calendar, messages).",
+      "Email communication.",
+      "Utilization of specialized software: Free Assistive Technology Inventory for Personal Computers (https://access.uoa.gr/ATHENA/) and mobile devices - smartphones and tablets (https://access.uoa.gr/mathena)"
+    ],
+    "teaching": [
+      "Theory is presented through lectures and slides. The programming environment is presented in the laboratory. Students have access to online educational material in the form of slides, manuals, laboratory exercises, videos."
+    ],
+    "assessment_notes": [
+      "Assessment of students is based on: a) grading 5 laboratory exercises that students submit to eClass on predefined deadlines and b) a written examination based on multiple choice questions.",
+      "The grade of the exercises is taken into account in the final evaluation in the case the student achieves a grade of 5 (in the scale of 10) in the written examination. Students can access the errors on their written examinations and ask for a regrading."
+    ],
+    "bibliography": [
+      "C. Stephanidis (Ed.) “The Universal Access Handbook” CRC Press, 2009",
+      "W. Chisholm, M. May “Universal Design for Web Applications”, O’Reilly Media Inc., 2009",
+      "B. Carpenter, L. Johnston, L. Breard “Assistive Technology: Access for All students” 3rd edition, Pearson, 2015",
+      "J. Green: “Assistive Technology in Special Education: resources for education, intervention and rehabilitation”, 2nd edition, Prufrock Press, 2014",
+      "A. Dell, D. Newton, J. Petroff: “Assistive Technology in the classroom” 3rd edition, Pearson, 2016",
+      "G. Kouroupetroglou and E. Florias \"Scientific Symbols in braille at the Greek domain - Application in Computer Systems for the Blind\", Editor: Education and Rehabilitation Center of Blind, Athens 2003 (in Greek)",
+      "G. Kouroupetroglou, Κ. Xipteridis and E. Mitsopoulos: \"Computer Access Techniques\", University of Athens, Athens, 2001 (in Greek)",
+      "G. Kouroupetroglou and S. Lialiou: \"Symbol based Alternative Interpersonal Communication Systems\", University of Athens, Athens, 2000 (in Greek)",
+      "G. Kouroupetroglou and S. Lialiou: \"Alternative and Augmentative Interpersonal Communication for Persons with Impairments\", University of Athens, Athens, 2001 (in Greek)"
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Adapting to new situations",
+      "Decision-making",
+      "Working in an interdisciplinary environment",
+      "Respect for diversity",
+      "Demonstration of social, professional and ethical responsibility and sensitivity to disability issues",
+      "Criticism and self-criticism",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "journals": [
+      "ACM Transactions on Accessible Computing (ACM)",
+      "Universal Access in the Information Society (Springer Nature)",
+      "Technology and Disability (IOS press)",
+      "IEEE Transactions on Neural Systems and Rehabilitation Engineering (IEEE)",
+      "IEEE Transactions on Haptics (IEEE)",
+      "Assistive Technology (Taylor & Francis)",
+      "Journal of Enabling Technologies (Emerald Publishing)"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A322%20%CE%A8%CE%B7%CF%86%CE%B9%CE%B1%CE%BA%CE%AE%20%CE%A0%CF%81%CE%BF%CF%83%CE%B2%CE%B1%CF%83%CE%B9%CE%BC%CF%8C%CF%84%CE%B7%CF%84%CE%B1%20%CE%BA%CE%B1%CE%B9%20%CE%A5%CF%80%CE%BF%CF%83%CF%84%CE%B7%CF%81%CE%B9%CE%BA%CF%84%CE%B9%CE%BA%CE%AD%CF%82%20%CE%A4%CE%B5%CF%87%CE%BD%CE%BF%CE%BB%CE%BF%CE%B3%CE%AF%CE%B5%CF%82%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A322-Digital%20Accessibility%20and%20computer-based%20Assistive%20Technologies.pdf"
+  },
+  "notes": [
+    "assessment: the Greek PDF has an empty assessment table and gives no percentages",
+    "content: the English PDF describes older, different content, outcomes and bibliography from the Greek one",
+    "en: skills translated",
+    "en: journals translated"
+  ],
+  "differences": [
+    "workload: Greek lists lectures 39 h, literature study for assignments 30 h, writing assignments 40 h and exam study 41 h, English lectures 26 h, laboratory 26 h, small individual exercises 60 h and independent study 38 h",
+    "assessment: Greek has 4 individual assignments plus a final written exam, English 5 laboratory exercises plus a written exam"
+  ]
+}

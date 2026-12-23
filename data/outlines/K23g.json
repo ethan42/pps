@@ -1,0 +1,184 @@
+{
+  "code": "Κ23γ",
+  "kind": [
+    "specialization",
+    "skills"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI352/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "1η εργασία",
+        "en": "1st assignment"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "2η εργασία",
+        "en": "2nd assignment"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "3η εργασία",
+        "en": "3rd assignment"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη για την κατανόηση των αλγόριθμων και την εξοικείωση με τα εργαλεία και τις βιβλιοθήκες λογισμικού",
+        "en": "Independent study in order to understand the algorithms and to be familiarized with the libraries and software tools"
+      },
+      "hours": 28
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 10
+    },
+    {
+      "method": {
+        "el": "Εργασία",
+        "en": "Assignments"
+      },
+      "count": 3,
+      "percent": 90
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα συνίσταται στην ανάπτυξη λογισμικού για την επίλυση ενός σημαντικού προβλήματος της Πληροφορικής, τη χρήση του λογισμικού σε μια πρακτική εφαρμογή και την πειραματική αποτίμηση του λογισμικού που αναπτύχθηκε. Η προσέγγιση στοχεύει στην εξοικείωση με τον προγραμματισμό μεγάλης κλίμακας, συχνά με χρήση ανοικτών βιβλιοθηκών λογισμικού, μέσω συνεργασίας σε ομάδες, καθώς και στην ανάπτυξη δεξιοτήτων για την υλοποίηση και πρακτική χρήση γνωστών, αποδοτικών αλγορίθμων. Χρησιμοποιείται η γλώσσα C/C++ σε σύστημα Linux. Τα θέματα που καλύπτονται περιλαμβάνουν την υλοποίηση αποδοτικών αλγορίθμων, την πειραματική αξιολόγηση τους, τις αρχές οργάνωσης και σχεδίασης λογισμικού, τη χρήση ανοιχτών βιβλιοθηκών και εργαλειών λογισμικού, όπως τις βιβλιοθηκές CGAL, Qt, Boost, Gnuplot, LAPACK, Eigen, πλατφόρμες Δοκιμών Μονάδων Λογισμικού (Unit testing), συστήματα ελέγχου εκδόσεων και συνεργατικής ανάπτυξης (git, SVN) καθώς και τη συνεργατική υλοποίηση μεγάλης κλίμακας. Δίδονται τρεις εργασίες σχεδίασης και ανάπτυξης λογισμικού για την επίλυση δύσκολων αλγοριθμικών προβλημάτων με έμφαση στη γνωστική περιοχή της επιστήμης δεδομένων."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράφει και εξηγεί δύσκολα αλγοριθμικά προβλήματα",
+        "επιλέγει κατάλληλες προγραμματιστικές τεχνικές και αλγόριθμους για την επίλυση δύσκολων προβλημάτων της πληροφορικής",
+        "εγκαθιστά και χρησιμοποιεί ανοιχτές βιβλιοθήκες λογισμικού όπως τις CGAL, Qt, Boost, Gnuplot, LAPACK, Eigen, βιβλιοθήκες Δοκιμών Μονάδων Λογισμικού (Unit testing), συστήματα ελέγχου εκδόσεων και συνεργατικής ανάπτυξης (git, SVN)",
+        "υλοποιεί αλγόριθμους για την επίλυση δύσκολων προβλημάτων σύμφωνα με σχεδιαστικές αρχές που επιτρέπουν την εύκολη επαναχρησιμοποιήση του λογισμικού",
+        "εκτελεί πειραματική αξιολόγηση της απόδοσης των αλγοριθμικών τεχνικών και, συνολικά, του λογισμικού καθώς και να συνθέτει αναφορές που παρουσιάζουν με ενάργεια και ακρίβεια τα πειραματικά αποτελέσματα"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Δημιουργικότητα",
+      "Σχεδιασμός και διαχείριση έργων"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ομάδες χρηστών, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργασίες, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "teaching": [
+      "Πραγματοποιούνται διαλέξεις για την παρουσίαση της θεωρίας κατά τις οποίες χρησιμοποιούνται διαφάνειες. Οι ανοιχτές βιβλιοθήκες και τα εργαλεία λογισμικού που χρησιμοποιούνται παρουσιάζονται σε εργαστήρια επίδειξης. Πραγματοποιούνται φροντιστήρια για την επίλυση αποριών σχετικά με τους αλγόριθμούς, την επίλυση τεχνικών ζητημάτων που άπτονται της υλοποίησής τους και την πραγματοποίηση των πειραμάτων αποτίμησης του λογισμικού. Δίδονται 3 εργασίες σχεδίασης και ανάπτυξης λογισμικού για δύσκολα αλγοριθμικά προβλήματα σε ομάδες 1-2 ατόμων. Η τρίτη εργασία εστιάζει στην επίλυση ενός πραγματικού προβλήματος με τη χρήση πραγματικών ή προσομοιωμένων δεδομένων. Οι συζητήσεις στο eclass εστιάζουν στην επίλυση αποριών σχετικά με τους αλγόριθμούς και την επίλυση τεχνικών ζητημάτων που άπτονται της υλοποίησής τους."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με προφορική εξέταση επί των 3 προγραμματιστικών εργασιών και μέσω γραπτής εξέτασης. Οι εργασίες αξιολογούνται βάσει διαβαθμισμένων κριτηρίων και έχουν ίση βαρύτητα στην τελική αξιολόγηση. Δίδεται η δυνατότητα ανάλυσης της αξιολόγησης των εργασιών και αναβαθμολόγησης σε περίπτωση σφάλματος. Οι φοιτητές λαμβάνουν ανατροφοδότηση για τις εργασίες που εκπονούν και υποβάλουν μέσω του eclass."
+    ],
+    "bibliography": [
+      "Bruce Eckel, Τρόπος Σκέψης στη C++, Τόμος 2, εκδόσεις Μ. Γκιούρδας, 2009.",
+      "Paul Deitel και Harvey Deitel, C προγραμματισμός, εκδόσεις Χ. Γκιούρδα, 2023.",
+      "Επιστημονικές δημοσιεύσεις που τροποποιούνται κάθε έτος ανάλογα με τα αλγοριθμικά προβλήματα που εξετάζονται.",
+      "Διαφάνειες για την περιγραφή των προβλημάτων που εξετάζονται, τις αλγοριθμικές τεχνικές, τις αρχές οργάνωσης και σχεδίασης λογισμικού καθώς και για τις βιβλιοθήκες και τα εργαλεία λογισμικού που χρησιμοποιούνται."
+    ],
+    "journals": [
+      "Discrete & Computational Geometry",
+      "Experimental Algorithms",
+      "Algorithmica"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course focuses on the development of software for solving an important problem in Computer Science, on the use of the software in a real application and on its experimental evaluation. The followed approach aims at the familiarization of the students with large scale programming, often with the use of open source software libraries through team work as well as at the development of skills for the implementation and practical utilization of established, efficient algorithms. C/C++ is used as a programming language in the course. Topics covered include the implementation of efficient algorithms, their experimental evaluation, software organization and design principles, the use of open source libraries and software tools such as: Qt, Boost, Gnuplot, LAPACK, Eigen, Unit testing frameworks, collaboration and version control systems such as git and SVN as well as collaborative large scale implementation. Three assignments for the design and development of software for solving hard algorithmic problems are given with emphasis on the fields of data science and computational geometry."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Describe and explain hard algorithmic problems.",
+        "Select appropriate programming techniques and algorithms for solving difficult problems in Computer Science.",
+        "Install and use open source libraries and software tools such as Qt, Boost, Gnuplot, LAPACK, Eigen, Unit testing frameworks, collaboration and version control systems (git and SVN).",
+        "Implement algorithms according to design principles that permit their easy reuse.",
+        "Execute an experimental evaluation of the algorithmic techniques and of the software, in general, as well as produce reports presenting accurately and clearly the experimental results."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Course description, Material Provision, Announcements, Calendar, Student Teams, Assignments, Discussion forum, External links)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "teaching": [
+      "Theory is presented in lectures through the use of powerpoint/pdf presentations. Open source libraries and software tools are presented in laboratory demonstrations. Tutorials are organized for answering questions regarding the algorithms, for the resolution of technical issues that arise during their implementation as well as for the execution of the evaluation experiments. 3 assignments for the design and development of software for solving hard algorithmic problems are assigned to teams of 1-2 persons. The third assignment focuses on developing a real application utilizing real or simulated data. Support is provided for the implementation of the programming assignments through the discussion forum of the eclass platform."
+    ],
+    "bibliography": [
+      "Bruce Eckel, Thinking in C++, vol. 2, εκδόσεις Μ. Γκιούρδας, 2009",
+      "Scientific publication that change from year to year according to the examined algorithmic problems.",
+      "PDF/powerpoint presentations for the description of the examined problems, the algorithmic techniques, software organization and design principles as well as for all the libraries and software tools which are used in the course."
+    ],
+    "skills": [
+      "Decision-making",
+      "Working independently",
+      "Teamwork",
+      "Creativity",
+      "Project planning and management"
+    ],
+    "journals": [
+      "Discrete & Computational Geometry",
+      "Experimental Algorithms",
+      "Algorithmica"
+    ],
+    "assessment_notes": [
+      "Students are evaluated through an oral examination of each consecutive assignment. The assignments are assessed on the basis of graded criteria and have equal weight in the final evaluation. Students are given the opportunity to request an analysis of the evaluation of their assignments. The evaluation is corrected in case of an error."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K23%CE%B3-%CE%91%CE%BD%CE%AC%CF%80%CF%84%CF%85%CE%BE%CE%B7%20%CE%9B%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%B3%CE%B9%CE%B1%20%CE%91%CE%BB%CE%B3%CE%BF%CF%81%CE%B9%CE%B8%CE%BC%CE%B9%CE%BA%CE%AC%20%CE%A0%CF%81%CE%BF%CE%B2%CE%BB%CE%AE%CE%BC%CE%B1%CF%84%CE%B1.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K23%CE%B3-SoftwareDevelopmentForAlgorithmicProblems.pdf"
+  },
+  "notes": [
+    "en: skills and journals translated"
+  ],
+  "differences": [
+    "assessment: written exam 10% / 3 assignments 90% in Greek; 3 assignments 100% and no written exam in English",
+    "bibliography: the Greek PDF lists the Deitel C programming book, which the English PDF does not",
+    "content: the English PDF omits the CGAL library that the Greek lists"
+  ]
+}

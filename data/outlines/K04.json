@@ -1,0 +1,200 @@
+{
+  "code": "Κ04",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://progintro.github.io/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures + Tutorials"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Εργασίες / Μελέτη",
+        "en": "Assignments / Independent Study"
+      },
+      "hours": 97
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "share": {
+        "el": "50% (πρωτοετείς) / 70% (άλλοι)",
+        "en": "50% (1st year students) / 70% (other)"
+      }
+    },
+    {
+      "method": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "count": 13,
+      "share": {
+        "el": "20% (πρωτοετείς)",
+        "en": "20% (1st year students)"
+      }
+    },
+    {
+      "method": {
+        "el": "Εργασίες",
+        "en": "Assignments"
+      },
+      "count": 4,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα καλύπτει τις ακόλουθες έννοιες και θεματικές ενότητες:",
+      [
+        "Αρχιτεκτονική υπολογιστικών συστημάτων, προγραμματισμός και γλώσσες προγραμματισμού.",
+        "Γραμμή εντολών, Linux, μεταγλωττιστές, προεπεξεργαστές, μακροεντολές και προγράμματα.",
+        "Προγραμματιστικά εργαλεία (bash, coreutils, gcc), editors (pico, vim, VS Code), version control (git).",
+        "Συναρτήσεις, μεταβλητές, σταθερές, τελεστές, εντολές και ροή ελέγχου.",
+        "Μνήμη, πίνακες και δείκτες, δυναμική δέσμευση και απελευθέρωση μνήμης.",
+        "Δεδομένα εισόδου/εξόδου: ορίσματα εντολών, πρότυπη είσοδος/έξοδος και αρχεία.",
+        "Εμβέλεια μεταβλητών, συμβολοσειρές και πράξεις συμβολοσειρών.",
+        "Δομές δεδομένων: πολυδιάστατους πίνακες, απαριθμήσεις, δομές, αυτο-αναφορικές δομές (λίστες, δυαδικά δέντρα), ενώσεις, πεδία bit και δημιουργία νέων ονομάτων τύπων.",
+        "Επίλυση προβλημάτων, πολυπλοκότητα, αναδρομή και αλγόριθμοι ταξινόμησης.",
+        "Οδηγίες σωστού προγραμματισμού και μοντέρνας ανάπτυξης λογισμικού."
+      ]
+    ],
+    "outcomes": [
+      "Σκοπός του μαθήματος είναι ο/η φοιτητής/φοιτήτρια να αποκτήσει το βασικό υπόβαθρο - δηλαδή τις γνώσεις, δεξιότητες και ικανότητες (επίπεδο 6) - στον προγραμματισμό υπολογιστικών συστημάτων.",
+      "Το μάθημα διδάσκει την γλώσσα προγραμματισμού C σε επίπεδο κατάλληλο ώστε ο/η φοιτητής/φοιτήτρια να μπορεί να ανταποκριθεί στις ανάγκες των προγραμματιστικών μαθημάτων που ακολουθούν στο Πρόγραμμα Σπουδών του Τμήματος.",
+      "Ολοκληρώνοντας το μάθημα, ο/η φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Χρησιμοποιεί τη βασική ορολογία του προγραμματισμού",
+        "Χειρίζεται βασικά προγραμματιστικά εργαλεία",
+        "Περιγράφει τη λειτουργικότητα ενός προγράμματος",
+        "Σχεδιάζει έναν αλγόριθμο επίλυσης ενός υπολογιστικού προβλήματος",
+        "Υλοποιεί έναν αλγόριθμο χρησιμοποιώντας μια γλώσσα προγραμματισμού",
+        "Αποσφαλματώνει βασικά προγραμματιστικά προβλήματα σε υλοποιήσεις"
+      ]
+    ],
+    "skills": [
+      "Επίλυση προβλημάτων",
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Site του μαθήματος: https://progintro.github.io/",
+      "Καταγραφή διαλέξεων μέσω του: https://delos.uoa.gr",
+      "Επικοινωνία με τους φοιτητές μέσω email και της πλατφόρμας Piazza για ανακοινώσεις και συζητήσεις. Οργάνωση φοιτητών σε εργαστήρια μέσω e-class.",
+      "Ανάθεση και υποβολή εργασιών μέσω GitHub.",
+      "Χειρισμός ημερολογίου και ερωτηματολογίων μέσω Google Suite.",
+      "Χρήση Kahoot για ερωτήσεις κατανόησης σε εβδομαδιαία βάση.",
+      "Εργαστήρια εκπαίδευσης σε χώρο με λειτουργικά συστήματα Windows και Linux."
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος διδάσκεται με χρήση διαφανειών και διαδραστικής συζήτησης, ερωτήσεων και γραφής κώδικα με τους/τις φοιτητές/φοιτήτριες. Ώρες γραφείου προσφέρονται για ερωτήσεις που δεν καλύφθηκαν την ώρα της διάλεξης.",
+      "Το εργαστήριο πραγματοποιείται σε εργαστήρια Windows και Linux, όπου οι φοιτητές/φοιτήτριες καλούνται να λύσουν προγραμματιστικά προβλήματα ζωντανά σε εβδομαδιαία βάση με συνεχή ανατροφοδότηση από τους υπευθύνους του εργαστηρίου.",
+      "Οι φοιτητές/φοιτήτριες υποβάλλουν προγραμματιστικές εργασίες κατά την διάρκεια του εξαμήνου, όπου καλούνται να επιλύσουν προγραμματιστικά προβλήματα.",
+      "Το μάθημα εξετάζεται γραπτά στην τελική εξέταση και το εργαστήριο και προφορικά στις εργασίες (δες και την αξιολόγηση παρακάτω)."
+    ],
+    "assessment_notes": [
+      "Ο τελικός βαθμός προκύπτει από τα ακόλουθα:",
+      [
+        "Η γραπτή εξέταση περιλαμβάνει προβλήματα που εξετάζουν την δυνατότητα ανάγνωσης, γραφής και κατανόησης προγραμμάτων σε γλώσσα C.",
+        "Η βαθμολογία του εργαστηρίου προκύπτει από την ενεργή συμμετοχή, την επίλυση ασκήσεων σε εβδομαδιαία βάση και την επίδοση στην τελική εργαστηριακή εξέταση.",
+        "Η βαθμολογία των εργασιών προκύπτει από την εξέταση της λειτουργικότητας και αποδοτικότητας των προγραμμάτων που υπεβλήθησαν, σε συνδυασμό με την προφορική επίδοση κατά την εξέταση των εργασιών."
+      ],
+      "Η γλώσσα αξιολόγησης είναι τα Ελληνικά."
+    ],
+    "bibliography": [
+      "Π. Σταματόπουλος, «Σημειώσεις Εισαγωγής στον Προγραμματισμό».",
+      "B. W. Kernighan, D. M. Ritchie. «Η Γλώσσα Προγραμματισμού C».",
+      "Γ. Σ. Τσελίκης, Ν. Δ. Τσελίκας. «C: Από τη Θεωρία στην Εφαρμογή».",
+      "Ν. Μισυρλής. «Εισαγωγή στον Προγραμματισμό με την C».",
+      "Ν. Χατζηγιαννάκης. «Η Γλώσσα C σε Βάθος».",
+      "Δ. Καρολίδης. «Μαθαίνετε Εύκολα C».",
+      "Hanly Jeri R., Koffman Elliot B. «Αρχές και τεχνικές προγραμματισμού με τη γλώσσα C»."
+    ]
+  },
+  "en": {
+    "content": [
+      "Introduction and history of computers and programming. Computer organization and information representation. Programming languages and software. Procedural programming language principles. Compilation, linking and executing programs. The C programming language. Development environments for C. The compiler gcc. Small C program examples. Types, declarations, variables and constants. Statements, expressions, operators and the assignment. Control flow. The structure of a C program, functions and global variables. The lifetime of a variable, the scope of a declaration. Recursion. Memory addresses, pointers and arrays. Dynamic memory allocation. Strings. Arrays of pointers, pointers to pointers, multidimensional arrays. Pointers to functions. Command line parameters. Enumerations, structures, recursive structures (lists, binary trees), unions, bit fields, user-defined types. Input/Output. File input/output. The Preprocessor and macro definitions. Sorting and searching in arrays. Programming guidelines. Usual bugs when programming in C."
+    ],
+    "outcomes": [
+      "The course aims to familiarize the student with programming using C language and support her/him to obtain the knowledge background to cope with all the undergraduate programming courses of the curriculum of our Department.",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Design an algorithm to solve a specific problem",
+        "Explain the functionality of a specific algorithm",
+        "Program using the appropriate procedural programming concepts",
+        "Program in C using the appropriate language constructs",
+        "Explain the functionality of a functionality of a specific C program"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by web site page where all course material is uploaded as well as the course of the lectures",
+      "Μailing list, Announcements, Task assignments, Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Laboratory work"
+    ],
+    "teaching": [
+      "During the lectures, slides are used as well as program code which is explained and executed to illustrate the theory. For the lab classes, first year students are divided into eight groups. There is also an optional lab class for the rest of students. Any time during the semester, students can express any questions or views about the theory, the lab work or the assignments into the course’s discussion forum."
+    ],
+    "bibliography": [
+      "P. Stamatopoulos, “Introduction to Programming: Lecture Notes” + “Lab Notes”, 2017.",
+      "Brian W. Kernighan, Dennis M. Ritchie. \"The C Programming language\", Prentice-Hall (Greek Edition), 1988",
+      "Γ. Σ. Τσελίκης, Ν. Δ. Τσελίκας. \" C: Από τη Θεωρία στην Εφαρμογή\", 3η έκδοση, 2016.",
+      "Νικόλαος Μισυρλής. \"Εισαγωγή στον Προγραμματισμό με την C \", 3η έκδοση, 2007.",
+      "Νίκος Χατζηγιαννάκης. \"Η Γλώσσα C σε Βάθος\", 5η έκδοση, εκδόσεις Κλειδάριθμος, 2017.",
+      "Δημήτριος Καρολίδης. \"Μαθαίνετε Εύκολα C\", 2013."
+    ],
+    "assessment_notes": [
+      "The requirements of the course consist of a written exam plus a sequence of practical work assignments. For the first year students, performance in the labs is also take into account."
+    ],
+    "skills": [
+      "Problem solving",
+      "Search for, analysis and synthesis of data and information, using the necessary technologies",
+      "Adapting to new situations",
+      "Decision-making",
+      "Working independently",
+      "Teamwork",
+      "Promotion of free, creative and inductive thinking"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K04-%CE%95%CE%B9%CF%83%CE%B1%CE%B3%CF%89%CE%B3%CE%AE%20%CF%83%CF%84%CE%BF%CE%BD%20%CE%A0%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CF%8C.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K04-IntroductionToProgramming_0.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "assessment: shares differ between first-year and other students; for others the listed shares are 70% written and 30% assignments",
+    "outcomes: the English PDF repeats \"functionality of a functionality\""
+  ],
+  "differences": [
+    "bibliography: the Greek PDF lists a seventh book (Hanly and Koffman) that the English PDF does not",
+    "technology: Greek names progintro.github.io, delos.uoa.gr, Piazza, GitHub, Google Suite and Kahoot; English mentions only a course web site and mailing list",
+    "course URL: https://progintro.github.io/ in Greek, https://eclass.uoa.gr/courses/D8/ in English"
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "code": "Κ11ε",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://www.di.uoa.gr/studies/undergraduate/courses/k11e",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 12
+    },
+    {
+      "activity": {
+        "el": "Δραστηριότητες εργαστηρίου",
+        "en": "Laboratory activities"
+      },
+      "hours": 14
+    },
+    {
+      "activity": {
+        "el": "Μελέτη εκπαιδευτικού υλικού για τα εργαστήρια",
+        "en": "Study of educational material for the laboratories"
+      },
+      "hours": 14
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για την τελική γραπτή εξέταση",
+        "en": "Preparation for the final written examination"
+      },
+      "hours": 10
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Εργαστήρια (έντυπα μετρήσεων)",
+        "en": "Laboratories (measurement forms)"
+      },
+      "count": 6,
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Τελική γραπτή εξέταση",
+        "en": "Final written examination"
+      },
+      "count": 1,
+      "percent": 50
+    }
+  ],
+  "el": {
+    "content": [
+      "Καλύπτεται η θεωρία κυκλωμάτων με έμφαση στην ανάλυση και την επίλυση ασκήσεων, τόσο για κυκλώματα συνεχούς διέγερσης (DC), όσο και εναλλασσόμενης (AC), για τις μόνιμες και μεταβατικές καταστάσεις τους. Επίσης, παρουσιάζεται το εργαστήριο Κυκλωμάτων και Συστημάτων, καθώς και τα όργανα, ο εξοπλισμός του και η μεθοδολογία μετρήσεων. Ιδιαίτερη έμφαση δίνεται στην πρακτική εξάσκηση στο εργαστήριο στην κατασκευή και ανάλυση πραγματικών κυκλωμάτων και στη λήψη ορθών μετρήσεων ηλεκτρικών μεγεθών.",
+      "Ειδικότερα, περιέχονται τα εξής θέματα:",
+      [
+        "Βασικά στοιχεία των κυκλωμάτων: ενεργά (πηγές) και παθητικά (αντίσταση, πυκνωτής, πηνίο) στοιχεία, συμβάσεις πολικότητας, γειώσεις.",
+        "Νόμος του Ohm, χαρακτηριστικές ρεύματος-τάσης, σήματα (DC, AC, ισχύς, ενεργές τιμές μεγεθών, αναλογικά, ψηφιακά).",
+        "Γραμμικά δικτυώματα: βασικοί νόμοι και κανόνες ανάλυσης κυκλωμάτων (κόμβοι, κλάδοι, βρόγχοι, στοιχεία συνδεδεμένα σε σειρά και παράλληλα, κανόνες Kirchhoff, διαιρέτες τάσης και ρεύματος, αρχή επαλληλίας, θεωρήματα Thevenin και Norton, δυαδικότητα, πραγματικές πηγές τάσης και ρεύματος, θεώρημα μέγιστης μεταφοράς ισχύος).",
+        "Μεθοδολογία επιλογής ηλεκτρικών στοιχείων και συνδεσμολογίας κυκλωμάτων: πραγματικά παθητικά και ενεργά στοιχεία, γεννήτριες σημάτων, breadboards, καλωδίωση, γειώσεις.",
+        "Κυκλώματα με στοιχεία αποθήκευσης ενέργειας: RC – RL (μεταβατική απόκριση, απόκριση κατά συχνότητα, σύνθετη αντίσταση, φίλτρα διέλευσης χαμηλών ή υψηλών συχνοτήτων, συντονιζόμενα κυκλώματα).",
+        "Μεθοδολογία μετρήσεων: εργαστηριακά όργανα και αρχές λειτουργίας τους (πολύμετρα, παλμογράφοι), μετρήσεις τάσεων, ρευμάτων, αντιστάσεων, διαφοράς φάσης, απεικόνιση χρονικά μεταβαλλόμενων σημάτων, γραφικές παραστάσεις μετρούμενων μεγεθών, βαθμονόμηση."
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή παρακολούθηση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "ανακαλεί και εφαρμόζει τους θεμελιώδεις νόμους των ηλεκτρικών κυκλωμάτων, όπως τον νόμο του Ohm και τους κανόνες του Kirchhoff",
+        "αναγνωρίζει και περιγράφει τα χαρακτηριστικά των βασικών στοιχείων κυκλωμάτων, όπως αντιστάσεις, πυκνωτές και πηνία",
+        "ερμηνεύει τη λειτουργία κυκλωμάτων συνεχούς και εναλλασσόμενου ρεύματος μέσα από τις βασικές αρχές λειτουργίας τους",
+        "χρησιμοποιεί εργαστηριακά όργανα, όπως τροφοδοτικά, πολύμετρα, γεννήτριες σημάτων και παλμογράφους, για τη μέτρηση και καταγραφή δεδομένων από κυκλώματα",
+        "σχεδιάζει και συναρμολογεί απλά κυκλώματα με την κατάλληλη επιλογή και σύνδεση στοιχείων και εξαρτημάτων",
+        "αναλύει την απόδοση κυκλωμάτων και εντοπίζουν προβλήματα χρησιμοποιώντας μεθόδους ανάλυσης κυκλωμάτων",
+        "συνεργάζεται σε ομάδες για τον σχεδιασμό και την υλοποίηση πειραματικών έργων, αναπτύσσοντας δεξιότητες ομαδικής εργασίας",
+        "τεκμηριώνει και παρουσιάζει τα αποτελέσματα των πειραμάτων και των μετρήσεών του/της με σαφήνεια και ακρίβεια, χρησιμοποιώντας την κατάλληλη τεχνική ορολογία"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Ομαδική εργασία",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο (στην τάξη και στο εργαστήριο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας open e-class για: περιγραφή μαθήματος, περίγραμμα μαθήματος, διανομή εκπαιδευτικού υλικού, ανακοινώσεις, μηνύματα, ημερολόγιο διαλέξεων και εργαστηρίων, αξιολόγηση, συζητήσεις, ομάδες εργαστηρίων, επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Στις διαλέξεις αξιοποιούνται εποπτικά μέσα (διαφάνειες PowerPoint, βίντεο) καθώς η αίθουσα διαλέξεων είναι εξοπλισμένη με προβολέα και μεγάλη οθόνη. Οι διαλέξεις μεταδίδονται ζωντανά και καταγράφονται για ασύγχρονη παρακολούθηση στο σύστημα OpenDelos.",
+      "Στα εργαστήρια οι φοιτητές ενθαρρύνονται να έχουν μαζί τις προσωπικές τους συσκευές (έξυπνα τηλέφωνα, ταμπλέτες, φορητούς υπολογιστές) ώστε να έχουν online πρόσβαση στο εκπαιδευτικό υλικό και σε οτιδήποτε σχετικό με το εργαστήριο χρειαστούν να ψάξουν στο Διαδίκτυο. Η αίθουσα του εργαστηρίου είναι εξοπλισμένο με ιδρυματικό σημείο ασύρματης πρόσβασης."
+    ],
+    "teaching": [
+      "Οι διαλέξεις του μαθήματος πραγματοποιούνται σε αίθουσα διδασκαλίας αξιοποιώντας εποπτικά μέσα και διδακτικές τεχνικές για ενεργοποίηση των φοιτητών και ανάδειξη των εμπειριών τους όπως ερωτήσεις/αποκρίσεις και συζήτηση. Οι διαφάνειες, αλλά και πληρέστερες σημειώσεις των διαλέξεων διαμοιράζονται στους φοιτητές σε ψηφιακή μορφή.",
+      "Οι εργαστηριακές δραστηριότητες λαμβάνουν χώρα στο εργαστήριο Κυκλωμάτων και Συστημάτων, όπου οι φοιτητές υλοποιούν εργαστηριακές ασκήσεις, εξοικειώνονται με τον εξοπλισμό, μαθαίνουν να τον ρυθμίζουν, κατασκευάζουν νέα κυκλώματα σε breadboards, δοκιμάζουν τις συνδεσμολογίες τους και λαμβάνουν μετρήσεις μέσω των οργάνων μέτρησης. Για κάθε εργαστηριακή άσκηση τους δίδονται ειδικά έντυπα, τα οποία περιλαμβάνουν τις εκφωνήσεις των ασκήσεων που εκπονούν, ενώ στα ίδια έντυπα συμπληρώνουν τις μετρήσεις τους, απαντούν σε ερωτήσεις, εκτελούν υπολογισμούς, σχεδιάζουν τις γραφικές παραστάσεις των μετρήσεών τους, καταγράφουν τους υπολογισμούς τους και τα παραδίδουν κάθε φορά στο τέλος του εργαστηρίου στον διδάσκοντα.",
+      "Οι φοιτητές στα εργαστήρια είναι χωρισμένοι σε ομάδες των τριών και ενθαρρύνεται η συνεργασία μεταξύ των μελών της κάθε ομάδας για να φέρουν εις πέρας τις δραστηριότητες. Το εργαστήριο έχει πολλαπλούς (9) πάγκους εργασίας ομάδων, οπότε εξασκούνται ταυτόχρονα 27 φοιτητές υπό τη στενή επίβλεψη του διδάσκοντα ΕΔΙΠ και με τη βοήθεια των βοηθών εργαστηρίου ΕΤΕΠ και μεταπτυχιακών φοιτητών που προσφέρουν έργο. Σε κάθε ημέρα εργαστηρίου γίνεται αρχικά ενημέρωση για τους κανόνες ασφαλείας, χειρισμού και συνδεσμολογίας για την αποφυγή ζημιών στον εργαστηριακό εξοπλισμό (τα ηλεκτρικά χαρακτηριστικά του εξοπλισμού και η ηλεκτρολογική εγκατάσταση εμποδίζουν σωματικές βλάβες από ηλεκτροπληξία). Κατά τη διάρκεια της εκπόνησης των εργαστηριακών ασκήσεων παρακολουθείται συνεχώς η πρόοδος και η ορθότητα της συνδεσμολογίας και οι πηγές τάσης/ρεύματος ενεργοποιούνται, κάθε φορά, μόνο μετά από ενδελεχή έλεγχο του κάθε κυκλώματος από το προσωπικό του εργαστηρίου. Όταν χρειάζεται, γίνονται επί τόπου οι απαραίτητες διορθώσεις και αλλαγές συνδεσμολογίας και εξηγούνται στους φοιτητές.",
+      "Πριν από κάθε εργαστηριακή άσκηση, οι φοιτητές καλούνται να μελετήσουν τη θεωρία, τις διαφάνειες, τις σημειώσεις, τις εκφωνήσεις των εργαστηριακών ασκήσεων και τα εγχειρίδια του εξοπλισμού του εργαστηρίου, ώστε να έλθουν προετοιμασμένοι στο κάθε εργαστήριο.",
+      "Στο τέλος του εξαμήνου διενεργούνται οι τελικές γραπτές εξετάσεις."
+    ],
+    "assessment_notes": [
+      "Στο μάθημα ακολουθείται διαμορφωτική αξιολόγηση στις δραστηριότητες του εργαστηρίου σε συνδυασμό με τελικές γραπτές εξετάσεις.",
+      "Κατά τη διάρκεια των εργαστηριακών δραστηριοτήτων επιτρέπονται οι ανοιχτές σημειώσεις. Τα έντυπα των εργαστηριακών δραστηριοτήτων κατατίθενται σε φυσική μορφή από τους φοιτητές στο τέλος κάθε άσκησης. Αυτά τα εργαστηριακά έντυπα, συμπληρωμένα με τις μετρήσεις, τους υπολογισμούς, τις απαντήσεις σε ερωτήσεις και τις γραφικές παραστάσεις των μετρήσεων είναι ατομικά και βαθμολογούνται ως τεχνικές αναφορές εργαστηριακών ασκήσεων. Η βαθμολογία αυτή ανατροφοδοτείται στους φοιτητές μέσω του e-class. Ο μέσος όρος των βαθμών των εργαστηριακών εντύπων, συνεισφέρει κατά 50% στον τελικό βαθμό. Τα κριτήρια βαθμολόγησης των εργαστηριακών εντύπων μετρήσεων αναφέρονται ρητά στους φοιτητές κατά τη διάρκεια της πρώτης διάλεξης και του πρώτου εργαστηρίου και περιγράφονται και στο e-class στην ενότητα αξιολόγησης του περιγράμματος του μαθήματος στην αρχική σελίδα του μαθήματος. Ακολουθεί η σχετική περιγραφή:",
+      "Τα εργαστηριακά έντυπα μετρήσεων βαθμολογούνται με βάση τα ακόλουθα κριτήρια:",
+      [
+        "Ορθότητα, ακρίβεια και σαφήνεια των μετρήσεων (25%)",
+        "Ορθότητα, ακρίβεια και σαφήνεια των απαντήσεων ελεύθερου κειμένου (25%)",
+        "Ορθότητα βαθμονόμησης και αποτελεσματική εκμετάλλευση του σχεδιαστικού χώρου για τις γραφικές παραστάσεις (25%)",
+        "Εικόνα του γραπτού (καθαρότητα, χωρίς μουντζούρες, ευκρίνεια των γραφομένων, αναγνωσιμότητα, τήρηση των χώρων συμπλήρωσης για τις απαντήσεις) (25%)"
+      ],
+      "Επιπροσθέτως, το μάθημα περιλαμβάνει και τελική γραπτή εξέταση χωρίς ανοιχτά βιβλία και σημειώσεις στο τέλος του εξαμήνου κατά την εξεταστική περίοδο. Η εξέταση περιλαμβάνει ερωτήσεις πολλαπλής επιλογής με μοναδική σωστή απάντηση, με πολλαπλές σωστές απαντήσεις, ερωτήσεις Σωστό/Λάθος, ερωτήσεις συμπλήρωσης κενού και ερωτήσεις αντιστοίχισης. Τα αποτελέσματα της εξέτασης ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα να δουν τα λάθη στο γραπτό τους και να ζητήσουν αναβαθμολόγηση. Ο βαθμός των τελικών γραπτών εξετάσεων συνεισφέρει κατά 50% στον τελικό βαθμό. Τα κριτήρια αξιολόγησης της τελικής γραπτής εξέτασης αναφέρονται ρητά τόσο στην περιγραφή της διαδικασίας αξιολόγησης στο περίγραμμα του μαθήματος στο e-class, όσο και στο ίδιο το εξεταστικό δοκίμιο της τελικής γραπτής εξέτασης που μοιράζεται κατά την έναρξη της εξέτασης. Ακολουθεί τυπικό παράδειγμα οδηγιών και ενημέρωσης για τον τρόπο βαθμολόγησης της τελικής γραπτής εξέτασης:",
+      [
+        "Στις ερωτήσεις πολλαπλής επιλογής κυκλώστε το γράμμα της ορθής απάντησης.",
+        "Στις ερωτήσεις πολλαπλής επιλογής με πολλαπλές απαντήσεις κυκλώστε τα γράμματα των ορθών απαντήσεων. ΠΡΟΣΟΧΗ: Σε αυτές με πολλαπλές απαντήσεις τα σωστά είναι σίγουρα πάνω από ένα (ίσως και όλα).",
+        "Στις ερωτήσεις Σωστό/Λάθος κυκλώστε τη λέξη της ορθής απάντησης, δηλαδή τη λέξη «Σωστό» ή τη λέξη «Λάθος».",
+        "Στις ερωτήσεις συμπλήρωσης κενού, γράψτε στο κενό [_______] τη λέξη που λείπει (μπορεί να είναι πάνω από μία λέξεις ή/και αριθμοί). Είναι δεκτές τόσο Ελληνικές, όσο και Αγγλικές λέξεις.",
+        "Στις ερωτήσεις αντιστοίχισης ταιριάξτε γράμματα στις επιλογές γράφοντας το κατάλληλο γράμμα σε κάθε τετραγωνάκι.",
+        "Κρατήστε το κυρίως γραπτό καθαρό, υπάρχει χώρος για πρόχειρο στις τελευταίες σελίδες (το πρόχειρο ΔΕΝ θα βαθμολογηθεί)."
+      ],
+      "Οι σωστές επιλογές είναι συνολικά 50 και είναι ισοδύναμες. Αν δεν γνωρίζετε μια απάντηση ΜΗΝ την συμπληρώσετε στην τύχη, αλλά αφήστε την κενή. Οι σωστές επιλογές θα βαθμολογηθούν ΘΕΤΙΚΑ (+0,1), ενώ οι λάθος θα βαθμολογηθούν ΑΡΝΗΤΙΚΑ (-0,1) και οι κενές ΟΥΔΕΤΕΡΑ (0). Το άριστα στην γραπτή εξέταση είναι το 5 και για τις υπόλοιπες 5 μονάδες της τελικής βαθμολογίας συνεισφέρουν οι βαθμοί των εργαστηριακών φυλλαδίων μετρήσεων που παραδώσατε κατά τη διάρκεια του εξαμήνου."
+    ],
+    "bibliography": [
+      "Βόλος, Χ. & Νισταζάκης, Έ.Ε. (2022). Ηλεκτρικά Κυκλώματα (1η έκδοση). Κάλλιπος Ανοικτές Ακαδημαϊκές Εκδόσεις. ISBN 9786185667733, κωδικός ΕΥΔΟΞΟΥ 113928317. Ηλεκτρονικό βιβλίο http://hdl.handle.net/11419/8601.",
+      "Rizzoni, G., Kearns, J. & Χρηστίδης, Χ.Β. (2018). Θεωρία Κυκλωμάτων και Βασικά Ηλεκτρονικά (1η έκδοση). Εκδόσεις Παπαζήση. ISBN 9789600234053, κωδικός ΕΥΔΟΞΟΥ 77112871. Βιβλίο σε φυσική μορφή.",
+      "Alexander C. & Sadiku M., Νικόλαος Κούσουρας (επιμέλεια) (2020). Ηλεκτρικά Κυκλώματα (6η έκδοση). Εκδόσεις Τζιόλα, ISBN 9789604188161, κωδικός ΕΥΔΟΞΟΥ 59420642. Βιβλίο σε φυσική μορφή."
+    ],
+    "journals": [
+      "Nature Electronics (Springer Nature)",
+      "IEEE Transactions on Circuits and Systems I: Regular Papers (IEEE)",
+      "IEEE Transactions on Circuits and Systems II: Express Briefs (IEEE)",
+      "International Journal of Circuit Theory and Applications (Wiley Online Library)",
+      "Circuits, Systems, and Signal Processing (Springer Nature)",
+      "Analog Integrated Circuits and Signal Processing (Springer Nature)",
+      "Journal of Circuits, Systems and Computers (World Scientific)"
+    ]
+  },
+  "en": {
+    "content": [
+      "Circuit theory is covered with an emphasis on the analysis and the solving of exercises for both DC and AC for their permanent and transient states. The Circuit and Systems Laboratory is also presented, as well as its instruments, equipment and measurement methodology. Emphasis is given to the practical training in the construction and analysis of actual circuits and to obtaining correct measurements of electrical quantities.",
+      "In particular, the following topics are included:",
+      [
+        "Basic circuits elements: active and passive elements (resistance, capacitor, inductor, operational amplifier, polarity conventions, earthing), current-voltage plots (Ohm's law), signals (DC, AC, power, rms values analog, digital).",
+        "Linear Networks: basic laws and rules for circuit analysis (nodes, branches, loops, elements connected in series and parallel, Kirchhoff rules, voltage and current dividers, superposition principle, Thevenin and Norton theorems, duality, real voltage and current sources. maximum power transfer).",
+        "Circuits with energy storage elements: RC-RL (transient response, frequency response, impedance, low or high frequency pass filters, resonant circuits).",
+        "Operational Amplifiers (OpAmp): internal circuits and applications of OpAmps, ideal and real OpAmps (Texas Instruments LM741), basic OpAmp circuits (inverted amplifier, non-inverted amplifier, voltage follower, adder, differential amplifier, integrator, differentiator).",
+        "Methodology for selecting electrical elements and circuit connections: real passive and active elements, signal generators, breadboards, wiring, earthing.",
+        "Measurement methodology: laboratory instruments and principles of operation (multimeters, oscilloscopes), voltage, current, resistance, phase difference measurements, display of time-varying signals, graphs of measured quantities, calibration."
+      ]
+    ],
+    "outcomes": [
+      "The objective of the course is to familiarize students with the Circuits and Systems Laboratory and especially its scientific instruments and basic circuit components: passive circuit components (resistors, inductors, capacitors), active components (OpAmps), breadboards, cables, earthing, multimeters, oscilloscopes, sources. Understanding the behavior of these basic electronic components leads to the prototyping, analysis, understanding and maintenance of electronic systems.",
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "Define electrical current, current density, voltage and basic SI units.",
+        "Identify the basic circuit components (conductor, resistor, capacitor, inductor, OpAmp, source, variable resistor), detect their electrical quantities, construct their i-v plots, identify their physical shapes and their physical limits.",
+        "Locate the basic elements of linear circuits (node, branch, loop, short circuit, open circuit).",
+        "Redesign resistor networks to facilitate the calculation of equivalent resistance between two nodes and apply Ohm's law, voltage and current divider rules, sign and Kirchhoff rules, to simple electrical circuits for their analysis.",
+        "Apply the superposition principle, the Thevenin and Norton equivalents, and the maximum power transfer theorem for calculating the electrical quantities of each circuit component (load, current, voltage, magnetic flux, power, stored energy) for DC circuits.",
+        "Construct differential equations for circuits comprising inductors and capacitors.",
+        "Calculate the instantaneous, mean and rms values of any periodic waveform and explain the physical significance of these values for power.",
+        "Convert sinusoidal voltages and currents to phasors and vice versa, and design equivalent AC circuit representations and apply DC circuit analysis methods to AC circuits using phasors.",
+        "Explain the fundamental properties of transient responses, and determine the DC steady state and the complete solution of first order circuits containing inductors and capacitors.",
+        "Explain the physical importance of the analysis in the frequency domain and calculate the frequency and phase response for periodic signals,",
+        "Recognize and assemble simple first-order passive electrical filters and explain their responses and properties.",
+        "Explain the properties of OpAmps and the concepts of gain and input and output impedance, and detect the differences between open loop and closed loop circuits.",
+        "Recognize the circuit diagram and calculate the gain of the simple inverting and non-inverting amplifier, adder and differential amplifier.",
+        "Design circuits on paper, construct the corresponding actual circuits in the laboratory, test them and convert them in both forms (diagram and real circuit).",
+        "Explain the effect of internal resistance on real voltage and current sources and on voltage and current measuring devices.",
+        "Handle and adjust the Circuits and Systems Laboratory equipment and instruments and their external connections (cables, educational boards, breadboards, multimeters, oscilloscopes, signal generators).",
+        "Correctly measure actual circuits’ electrical quantities with the actual measuring instruments of the",
+        "Record, plot and compare measurement results, and calibrate plots of measurements in linear and semi-logarithmic axes."
+      ]
+    ],
+    "delivery": "In Class and in Laboratory (Face to Face)",
+    "technology": [
+      "Support for the learning process through the eClass platform and in particular the modules: course description, distribution of educational material, announcements, messages, lecture and lab calendar, evaluation feedback, comments, user groups.",
+      "E-mail communication.",
+      "Circuit and System Laboratory is equipped with wiring harnesses, circuit boards, breadboards, complete collections of passive elements of various sizes and types (resistors, capacitors, coils), active element collections (OpAmps), DC and AC generators, digital multimeters, oscilloscopes."
+    ],
+    "teaching": [
+      "Class lectures take place in a classroom using slides and videos, and teaching techniques for activating students and highlighting their experiences such as questions / responses and discussion. Slides and more comprehensive lecture notes are distributed to students in electronic format (the notes booklet is also available to all and in printed form).",
+      "Laboratory activities take place at the Circuits and Systems Laboratory, where students practice through exercises, in order to familiarize with the equipment, regulate it, complete circuits using circuit boards, create new circuits in breadboards, test their connections and take measurements through the measuring instruments. For each laboratory exercise they are given special forms, which include the statements of their exercises, while on the same forms they complete their measurements, answer questions, perform calculations, draw the graphs of their measurements, record their calculations, and deliver them to the instructor, each time before leaving the lab room.",
+      "Students in the laboratory are divided into groups of three, and cooperation between the members of each group is allowed. The lab has multiple workstations (10), whereupon 30 students are trained under the close supervision of the teachers and with the help of laboratory assistants. At each lab day, information on safety, handling and wiring rules are first given orally, in order to avoid damage to laboratory equipment (the electrical features of the equipment and the electrical installation prevent personal injury from electric shock). During the laboratory exercises the progress and correctness of the wiring is continuously monitored and the voltage / current sources are activated, each time, only after thorough control of each circuit by the laboratory staff. When necessary, corrections and changes of connections are made on the spot and are explained to the student (s).",
+      "Finally, students are asked to study the corresponding slides, notes, laboratory exercise forms, and laboratory equipment manuals before each laboratory exercise."
+    ],
+    "bibliography": [
+      "Rizzoni, G., Kearns, J., and Christides, C. V. (2018). Circuit Theory and Basic Electronics (in Greek). Papazisis Publications, ISBN 9789600234053.",
+      "Loutrides, S. (2018). Electric Circuits – Analysis Applications with MATLAB and SPICE (in Greek). Tziola Publications, ISBN 9789604185856.",
+      "Tsivides, G. (2018). Introductory Laboratory of Circuits and Electronics (in Greek). Papasotiriou Publications, ISBN 9789604911219.",
+      "Arapogianni, A. (2014). Circuits and Systems Laboratory. NKUA, Department of Informatics and Telecommunications."
+    ],
+    "assessment_notes": [
+      "The course involves a formative assessment of the lab's activities combined with final written examinations.",
+      "During laboratory activities, open notes are allowed. Laboratory activities forms (separate for a total of 5 exercises) are submitted by the student (s) at the end of each exercise. These lab forms, supplemented by measurements, calculations, answers to short answer questions, and student graphs are individual and are rated as technical reports of laboratory exercises. This score is being fed back to the students through eClass during the semester. The average grade of the worksheets, on a scale of integers with a maximum of 10, contributes 50% to the final grade.",
+      "In addition, the course includes final written examinations with closed notes. Students are required to solve circuit analysis exercises (on paper, outside the lab) and are rated for problem solving (problem analysis, solution justification, presentation and result). The total grade of final written examinations, on a scale of integers with a maximum of 10, contributes 50% to the final grade."
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Adapting to new situations",
+      "Team work",
+      "Criticism and self-criticism",
+      "Promotion of free, creative and inductive thinking"
+    ],
+    "journals": [
+      "Nature Electronics (Springer Nature)",
+      "IEEE Transactions on Circuits and Systems I: Regular Papers (IEEE)",
+      "IEEE Transactions on Circuits and Systems II: Express Briefs (IEEE)",
+      "International Journal of Circuit Theory and Applications (Wiley Online Library)",
+      "Circuits, Systems, and Signal Processing (Springer Nature)",
+      "Analog Integrated Circuits and Signal Processing (Springer Nature)",
+      "Journal of Circuits, Systems and Computers (World Scientific)"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K11%CE%B5-%CE%95%CF%81%CE%B3%CE%B1%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BF%20%CE%9A%CF%85%CE%BA%CE%BB%CF%89%CE%BC%CE%AC%CF%84%CF%89%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CE%A3%CF%85%CF%83%CF%84%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K11%CE%B5-CircuitsAndSystemsLaboratory.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: journals translated",
+    "en: workload row names translated, as the English table has different rows",
+    "en.outcomes: one item is cut off in the PDF after \"with the actual measuring instruments of the\""
+  ],
+  "differences": [
+    "content: the English lists a sixth topic on operational amplifiers; the Greek does not",
+    "outcomes: the Greek has 8 outcomes; the English has a different set of 18 plus a course objective, including operational amplifiers",
+    "workload: lectures 12 / lab activities 14 / lab study 14 / exam preparation 10 in Greek; lectures 10 / laboratory 10 / literature study 10 / exam preparation 20 in English",
+    "assessment: 6 laboratory forms in Greek, 5 in English",
+    "assessment: the Greek final exam is multiple choice, true/false, gap-filling and matching with negative marking; the English says solving circuit analysis exercises",
+    "teaching: 9 benches and 27 students at a time in Greek, 10 workstations and 30 students in English",
+    "technology: the Greek says lectures are streamed live and recorded on OpenDelos; the English does not",
+    "bibliography: the textbook lists differ (Volos and Alexander/Sadiku only in Greek; Loutrides, Tsivides and Arapogianni only in English)"
+  ]
+}

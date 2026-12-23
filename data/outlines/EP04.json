@@ -1,0 +1,151 @@
+{
+  "code": "ΕΠ04",
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/EΠ04/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures (attendance)"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (φυσική παρουσία)",
+        "en": "Tutorial (attendance)"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ατομική Εργασία",
+        "en": "Independent Study of exercises"
+      },
+      "hours": 48
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη θεωρίας",
+        "en": "Independent Study of theory"
+      },
+      "hours": 50
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Ατομική Εργασία",
+        "en": "Individual assignment"
+      },
+      "count": 1,
+      "percent": 30
+    }
+  ],
+  "el": {
+    "content": [
+      [
+        "Βασικές αρχές συστημάτων ψηφιακών επικοινωνιών",
+        "Ορθογώνια αναπαράσταση σημάτων, διαδικασία Gram-Schmidt κι αστερισμοί",
+        "Διαμορφώσεις και μετάδοση μέσω καναλιού προσθετικού θορύβου (PAM,QAM,DPSK,FSK)",
+        "Μετάδοση μέσω καναλιού περιορισμένου εύρους ζώνης (Σχεδιασμός με βάση το ISI, σχεδιασμός με παρουσία παραμόρφωσης καναλιού, OFDM)",
+        "Θέματα συγχρονισμού (Frequency offset, Phase offset, PLL, Costas loop, pilot based sychronization)",
+        "Χωρητικότητα καναλιού",
+        "Κωδικοποίηση (Γραμμικοί κώδικες, κυκλικοί Κώδικές, Συνελικτικοί Κώδικές, Κώδικες τύπου Turbo, LDPC)",
+        "Ασύρματα συστήματα επικοινωνιών (Μετάδοση σε ασύρματα κανάλια, σχεδιασμός για συστήματα πολλαπλών κεραιών, διαμόρφωση συνεχούς φάσης φέροντος, συστήματα επικοινωνίας διάχυτου φάσματος)"
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "περιγράψει τη βασική δομή ενός ψηφιακού τηλεπικοινωνιακού συστήματος και των βασικών υποσυστημάτων του",
+        "κατανοεί τις βασικές μεθόδους ψηφιακής διαμόρφωσης και τα χαρακτηριστικά αυτών ώστε να επιλέγει την καταλληλότερη για την εκάστοτε εφαρμογή",
+        "σχεδιάζει ένα τηλεπικοινωνιακό σύστημα που προορίζεται για μετάδοση σε κανάλι προσθετικού θορύβου και να αποτιμά την επίδοσή του",
+        "σχεδιάζει ένα τηλεπικοινωνιακό σύστημα που προορίζεται για μετάδοση σε κανάλι περιορισμένου εύρους ζώνης, κατανοεί τις διαφορετικές προσεγγίσεις και να αποτιμά την επίδοση αυτών",
+        "κατανοεί τις βασικές τεχνικές συγχρονισμού",
+        "κατανοεί τις βασικές έννοιες της θεωρίας πληροφορίας",
+        "κατανοεί τις διαφορετικές τεχνικές κωδικοποίησης καναλιού",
+        "κατανοεί τα βασικά χαρακτηριστικά και τις ιδιαιτερότητες ενός συστήματος ασύρματων επικοινωνιών."
+      ]
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Παροχή εκπαιδευτικού υλικού, Συζητήσεις, Ανακοινώσεις)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και υποχρεωτική ατομική εργασία. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ εργασία βασίζεται στον προγραμματισμό εφαρμογών κατανόησης της θεωρίας. Τα αποτελέσματα της εξέτασης ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα να δουν τα λάθη στο γραπτό τους και να ζητήσουν αναβαθμολόγηση."
+    ],
+    "bibliography": [
+      "J. Proakis, M. Salehi, Συστήματα Τηλεπικοινωνιών, 2η Έκδοση, ΕΚΔΟΣΕΙΣ ΦΟΥΝΤΑΣ, 2015.",
+      "B. Sklar και F. Harris, Ψηφιακές Επικοινωνίες, 3η Έκδοση, ΕΚΔΟΣΕΙΣ ΠΑΠΑΣΩΤΗΡΙΟΥ, 2021.",
+      "M. Rice, Ψηφιακές Επικοινωνίες, Μια Προσέγγιση Διακριτού Χρόνου, 1η ΕΚΔΟΣΗ, ΕΚΔΟΣΕΙΣ ΤΖΙΟΛΑ, 2009.",
+      "Γ. Καραγιαννίδης και Κ. Παππή, Τηλεπικοινωνιακά Συστήματα, 4η Έκδοση, ΕΚΔΟΣΕΙΣ ΤΖΙΟΛΑ, 2017.",
+      "S. Haykin, M. Moher, Digital Communications, 5η Έκδοση, ΕΚΔΟΣΕΙΣ McGraw-Hill, 2009."
+    ],
+    "teaching": [
+      "Η Θεωρία παρουσιάζεται με προβολή διαφανειών. Στο φροντιστήριο επιλύονται ασκήσεις στις οποίες εφαρμόζονται όσα έχουν διδαχθεί στην θεωρία."
+    ]
+  },
+  "en": {
+    "content": [
+      "Digital Modulation, Digital Modulation for Signals with High Efficiency, Digital Communication over Inter-Symbol-Interference Channels, Synchronization"
+    ],
+    "outcomes": [
+      "Course objectives:",
+      [
+        "to provide a detailed analysis of the various digital modulation and demodulation techniques",
+        "to provide an overview of the digital modulation methods for high spectral efficient signals",
+        "to introduce the principles of inter-symbol-interference (ISI) channels and to evaluate the performance of digital communication systems operating over such channels",
+        "to present the basic principles of the synchronization techniques (carrier and symbol timing recovery)"
+      ],
+      "After the successful completion of the course the student could:",
+      [
+        "Describe the operation of spectrally efficient digital communication systems",
+        "Explain the principles of ISI channels and how to design digital communication systems for such channels",
+        "Illustrate the basic concepts of synchronization for the proper operation of digital communication systems"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Provision of educational content, Announcements, Discussions)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "teaching": [
+      "The theory is presented with power-point slides that are available in the e-class. More solution of more than 50 exercises are explained during the tutorials."
+    ],
+    "bibliography": [
+      "G. Karagiannidis and K. Pappi “Communicational Systems”, A. Tziolas, 4th edition 2017 (in Greek)",
+      "B. Sklar και Ν. Μήτρου, Ψηφιακές Επικοινωνίες και CD, 2η Έκδοση 2011 Α. ΠΑΠΑΣΩΤΗΡΙΟΥ & ΣΙΑ Α.Ε"
+    ],
+    "assessment_notes": [
+      "The evaluation method is based on a written examination with exercises of variable difficulty. After the marks have been announced, all students can review the marking on their written examinations and ask for a re-evaluation of their exam."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A004-%CE%A8%CE%B7%CF%86%CE%B9%CE%B1%CE%BA%CE%AD%CF%82%20%CE%95%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AF%CE%B5%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A004-DigitalCommunications.pdf"
+  },
+  "notes": [
+    "content: the English PDF has a much shorter content list and different learning outcomes than the Greek one",
+    "bibliography: the English PDF lists different books from the Greek one"
+  ],
+  "differences": [
+    "assessment: written exam 70% / individual assignment 30% in Greek, written examination 100% in English"
+  ]
+}

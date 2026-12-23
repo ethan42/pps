@@ -1,0 +1,171 @@
+{
+  "code": "ΘΠ02",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D35/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Συστηματική Μελέτη Θεωρίας",
+        "en": "Regular Self-Study for theory part"
+      },
+      "hours": 31
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο OpenGL (φυσική παρουσία)",
+        "en": "OpenGL Laboratory Sessions (physical presence)"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Μελέτη Εργαστηρίου OpenGL",
+        "en": "OpenGL Self-Study"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία OpenGL (1-2 άτομα)",
+        "en": "OpenGL Exercise (groups of 1-2)"
+      },
+      "hours": 30
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Self-Study for Final exam"
+      },
+      "hours": 20
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 66.66
+    },
+    {
+      "method": {
+        "el": "Εργασία",
+        "en": "Final exercise"
+      },
+      "count": 1,
+      "percent": 33.33
+    }
+  ],
+  "el": {
+    "content": [
+      "Εισαγωγή: ιστορία, τεχνολογία, εφαρμογές Γραφικών. Μαθηματικές καμπύλες και πεπερασμένες διαφορές, αλγόριθμοι σχεδίασης ευθυγράμμων τμημάτων, γενικών πολυγώνων, τργώνων. Αντιταύτιση (antialiasing) με προ-φιλτράρισμα, μετα-φιλτράρισμα και μετα-επεξεργασία με μηχανική μάθηση. Συσχετισμένοι (affine) μετασχηματισμοί, μετασχηματισμοί δύο και τριών διαστάσεων, ομογενείς συντεταγμένες, σύνθεση μετασχηματισμών. Παραδείγματα μετασχηματισμών. Μετασχηματισμός παρατήρησης (viewing transformation). Γράφοι σκηνής (scene graphs). Αλγόριθμοι αποκοπής ευθυγράμμων τμημάτων και πολυγώνων σε δύο και τρεις διαστάσεις. Προβολές. Περικοπή πίσω όψεων. Περικοπή οπτικού πεδίου. Απόκρυψη και αλγόριθμος z-buffer. Βασικές αρχές και αλγόριθμοι φωτισμού. Μοντέλα παράστασης χρωμάτων. Εργαστήρια προγραμματισμού OpenGL. Επιλογές από τα παρακάτω θέματα: παραμετρικές καμπύλες και επιφάνειες, αρχές παράστασης υφής (texture mapping), αρχές συνθετικής κίνησης (animation), δημιουργία σκιών."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Αναφέρει τα βασικά στάδια της σωλήνωσης Γραφικών",
+        "Εξηγεί τη θεωρία και τους βασικούς αλγορίθμους των Γραφικών",
+        "Προγραμματίζει εφαρμογές Γραφικών με χρήση OpenGL"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία"
+    ],
+    "delivery": "Πρόσωπο-με-πρόσωπο.",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού (διαφάνειες, υλικό για μελέτη, εργαστήρια, φροντηστηριακές ασκήσεις, κλπ), Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργαστήρια και Εργασίες, Εξωτερικοί Σύνδεσμοι.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Καταγραφή διαλέξεων",
+      "Εργαστήρια Επίδειξης OpenGL"
+    ],
+    "teaching": [
+      "Η θεωρία παρουσιάζεται με προβολή διαφανειών, χρήση μαυροπίνακα για πολύπλοκες έννοιες και χρήση φροντιστηριακών ασκήσεων. Το προγραμματιστικό περιβάλλον OpenGL παρουσιάζεται σε μια σειρά 4-5 εργαστηρίων. Δίδεται Εργασία (ανάπτυξη εφαρμογής OpenGL) σε ομάδες 1-2 ατόμων. Υποστήριξη εργασίας και εργαστηρίων με συζητήσεις στο e-class."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και αξιολόγηση της εργασίας OpenGL. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης (διαλέξεις) και αποτελείται από ερωτήσεις σύντομης απάντησης, ερωτήσεις πολλαπλής επιλογής ή ανάπτυξης.",
+      "Η εργασία καλύπτει το προγραμματιστικό τμήμα της OpenGL και αξιολογείται με διαβαθμισμένα κριτήρια που ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Βασικό βιβλίο: Θεοχάρης Θ., Παπαιωάννου Γ., Πλατής Ν., Πατρικαλάκης Ν.Μ., «Γραφικά & Οπτικοποίηση: αρχές και αλγόριθμοι», Συμμετρία 2010. Ιστότοπος βιβλίου: http://graphics.cs.aueb.gr/cgvizbook/",
+      "pdf’s κεφαλαίων από την 2η έκδοση του βιβλίου (υπο προετοιμασία) που διατίθενται στους φοιτητές μέσω e-class."
+    ],
+    "journals": [
+      "Computers & Graphics (Elsevier)",
+      "Computer Graphics Forum (Eurographics)",
+      "ACM Transactions on Graphics (ACM)"
+    ]
+  },
+  "en": {
+    "content": [
+      "Introduction: history, technology, applications of Computer Graphics. Mathematical curves and finite differences, rasterization algorithms for line segments, general polygons and triangles. Antialiasing with pre-and post-filtering. Affine transformations, 2D and 3D transformations, homogeneous coordinates, composite transformations. Examples of transformations. Viewing transformation. Scene graphs. 2D and 3D line and polygon clipping algorithms. Projections. Back face culling. Hidden surface elimination and the z-buffer algorithm. Basic illumination principles and algorithms. Colour representation models. OpenGL programming laboratories. A selection from the following: parametric curves and surfaces, texture mapping principles, animation principles."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Explain the main stages of the Graphics pipeline",
+        "Mention and describe the main algorithms used in Computer Graphics",
+        "Program graphics applications using OpenGL"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform. Specifically: Course Description, Course Material Delivery (transparencies, OpenGL labs, in-class exercises etc), Announcements, Course Calendar, Exercise Announcement and Delivery, Discussion groups for labs and exercises, External Links.",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "OpenGL laboratory sessions"
+    ],
+    "teaching": [
+      "The theory part is presented using transparencies, the blackboard for involved issues and in-class exercises. The OpenGL programming platform is learned via a series of laboratory sessions. An OpenGL exercises is given to groups of 1 to 2 students. The exercise and labs are supported via eclass discussion groups."
+    ],
+    "bibliography": [
+      "Basic textbook: Theoharis T., Papaioannou G., Platis N. Patriakalakis N.M., “Graphics & Visualization: principles and algorithms”, English edition by CRC Press (2008). Greek edition by Symmetria (2010). Book website: http://graphics.cs.aueb.gr/cgvizbook/",
+      "Auxiliary textbook: Theoharis T., Boehm A., “Graphics: principles and algorithms”, (in Greek), Symmetria 1999.",
+      "Notes and transparencies for OpenGL are distributed via the eclass platform."
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Working independently",
+      "Team work"
+    ],
+    "journals": [
+      "Computers & Graphics (Elsevier)",
+      "Computer Graphics Forum (Eurographics)",
+      "ACM Transactions on Graphics (ACM)"
+    ],
+    "assessment_notes": [
+      "The students are assessed based on a written examination and the OpenGL exercise. The written examination covers the theory part while the exercise covers the programming part. The exercise is assessed based on a set of criteria that are announced at the outset. There exists a complaints and remarking process."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A002-%CE%93%CF%81%CE%B1%CF%86%CE%B9%CE%BA%CE%AC%20%CE%99.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A002-ComputerGraphicsI.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: journals translated",
+    "assessment: shares are given as 66.66% and 33.33%"
+  ],
+  "differences": [
+    "content: the Greek lists antialiasing post-processing with machine learning and shadow creation; the English has neither",
+    "teaching: the Greek says 4-5 laboratory sessions; the English says only a series of sessions",
+    "technology: the Greek lists lecture recording; the English lists live transmission and recorded lectures",
+    "bibliography: the Greek lists chapters of a 2nd edition on e-class; the English lists an auxiliary textbook and e-class notes and transparencies instead"
+  ]
+}

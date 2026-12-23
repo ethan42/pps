@@ -1,0 +1,137 @@
+{
+  "code": "Κ10",
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D14/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις+ Φροντιστήριο",
+        "en": "Lectures + Tutorials"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 20
+    },
+    {
+      "activity": {
+        "el": "Ασκήσεις/Εργασία/Μελέτη",
+        "en": "Assignments / Independent Study"
+      },
+      "hours": 128
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 70
+    },
+    {
+      "method": {
+        "el": "Ασκήσεις",
+        "en": "Exercises"
+      },
+      "count": 4,
+      "percent": 20
+    },
+    {
+      "method": {
+        "el": "Εργασία",
+        "en": "Project"
+      },
+      "count": 1,
+      "percent": 10
+    }
+  ],
+  "el": {
+    "content": [
+      "Γενικά για τον αντικειμενοστραφή προγραμματισμό και τις κλάσεις. Η γλώσσα προγραμματισμού C++. Βασικά στοιχεία, χώροι ονομάτων, υπερφόρτωση, κλάσεις, αντικείμενα, κληρονομικότητα, σύνθεση, πρότυπα, αφηρημένες κλάσεις, χειρισμός εξαιρέσεων, περιγραφή της καθιερωμένης βιβλιοθήκης, περιγραφή της STL. Σχεδιασμός και προγραμματισμός με τη C++. Γενική περιγραφή της γλώσσας Java. Άλλες γλώσσες αντικειμενοστραφούς προγραμματισμού. Θεωρητικά θέματα σχετικά με τα αντικείμενα."
+    ],
+    "outcomes": [
+      "Ο στόχος του μαθήματος είναι να διδάξει στο φοιτητή τις έννοιες του αντικειμενοστραφούς προγραμματισμού, να του σχολιάσει την αναγκαιότητα και την καταλληλότητα του αντικειμενοστραφούς προγραμματισμού, να τον εισαγάγει στη γλώσσα C++ και να γίνει η μετάβαση στη γλώσσα Java. Επίσης, γίνεται και μια εισαγωγή στον γενικευμένο προγραμματισμό. Τα παραπάνω επιτυγχάνονται μέσω απλούστερων ή συνθετότερων παραδειγμάτων, ασκήσεων και μιας τελικής εργασίας.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Προγραμματίζει χρησιμοποιώντας σωστά τις έννοιες του αντικειμενοστραφούς προγραμματισμού",
+        "Χρησιμοποιεί κατάλληληλα τις αντικειμενοστραφείς γλωσσικές δομές της γλώσσας C++",
+        "Χρησιμοποιεί κατάλληληλα τις αντικειμενοστραφείς γλωσσικές δομές της γλώσσας Java",
+        "Περιγράφει τη λειτουργικότητα ενός προγράμματος C++",
+        "Περιγράφει τη λειτουργικότητα ενός προγράμματος Java",
+        "Μεταβεί και να προγραμματίσει σε μια άλλη γλώσσα αντικειμενοστραφούς προγραμματισμού"
+      ]
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω διαδικτυακής σελίδας όπου περιέχεται όλο το υλικό του μαθήματος καθώς και σύνοψη της πορείας των διαλέξεων",
+      "Ανακοινώσεις, Ανάθεση εργασιών.",
+      "Συζητήσεις και διατύπωση αποριών επί του μαθήματος και των ασκήσεων μέσω του forum συζητήσεων του μαθήματος στο https://lists.di.uoa.gr/",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Εργαστήρια Επίδειξης"
+    ],
+    "bibliography": [
+      "Ι. Καράλη: «ΣΗΜΕΙΩΣΕΙΣ ΑΝΤΙΚΕΙΜΕΝΟΣΤΡΑΦΟΥΣ ΠΡΟΓΡΑΜΜΑΤΙΣΜΟΥ», 2010",
+      "Ι. Καράλη: «Σημειώσεις για τη Γλώσσα Προγραμματισμού Java», 2014",
+      "Bruce Eckel, «Τρόπος Σκέψης στη C++, Τόμος 1», εκδόσεις «Μ. Γκιούρδας», 2009",
+      "Bjarne Stroustrup, «Η Γλώσσα Προγραμματισμού C++» (Τέταρτη Αμερικάνικη Έκδοση), εκδόσεις «Κλειδάριθμος», 2014",
+      "Bjarne Stroustrup, «Προγραμματισμός με τη C++», εκδόσεις «Παπασωτηρίου», 2009"
+    ],
+    "teaching": [
+      "Οι διαλέξεις του μαθήματος γίνονται σε δύο τμήματα παρουσιάζοντας διαφάνειες και ταυτόχρονα μελετώντας και εκτελώντας παραδείγματα προγραμμάτων στις αντίστοιχες γλώσσες. Το εργαστήριο γίνεται σε 6 τμήματα και έχει σαν στόχο να κινητοποιήσει τους φοιτητές να συντάξουν οι ίδιοι προγράμματα προκειμένου να έχουν εξασκηθεί πριν προχωρήσουν στην εκπόνηση του αντίστοιχου πρακτικού μέρους. Τόσο το θεωρητικό μέρος όσο και το πρακτικό καθώς και τα εργαστήρια υποστηρίζονται από συμμετοχή στο ηλεκτρονικό forum του μαθήματος σε διαρκή βάση καθόλη τη διάρκεια του εξαμήνου."
+    ],
+    "assessment_notes": [
+      "Ο τελικός βαθμός του μαθήματος προκύπτει από την γραπτή εξέταση του μαθήματος και την διεκπεραίωση ενός πρακτικού μέρους το οποίο εξετάζεται και προφορικά. Το πρακτικό μέρος αποτελείται από μια σειρά ασκήσεων και μια εργασία. Οι ασκήσεις έχουν σαν στόχο να εξασκήσουν τους φοιτητές στις βασικές έννοιες και παραδίδονται κατά τη διάρκεια του εξαμήνου. Η εργασία διεξάγεται από ομάδες δύο φοιτητών και παραδίδεται στο τέλος του εξαμήνου."
+    ]
+  },
+  "en": {
+    "content": [
+      "Introduction to object oriented programming concepts. The C++ programming language: basic language constructs, namespaces, overloading, objects and classes, inheritance and composition, templates, abstract classes, exception handling, introduction to the standard library. Introduction to the STL and generic programming. Quick introduction to Java. Overview other object oriented programming languages."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Program correctly within the object oriented paradigm",
+        "Use correctly the object oriented C++ language constructs",
+        "Use correctly the object oriented Java language constructs",
+        "Explain the functionality of any C++ program",
+        "Explain the functionality of any Java program",
+        "Use any other object oriented programming language"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by web site page where all course material is uploaded as well as the course of the lectures",
+      "Discussion forum, Announcements, Task assignments",
+      "Email communication",
+      "Live transmission of lectures",
+      "Laboratory work"
+    ],
+    "teaching": [
+      "During the lectures, students are divided into two groups. Slides are used as well as program code which is explained and executed to illustrate the theory. For the lab classes, students are divided into six groups and are urged to write their own code as an initial stage to the development of the code for the assignments. Any time during the semester, students can express any questions or views about the theory, the lab work or the assignments into the course’s discussion forum."
+    ],
+    "bibliography": [
+      "I. Karali, “Object Oriented Programming: Lecture Notes”, 2010",
+      "I. Karali, “The Java Programming Language: Lecture Notes”, 2014",
+      "Bruce Eckel, “Thinking in C++ (Volume 1)”, 2nd Edition (Greek Edition, 2009)",
+      "Bjarne Stroustrup, “The C++ Programming Language”, 4th Edition (Greek Edition, 2014)",
+      "Bjarne Stroustrup, “Programming: Principles and Practice Using C++”, 2nd Edition (Greek Edition, 2009)"
+    ],
+    "assessment_notes": [
+      "The requirements of the course consist of a written exam plus a sequence of practical work assignments. These are exercises of C++ and Java programs and a final project in C++ and are also examined orally."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K10-%CE%91%CE%BD%CF%84%CE%B9%CE%BA%CE%B5%CE%B9%CE%BC%CE%B5%CE%BD%CE%BF%CF%83%CF%84%CF%81%CE%B1%CF%86%CE%AE%CF%82%20%20%CE%A0%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CF%8C%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K10-ObjectOrientedProgramming.pdf"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "code": "ΕΠ11",
+  "kind": [
+    "special",
+    "skills"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://www.di.uoa.gr/en/studies/undergraduate/303",
+  "workload": [
+    {
+      "activity": {
+        "el": "Θεωρία",
+        "en": "Theory"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Εργαστηριακές Ασκήσεις",
+        "en": "Laboratory Exercises"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργασία (project)",
+        "en": "Project"
+      },
+      "hours": 98
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Εργαστηριακές Ασκήσεις",
+        "en": "Laboratory exercises"
+      },
+      "count": 30,
+      "percent": 20
+    },
+    {
+      "method": {
+        "el": "Τελική εργασία (project)",
+        "en": "Final project"
+      },
+      "count": 1,
+      "percent": 80
+    }
+  ],
+  "el": {
+    "content": [
+      [
+        "Θεωρία και αρχιτεκτονική συστημάτων ψηφιακής επεξεργασίας σήματος",
+        "Σύνδεση υπολογιστή με τον αναλογικό κόσμο",
+        "Προεπεξεργασία σημάτων",
+        "Αισθητήρες και μετατροπείς",
+        "Μετατροπή από αναλογική σε ψηφιακή μορφή",
+        "Μετατροπή από ψηφιακή σε αναλογική μορφή.",
+        "Συστήματα συλλογής δεδομένων, λήψης σημάτων, συστήματα μετρήσεων, συστήματα ελέγχου",
+        "Εικονικά όργανα",
+        "Φίλτρα, συναρτήσεις παραθύρου, προσαρμογή δεδομένων",
+        "Οπτικοποίηση δεδομένων",
+        "Σχεδίαση και ανάπτυξη διεπαφής χρήστη",
+        "Τεχνικές προγραμματισμού και ανάπτυξης εφαρμογών στη γλώσσα G (περιβάλλον LabVIEW) για:",
+        "έλεγχο διαδικασιών",
+        "εφαρμογές μετρήσεων και δοκιμών",
+        "επιστημονικούς υπολογισμούς",
+        "λήψη σημάτων και συλλογή δεδομένων",
+        "ψηφιακή επεξεργασία σημάτων",
+        "δημιουργία ιδεατών οργάνων μετρήσεων και ελέγχου"
+      ]
+    ],
+    "outcomes": [
+      "Μετά την επιτυχή ολοκλήρωση του μαθήματος, ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      "(Γνώσεις)",
+      [
+        "Περιγράφει τις βασικές αρχές λειτουργίας και ρυθμίσεις των συστημάτων συλλογής και επεξεργασίας σημάτων, όπως τη δειγματοληψία, τον ρυθμό μετατροπής και την ανάλυση.",
+        "Αναγνωρίζει τα βασικά χαρακτηριστικά και τις δυνατότητες του λογισμικού LabVIEW στον σχεδιασμό και τη διαχείριση συστημάτων συλλογής δεδομένων.",
+        "Ανακαλεί τις αρχές λειτουργίας, διασύνδεσης και χρήσης διαφόρων αισθητήρων και μετατροπέων που ενσωματώνονται σε συστήματα συλλογής και επεξεργασίας σημάτων.",
+        "Εξηγεί τις θεμελιώδεις τεχνικές επεξεργασίας σημάτων, όπως το φιλτράρισμα, την εξομάλυνση και τον μετασχηματισμό Fourier, για την εξαγωγή κρίσιμων πληροφοριών."
+      ],
+      "(Δεξιότητες)",
+      [
+        "Εφαρμόζει το λογισμικό LabVIEW για τον σχεδιασμό και την ανάπτυξη εφαρμογών συλλογής δεδομένων, δημιουργώντας εικονικά όργανα με διασυνδέσεις με αισθητήρες και μετατροπείς.",
+        "Χειρίζεται λειτουργίες του LabVIEW για την λήψη, καταγραφή, αποθήκευση, οπτικοποίηση και ανάλυση σημάτων, εφαρμόζοντας τεχνικές επεξεργασίας δεδομένων και σημάτων.",
+        "Εκτελεί διαδικασίες φιλτραρίσματος και αποθορυβοποίησης σημάτων για τη βελτίωση της αξιοπιστίας των μετρήσεων."
+      ],
+      "(Ικανότητες)",
+      [
+        "Αξιολογεί την απόδοση συστημάτων συλλογής και επεξεργασίας σημάτων, προσδιορίζοντας τυχόν περιορισμούς και προτείνοντας λύσεις βελτίωσης.",
+        "Συνεργάζεται αποτελεσματικά σε ομάδες για την ολοκλήρωση έργων συλλογής και επεξεργασίας σημάτων και δεδομένων, αναπτύσσοντας ομαδικό πνεύμα και δεξιότητες συνεργασίας.",
+        "Παρουσιάζει τα αποτελέσματα των εργαστηριακών του/της εργασιών με σαφήνεια και επαγγελματισμό, αιτιολογώντας τις επιλογές του/της και τεκμηριώνοντας τα συμπεράσματά του/της με επιστημονική ακρίβεια."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο: Στην αίθουσα διδασκαλίας και στο εργαστήριο. Για την τελική εργασία, δίδεται η δυνατότητα υλοποίησης στο σπίτι.",
+    "technology": [
+      "Η παράδοση γίνεται με χρήση οπτικοακουστικών μέσων, προβολέα και διαφανειών.",
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e - class για παροχή βασικού και συμπληρωματικού εκπαιδευτικού υλικού, ανακοινώσεις, ανάθεση και κατάθεση ασκήσεων και εργασιών, πληροφορίες και περίγραμμα μαθήματος, ημερολόγιο, επικοινωνία μέσω συζητήσεων και μηνυμάτων ηλεκτρονικού ταχυδρομείου.",
+      "Χρήση ειδικών καρτών λήψης δεδομένων, εγκατεστημένων σε υπολογιστές του εργαστηρίου Επεξεργασίας Ψηφιακού Σήματος και εκπαιδευτικών φορητών καρτών λήψης δεδομένων, σε συνδυασμό με χρήση του εξειδικευμένου λογισμικού ανάπτυξης ΝΙ LabVIEW, εγκατεστημένου σε υπολογιστές του εργαστηρίου (Windows PCs).",
+      "Αξιοποίηση πρόσθετου εκπαιδευτικού περιβάλλοντος NI Online Training με δυνατότητα παρακολούθησης διαδραστικών καταγεγραμμένων διαλέξεων και παρουσιάσεων, video και εκπαιδευτικές δραστηριότητες αυτοαξιολόγησης, όπως κουίζ με ερωτήσεις πολλαπλής επιλογής.",
+      "Οι φοιτητικές άδειες χρήσης του λογισμικού και της πρόσθετης πλατφόρμας εκπαίδευσης καλύπτονται από το Τμήμα."
+    ],
+    "teaching": [
+      "Η οργάνωση του μαθήματος στηρίζεται στην πλατφόρμα e - class και απαιτείται εγγραφή. Το e -c lass περιλαμβάνει τις διαφάνειες των παραδόσεων, τις σημειώσεις, τις εκφωνήσεις των εργαστηριακών ασκήσεων, του τελικού project και τη διαδικασία υποβολής τους.",
+      "Η θεωρία παρουσιάζεται μέσω διαλέξεων και παρουσίασης διαφανειών στα πρώτα μαθήματα. Κατά τη διάρκεια των διαλέξεων ενθαρρύνεται η διατύπωση αποριών και η συζήτηση.",
+      "Ακολουθούν τα εργαστήρια στο προγραμματιστικό περιβάλλον LabVIEW. Οι φοιτητές έχουν πρόσβαση online σε εκπαιδευτικό υλικό σε μορφή βιβλίων, διαφανειών, εγχειριδίων, και εργαστηριακών ασκήσεων. Κατά τη διάρκεια των εργαστηρίων εξασκούνται σε ειδικά εξοπλισμένους ατομικούς σταθμούς εργασίας, υπό την επίβλεψη και τις οδηγίες του διδάσκοντα. Κάθε ατομικός σταθμός εργασίας είναι εξοπλισμένος με ειδικό υλικό λήψης δεδομένων, υλικό διασύνδεσης του υπολογιστή με τον αναλογικό κόσμο και με το περιβάλλον ανάπτυξης εφαρμογών LabVIEW. Η παρουσία των φοιτητών στο εργαστήριο είναι υποχρεωτική και επιτρέπεται μόνο μία απουσία με προοπτική αναπλήρωσής της. Οι φοιτητές κατά τη διάρκεια των εργαστηριακών ασκήσεων εργάζονται ανεξάρτητα, αλλά όχι απομονωμένα καθώς μπορούν να ζητήσουν οποιαδήποτε στιγμή τη βοήθεια του διδάσκοντα. Στο τέλος κάθε εβδομαδιαίας εργαστηριακής άσκησης οι φοιτητές υποβάλλουν στο e -c lass τον κώδικα που υλοποίησαν κατά τη διάρκειά της. Αυτές οι ασκήσεις βαθμολογούνται. Κατά τη διάρκεια των εργαστηρίων ενθαρρύνεται η συνεργασία μεταξύ των συμμετεχόντων φοιτητών.",
+      "Τέλος, αφού οι φοιτητές εξοικειωθούν στα πρώτα εργαστήρια με το περιβάλλον προγραμματισμού LabVIEW, τους ανατίθεται, μετά από προσωπική συνεννόηση και διερεύνηση ενδιαφερόντων με τον καθέναν, η τελική εργασία (project) που αποτελεί μια ολοκληρωμένη εφαρμογή συλλογής σημάτων/δεδομένων, επεξεργασίας τους, απεικόνισής τους και χρήσης τους για έλεγχο, αναπτυγμένη στο γραφικό περιβάλλον προγραμματισμού που έχουν ήδη εξασκηθεί. Τα θέματα των εργασιών (projects) ανατίθενται μετά από συζήτηση και λαμβάνονται υπόψη οι προτιμήσεις και οι προτάσεις των φοιτητών. H παρουσίαση των αποτελεσμάτων τους γίνεται κατά τη διάρκεια της εξεταστικής στο εργαστήριο με παρουσία όλων των συμμετεχόντων και διδασκόντων στο μάθημα.",
+      "Οι φοιτητές μπορούν να εξασκούνται και στο σπίτι τους, στον προσωπικό υπολογιστή τους, αφού τους προσφέρονται online διαλέξεις, δωρεάν άδειες χρήσης του λογισμικού LabVIEW και η δυνατότητα να δανείζονται φορητές κάρτες λήψης δεδομένων (hardware) για την εξάσκησή τους και την υποβοήθηση υλοποίησης της τελικής εργασίας τους. Η τελική εργασία (project) είναι σε ατομικό επίπεδο και κατά την ανάπτυξή της ακολουθείται όλος ο κύκλος ζωής ανάπτυξης εφαρμογών λογισμικού. Επίσης, κατατίθενται δύο ενδιάμεσες (λειτουργικές και τεχνικές προδιαγραφές) και μια τελική τεχνική έκθεση (σχεδιασμός, ανάπτυξη/υλοποίηση και έλεγχος ορθής λειτουργίας)."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με βάση τις εργαστηριακές ασκήσεις που καταθέτουν στο eClass σε καθορισμένες προθεσμίες και την τελική εργασία (project).",
+      "Οι εργαστηριακές ασκήσεις περιέχουν κώδικα προγραμματισμού και λαμβάνουν άριστα εφόσον αυτός λειτουργεί όπως αναμένεται σύμφωνα με την εκφώνηση της κάθε άσκησης και εφόσον η διεπαφή χρήστη προσομοιάζει με αυτήν της εκφώνησης.",
+      "Η τελική εργασία (project) αξιολογείται με βάση τις δύο ενδιάμεσες και την τελική τεχνική έκθεση και τον κώδικα της εφαρμογής που καταθέτουν οι φοιτητές στο eClass. Η δημόσια παρουσίαση κάθε project είναι υποχρεωτική ενώπιον των συμφοιτητών τους. Έχει ως βασική προϋπόθεση να λειτουργεί η εφαρμογή σε πραγματικό χρόνο και κατά τη διάρκειά της παρουσίασης πραγματοποιείται προφορική εξέταση. Η τελική εργασία αξιολογείται με διαβαθμισμένα κριτήρια που ανακοινώνονται στους φοιτητές. Αυτά περιλαμβάνουν: Ορθή λειτουργία του κώδικα (25%), Αναμενόμενη λειτουργικότητα της εφαρμογής (25%), Πληρότητα των τεχνικών εκθέσεων (20%), Ποιότητα της διεπαφής χρήστη (20%), Παρουσίαση (10%). Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Κ. Καλοβρέκτης \"LabVIEW για Μηχανικούς\" 3η έκδοση, Εκδόσεις Α. Τζιόλα, 2013. ISBN 9789604184484, κωδικός ΕΥΔΟΞΟΥ 33155982. [Φυσικό Βιβλίο]",
+      "S. Sumathi, P. Surekha \"LabVIEW based Advanced Instrumentation Systems\", HEAL-Link Springer ebooks, 2007. ISBN 9783540485018, κωδικός ΕΥΔΟΞΟΥ 177701. [ Ψηφιακό Βιβλίο ]",
+      "Γ. Κουρουπέτρογλου \"Μαθήματα Συστημάτων Ψηφιακής Επεξεργασίας Σήματος σε Πραγματικό Χρόνο\", Αθήνα, 2004. [Διαθέσιμο σε ψηφιακή μορφή στο e-class]"
+    ],
+    "journals": [
+      "IEEE Transactions on Signal Processing (IEEE)",
+      "Signal Processing (Elsevier)",
+      "IEEE Signal Processing Letters (IEEE)",
+      "Digital Signal Processing (Elsevier)",
+      "IEEE Transactions on Circuits and Systems I: Regular Papers (IEEE)",
+      "IEEE/ACM Transactions on Audio, Speech, and Language Processing (IEEE/ACM)",
+      "International Journal of Adaptive Control and Signal Processing (Wiley)"
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Theory and architecture of digital signal processing systems",
+        "Connecting a computer to the analog world",
+        "Pre-processing of signals",
+        "Sensors and transducers",
+        "Convert from analogue to digital",
+        "Convert from digital to analog",
+        "Data acquisition, signal reception, measurement systems, control systems",
+        "Virtual instruments",
+        "Filters, window functions, data customization",
+        "Data visualization",
+        "User interface design and development",
+        "G programming and application development techniques (LabVIEW environment) for:",
+        "Process control",
+        "Measurement and testing applications",
+        "Scientific calculations",
+        "Digital signal processing",
+        "Creation of virtual measuring and control instruments"
+      ]
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      "(Knowledge)",
+      [
+        "Describe the basic operating principles and settings of signal collection and processing systems, such as sampling, conversion rate and analysis.",
+        "Recognize the key features and capabilities of LabVIEW software in designing and managing data collection systems.",
+        "Recall the principles of operation, interconnection and use of various sensors and converters integrated into signal collection and processing systems.",
+        "Explain fundamental signal processing techniques, such as filtering, smoothing, and Fourier transform, to extract critical information."
+      ],
+      "(Skills)",
+      [
+        "Apply LabVIEW software to design and develop data collection applications, creating interfaces with sensors and converters.",
+        "Handle LabVIEW functions for recording, visualizing and analyzing signals, applying data processing techniques.",
+        "Perform filtering and denoising procedures to improve the reliability of measurements."
+      ],
+      "(Competences)",
+      [
+        "Evaluate the performance of signal collection and processing systems, identifying limitations and proposing improvement solutions.",
+        "Collaborate effectively in teams to complete data collection and processing projects, developing team spirit and collaboration skills.",
+        "Present the results of their laboratory work clearly and professionally, justifying their choices and substantiating their conclusions with scientific accuracy."
+      ]
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technology",
+      "Adapting to new situations",
+      "Decision-making",
+      "Working independently",
+      "Team work"
+    ],
+    "delivery": "Face-to-face: In the classroom and in the lab. For the final project, students are allowed to choose to work from home.",
+    "technology": [
+      "The delivery is made using audiovisual media, projector and slides.",
+      "Support of the learning process through the open e-class online platform for the provision of basic and supplementary educational material, announcements, assignment and submission of exercises and projects, course information and outline, calendar, communication through discussions and emails.",
+      "Use of special data acquisition cards installed on laboratory computers and educational portable data acquisition cards, in combination with the use of specialized NI development software LabVIEW, installed on laboratory computers (Windows PCs).",
+      "Utilization of additional NI Online Training environment with the ability to attend interactive recorded lectures and presentations, videos and self-assessment training activities, such as quizzes with multiple choice questions.",
+      "The Department covers student licenses for the software and additional training platform."
+    ],
+    "assessment_notes": [
+      "Students are evaluated based on the laboratory exercises they submit to eClass on set deadlines, and on the final project (project).",
+      "The laboratory exercises contain programming code and receive complete grades as long as they work as expected according to the guidelines of each exercise and if the user interface resembles that of the guidelines.",
+      "The final project is evaluated based on the two intermediate; and the final technical reports and on the application code submitted by the students to the eClass. The public presentation of each project is mandatory in front of their fellow students; the basic condition is that the application works in real-time, and the oral examination takes place during the presentation. The final project is evaluated according to graded criteria that are announced to the students. These include: Proper functioning of the code (25%), Expected functionality of the application (25%), Completeness of the technical reports (20%), Quality of the user interface (20%), Presentation (10%). Complaints and rescoring are possible."
+    ],
+    "bibliography": [
+      "K. Kalovraktis \"LabVIEW for Engineers\" 3rd edition (in Greek). A. Tziola Publications, 2013. ISBN 9789604184484, code EUDOXUS 33155982. [Physical Book]",
+      "S. Sumathi, P. Surekha \"LabVIEW based Advanced Instrumentation Systems\", HEAL-Link Springer ebooks, 2007. ISBN 9783540485018, code EUDOXUS 177701. [Digital Book]",
+      "G. Kouroupetroglou \"Courses in Digital Signal Processing Systems in Real Time\" (in Greek). Athens, 2004. [Available in digital form in e-class]"
+    ],
+    "journals": [
+      "IEEE Transactions on Signal Processing (IEEE)",
+      "Signal Processing (Elsevier)",
+      "IEEE Signal Processing Letters (IEEE)",
+      "Digital Signal Processing (Elsevier)",
+      "IEEE Transactions on Circuits and Systems I: Regular Papers (IEEE)",
+      "IEEE/ACM Transactions on Audio, Speech, and Language Processing (IEEE/ACM)",
+      "International Journal of Adaptive Control and Signal Processing (Wiley)"
+    ],
+    "teaching": [
+      "The course is organized on the open e-class platform, and registration is required. The e-class includes the slides of the lectures, the notes, the hardware manuals, the LabVIEW reference and learning tutorials. the essays of the laboratory exercises, the essays of the final projects, and the submission process.",
+      "The theory is presented through lectures and presentation of slides in the first lessons. During the lectures, questions and discussion are encouraged.",
+      "Then, the workshops in the LabVIEW programming environment start. Students have online access to educational material in the form of books, slides, manuals, and laboratory exercises. During the workshops, they practice on individual workstations, under the supervision and instructions of the instructor. Each individual workstation is equipped with special data acquisition hardware and the LabVIEW application development environment. The presence of students in the laboratory is mandatory, and only one absence is allowed with the prospect of replenishment. During the laboratory exercises, students work independently but not in isolation, as they can ask for the teacher's help at any time. At the end of each weekly laboratory exercise, students submit the code they implemented during it to the e-class. These exercises are graded. During the workshops, cooperation between participating students is encouraged.",
+      "Finally, after students become familiar in the first workshops with the LabVIEW programming environment, they are assigned, after personal consultation and exploration of interests with everyone, the final project, which is an integrated application for collecting signals/data, processing them, displaying them and using them for control, developed in the graphical programming environment they have already practiced. The topics of the projects are assigned after discussion and the preferences and suggestions of the students are taken into account. The presentation of their results takes place during the examination period in the laboratory in the presence of all participants and teachers.",
+      "Students can also practice at home, on their personal computer, since they are offered online lectures, free licenses of the LabVIEW software, and the ability to borrow portable data capture cards (hardware) for their practice and assistance in implementing their final project. The final project is on an individual level, and during its development, the entire software application development lifecycle is followed. Two intermediate (functional and technical specifications) and a final technical report (design, development/implementation and proper operation control) are submitted."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A011-%CE%91%CE%BD%CE%AC%CF%80%CF%84%CF%85%CE%BE%CE%B7%20%CE%95%CE%B9%CE%BA%CE%BF%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD%20%CE%9F%CF%81%CE%B3%CE%AC%CE%BD%CF%89%CE%BD%20%CE%B3%CE%B9%CE%B1%20%CE%9B%CE%AE%CF%88%CE%B7%20%CE%BA%CE%B1%CE%B9%20%CE%95%CF%80%CE%B5%CE%BE%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%20%CE%A3%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD-GRE.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A011-Virtual%20Instruments%20Development%20for%20Signal%20Acquisition%20and%20Processing-ENG.pdf"
+  }
+}

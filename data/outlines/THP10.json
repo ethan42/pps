@@ -1,0 +1,158 @@
+{
+  "code": "ΘΠ10",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI412/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Seminary"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Μελέτη και Ανάλυση Βιβλιογραφίας",
+        "en": "Independent study and analysis of literature"
+      },
+      "hours": 70
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για το φροντιστήριο",
+        "en": "Seminary preparation"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ασκήσεις για το σπίτι",
+        "en": "Homeworks"
+      },
+      "hours": 15
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "method": {
+        "el": "Εργασία",
+        "en": "Exercises"
+      },
+      "count": 3,
+      "percent": 20
+    }
+  ],
+  "el": {
+    "content": [
+      "Μονοπάτια, δέντρα. Κορυφοδιαχωριστές, ακμοδιαχωριστές, συνεκτικότητα. Θεώρημα του Menger. Ταιριάσματα. Θεώρημα του Tutte. Καλύμματα κορυφών. Επιπεδότητα, εξωεπιπεδότητα. Μοναδικές Εμβαπτίσεις. Θεώρημα του Whitney. Πλάτος μονοπατιού, δενδροπλάτος. Χρωματισμός γραφημάτων. Θεώρημα του Brooks. Κατασκευή Mycielski."
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Επιλύει βασικά προβλήματα σχετικά με γραφήματα",
+        "Μοντελοποιεί εισόδους χρησιμοποιώντας γραφήματα και τις ιδιότητες τους",
+        "Εκφράζει με ακρίβεια αποτελέσματα σχετικά με γραφήματα",
+        "Γράφει με αυστηρότητα μαθηματικές αποδείξεις σχετικές με γραφήματα",
+        "Ταξινομεί γραφήματα σε μία από τις βασικές κλάσεις και να προσανατολίζεται στους αντίστοιχους αλγορίθμους"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανάθεση και Κατάθεση Εργασιών, Εξωτερικοί Σύνδεσμοι κοκ.",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου. Υπάρχει δυνατότητα τηλεμετάδοσης."
+    ],
+    "teaching": [
+      "Γίνεται εκτενής χρήση του πίνακα. Δίνεται έμφαση σε παραδείγματα και ασκήσεις, τόσο στη Θεωρία, όσο και στο φροντιστήριο. Εκπονούνται ατομικές εργασίες ή σε ομάδες των 2."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με γραπτή εξέταση και γραπτές ασκήσεις. Οι ασκήσεις αξιολογούνται και ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα αναβαθμολόγησης με τεκμηριωμένα αιτήματα."
+    ],
+    "bibliography": [
+      "Σ. Κολλιόπουλος, Σημειώσεις.",
+      "Rheihnard Diestel. Graph Theory, 5th Edition, Springer, 2016.",
+      "Douglas B. West. Introduction to Graph Theory, 2nd Edition, Pearson, 2001",
+      "K.H. Rosen. Διακριτά Μαθηματικά και Εφαρμογές τους. 7η Έκδοση, Εκδόσεις Τζιόλα, 2015"
+    ]
+  },
+  "en": {
+    "content": [
+      "Paths, trees. Vertex- and edge-separators, connectivity. Menger’s Theorem. Matchings. Tutte’s Theorem. Vertex Covers. Planarity, outer-planarity. Unique Embeddings. Whitney’s Theorem. Pathwidth and Treewidth. Graph coloring. Brooks’ Theorem. Mycielski’s construction."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Solve basic graph problems.",
+        "Model problem inputs using graphs and their properties.",
+        "Express rigorously results on graphs.",
+        "Write formal proofs on graphs.",
+        "Classify graphs into one of the fundamental graph classes."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Teaching material; Announcements; Task assignments; Outside links etc)",
+      "Email communication. There exists a possibility of lecture transmission"
+    ],
+    "bibliography": [
+      "S. Kolliopoulos, Lecture Notes.",
+      "Rheihnard Diestel. Graph Theory, 5th Edition, Springer, 2016.",
+      "Douglas B. West. Introduction to Graph Theory, 2nd Edition, Pearson, 2001",
+      "K.H. Rosen. Διακριτά Μαθηματικά και Εφαρμογές τους. 7η Έκδοση, Εκδόσεις Τζιόλα, 2015 (greek edition of K. H. Rosen’s Discrete Mathematics and its applications.)"
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Adapting to new situations",
+      "Decision-making",
+      "Working independently",
+      "Criticism and self-criticism",
+      "Production of free, creative and inductive thinking"
+    ],
+    "teaching": [
+      "Extensive use of the blackboard. Emphasis is placed on examples and problem solving. Homeworks are individual or in groups of 2"
+    ],
+    "assessment_notes": [
+      "Evaluation by written examination and homework assignments. Grade Feedback is available upon request."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A010-%CE%98%CE%B5%CF%89%CF%81%CE%AF%CE%B1%20%CE%93%CF%81%CE%B1%CF%86%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%98%CE%A010-GraphTheory.pdf"
+  },
+  "notes": [
+    "en: skills translated"
+  ],
+  "differences": [
+    "assessment: 3 assignments in Greek, 3-4 exercises in English",
+    "teaching: the Greek says emphasis on examples and exercises in both the theory lectures and the tutorial; the English does not mention the tutorial",
+    "assessment: Greek says regrading is possible on a documented request; English says grade feedback is available on request"
+  ]
+}

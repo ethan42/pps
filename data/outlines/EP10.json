@@ -1,0 +1,163 @@
+{
+  "code": "ΕΠ10",
+  "kind": [
+    "special"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI665/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Εργαστήρια",
+        "en": "Lab practice"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Ενδιάμεση προγραμματιστική εργασία",
+        "en": "Intermediate programming project"
+      },
+      "hours": 35
+    },
+    {
+      "activity": {
+        "el": "Τελική προγραμματιστική εργασία",
+        "en": "Final programming project"
+      },
+      "hours": 35
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία τελικής εξέτασης",
+        "en": "Preparation for final exam"
+      },
+      "hours": 30
+    }
+  ],
+  "assessment": [],
+  "el": {
+    "content": [
+      [
+        "Στοιχεία συστημάτων ψηφιακής επεξεργασίας εικόνας και βασικές έννοιες (π.χ., κβαντισμός, δειγματοληψία, θόρυβος, χρωματικοί χώροι και μοντέλα, αναδειγματοληψία, κλπ.).",
+        "Βασικοί διδιάστατοι μετασχηματισμοί και αναπαραστάσεις εικόνας (όπως 2Δ Fourier, DCT, κλπ.).",
+        "Βελτίωση εικόνας (μετασχηματισμοί έντασης, ανισοτροπική διάχυση, εξισορρόπηση ιστογράμματος, ψευδοχρωματισμός, ημιτονισμός, χωρικά φίλτρα, συχνοτικά φίλτρα, κλπ.).",
+        "Αποκατάσταση εικόνας.",
+        "Μαθηματική μορφολογία.",
+        "Μεθοδολογίες κατάτμησης εικόνας (ανίχνευση ασυνεχειών, μετασχηματισμός Hough, κατωφλίωση, αύξηση περιοχών, εύρεση συνδεδεμένων μερών, μετασχηματισμός υδροκρίτη).",
+        "Συμπίεση εικόνας."
+      ]
+    ],
+    "outcomes": [
+      "Στόχος του μαθήματος είναι η εξοικείωση των φοιτητών με τις σύγχρονες μεθόδους χρήσης Η/Υ στην επεξεργασία εικόνας και να μπορούν να τις υλοποιήσουν. Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής / η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "(Γνώση) Εξηγεί και αντιπαραβάλλει τις κεντρικές έννοιες της ψηφιακής επεξεργασίας εικόνας (δειγματοληψία/κβαντισμός, αναπαράσταση, χώρος-συχνότητα), να περιγράφει τους βασικούς μετασχηματισμούς (2Δ DFT/FFT, 2Δ DCT) και να εντάσσει τις πράξεις φιλτραρίσματος στο τυπικό πλαίσιο γραμμικών/μη γραμμικών συστημάτων",
+        "(Γνώση/Δεξιότητα) Διατυπώνει αυστηρά τη 2Δ συνέλιξη/συσχέτιση και να εφαρμόζει γραμμικά και μη γραμμικά φίλτρα, τόσο στο πεδίο του χώρου όσο και στο πεδίο των συχνοτήτων.",
+        "(Δεξιότητα) Βελτιώνει την ποιότητα εικόνων μέσω κατάλληλων μετασχηματισμών έντασης, ισοστάθμισης ιστογράμματος και ανισοτροπικής διάχυσης, επιλέγοντας κατάλληλες ρυθμίσεις και τεκμηριώνοντας τον αντίκτυπό τους στην αντίληψη και στο θόρυβο.",
+        "(Ικανότητα) Εκτιμά την παραμόρφωση και να αποκαθιστά εικόνες με αντίστροφα φίλτρα και απλό ή προσαρμοστικό φίλτρο Wiener.",
+        "(Γνώση/Δεξιότητα) Ανιχνεύει ακμές και αξιοποιεί τον μετασχηματισμό Hough (ευθείες/κύκλοι) σε ολοκληρωμένες σωληνώσεις προεπεξεργασίας-ανάλυσης, αξιοποιώντας τη βιβλιοθήκη OpenCV, καθώς και να περιγράφει λεπτομερώς τη λειτουργία, το σκεπτικό και τις αρχές των εν λόγω αλγορίθμων.",
+        "(Γνώση/Δεξιότητα) Αναλύει υφή με στατιστικούς περιγραφείς και φασματικά/κατευθυντικά φίλτρα Gabor, επιλέγοντας κατά περίπτωση κατάλληλα γνωρίσματα για μεταγενέστερη ανάλυση ή ταξινόμηση.",
+        "(Γνώση/Δεξιότητα) Εφαρμόζει μαθηματική μορφολογία σε δυαδικές και ασπρόμαυρες εικόνες, κατανοώντας τον ρόλο των δομικών στοιχείων και εντάσσοντάς τη σε μία αλληλουχία καθαρισμού, εξαγωγής δομών και κατάτμησης της εικόνας.",
+        "(Ικανότητα) Σχεδιάζει και εφαρμόζει κατά περίπτωση μεθόδους κατάτμησης (ανίχνευση ασυνεχειών, κατωφλίωση, συνένωσης/διαίρεσης/αύξησης περιοχών, εύρεση συνδεδεμένων μερών, μετασχηματισμός υδροκρίτη), αντιμετωπίζοντας πρακτικά ζητήματα υπερκατάτμησης και μετεπεξεργασίας.",
+        "(Γνώση/Δεξιότητα) Εξηγεί, εφαρμόζει και συγκρίνει βασικές μεθόδους συμπίεσης εικόνας, αξιολογώντας με κατάλληλες μετρικές την ποιότητα του αποτελέσματος.",
+        "(Ικανότητα) Υλοποιεί αναπαραγώγιμα εργαστηριακά πειράματα και μικρές εφαρμογές επεξεργασίας εικόνας σε Python, τεκμηριώνοντας με σαφήνεια τις σχεδιαστικές επιλογές."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών.",
+      "Λήψη αποφάσεων.",
+      "Αυτόνομη εργασία."
+    ],
+    "delivery": "Πρόσωπο με πρόσωπο",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω του e-class",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Αξιοποίηση γλώσσας προγραμματισμού Python"
+    ],
+    "assessment_notes": [
+      "Το μάθημα θα αξιολογηθεί με δύο συμπληρωματικούς τρόπους:",
+      [
+        "Α) Μια ατομική γραπτή εξέταση, η οποία θα πραγματοποιηθεί στην εξεταστική περίοδο του εξαμήνου.",
+        "Β) Δύο ατομικές προγραμματιστικές ομάδες ασκήσεων, οι οποίες θα παραδοθούν στο μέσον και στο τέλος του εξαμήνου. Θα βαθμολογηθούν μέσω ατομικής, ολιγόλεπτης και εκ του σύνεγγυς (πρόσωπο-με-πρόσωπο) εξέτασης του κάθε φοιτητή/φοιτήτριας επί του παραδοτέου του/της, το οποίο θα συμπεριλαμβάνει κώδικα και γραπτή αναφορά. Η εξέταση θα συνοδεύεται από συζήτηση για τα προκύπτοντα ζητήματα και τον τρόπο υλοποίησης."
+      ],
+      "Ο τελικός βαθμός ανά φοιτητή/φοιτήτρια θα προκύψει με πρόσθεση των βαθμών Α και Β."
+    ],
+    "bibliography": [
+      "Ψηφιακή Επεξεργασία Εικόνας, 4η έκδοση, R. Gonzalez και R. Woods., Σ. Κόλλιας (επιμέλεια), Εκδ. Τζιόλα, 2018.",
+      "Ψηφιακή Επεξεργασία Εικόνας, 3η έκδοση, W. Burger και M. J. Burge, Εκδ. Φούντας, 2024.",
+      "Επεξεργασία και Ανάλυση Εικόνων, Γ. Τζιρίτας και Ν. Κομοντάκης, Κάλλιπος Ανοικτές Ακαδημαϊκές Εκδόσεις, 2023."
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Components of digital image processing systems and fundamental concepts (e.g., quantization, sampling, noise, color spaces and models, resampling, etc.).",
+        "Basic two-dimensional transforms and image representations (e.g., 2D Fourier, DCT, etc.).",
+        "Image enhancement (intensity transformations, anisotropic diffusion, histogram equalization, pseudocoloring, halftoning, spatial filters, frequency filters).",
+        "Image restoration.",
+        "Texture analysis.",
+        "Mathematical morphology.",
+        "Image segmentation methodologies (discontinuity detection, Hough transform, thresholding, region growing, connected-component analysis, watershed trasnform).",
+        "Image compression."
+      ]
+    ],
+    "outcomes": [
+      "The aim of the course is to familiarize students with modern computer methods in image processing and to enable them to implement them. Upon successful completion of the course, the student will be able to:",
+      [
+        "(Knowledge) Explain and compare the central concepts of digital image processing (sampling/quantization, representation, space-frequency domain), describe the basic transforms (2D DFT/FFT, 2D DCT), and place filtering operations within the formal framework of linear and nonlinear systems.",
+        "(Knowledge/Skill) Formally define 2D convolution/correlation and apply linear and nonlinear filters in both the spatial and frequency domains.",
+        "(Skill) Enhance image quality using appropriate intensity transformations, histogram equalization, and anisotropic diffusion, selecting suitable parameters and documenting their impact on perception and noise.",
+        "(Competence) Estimate distortion and restore images using inverse filtering and the (adaptive) Wiener filter.",
+        "(Knowledge/Skill) Detect edges and employ the Hough transform (for lines/circles) within complete preprocessing-analysis pipelines using the OpenCV library, and thoroughly describe the operation, rationale, and principles of these algorithms.",
+        "(Knowledge/Skill) Analyze texture with statistical descriptors and spectral/directional Gabor filters, selecting appropriate features for downstream analysis or classification.",
+        "(Knowledge/Skill) Apply mathematical morphology to binary and grayscale images, understanding the role of structuring elements and integrating morphology into a sequence for cleaning, structure extraction, and image segmentation.",
+        "(Competence) Design and apply, as appropriate, segmentation methods (discontinuity detection, thresholding, region merging/splitting/growing, connected-component analysis, watershed transform), addressing practical issues such as oversegmentation and post-processing.",
+        "(Knowledge/Skill) Explain, apply, and compare basic image compression methods, evaluating result quality with appropriate metrics.",
+        "(Competence) Implement reproducible laboratory experiments and small image processing applications in Python, clearly documenting design choices."
+      ]
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technology.",
+      "Decision-making.",
+      "Working independently."
+    ],
+    "delivery": "Face-to-face",
+    "technology": [
+      "Support of the learning process through e-class",
+      "Contact through e-mail",
+      "Use of Python programming language"
+    ],
+    "assessment_notes": [
+      "The course will be assessed in two complementary ways:",
+      [
+        "A) An individual final exam, held during the semester’s examination period.",
+        "B) Two individual programming problem sets, to be submitted at mid-semester and at the end of the semester. They will be graded via a brief, in-person oral examination of each student on their deliverable, which will include code and a written report. The examination will be accompanied by a discussion of the issues encountered and the implementation approach."
+      ],
+      "The final grade for each student will be the sum of the A and B components."
+    ],
+    "bibliography": [
+      "Digital Image Processing, 4th Edition, R. Gonzalez and R. Woods, Ed. Tziolas, 2018 (Greek).",
+      "Digital Image Processing, 3rd Edition W. Burger and M. J. Burge, Ed. Fountas, 2024 (Greek).",
+      "Image Processing and Analysis, G. Tziritas and N. Komodakis, Kallipos, 2023."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A010-%CE%95%CF%80%CE%B5%CE%BE%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%20%CE%95%CE%B9%CE%BA%CF%8C%CE%BD%CE%B1%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A010-Digital%20Image%20Processing.pdf"
+  },
+  "notes": [
+    "assessment: neither PDF gives percentages; the grade is the sum of the written exam (A) and programming assignments (B)",
+    "content: the English PDF lists 'Texture analysis', the Greek content list does not",
+    "workload: total is 152 hours for 6 credits"
+  ]
+}

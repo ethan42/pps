@@ -1,0 +1,112 @@
+{
+  "code": "Κ19",
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D15/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Μικρές ατομικές εργασίες εξάσκησης",
+        "en": "Small individual exercises"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 48
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 85
+    },
+    {
+      "method": {
+        "el": "Ασκήσεις",
+        "en": "Exercises"
+      },
+      "count": 10,
+      "percent": 15
+    }
+  ],
+  "el": {
+    "content": [
+      "Ενισχυτές, βασικά χαρακτηριστικά, επιδόσεις, μοντέλα κυκλωμάτων για ενισχυτές, απόκριση συχνότητας. Τελεστικοί ενισχυτές, αναστρέφουσα / μη αναστρέφουσα συνδεσμολογία, κυκλώματα διαφορικών ενισχυτών, ολοκληρωτών και διαφοριστών. Εισαγωγή στους ημιαγωγούς (ενδογενείς ημιαγωγοί, ημιαγωγοί τύπου -n και τύπου -p, η επαφή pn, πόλωση της επαφής pn, χαρακτηριστική τάσης ρεύματος της επαφής pn, η δίοδος pn ). Εφαρμογές της διόδου (ανορθωτές - ημιανόρθωση - πλήρης ανόρθωση, φίλτρα διήθησης, περιοριστής, ψαλιδιστής, πολλαπλασιαστές τάσης). Δίοδοι ειδικού σκοπού (δίοδος Zener και εφαρμογές, δίοδος Varactor, οπτικές δίοδοι, άλλοι τύποι διόδων). Διπολικά τρανζίστορ επαφής (BJT) (η δομή του τρανζίστορ, η βασική λειτουργία του τρανζίστορ, οι χαρακτηριστικές και οι παράμετροι του τρανζίστορ, το τρανζίστορ σαν ενισχυτής, το τρανζίστορ σαν διακόπτης, λογικές πύλες). Κυκλώματα πόλωσης των τρανζίστορ. Διπολικοί ενισχυτές μικρού σήματος (η λειτουργία μικρού σήματος του ενισχυτή, ισοδύναμα κυκλώματα μικρού σήματος (AC) του τρανζίστορ, ενισχυτής κοινού εκπομπού, ενισχυτής κοινού συλλέκτη, ενισχυτής κοινής βάσης). Απόκριση κατά συχνότητα των ενισχυτών."
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Παροχή υλικού, Ανακοινώσεις, Ανάθεση εργασιών)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου"
+    ],
+    "bibliography": [
+      "«Μικροηλεκτρονικά κυκλώματα», Sedra / Smith, Εβδομη έκδοση 2017, Εκδ. Παπασωτηρίου"
+    ],
+    "outcomes": [
+      "Να εισάγει τους φοιτητές σε βασικά θέματα ηλεκτρονικής καλύπτοντας της σχετικές περιοχές τόσο θεωρητικά όσο και πρακτικά.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Εξηγεί τα βασικά χαρακτηριστικά των ημιαγωγικών υλικών",
+        "Εξηγεί την αρχή λειτουργίας ημιαγωγικών διόδων και διπολικών τραζίστορ",
+        "Κατηγοριοποιεί τους διαφόρους τύπους ενισχυτικών διατάξεων σε σχέση με τα λειτουργικά τους χαρακτηριστικά",
+        "Εξηγεί την αρχή λειτουργίας των τελεστικών ενισχυτών",
+        "Περιγράφει την τοπολογία διαφορετικών ενισχυτικών διατάξεων και να προσδιορίσει τις δομικές τους παραμέτρους χρησιμοποιώντας τελεστικούς ενισχυτές",
+        "Σχεδιάζει κυκλώματα ανόρθωσης και τροφοδοσίας χρησιμοποιώντας ημιαγωγικές διόδους",
+        "Σχεδιάζει και να υπολογίζει ενισχυτικά κυκλώματα χρησιμοποιώντας διπολικά τρανζίστορ"
+      ]
+    ]
+  },
+  "en": {
+    "content": [
+      "Amplifiers, basic characteristics performance, typical models, frequency responsee. Operational amplifiers, revering and non reversing topologies, differential amplifiers, integrators, differentators. Introduction to semiconductors (doped semiconductors, pn junction, bias of a pn junction).Applications of a pn diode (semi, full rectifier, limiter). Special type of diodes (zener, varactor, photodiodes). Bipolar transistors, (structure of the transistor, basic functionality, characteristic curves and parameters, the transistor as an amplifier, as a switch, logic gates). Transistor bias circuits. Basic amplifier topologies (common emitter, common base, common collector). Bipolar small signal amplifiers (equivalent Ac small signal circuits) Frequency response of the amplifier."
+    ],
+    "outcomes": [
+      "To introduce the students to the basic topics of the Electronics covering the related areas at theoretical and applied level",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Explain the basic characteristics of the semiconductor material",
+        "Explain the principle of operation of the semiconductor diodes and bipolar transistors",
+        "Classify the different types of amplifiers regarding their operational characteristics",
+        "Explain the principle of operation of the operational amplifiers",
+        "Describe the topology of the different amplifying schemes and determine their structural parameters using operational amplifiers",
+        "Design rectifying circuits and power supplies using semiconductor diodes",
+        "Design different types of amplifiers using bipolar transistors"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Discussions, Announcements, Task assignments)",
+      "Email communication"
+    ],
+    "bibliography": [
+      "Sedra/Smith, Microelectronic circuits, 7th edition, Publisher Papasotiriou"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K19-%CE%97%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BD%CE%B9%CE%BA%CE%AE.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K19-Electronics.pdf"
+  }
+}

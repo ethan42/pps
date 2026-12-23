@@ -39,7 +39,7 @@ jobs:
         run: |
           mkdir -p _site
           cp site/index.html site/styles.css site/app.js _site/
-          cp dist/curriculum.json _site/
+          cp -r dist/curriculum.json dist/outlines.json dist/courses _site/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

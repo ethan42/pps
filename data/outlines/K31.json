@@ -1,0 +1,172 @@
+{
+  "code": "Κ31",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": true,
+  "url": "https://eclass.uoa.gr/courses/D38/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 0
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 0
+    },
+    {
+      "activity": {
+        "el": "Ομαδική Εργασία σε μελέτη περίπτωσης",
+        "en": "Teamwork in a case study"
+      },
+      "hours": 50
+    },
+    {
+      "activity": {
+        "el": "Ατομικές εργασίες εξάσκησης",
+        "en": "Small individual exercises"
+      },
+      "hours": 0
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 48
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "percent": 50
+    },
+    {
+      "method": {
+        "el": "Ασκήσεις / Εργασία",
+        "en": "Exercises"
+      },
+      "percent": 50
+    }
+  ],
+  "el": {
+    "content": [
+      "Εξερεύνηση θεμελιωδών εννοιών και τεχνικών μεταγλώττισης. (1) Τυπικές γλώσσες: κανονικές γλώσσες, γλώσσες χωρίς συμφραζόμενα, κατηγορικές γραμματικές. (2) Λεκτική ανάλυση, χρήση μεταεργαλείων για τη δημιουργία λεκτικών αναλυτών. (3) Συντακτική ανάλυση: συντακτικοί αναλυτές από πάνω προς τα κάτω (topdown) και από κάτω προς τα πάνω (bottom-up), ανάνηψη από σφάλματα, χρήση μεταεργαλείων για τη δημιουργία συντακτικών αναλυτών. (4) Πίνακας συμβόλων. Σημασιολογική ανάλυση: είδη σημασιολογικών ελέγχων, συστήματα τύπων, δυναμικός έλεγχος τύπων. (5) Παραγωγή ενδιάμεσου κώδικα. (6) Βελτιστοποίηση κώδικα. (7) Παραγωγή τελικού κώδικα."
+    ],
+    "outcomes": [
+      "Διδακτικοί Στόχοι",
+      "Κατανόηση εννοιών Μεταγλωττιστών και υλοποίησης γλωσσών, ανάπτυξη προγραμματιστικών δεξιοτήτων",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "σχεδιάζει μια τυπική γραμματική",
+        "μετατρέπει μια προδιαγραφή εισόδου-εξόδου σε πεπερασμένο αυτόματο",
+        "επεξεργάζεται αλγοριθμικά ένα αυτόματο",
+        "υλοποιεί μια απλή γλώσσα προγραμματισμού",
+        "προσδιορίζει τη συμπεριφορά μεταγλωττιστών σε πολύπλοκα προγράμματα",
+        "σχεδιάζει και υλοποιεί έναν απλό επεξεργαστή ή αναλυτή προγραμμάτων"
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Λήψη αποφάσεων",
+      "Ομαδική εργασία",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Σχεδιασμός και διαχείριση έργων",
+      "Άσκηση κριτικής και αυτοκριτικής",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω ιστοσελίδας",
+      "Παροχή ασκήσεων και υποδείξεων.",
+      "Φόρουμ συνομιλίας και υποστήριξης μέσω της ηλεκτρονικής πλατφόρμας Piazza.",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "bibliography": [
+      "Alfred V. Aho, Monica S. Lam, Ravi Sethi and Jeffrey D. Ullman Compilers: Principles, Techniques, and Tools. 2nd edition. Addison-Wesley, 2007. http://dragonbook.stanford.edu/ Published in translation by Newtech Publications (Νέων Τεχνολογιών)",
+      "Nikolaos S. Papaspyrou and Emmanuel St. Skordalakis, Compilers, Symmetria, Athens, 2002. (Νικόλαος Παπασπύρου και Εμμανουήλ Σκορδαλάκης. Μεταγλωττιστές, Εκδόσεις Συμμετρία.)",
+      "K. Lazos, P. Katsaros, Z. Karaiskos, Compilers of Programming Languages: Theory and Practice, Thesaloniki 2004 Κ. Λάζος, Π. Κατσαρός, Ζ. Καραΐσκος. Μεταγλωττιστές Γλωσσών Προγραμματισμού: θεωρία και πράξη. Εκδόσεις Θεσσαλονίκη 2004. http://delab.csd.auth.gr/~katsaros/CompilersBook.htm"
+    ],
+    "journals": [
+      "IEEE Transactions on Software Engineering",
+      "Software: Practice and Experience, Wiley"
+    ]
+  },
+  "en": {
+    "content": [
+      "Explore the fundamental concepts and techniques behind a compiler: (1) Formal languages: regular languages, context-free languages, attribute grammars; (2) Meta-tools to create lexical analyzers; (3) Parsing: top-down and bottom-up, error recovery, meta-tools to use and create syntax analyzers; (4) Symbol tables. Semantic analysis: kinds of semantic checking, static type systems, dynamic type checking; (5) Generation of intermediate code; (6) Optimization, register allocation; (7) Generation of object code."
+    ],
+    "outcomes": [
+      "Learning of key concepts in compilers and language implementation, develop programming abilities",
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "design a simple formal grammar",
+        "convert an input-output specification into a finite automaton",
+        "process an automaton algorithmically",
+        "implement a simple programming language",
+        "specify the behavior of compilers over complex programs",
+        "design and implement a single language processor or program analyzer"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by web page, providing homeworks and tutorials",
+      "Interaction and support forum on the Piazza platform",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "bibliography": [
+      "Alfred V. Aho, Monica S. Lam, Ravi Sethi and Jeffrey D. Ullman Compilers: Principles, Techniques, and Tools. 2nd edition. Addison-Wesley, 2007. http://dragonbook.stanford.edu/",
+      "Nikolaos S. Papaspyrou and Emmanuel St. Skordalakis, Compilers, Symmetria, Athens, 2002.",
+      "K. Lazos, P. Katsaros, Z. Karaiskos, Compilers of Programming Languages: Theory and Practice, Thesaloniki 2004 http://delab.csd.auth.gr/~katsaros/CompilersBook.htm"
+    ],
+    "journals": [
+      "IEEE Transactions on Software Engineering",
+      "Software: Practice and Experience, Wiley"
+    ],
+    "skills": [
+      "Search for, analysis and synthesis of data and information, with the use of the necessary technologies",
+      "Adapting to new situations",
+      "Decision-making",
+      "Team work",
+      "Production of new research ideas",
+      "Project planning and management",
+      "Criticism and self-criticism",
+      "Production of free, creative and inductive thinking"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K31-%CE%9C%CE%B5%CF%84%CE%B1%CE%B3%CE%BB%CF%89%CF%84%CF%84%CE%B9%CF%83%CF%84%CE%AD%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K31-Compilers.pdf"
+  },
+  "notes": [
+    "en: skills translated",
+    "en: journals translated",
+    "content: a stray page number inside the Greek text was removed"
+  ],
+  "differences": [
+    "workload: Greek has tutorial 0, teamwork 50, individual exercises 0, independent study 48; English has tutorial 13, teamwork 0, individual exercises 40, independent study 45",
+    "assessment: the English PDF gives 1 written examination and 2 exercises; the Greek table gives no counts"
+  ]
+}

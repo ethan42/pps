@@ -1,0 +1,227 @@
+{
+  "code": "ΥΣ16γ",
+  "kind": [
+    "special",
+    "skills"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI730/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 39
+    },
+    {
+      "activity": {
+        "el": "Φροντιστηριακές ασκήσεις",
+        "en": "Tutorial exercises"
+      },
+      "hours": 13
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 18
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία φροντιστηριακών ασκήσεων",
+        "en": "Preparation for tutorial exercises"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Εκπόνηση εργασίας και προετοιμασία για την προφορική εξέταση",
+        "en": "Project work and preparation for the oral examination"
+      },
+      "hours": 30
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Ατομική εργασία (project) με υποχρεωτική ατομική προφορική εξέταση",
+        "en": "Individual project with a compulsory individual oral examination"
+      },
+      "count": 1,
+      "share": {
+        "el": "Ο τελικός βαθμός προκύπτει από τον βαθμό της εργασίας",
+        "en": "The final grade is determined by the project grade"
+      }
+    }
+  ],
+  "el": {
+    "content": [
+      [
+        "Εισαγωγή στη Βιοπληροφορική και την Υπολογιστική Γονιδιωματική: Βασικές αρχές, πεδία εφαρμογών, βιολογικά ερωτήματα, είδη βιολογικών δεδομένων και ο ρόλος της Πληροφορικής στις σύγχρονες βιοεπιστήμες.",
+        "Βασικές έννοιες Μοριακής Βιολογίας: DNA, RNA, πρωτεΐνες, γονίδια, γονιδιώματα, μεταγραφή, μετάφραση, αναγνωστικά πλαίσια, ισομορφές και γενετικές παραλλαγές.",
+        "Βιολογικές βάσεις δεδομένων: Αναζήτηση, ανάκτηση, οργάνωση και διασύνδεση βιολογικών πληροφοριών και αναγνωριστικών (NCBI, Ensembl, UniProt).",
+        "Αναπαράσταση και επεξεργασία βιολογικών δεδομένων: Μορφότυποι αρχείων FASTA, FASTQ, GTF/GFF, BED και VCF. Πίνακες γονιδιακής έκφρασης και βασικές τεχνικές διαχείρισης και επεξεργασίας δεδομένων.",
+        "Αλγόριθμοι ανάλυσης βιολογικών ακολουθιών: Αναζήτηση μοτίβων, k-mers, ολική και τοπική στοίχιση ακολουθιών, δυναμικός προγραμματισμός, πίνακες βαθμολόγησης, ευρετικές μέθοδοι και αναζήτηση ομοιότητας (BLAST), πολλαπλή στοίχιση ακολουθιών.",
+        "Υπολογιστική Γονιδιωματική: Γονιδιώματα αναφοράς, γονιδιωματικές συντεταγμένες, γονιδιωματικός σχολιασμός, πράξεις σε γονιδιωματικά διαστήματα, γενετικές παραλλαγές και λειτουργική ερμηνεία τους.",
+        "Τεχνολογίες αλληλούχισης και ποιοτικός έλεγχος: Τεχνολογίες αλληλούχισης μικρού και μεγάλου μήκους αναγνωσμάτων, μορφότυποι και ποιοτικός έλεγχος αναγνωσμάτων, χαρτογράφηση ακολουθιών σε γονιδίωμα αναφοράς.",
+        "Συναρμολόγηση γονιδιωμάτων και ανίχνευση γενετικών παραλλαγών: Βασικές αρχές συναρμολόγησης γονιδιωμάτων (γράφοι de Bruijn), ανίχνευση γενετικών παραλλαγών (variant calling) και φιλτράρισμα των αποτελεσμάτων.",
+        "Υπολογιστική Μεταγραφωμική: Ανάλυση δεδομένων RNA-seq: πειραματικός σχεδιασμός, ποσοτικοποίηση της έκφρασης γονιδίων και μεταγραφημάτων, ισομορφές, κανονικοποίηση, διαφορική έκφραση και λειτουργική ερμηνεία αποτελεσμάτων (ανάλυση εμπλουτισμού).",
+        "Ανάπτυξη κώδικα για την ανάλυση βιολογικών δεδομένων: Επεξεργασία, ανάλυση και οπτικοποίηση βιολογικών δεδομένων με κατάλληλες προγραμματιστικές βιβλιοθήκες. Επιλογή και συνδυασμός μεθόδων και εργαλείων.",
+        "Αναπαραγώγιμες υπολογιστικές ροές ανάλυσης: Σχεδιασμός υπολογιστικών ροών εργασίας (workflows), διαχειριστές ροών εργασίας, υπολογιστικά περιβάλλοντα και containers, έλεγχος εκδόσεων, αυτοματοποίηση και τεκμηρίωση αναλύσεων.",
+        "Μηχανική Μάθηση στη Βιοπληροφορική: Αναπαράσταση βιολογικών δεδομένων, εξαγωγή χαρακτηριστικών, εφαρμογές ταξινόμησης και πρόβλεψης, βασικές αρχές εκπαίδευσης και αξιολόγησης μοντέλων.",
+        "Σύγχρονες εφαρμογές Τεχνητής Νοημοσύνης στη Βιοπληροφορική: Μοντέλα Βαθιάς Μάθησης για DNA, RNA και πρωτεΐνες, βιολογικά γλωσσικά μοντέλα, θεμελιώδη μοντέλα (foundation models) και πρόβλεψη δομής και λειτουργίας βιολογικών μορίων."
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος, οι φοιτητές και οι φοιτήτριες θα είναι σε θέση να:",
+      [
+        "Περιγράφουν τις βασικές αρχές της Μοριακής Βιολογίας και τις συσχετίζουν με την υπολογιστική αναπαράσταση και ανάλυση της βιολογικής πληροφορίας.",
+        "Αναζητούν, ανακτούν, διαχειρίζονται και αξιοποιούν βιολογικά δεδομένα από διαφορετικές πηγές και βάσεις δεδομένων.",
+        "Εξηγούν και εφαρμόζουν βασικούς αλγορίθμους και υπολογιστικές μεθόδους ανάλυσης βιολογικών ακολουθιών.",
+        "Σχεδιάζουν και αναπτύσσουν κώδικα για την επεξεργασία, ανάλυση και οπτικοποίηση βιολογικών δεδομένων, αξιοποιώντας κατάλληλους αλγορίθμους, δομές δεδομένων και προγραμματιστικές βιβλιοθήκες.",
+        "Εξηγούν τις βασικές αρχές της Γονιδιωματικής και της Μεταγραφωμικής και αναλύουν αντίστοιχα βιολογικά δεδομένα.",
+        "Επιλέγουν και χρησιμοποιούν κατάλληλα εργαλεία Βιοπληροφορικής για την επεξεργασία, ανάλυση και ερμηνεία πραγματικών βιολογικών δεδομένων.",
+        "Σχεδιάζουν και υλοποιούν αναπαραγώγιμες υπολογιστικές ροές ανάλυσης βιολογικών δεδομένων, επιλέγοντας και αξιολογώντας κατάλληλες μεθοδολογίες και εργαλεία με βάση τα χαρακτηριστικά των δεδομένων και τις απαιτήσεις του προβλήματος.",
+        "Περιγράφουν τις βασικές αρχές και εφαρμογές της Μηχανικής Μάθησης και της Βαθιάς Μάθησης στη Βιοπληροφορική και εφαρμόζουν εισαγωγικές μεθόδους σε βιολογικά δεδομένα.",
+        "Αναγνωρίζουν και αξιολογούν τις δυνατότητες, τους περιορισμούς και τις σύγχρονες εξελίξεις των υπολογιστικών προσεγγίσεων στις βιοεπιστήμες."
+      ]
+    ],
+    "skills": [
+      "Το μάθημα αποσκοπεί στην ανάπτυξη των ακόλουθων γενικών ικανοτήτων:",
+      "Αναζήτηση, διαχείριση, ανάλυση και σύνθεση δεδομένων και πληροφοριών μεγάλης κλίμακας με τη χρήση σύγχρονων υπολογιστικών τεχνολογιών.",
+      "Ανάπτυξη αναλυτικής και αλγοριθμικής σκέψης για την επίλυση σύνθετων προβλημάτων.",
+      "Αυτόνομη εργασία.",
+      "Εργασία σε διεπιστημονικό περιβάλλον, με έμφαση στη διασύνδεση της Πληροφορικής και των Βιοεπιστημών.",
+      "Άσκηση κριτικής και αυτοκριτικής, με έμφαση στην τεκμηρίωση και την αναπαραγωγιμότητα των υπολογιστικών αναλύσεων.",
+      "Προσαρμογή σε νέες καταστάσεις και στις επιστημονικές και τεχνολογικές εξελίξεις.",
+      "Επίδειξη επιστημονικής, επαγγελματικής και ηθικής υπευθυνότητας."
+    ],
+    "delivery": "Διά ζώσης διαλέξεις και φροντιστηριακές ασκήσεις.",
+    "technology": [
+      "Χρήση ηλεκτρονικής πλατφόρμας μαθήματος, ψηφιακού εκπαιδευτικού υλικού, βιολογικών βάσεων δεδομένων, διαδικτυακών και προγραμματιστικών εργαλείων Βιοπληροφορικής και διαδραστικών υπολογιστικών περιβαλλόντων για τη διδασκαλία, την πρακτική εξάσκηση και την επικοινωνία με τους φοιτητές."
+    ],
+    "assessment_notes": [
+      "Η αξιολόγηση πραγματοποιείται στην ελληνική γλώσσα μέσω ατομικής εργασίας (project), η οποία συνοδεύεται υποχρεωτικά από ατομική προφορική εξέταση με επίδειξη της εφαρμογής.",
+      "Η εργασία αφορά αντικείμενο της Βιοπληροφορικής ή της Υπολογιστικής Γονιδιωματικής και περιλαμβάνει την αξιοποίηση πραγματικών βιολογικών δεδομένων, την επιλογή κατάλληλων μεθοδολογιών, την ανάπτυξη κώδικα, την υλοποίηση αναπαραγώγιμων υπολογιστικών ροών ανάλυσης και την ερμηνεία των αποτελεσμάτων.",
+      "Κατά την προφορική εξέταση ο φοιτητής ή η φοιτήτρια οφείλει να τεκμηριώσει τις μεθοδολογικές επιλογές του/της και να εξηγήσει κάθε τμήμα του κώδικα. Όσοι δεν μπορούν να τεκμηριώσουν την εργασία τους αποτυγχάνουν στο μάθημα, ανεξάρτητα από την ποιότητα του παραδοτέου. Οι επιτυχόντες αξιολογούνται με τον βαθμό της εργασίας τους, από τον οποίο προκύπτει ο τελικός βαθμός του μαθήματος.",
+      "Η χρήση εργαλείων παραγωγικής Τεχνητής Νοημοσύνης στην εργασία επιτρέπεται μόνο εφόσον δηλώνεται ρητά.",
+      "Τα κριτήρια αξιολόγησης περιλαμβάνουν την κατανόηση των βασικών εννοιών, την επιλογή και εφαρμογή κατάλληλων υπολογιστικών μεθόδων, την ορθότητα και αναπαραγωγιμότητα των αναλύσεων, την ερμηνεία των αποτελεσμάτων και την τεκμηρίωση της εργασίας κατά την προφορική εξέταση.",
+      "Ο τρόπος αξιολόγησης, οι προϋποθέσεις της εργασίας και τα αναλυτικά κριτήρια αξιολόγησης γνωστοποιούνται κατά την έναρξη του εξαμήνου μέσω της ηλεκτρονικής πλατφόρμας του μαθήματος."
+    ],
+    "bibliography": [
+      "Μπάγκος, Π. (2015). Βιοπληροφορική. Κάλλιπος, Ανοικτές Ακαδημαϊκές Εκδόσεις. https://hdl.handle.net/11419/5016 [Ανοικτής πρόσβασης]",
+      "Pevsner, J. (2015). Bioinformatics and Functional Genomics. 3rd ed. Wiley-Blackwell. ISBN: 978-1-118-58178-0.",
+      "Compeau, P., & Pevzner, P. (2018). Bioinformatics Algorithms: An Active Learning Approach. 3rd ed. Active Learning Publishers. ISBN: 978-0-9903746-3-3.",
+      "Buffalo, V. (2015). Bioinformatics Data Skills: Reproducible and Robust Research with Open Source Tools. O’Reilly Media. ISBN: 978-1-4493-6737-4.",
+      "Clark, M. A., Douglas, M., & Choi, J. (2018). Biology 2e. OpenStax, Rice University. ISBN: 978-1-947172-51-7. https://openstax.org/details/books/biology-2e [Ανοικτής πρόσβασης]",
+      "Nakaya, H. I. (Ed.). (2021). Bioinformatics. Exon Publications. ISBN: 978-0-6450017-1-6. https://doi.org/10.36255/exonpublications.bioinformatics.2021 [Ανοικτής πρόσβασης]",
+      "Νικολάου, Χ., & Χουβαρδάς, Π. (2015). Υπολογιστική Βιολογία. Κάλλιπος, Ανοικτές Ακαδημαϊκές Εκδόσεις. ISBN: 978-960-603-124-3. https://dx.doi.org/10.57713/kallipos-839 [Ανοικτής πρόσβασης]",
+      "NCBI Bookshelf: https://www.ncbi.nlm.nih.gov/books/",
+      "EMBL-EBI Training: https://www.ebi.ac.uk/training/",
+      "Ensembl Documentation: https://www.ensembl.org/info/",
+      "UniProt Documentation: https://www.uniprot.org/help",
+      "Biopython Tutorial & Cookbook: https://biopython.org/docs/latest/Tutorial/",
+      "Galaxy Training Network: https://training.galaxyproject.org/",
+      "Rosalind: https://rosalind.info/"
+    ],
+    "journals": [
+      "Bioinformatics",
+      "Nucleic Acids Research",
+      "BMC Bioinformatics",
+      "Briefings in Bioinformatics",
+      "PLOS Computational Biology",
+      "Genome Biology"
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Introduction to Bioinformatics and Computational Genomics: Fundamental principles, fields of application, biological questions, types of biological data and the role of Informatics in the modern life sciences.",
+        "Basic concepts of Molecular Biology: DNA, RNA, proteins, genes, genomes, transcription, translation, reading frames, isoforms and genetic variants.",
+        "Biological databases: Searching, retrieving, organising and linking biological information and identifiers (NCBI, Ensembl, UniProt).",
+        "Representation and processing of biological data: FASTA, FASTQ, GTF/GFF, BED and VCF file formats. Gene expression matrices and basic data management and processing techniques.",
+        "Algorithms for biological sequence analysis: Motif search, k-mers, global and local sequence alignment, dynamic programming, scoring matrices, heuristic methods and similarity search (BLAST), multiple sequence alignment.",
+        "Computational Genomics: Reference genomes, genomic coordinates, genome annotation, genomic interval operations, genetic variants and their functional interpretation.",
+        "Sequencing technologies and quality control: Short- and long-read sequencing technologies, read formats and quality control, read mapping to a reference genome.",
+        "Genome assembly and variant detection: Basic principles of genome assembly (de Bruijn graphs), variant detection (variant calling) and filtering of results.",
+        "Computational Transcriptomics: RNA-seq data analysis: experimental design, gene- and transcript-level expression quantification, isoforms, normalisation, differential expression and functional interpretation of results (enrichment analysis).",
+        "Code development for biological data analysis: Processing, analysing and visualising biological data with appropriate programming libraries. Selection and combination of methods and tools.",
+        "Reproducible computational workflows: Design of computational workflows, workflow managers, computational environments and containers, version control, automation and documentation of analyses.",
+        "Machine Learning in Bioinformatics: Representation of biological data, feature extraction, classification and prediction applications, fundamental principles of model training and evaluation.",
+        "Modern applications of Artificial Intelligence in Bioinformatics: Deep Learning models for DNA, RNA and proteins, biological language models, foundation models and prediction of the structure and function of biological molecules."
+      ]
+    ],
+    "outcomes": [
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "Describe the fundamental principles of Molecular Biology and relate them to the computational representation and analysis of biological information.",
+        "Search, retrieve, manage and use biological data from different sources and databases.",
+        "Explain and apply fundamental algorithms and computational methods for biological sequence analysis.",
+        "Design and develop code for processing, analysing and visualising biological data, using appropriate algorithms, data structures and programming libraries.",
+        "Explain the fundamental principles of Genomics and Transcriptomics and analyse the corresponding biological data.",
+        "Select and use appropriate Bioinformatics tools for processing, analysing and interpreting real biological data.",
+        "Design and implement reproducible computational workflows for biological data analysis, selecting and evaluating appropriate methodologies and tools based on the characteristics of the data and the requirements of the problem.",
+        "Describe the fundamental principles and applications of Machine Learning and Deep Learning in Bioinformatics and apply introductory methods to biological data.",
+        "Recognise and evaluate the capabilities, limitations and recent developments of computational approaches in the life sciences."
+      ]
+    ],
+    "skills": [
+      "The course aims to develop the following general competences:",
+      "Search for, management, analysis and synthesis of large-scale data and information, using modern computational technologies.",
+      "Development of analytical and algorithmic thinking for solving complex problems.",
+      "Working independently.",
+      "Working in an interdisciplinary environment, with emphasis on the interface between Informatics and the Life Sciences.",
+      "Criticism and self-criticism, with emphasis on the documentation and reproducibility of computational analyses.",
+      "Adapting to new situations and to scientific and technological developments.",
+      "Showing scientific, professional and ethical responsibility."
+    ],
+    "delivery": "Face-to-face lectures and tutorial exercises.",
+    "technology": [
+      "Use of the course e-learning platform, digital teaching material, biological databases, online and programming Bioinformatics tools and interactive computational environments for teaching, hands-on practice and communication with students."
+    ],
+    "assessment_notes": [
+      "Evaluation is conducted in Greek through an individual project, which is accompanied by a compulsory individual oral examination including a demonstration of the implementation.",
+      "The project addresses a topic in Bioinformatics or Computational Genomics and involves the use of real biological data, the selection of appropriate methodologies, code development, the implementation of reproducible computational analysis workflows and the interpretation of the results.",
+      "During the oral examination, students must justify their methodological choices and explain every part of their code. Students who are unable to justify their project fail the course, regardless of the quality of the submitted work. Students who pass are graded on the basis of their project, which determines the final course grade.",
+      "The use of generative Artificial Intelligence tools in the project is permitted only if explicitly declared.",
+      "The evaluation criteria include understanding of fundamental concepts, selection and application of appropriate computational methods, correctness and reproducibility of the analyses, interpretation of the results and justification of the project during the oral examination.",
+      "The evaluation method, the project requirements and the detailed evaluation criteria are announced at the beginning of the semester via the course e-learning platform."
+    ],
+    "bibliography": [
+      "Bagkos, P. (2015). Bioinformatics [in Greek: Βιοπληροφορική]. Kallipos, Open Academic Editions. https://hdl.handle.net/11419/5016 [Open access]",
+      "Pevsner, J. (2015). Bioinformatics and Functional Genomics (3rd ed.). Wiley-Blackwell. ISBN: 978-1-118-58178-0.",
+      "Compeau, P., & Pevzner, P. (2018). Bioinformatics Algorithms: An Active Learning Approach (3rd ed.). Active Learning Publishers. ISBN: 978-0-9903746-3-3.",
+      "Buffalo, V. (2015). Bioinformatics Data Skills: Reproducible and Robust Research with Open Source Tools. O’Reilly Media. ISBN: 978-1-4493-6737-4.",
+      "Clark, M. A., Douglas, M., & Choi, J. (2018). Biology 2e. OpenStax, Rice University. ISBN: 978-1-947172-51-7. https://openstax.org/details/books/biology-2e [Open access]",
+      "Nakaya, H. I. (Ed.). (2021). Bioinformatics. Exon Publications. ISBN: 978-0-6450017-1-6. https://doi.org/10.36255/exonpublications.bioinformatics.2021 [Open access]",
+      "Nikolaou, C., & Chouvardas, P. (2015). Computational Biology [in Greek: Υπολογιστική Βιολογία]. Kallipos, Open Academic Editions. ISBN: 978-960-603-124-3. https://dx.doi.org/10.57713/kallipos-839 [Open access]",
+      "NCBI Bookshelf: https://www.ncbi.nlm.nih.gov/books/",
+      "EMBL-EBI Training: https://www.ebi.ac.uk/training/",
+      "Ensembl Documentation: https://www.ensembl.org/info/",
+      "UniProt Documentation: https://www.uniprot.org/help",
+      "Biopython Tutorial & Cookbook: https://biopython.org/docs/latest/Tutorial/",
+      "Galaxy Training Network: https://training.galaxyproject.org/",
+      "Rosalind: https://rosalind.info/"
+    ],
+    "journals": [
+      "Bioinformatics",
+      "Nucleic Acids Research",
+      "BMC Bioinformatics",
+      "Briefings in Bioinformatics",
+      "PLOS Computational Biology",
+      "Genome Biology"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A316%CE%B3-%CE%95%CE%B9%CE%B4%20%CE%98%CE%AD%CE%BC%20%CE%A5%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%20%CE%A3%CF%85%CF%83%CF%84%CE%B7%CE%BC%20%CE%BA%CE%B1%CE%B9%20%CE%95%CF%86%CE%B1%CF%81%CE%BC%CE%BF%CE%B3%CF%8E%CE%BD-%20%CE%92%CE%B9%CE%BF%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE%20%CE%BA%CE%B1%CE%B9%20%CE%A5%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CE%AE%20%CE%93%CE%BF%CE%BD%CE%B9%CE%B4%CE%B9%CF%89%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AE.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%A5%CE%A316%CE%B3-Bioinformatics%20and%20Computational%20Genomics.pdf"
+  },
+  "notes": [
+    "assessment: no table in the Greek PDF; the prose says the final grade comes from the individual project"
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "code": "Κ12",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D17/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Μελέτη βιβλιογραφίας",
+        "en": "Bibliography study"
+      },
+      "hours": 4
+    },
+    {
+      "activity": {
+        "el": "Ατομική εργασία ή Πρόοδος",
+        "en": "Individual assignment or midterm exam"
+      },
+      "hours": 40
+    },
+    {
+      "activity": {
+        "el": "Προετοιμασία για γραπτή εξέταση",
+        "en": "Preparation for the written exam"
+      },
+      "hours": 78
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "method": {
+        "el": "Ατομική εργασία",
+        "en": "Individual assignment"
+      },
+      "count": 2,
+      "percent": 10
+    },
+    {
+      "method": {
+        "el": "Πρόοδος",
+        "en": "Progress"
+      },
+      "count": 2,
+      "percent": 10
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα αποτελεί μια εισαγωγή στις απαραίτητες φυσικές έννοιες και φαινόμενα που σχετίζονται με την επιστήμη και την τεχνολογία της Πληροφορικής και των Τηλεπικοινωνιών, όπως διδάσκεται παγκοσμίως σε αντίστοιχα τμήματα. Οι βασικές αυτές έννοιες και φαινόμενα σχετίζονται κατά βάση με τον ηλεκτρομαγνητισμό και τη ηλεκτρομαγνητική θεωρία. Διδάσκονται βασικές έννοιες και νόμοι στην Ηλεκτροστατική, στην μαγνητοστατική, στη ηλεκτροδυναμική, οι εξισώσεις Maxwell και τα ηλεκτρομαγνητικά κύματα. Διδάσκονται επίσης οι βασικές αρχές της γεωμετρικής αλλά και της κυματικής Οπτικής αλλά και οι αρχές της ειδικής θεωρίας της σχετικότητας (μόνο αποτελέσματα) και της κβαντομηχανικής, που απαιτούνται για την κατανόηση των εξελίξεων στις τηλεπικοινωνίες αλλά και την πληροφορική. Η διδακτέα ύλη οργανώνεται ως ακολούθως:",
+      "ΕΝΟΤΗΤΑ 1: Κλασσική Ηλεκτρομαγνητική θεωρία",
+      [
+        "Ηλεκτρικό φορτίο, νόμος Coulomb, ηλεκτρικό πεδίο, δυναμικές γραμμής, δυναμικό, διαφορά δυναμικού, μονωμένος αγωγός. Νόμος Gauss, παραδείγματα και εφαρμογές",
+        "Χωρητικότητα, πυκνωτές, διαλεκτικά. Συνεχές ηλεκτρικό ρεύμα, αντίσταση, νόμος Ohm. Κυκλώματα συνεχούς ρεύματος. Μεταβατικά φαινόμενα σε Κύκλωμα RC,",
+        "Μαγνητικό πεδίο, Το ρεύμα ως πηγή του μαγνητικού πεδίου,, δύναμη Laplace, δύναμη σε αγωγό, νόμος Biot-Savart και εφαρμογές. Νόμος Ampère και εφαρμογές.",
+        "Επαγωγή, νόμος Faraday, συντελεστής αυτεπαγωγής. Μεταβατικά φαινόμενα σε Κύκλωμα RL, εναλλασσόμενο ρεύμα, .ηλεκτρομαγνητικές ταλαντώσεις, Κυκλώματα εναλλασσομένου ρεύματος RLC."
+      ],
+      "ΕΝΟΤΗΤΑ 2: Ηλεκτρομαγνητικά κύματα Οπτική και Σύγχρονη Φυσική",
+      [
+        "Οι Νόμοι του Maxwell σε ολοκληρωτική μορφή. Ενέργεια ηλεκτρομαγνητικού πεδίου, διάνυσμα Poynting, ηλεκτρομαγνητικά κύματα",
+        "Φύση και διάδοση του φωτός, Γεωμετρική οπτική (κάτοπτρα φακοί), οπτικά όργανα, Συμβολή, περίθλαση και εφαρμογές, Αποτελέσματα της Ειδικής Θεωρίας σχετικότητας",
+        "Από τον Newton στον Plank, Υλικά κύματα, Σχέσεις αβεβαιότητας,. Αβεβαιότητα ενέργειας-χρόνου Αρχές της κβαντικής μηχανικής, Παρατηρήσιμα μεγέθη στην κβαντική μηχανική, Εξίσωση Schrödinger, Απλά μονοδιάστατα προβλήματα, Άτομο υδρογόνου",
+        "Κβαντικοί υπολογιστές και κβαντική κρυπτογραφία"
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "ορίζει βασικές έννοιες της Ηλεκτρομαγνητικής Θεωρίας και να εξηγεί με παραδείγματα τις Βασικές αρχές της",
+        "αναφέρει τους βασικούς νόμους του Ηλεκτρομαγνητισμού",
+        "αναγνωρίζει τα θεμελιώδη φαινόμενα της γεωμετρικής οπτικής, όπως η διάδοση του φωτός, η ανάκλαση, η διάθλαση, οι φακοί, σε εφαρμογές τους στις οπτικές επικοινωνίες και τα οπτικά δίκτυα",
+        "εξηγεί τις βασικές αρχές των ηλεκτρομαγνητικών πεδίων, των νόμων του Maxwell, και τη σημασία τους στις τηλεπικοινωνίες και τις τεχνολογίες πληροφοριών",
+        "χρησιμοποιεί τη μαθηματική θεμελίωση του Ηλεκτρομαγνητισμού και τις αντίστοιχες θεμελιώδεις εξισώσεις για την επίλυση απλών προβλημάτων",
+        "εφαρμόζει τους νόμους του Ηλεκτρομαγνητισμού σε πραγματικά προβλήματα και τεχνολογίες, όπως στην επίλυση κυκλωμάτων, τα ηλεκτρομαγνητικά κύματα και τις ασύρματες επικοινωνίες",
+        "αναλύει τεχνολογικές εφαρμογές που στηρίζονται στις αρχές του ηλεκτρομαγνητισμού",
+        "προσδιορίζει τις μεθόδους και τις αρχές της κυματικής οπτικής που εφαρμόζονται στον σχεδιασμό και στη λειτουργία των τηλ/κων διατάξεων",
+        "περιγράφει τις βασικές αρχές που διέπουν τα κβαντικά φαινόμενα",
+        "εξηγεί τη διαφορά της κβαντικής περιγραφής φυσικών συστημάτων και φυσικών μεγεθών από την αντίστοιχη της κλασσικής φυσικής",
+        "εξηγεί τη λειτουργία διατάξεων σε τεχνολογίες αιχμής, όπως οι ημιαγωγοί και τα λέιζερ",
+        "διασυνδέει τη φυσική με τις επιστήμες που σχετίζονται με την πληροφορική και τις τηλεπικοινωνίες",
+        "αναλύει τεχνολογικές εφαρμογές που στηρίζονται στις αρχές της σύγχρονης φυσικής"
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης",
+      "Αναλυτική και συνθετική σκέψη",
+      "Κριτική σκέψη",
+      "Διαχείριση χρόνου",
+      "Προγραμματισμός",
+      "Αποτελεσματική ανταπόκριση σε προθεσμίες",
+      "Ευελιξία/Προσαρμοστικότητα",
+      "Επίλυση προβλημάτων",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα",
+      "Άσκηση κριτικής και αυτοκριτικής"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Χρήση διαφανειών και applets.",
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση Ασκήσεων, Ανατροφοδότηση δραστηριοτήτων",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων.",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "teaching": [
+      "Το μάθημα πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες, βίντεο και εκπαιδευτικά applets, ενώ η ενεργοποίηση των φοτητών/τριων επιτυγχάνεται με τη συμμετοχή στην επίλυση προβλημάτων"
+    ],
+    "assessment_notes": [
+      "Η αξιολόγηση περιλαμβάνει:",
+      [
+        "Δύο αρχικές γραπτές αξιολογήσεις (πρόοδοι), μια ανά ενότητα, με την μορφή Ερωτήσεων πολλαπλής επιλογής και σύντομων προβλημάτων, ή επίλυση δυο σειρών ασκήσεων με παράδοση των λύσεων μέσω του eclass και ανατροφοδότηση ώστε ο φοιτητής/ τρια να βελτιώσει τις επιδόσεις του.",
+        "Την τελική ή ανακεφαλαιωτική αξιολόγηση που γίνεται με γραπτές εξετάσεις (χορηγείται γενικό τυπολόγιο), που περιλαμβάνουν ερωτήσεις κλειστού ή ανοιχτού τύπου και Επίλυση Προβλημάτων."
+      ],
+      "Η αξιολόγηση γίνεται στην Ελληνική Γλώσσα."
+    ],
+    "bibliography": [
+      "H.D. Young, Φυσική, Τόμος Β', Ηλεκτρομαγνητισμός - Οπτική - Σύγχρονη Φυσική, Μετάφραση και Επιμέλεια από ομάδα Πανεπιστημιακών, Εκδόσεις Παπαζήση.",
+      "Giancoli, Φυσική για Επιστήμονες και Μηχανικούς, Τόμος 2, Εκδόσεις Α. Τζιόλα & Υιοί Α.Ε",
+      "R. Serway, Physics for Scientists and Engineers, Τόμος ΙΙ, Ηλεκτρομαγνητισμός. Απόδοση στα Ελληνικά: Λ. Ρεσβάνης"
+    ]
+  },
+  "en": {
+    "content": [
+      [
+        "Electrical charge, potential and electric field,",
+        "capacitance and dielectrics",
+        "Electric current, resistance and electromotive force",
+        "Moving charges and magnetic field,",
+        "Induction-self induction",
+        "DC circuits, AC current, R-L-C circuits",
+        "Maxwell equations and basic E / M, wave equation, Poynting vector",
+        "Nature and propagation of light",
+        "Geometric optics (mirror lenses), optical instruments,",
+        "Constructive and destructive Interference, diffraction and applications",
+        "Special Theory of Relativity",
+        "Stability of light velocity and inertial systems",
+        "Length Conversion and Time Expansion",
+        "Lorentz Transformations",
+        "From Newton to Plank",
+        "Material waves",
+        "The Schrödinger equation",
+        "The structure of matter"
+      ]
+    ],
+    "outcomes": [
+      "The course is an introduction to electromagnetics, as a basis for scientists and engineers working in Computer Science and Computer and Telecommunications Engineering. Basic concepts in Electrostatics, Magnetostatics, Maxwell equations and electromagnetic waves are taught. Also the basic principles of geometric and wave optics are presented, as well as the principles of the special theory of relativity and quantum mechanics. The latest are required to understand the developments in telecommunications and computer science. Fundamentals on electrical currents and circuits theory are also introduced.",
+      "Upon successful completion of the course, the students will be able to:",
+      [
+        "use the principles of electromagnetic theory in solving problems",
+        "identify and describe the most important functions of telecommunication devices (eg. antennas, quantum laser devices).",
+        "mention the principles of modern telecommunications (optical systems - optical fibers) and information (quantum computers) systems"
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Discussions, Announcements, Task assignments, Student groups)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures",
+      "Utilization of Specialized Software - applets"
+    ],
+    "bibliography": [
+      "The bibliography is in Greek and it is based on related English literature",
+      "H.D. Young, Φυσική, Τόμος Β', Ηλεκτρομαγνητισμός - Οπτική - Σύγχρονη Φυσική, Μετάφραση και Επιμέλεια από ομάδα Πανεπιστημιακών, Εκδόσεις Παπαζήση.",
+      "Giancoli, Φυσική για Επιστήμονες και Μηχανικούς, Τόμος 2, Εκδόσεις Α. Τζιόλα & Υιοί Α.Ε",
+      "Serway, Physics for Scientists and Engineers, Τόμος ΙΙ, Ηλεκτρομαγνητισμός. Απόδοση στα Ελληνικά: Λ. Ρεσβάνης"
+    ],
+    "skills": [
+      "Decision making",
+      "Autonomous work",
+      "Teamwork",
+      "Promoting free, creative and inductive thinking",
+      "Analytical and synthetic thinking",
+      "Critical thinking",
+      "Time management",
+      "Planning",
+      "Responding effectively to deadlines",
+      "Flexibility/adaptability",
+      "Problem solving",
+      "Respect for diversity and multiculturalism",
+      "Practising criticism and self-criticism"
+    ],
+    "teaching": [
+      "The course is delivered using visual aids such as slides, videos and educational applets, while students are actively engaged through participation in problem solving"
+    ],
+    "assessment_notes": [
+      "The evaluation includes: Two initial written assessments (progresses) made on selected parts of the subject, in the form of MCQs and short questions and the final - recapitulative written examinations, including closed or open-ended questions and Problems. The evaluation is done in the Greek language"
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K12-%CE%97%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BC%CE%B1%CE%B3%CE%BD%CE%B7%CF%84%CE%B9%CF%83%CE%BC%CF%8C%CF%82%20%E2%80%93%20%CE%9F%CF%80%CF%84%CE%B9%CE%BA%CE%AE%20%CE%BA%CE%B1%CE%B9%20%CE%A3%CF%8D%CE%B3%CF%87%CF%81%CE%BF%CE%BD%CE%B7%20%CE%A6%CF%85%CF%83%CE%B9%CE%BA%CE%AE.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K12-ElectromagneticsOpticsAndModernPhysics.pdf"
+  },
+  "notes": [
+    "en: skills and teaching translated"
+  ],
+  "differences": [
+    "assessment: written exam 80%, 2 individual assignments 10%, 2 midterms 10% in Greek; written exam 80%, progress tests 20% in English (no assignments)",
+    "workload: Greek has lectures 52, tutorial 26, bibliography study 4, assignment or midterm 40, exam preparation 78; English has lectures 78, tutorial 26, small individual exercises 10, independent study 80, bibliography analysis 6 (both total 200)",
+    "outcomes: the English PDF lists 3 general outcomes; the Greek PDF lists 13"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "code": "Κ23β",
+  "kind": [
+    "specialization",
+    "skills"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI292/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 12
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο",
+        "en": "Tutorial"
+      },
+      "hours": 9
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο",
+        "en": "Laboratory"
+      },
+      "hours": 3
+    },
+    {
+      "activity": {
+        "el": "Εκπόνηση project",
+        "en": "Code Development"
+      },
+      "hours": 200
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 26
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Εργασία (project) σε 2 φάσεις με προφορική εξέταση",
+        "en": "Project in 2 phases with oral examination"
+      },
+      "count": 2,
+      "share": {
+        "el": "50% του βαθμού της εργασίας για κάθε φάση",
+        "en": "50% of the project grade for each phase"
+      }
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα συνίσταται σε μια εκτεταμένη υλοποίηση δικτυακών λειτουργιών, πρωτοκόλλων και εφαρμογών. Η προσέγγιση στοχεύει στη σταδιακή εξοικείωση στον προγραμματισμό σε διαφορετικά δικτυακά επίπεδα. Πιο συγκεκριμένα, περιλαμβάνει προγραμματισμό για σταθερά και κινητά δίκτυα και εφαρμογές Μελλοντικού Διαδικτύου, κινητών και ασύρματων συστημάτων. Οι εφαρμογές και οι υλοποιήσεις αφορούν επίσης γνωσιακά και αναδιαμορφώσιμα περιβάλλοντα κινητών και ασύρματων επικοινωνιών (με χρήση π.χ. J2ME, Android). Ενδεικτικά θέματα που καλύπτονται είναι τα ακόλουθα.",
+      [
+        "Η γλώσσα προγραμματισμού JAVA",
+        "Το λειτουργικό σύστημα για κινητές συσκευές Android και το περιβάλλον ανάπτυξης εφαρμογών σε αυτό",
+        "Το σύστημα ελέγχου εκδόσεων git",
+        "Το Διαδίκτυο των Πραγμάτων (IoT)",
+        "Το πρωτόκολλο ανταλλαγής μηνυμάτων MQ Telemetry Transport (MQTT) καθώς λογισμικά/περιβάλλοντα ανάπτυξης για το ΜQTT"
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Σχεδιάζει και υλοποιεί εφαρμογές και συστήματα λογισμικού χρησιμοποιώντας τη γλώσσα προγραμματισμού JAVA.",
+        "Σχεδιάζει και υλοποιεί εφαρμογές για κινητές συσκευές για το λειτουργικό σύστημα Android.",
+        "Χρησιμοποιεί σύστημα ελέγχου εκδόσεων λογισμικού (Git).",
+        "Χρησιμοποιεί ολοκληρωμένα περιβάλλοντα ανάπτυξης λογισμικού (IDE).",
+        "Σχεδιάζει και υλοποιεί εφαρμογές με βάση τα μοντέλα client-server και publish – subscribe.",
+        "Σχεδιάζει και υλοποιεί εφαρμογές με χρήση του πρωτοκόλλου MQTT.",
+        "Συνεργάζεται σε ομάδα για την ανάπτυξη λογισμικού.",
+        "Κατανοεί τι είναι και πώς λειτουργεί το Διαδίκτυο των Πραγμάτων (IoT).",
+        "Καταγράφει και αναλύει τις τεχνικές και λειτουργικές απαιτήσεις λογισμικού δικτύων και τηλεπικοινωνιών."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών, με τη χρήση και των απαραίτητων τεχνολογιών",
+      "Ομαδική εργασία",
+      "Σχεδιασμός και διαχείριση έργων"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class (Παροχή υλικού, Συζητήσεις, Ανακοινώσεις, Ανάθεση και Κατάθεση εργασιών, Ομάδες φοιτητών).",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου.",
+      "Ζωντανή μετάδοση και καταγραφή διαλέξεων.",
+      "Ανάρτηση κώδικα σε σύστημα ελέγχου εκδόσεων λογισμικού https://anapgit.scanlab.gr/",
+      "Χρήση περιβαλλόντων ανάπτυξης λογισμικού: Android SDK, Java IDE"
+    ],
+    "teaching": [
+      "Πραγματοποιούνται μία σειρά διαλέξεων (Θεωρία, Φροντιστήριο) όπου εισάγονται οι έννοιες, οι τεχνολογίες και τα περιβάλλοντα ανάπτυξης λογισμικού που θα χρησιμοποιηθούν για την εκπόνηση του project. Το project αφορά στην ανάπτυξη ενός συστήματος κατανεμημένων εφαρμογών σε κινητές συσκευές και εξυπηρετητές. Οι εφαρμογές είναι διαφορετικές κάθε ακαδημαϊκό έτος. Οι φοιτητές συνεργάζονται σε ομάδες των 2 έως 4 ατόμων, ανάλογα με τις απαιτήσεις του project. Οι διαλέξεις μεταδίδονται ζωντανά και καταγράφονται προκειμένου να είναι διαθέσιμες στους φοιτητές/φοιτήτριες ανά πάσα στιγμή."
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται α) με την παράδοση μίας εργασίας (project) σε 2 φάσεις με προφορική εξέταση με επίδειξη της εφαρμογής στο εργαστήριο, στο τέλος κάθε φάσης.",
+      "Η βαθμολογία κάθε φάσης της εργασίας αποτελεί το 50% του βαθμού της εργασίας. Η εργασία αξιολογείται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές.",
+      "Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Το μάθημα δεν διαθέτει στους φοιτητές/φοιτήτριες κάποιο συγκεκριμένο σύγγραμμα. Ο διδάσκων/ η διδάσκουσα προτείνει εκπαιδευτικούς πόρους στο διαδίκτυο και εγχειρίδια των τεχνολογιών, λογισμικών και περιβαλλόντων ανάπτυξης λογισμικού."
+    ]
+  },
+  "en": {
+    "content": [
+      "Students have to develop a project which consists of an extensive implementation of network functions, protocols and applications. The approach aims at gradually familiarizing with programming at different network levels. More specifically, it includes software development for fixed and mobile networks and Future Internet applications, mobile and wireless systems. Applications and implementations also involve cognitive and remodeling mobile and wireless communications environments (using, for example, J2ME, Android). Indicative covered issues are as follows.",
+      [
+        "The JAVA programming language",
+        "The Android operating system and the application development environment on it",
+        "The git publishing control system",
+        "The Internet of Things",
+        "The MQ Telemetry Transport (MQTT) messaging protocol as well as software / development environments for MQTT"
+      ]
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Design and implement software applications and systems using the JAVA programming language.",
+        "Design and implement mobile apps for the Android operating system.",
+        "Use software publishing control system.",
+        "Uses integrated software development environments (IDEs).",
+        "Design and implement applications based on client-server and publish-subscribe models.",
+        "Design and implement applications using the MQTT protocol.",
+        "Work in a team for software development.",
+        "Record and analyze the technical and operational requirements of network and telecommunication software."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform (Teaching material, Videolectures, Discussions, Announcements, Task assignments)",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to watch recorded lectures",
+      "Utilization of educational environments: Git based publishing control system https://anapgit.scanlab.gr/",
+      "Utilization of Special software: Android SDK, Java IDE"
+    ],
+    "bibliography": [
+      "The course does not have a specific workbook for students. The teacher / tutor proposes educational resources on the internet and manuals of the technologies, software and software development environments used for the project implementation."
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information, also using the necessary technologies",
+      "Teamwork",
+      "Project design and management"
+    ],
+    "teaching": [
+      "A series of lectures (Theory, Tutorial) introduces the concepts, technologies and software development environments to be used for the project. The project is about developing a distributed application system on mobile devices and servers. The application is different each academic year. Students work together in groups of 2 to 4 people, depending on the requirements of the project. Lectures are broadcasted live and recorded to be available to students at any time."
+    ],
+    "assessment_notes": [
+      "Students are assessed a) by delivering a project in 2 phases by oral examination with demonstration of the application in the laboratory, at the end of each phase and b) by a final written examination.",
+      "The rating of each phase of the project represents 50% of the degree of the project. The assignment is assessed with graduated criteria and communicated to the students.",
+      "The written examination covers both the theoretical part of the subject matter and the programming. Complaints and retrains are allowed.",
+      "The final grade is as follows:",
+      [
+        "If the difference between the project grade and the written examination is up to 2 points, then the final grade is the grade of the project.",
+        "Otherwise, the final grade is the average of the project grade and the grade of the written examination."
+      ]
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K23%CE%B2-%CE%91%CE%BD%CE%AC%CF%80%CF%84%CF%85%CE%BE%CE%B7%20%CE%9B%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%B3%CE%B9%CE%B1%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1%20%CE%94%CE%B9%CE%BA%CF%84%CF%8D%CF%89%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CE%A4%CE%B7%CE%BB%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CF%8E%CE%BD.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_K23%CE%B2-SoftwareDevelopmentForNetworkAndTelecommunicationSystems.pdf"
+  },
+  "notes": [
+    "assessment: no table in the Greek PDF; the shares are of the project grade",
+    "en: skills translated"
+  ],
+  "differences": [
+    "assessment: Greek has only the project (2 phases, 50% each); English adds a final written examination and a rule combining the two grades",
+    "outcomes: the English PDF lacks the outcome on understanding the Internet of Things"
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "code": "ΕΠ24",
+  "kind": [
+    "specialization"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI424/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 24
+    },
+    {
+      "activity": {
+        "el": "Φροντιστήριο (Ασκήσεις)",
+        "en": "Tutorial (exercises)"
+      },
+      "hours": 15
+    },
+    {
+      "activity": {
+        "el": "Μικρές εργασίες/ασκήσεις εξάσκησης",
+        "en": "Small assignments/practice exercises"
+      },
+      "hours": 21
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής μελέτη",
+        "en": "Independent study"
+      },
+      "hours": 40
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "method": {
+        "el": "Ασκήσεις",
+        "en": "Exercises"
+      },
+      "count": "2Χ5",
+      "percent": 20
+    }
+  ],
+  "el": {
+    "content": [
+      "Εισαγωγή στις έννοιες της μικροοικονομικής θεωρίας. Ένα απλό παράδειγμα από την αγορά φοιτητικής στέγης.",
+      "Θεωρία Προσφοράς και Ζήτησης: Κατανόηση των βασικών αρχών της προσφοράς και της ζήτησης, καθώς και των παραγόντων που επηρεάζουν την τιμή και την ποσότητα στην αγορά. Ανάλυση ισορροπίας και εκτίμηση του πώς αντιδρούν οι αγορές σε αλλαγές στις συνθήκες ή στις πολιτικές (π.χ., φόρους, επιδοτήσεις).",
+      "Θεωρία Καταναλωτή και Παραγωγού: Βασικές αρχές της θεωρίας του καταναλωτή, όπως οι καμπύλες αδιαφορίας και η χρησιμότητα, για την κατανόηση της συμπεριφοράς των καταναλωτών.",
+      "Θεωρία της παραγωγής και των κόστους: πως οι επιχειρήσεις αποφασίζουν για την παραγωγή και τον καθορισμό τιμών, με αναφορά στις συναρτήσεις παραγωγής και στα οριακά κόστη.",
+      "Ανάλυση Αγορών και Δομή Ανταγωνισμού: Διαφορετικά είδη αγορών: τέλειος ανταγωνισμός, μονοπώλιο, μονοπωλιακός ανταγωνισμός και ολιγοπώλιο.",
+      "Στρατηγικές και αποφάσεις των επιχειρήσεων σε κάθε τύπο αγοράς και οι συνέπειες για τους καταναλωτές και την αποτελεσματικότητα της αγοράς.",
+      "Ανάλυση Κόστους και Αποτελεσματικότητας: Κατανόηση των διαφορετικών τύπων κόστους (σταθερό, μεταβλητό, οριακό κόστος) και πώς επηρεάζουν τη στρατηγική τιμολόγησης.",
+      "Έννοιες οικονομικής αποδοτικότητας και κοινωνικής πρόνοιας, όπως η κατανομή των πόρων, το πλεόνασμα του καταναλωτή και του παραγωγού, και το κοινωνικό κόστος.",
+      "Θεωρία Παιγνίων και Στρατηγικές Αποφάσεων: Εισαγωγή στη θεωρία των παιγνίων για την ανάλυση στρατηγικών αποφάσεων, ειδικά σε περιβάλλοντα με αλληλεπίδραση μεταξύ των παικτών (επιχειρήσεων). Στρατηγικές για την μεγιστοποίηση των κερδών και τη βελτίωση της ανταγωνιστικής θέσης, κάτι ιδιαίτερα χρήσιμο στον τομέα της τεχνολογίας και των τηλεπικοινωνιών.",
+      "Εξωτερικότητες και Δημόσια Αγαθά: Τι είναι Εξωτερικότητες και ο ρόλος των ρυθμιστικών παρεμβάσεων για τη διόρθωση αποτυχιών της αγοράς. Διαχείριση δημόσιων αγαθών, όπως το φάσμα συχνοτήτων, και κατανόηση της σημασίας της κρατικής παρέμβασης για την επίτευξη ισορροπίας.",
+      "Εφαρμογές στην Τεχνολογία και τις Τηλεπικοινωνίες:",
+      "Ανάλυση αγοράς για τα δίκτυα και τις τηλεπικοινωνίες: ρύθμιση της αγοράς, ανάπτυξη υποδομών, και ανταγωνισμός σε κλάδους με έντονα δικτυακά χαρακτηριστικά.",
+      "Κατανόηση οικονομικών εννοιών που αφορούν την τιμολόγηση και την απόδοση επένδυσης στις τεχνολογίες, όπως τα δίκτυα 5G και τα μεγάλα έργα τηλεπικοινωνιακών υποδομών."
+    ],
+    "outcomes": [
+      "Μέσα από αυτό το μάθημα, οι φοιτητές αποκτούν όχι μόνο βασικές γνώσεις της μικροοικονομικής θεωρίας, αλλά και δεξιότητες και εργαλεία για τη λήψη αποφάσεων και την αξιολόγηση οικονομικών μοντέλων. Σκοπός η κινητοποίηση των φοιτητών και φοιτητριών για την εφαρμογή των εργαλείων της μικροοικονομικής σε θέματα που αφορούν την υιοθέτηση ψηφιακών τεχνολογιών στην οικονομική διαδικασία. και αξιοποίηση Αυτές οι δεξιότητες είναι απαραίτητες, ειδικά για όσους ενδιαφέρονται να εργαστούν στον τομέα της τεχνολογίας, όπου ο ανταγωνισμός, οι επενδύσεις, και οι ρυθμιστικές αποφάσεις επηρεάζουν σημαντικά τις επιχειρηματικές στρατηγικές. Επίσης είναι απαραίτητες για όσους και όσες επιθυμούν να παρακολουθήσουν προχωρημένα μαθήματα κοστολόγησης, μάρκετινγκ και μικροοικονομικής",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Ορίζουν βασικά οικονομικά μεγέθη όπως η χρησιμότητα, η ζήτηση, η ελαστικότητα η ισορροπία της αγοράς",
+        "Συνδυάζουν τις βασικές οικονομικές έννοιες με τις αναλυτικές δεξιότητες που σχετίζονται με την ανάλυση της αγοράς, τις στρατηγικές των επιχειρήσεων, και την αλληλεπίδραση προσφοράς και ζήτησης.",
+        "Αξιοποιούν τη θεωρία της Προσφοράς και Ζήτησης και τις βασικές της αρχές, για να περιγράψουν τους παράγοντες που επηρεάζουν την τιμή και την ποσότητα στην αγορά.",
+        "Αξιοποιούν την έννοια της ισορροπίας της αγοράς για να εκτιμήσουν πώς αντιδρούν οι αγορές σε αλλαγές στις συνθήκες ή στις πολιτικές (π.χ., φόρους, επιδοτήσεις).",
+        "Χρησιμοποιούν τις θεωρίες του καταναλωτή, όπως οι καμπύλες αδιαφορίας και η χρησιμότητα, για την κατανόηση της συμπεριφοράς των καταναλωτών.",
+        "Διακρίνουν τα βασικά στοιχεία της παραγωγής και του κόστους και ειδικότερα πως οι επιχειρήσεις αποφασίζουν για την παραγωγή και τον καθορισμό τιμών, με αναφορά στις συναρτήσεις παραγωγής και στα οριακά κόστη.",
+        "Προσδιορίζουν τα διαφορετικά είδη αγορών (τέλειος ανταγωνισμός, μονοπώλιο, μονοπωλιακός ανταγωνισμός και ολιγοπώλιο)",
+        "Αναλύουν αγορές και ειδικά αγορές τηλεπικοινωνιών και πληροφορικής",
+        "Διακρίνουν τη δομή και τη λειτουργία του ανταγωνισμού σε διαφορετικά είδη αγορών και πως συνδέονται με τις στρατηγικές και τις αποφάσεις των επιχειρήσεων σε κάθε τύπο αγοράς και τις συνέπειες για τους καταναλωτές και την αποτελεσματικότητα της αγοράς.",
+        "Περιγράφουν τους διαφορετικούς τύπους κόστους (σταθερό, μεταβλητό, οριακό κόστος) και πώς επηρεάζουν τη στρατηγική τιμολόγησης.",
+        "Περιγράφουν τις έννοιες της οικονομικής αποδοτικότητας και κοινωνικής πρόνοιας, όπως η κατανομή των πόρων, το πλεόνασμα του καταναλωτή και του παραγωγού, και το κοινωνικό κόστος.",
+        "Αξιοποιούν τις βασικές πτυχές της θεωρίας παιγνίων για την ανάλυση στρατηγικών αποφάσεων, ειδικά σε περιβάλλοντα με αλληλεπίδραση μεταξύ των παικτών (επιχειρήσεων).",
+        "Αναγνωρίζουν τις διαφορετικές στρατηγικές για την μεγιστοποίηση των κερδών και τη βελτίωση της ανταγωνιστικής θέσης, κάτι ιδιαίτερα χρήσιμο στον τομέα της τεχνολογίας και των τηλεπικοινωνιών.",
+        "Διακρίνουν τι είναι οι εξωτερικότητες (externalities) και να αξιολογούν τις επιδράσεις τους ειδικά σε τεχνολογικές αγορές και ο ρόλος των ρυθμιστικών παρεμβάσεων για τη διόρθωση αποτυχιών της αγοράς.",
+        "Διακρίνουν τις έννοιες των δημοσίων αγαθών και της διαχείρισης τους, όπως το φάσμα συχνοτήτων, και της σημασίας της κρατικής παρέμβασης για την επίτευξη ισορροπίας.",
+        "Εφαρμόζουν τη μικροοικονομική ανάλυση στην Τεχνολογία και τις Τηλεπικοινωνίες όπως η ανάλυση αγοράς για τα δίκτυα και τις τηλεπικοινωνίες, η ρύθμιση της αγοράς, η ανάπτυξη υποδομών, και ο ανταγωνισμός σε κλάδους με έντονα δικτυακά χαρακτηριστικά.",
+        "Περιγράφουν και εξηγούν οικονομικές έννοιες που αφορούν την τιμολόγηση και την απόδοση επένδυσης στις τεχνολογίες, όπως τα δίκτυα 5G και τα μεγάλα έργα τηλεπικοινωνιακών υποδομών."
+      ]
+    ],
+    "skills": [
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Εργασία σε διεθνές περιβάλλον",
+      "Εργασία σε διεπιστημονικό περιβάλλον",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Άσκηση κριτικής",
+      "Ευρεία αντίληψη του τεχνολογικού περιβάλλοντος",
+      "Δυνατότητα προσαρμογής σε τεχνολογικές αλλαγές",
+      "Σχεδιασμός και διαχείριση έργων"
+    ],
+    "delivery": "Στην τάξη (πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού υπό τη μορφή αρχείων/πολυμέσων, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εξάσκησης, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασίας/ασκήσεων, Συζητήσεις για εργασίες και ασκήσεις",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "teaching": [
+      "Το θεωρητικό μέρος του μαθήματος πραγματοποιείται αξιοποιώντας εποπτικά μέσα όπως διαφάνειες και ασκήσεις για τη καλύτερη μάθηση και ενεργοποίηση των μαθητών και ανάδειξη των εμπειριών τους όπως ερωτο-αποκρίσεις, συζήτηση καθώς και δραστηριότητες για εισαγωγή σε σχετικά θέματα.",
+      "Το μάθημα εξετάζεται γραπτά με ανοικτές σημειώσεις ώστε να ενθαρρύνεται η διαμορφωτική και συμπερασματική αξιολόγηση."
+    ],
+    "assessment_notes": [
+      "Η γλώσσα αξιολόγησης είναι η ελληνική.",
+      "Η μέθοδος αξιολόγησης είναι διαμορφωτική και συμπερασματική",
+      "Η βασική μέθοδος εξέτασης είναι οι γραπτές εξετάσεις ενώ για την εξοικείωση και κατανόηση των εννοιών υπάρχει φροντιστήριο όπου λύνονται ασκήσεις ενώ οι φοιτητές μπορούν να παραδώσουν σχετικές ασκήσεις",
+      "Οι ερωτήσεις είναι σύντομης απάντησης και ανάπτυξης."
+    ],
+    "bibliography": [
+      "H. Varian, “Μικροοικονομική” Μια σύγχρονη προσέγγιση,3η έκδοση Επιμέλεια: Γ. Καραγιάννης, ISBN: 9789602189368, Εκδόσεις Κριτική, 2015",
+      "D. Acemoglu & D. Laibson, “Μικροοικονομική», 2η έκδοση, ISBN: 9789605864552, Εκδόσεις Κριτική, 2023",
+      "E. P. Chiang, “Μικροοικονομική - Αρχές και εφαρμογές σε έναν μεταβαλλόμενο κόσμο”, ISBN: 9789605864996, Εκδόσεις Κριτική, 2024",
+      "W. Nicholson & C. Snyder, “Μικροοικονομική θεωρία - Βασικές αρχές και προεκτάσεις” 3η έκδοση, ISBN: 9789605862398 Εκδόσεις Κριτική 2018",
+      "J. Prag, “Μικροοικονομική- Βασικές Αρχές”, εκδόσεις Κλειδάριθμος,",
+      "L. Cabral, “Βιομηχανική οργάνωση”, 2η έκδοση, ISBN: 9789605862350, Εκδόσεις Κριτική 2018",
+      "H. Varian and M. Melitz, “Intermediate Microeconomics: A Modern Approach”, W.W.Norton, 2024 ISBN 978-1324034292",
+      "D. Acemoglu, D. Laibson, J. List, “Microeconomics, Global Edition”, Pearson, 2021 ISBN 978-1292414881",
+      "W. Nicholson & C. Snyder, “Microeconomic Theory: Basic Principles and Extensions” 13th Edition ISBN 978-0357929384",
+      "E. P. Chiang, “Microeconomics: Principles for a Changing World”, 6th Edition, MacMillan Learning Inc., 2023"
+    ],
+    "journals": [
+      "Telecommunications Policy",
+      "Information Economics and Policy",
+      "Technological Forecasting and Social Change",
+      "Internet Research",
+      "Digital Policy, Regulation and Governance",
+      "International Journal of Industrial Organization",
+      "Review of Network Economics",
+      "Networks and Spatial Economics",
+      "Journal of Industrial Economics",
+      "Journal of Regulatory Economics",
+      "Technology Analysis and Strategic Management",
+      "Electronic Markets",
+      "Economy and Society",
+      "Journal of Industrial and Business Economics"
+    ]
+  },
+  "en": {
+    "content": [
+      "The course includes the main body of knowledge and skills in the fields of microeconomic analysis and covers the following topics: Standard Microeconomic Theory, Markets and equilibrium, Demand Theory, Theory of the firm, Monopoly, Oligopoly, Information Economics, Externalities"
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be familiar with the basic tools used in microeconomics and have the prerequisite information in order to further his/hers studies in business and economic modelling. In particular:",
+      [
+        "be familiar with the concept of elasticity and its various applications.",
+        "be able to recognize different types of markets.",
+        "be in a position to appreciate the importance of externalities and economies of scale in informatics related markets.",
+        "be able to identify the factors influencing the profitability of firms.",
+        "mention pricing policies.",
+        "explain the process of optimisation under constraints."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Learning process supported by the e-class platform",
+      "Email communication",
+      "Live transmission of lectures",
+      "Ability to track recorded lectures"
+    ],
+    "bibliography": [
+      "Microeconomic analysis, Varian Hal R. ISBN: 978-960-218-936-8",
+      "Microeconomic, Acemoglu Daron, Laibson David, List John ISBN: 978-960-586-040-0"
+    ],
+    "skills": [
+      "Adaptation to new situations",
+      "Working in an international environment",
+      "Working in an interdisciplinary environment",
+      "Autonomous work",
+      "Teamwork",
+      "Exercising criticism",
+      "Broad understanding of the technological environment",
+      "Ability to adapt to technological change",
+      "Project planning and management"
+    ],
+    "journals": [
+      "Telecommunications Policy",
+      "Information Economics and Policy",
+      "Technological Forecasting and Social Change",
+      "Internet Research",
+      "Digital Policy, Regulation and Governance",
+      "International Journal of Industrial Organization",
+      "Review of Network Economics",
+      "Networks and Spatial Economics",
+      "Journal of Industrial Economics",
+      "Journal of Regulatory Economics",
+      "Technology Analysis and Strategic Management",
+      "Electronic Markets",
+      "Economy and Society",
+      "Journal of Industrial and Business Economics"
+    ],
+    "teaching": [
+      "The theoretical part of the course is taught using visual aids, such as slides, and exercises, to support better learning, to engage students and to bring out their experiences, for example through questions and answers and discussion, as well as activities that introduce related topics.",
+      "The course is assessed by an open-notes written examination, so as to encourage formative and summative assessment."
+    ],
+    "assessment_notes": [
+      "The language of assessment is Greek.",
+      "The assessment method is formative and summative",
+      "The main method of examination is written examinations, while, to help students become familiar with and understand the concepts, there are tutorials where exercises are solved, and students may submit related exercises",
+      "The questions are short-answer and essay questions."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A024-%CE%9C%CE%B9%CE%BA%CF%81%CE%BF%CE%BF%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AE%20%CE%91%CE%BD%CE%AC%CE%BB%CF%85%CF%83%CE%B7.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%95%CE%A024-MicroeconomicAnalysis.pdf"
+  },
+  "notes": [
+    "technology: the English PDF still contains the form placeholder \"(specify which specific tools you use, ...)\", removed",
+    "outcomes: the Greek text contains a broken sentence (\"και αξιοποίηση\")",
+    "en: skills translated",
+    "en: journals translated",
+    "en: teaching translated",
+    "en: assessment_notes translated"
+  ],
+  "differences": [
+    "workload: Greek gives lectures 24, tutorial 15, small assignments 21, independent study 40; English gives lectures 39, small individual exercises 15, independent study 46",
+    "assessment: written exam 80% / exercises 20% in Greek; written exam 70% / progress 20% / exercises 10% in English",
+    "content: the Greek PDF gives a much more detailed list of topics",
+    "outcomes: the Greek and English lists differ substantially",
+    "bibliography: Greek lists 10 books, English only 2; journals only in Greek"
+  ]
+}

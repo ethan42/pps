@@ -1,0 +1,167 @@
+{
+  "code": "Κ32",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/DI444/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις (φυσική παρουσία)",
+        "en": "Lectures (attendance)"
+      },
+      "hours": 52
+    },
+    {
+      "activity": {
+        "el": "Εργαστήριο (φυσική παρουσία)",
+        "en": "Laboratory (attendance)"
+      },
+      "hours": 14
+    },
+    {
+      "activity": {
+        "el": "Δύο (2) Ατομικές Εργασίες",
+        "en": "Two (2) individual assignments"
+      },
+      "hours": 48
+    },
+    {
+      "activity": {
+        "el": "Μελέτη για Γραπτή Εξέταση",
+        "en": "Study for the written examination"
+      },
+      "hours": 36
+    }
+  ],
+  "assessment": [
+    {
+      "method": {
+        "el": "Ατομικές Εργασίες",
+        "en": "Individual assignments"
+      },
+      "count": 2,
+      "percent": 40
+    },
+    {
+      "method": {
+        "el": "Εξέταση Εργαστηρίου",
+        "en": "Laboratory examination"
+      },
+      "count": 1,
+      "percent": 10
+    },
+    {
+      "method": {
+        "el": "Γραπτή εξέταση",
+        "en": "Written examination"
+      },
+      "count": 1,
+      "percent": 50
+    }
+  ],
+  "el": {
+    "content": [
+      "Το μάθημα επικεντρώνεται στα σήματα διακριτού χρόνου, στις κυριότερες μεθόδους μετασχηματισμού κι ανάλυσής τους και στις βασικές τεχνικές επεξεργασίας τους. Στο πρώτο μέρος του μαθήματος περιλαμβάνονται οι βασικές έννοιες των σημάτων διακριτού χρόνου, τα γραμμικά χρονικά αμετάβλητα συστήματα, η πράξη της συνέλιξης, ο μετασχηματισμός Z κι οι ιδιότητές του, ο ορισμός της συνάρτησης μεταφοράς συστήματος, η ευστάθεια φραγμένης εισόδου και φραγμένης εξόδου, ο μετασχηματισμός Fourier διακριτών σημάτων, το θεώρημα δειγματοληψίας και το κριτήριο Nyquist, ο διακριτός μετασχηματισμός Fourier κι οι ιδιότητές του, η κυκλική συνέλιξη, κι ο ταχύς μετασχηματισμός Fourier. Στο δεύτερο μέρος του μαθήματος μελετώνται τα κυριότερα σχήματα υλοποίησης συνάρτησης μεταφοράς (άμεσο, σειριακό και παράλληλα σχήματα υλοποίησης), ο σχεδιασμός φίλτρων FIR, η γραμμική φάση κι οι ακολουθίες παραθύρωσης, ο σχεδιασμός φίλτρων IIR, ο μετασχηματισμός αμετάβλητης κρουστικής απόκρισης, ο διγραμμικός μετασχηματισμός, τα φίλτρα Butterworth, οι μετατροπείς αναλογικού σε ψηφιακό σήμα κι οι μετατροπείς ψηφιακού σε αναλογικό σήμα. Η θεωρία κι οι ασκήσεις του μαθήματος περιέχουν παραδείγματα εφαρμογών των μεθόδων ανάλυσης κι επεξεργασίας ψηφιακών σημάτων σε συστήματα ήχου, εικόνων κι επικοινωνιών."
+    ],
+    "outcomes": [
+      "Να εκπαιδεύσει τους φοιτητές στις μεθόδους ανάλυσης ψηφιακών σημάτων και συστημάτων καθώς και στη θεωρητική και προγραμματιστική σχεδίαση φηφιακών φίλτρων.",
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής / η φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Ορίζει και να εκτελεί πράξεις απλής και κυκλικής συνέλιξης ακολουθιών από δείγματα ψηφιακών σημάτων.",
+        "Διακρίνει ψηφιακά κι αναλογικά σήματα κι ιδιότητές τους καθώς και των διαφόρων ειδών συστήματα (γραμμικά, γραμμικά και χρονικά αμετάβλητα, φραγμένης εισόδου και φραγμένης εξόδου).",
+        "Υπολογίζει τους μετασχηματισμούς Fourier (διακριτού χρόνου και διακριτό) και Z ψηφιακών σημάτων καθώς και τους αντίστροφους μετασχηματισμούς.",
+        "Αναγνωρίζει τη δειγματοληψία αναλογικών σημάτων καθώς και το κριτήριο Nyquist.",
+        "Αναπτύσσει σχήματα υλοποίησης συναρτήσεων μεταφοράς γραμμικά και χρονικά αμετάβλητα συστημάτων.",
+        "Σχεδιάζει ψηφιακά φίλτρα γραμμικής φάσης και φίλτρα FIR (βαθυπερατά, υψιπερατά, ζωνοπερατά, αποκοπής, όπως και πολλαπλών ζωνών) με τη μέθοδο της παραθύρωσης και χρησιμοποιώντας διάφορα παράθυρα.",
+        "Επιλέγει το κατάλληλο παράθυρο για τη μέθοδο σχεδίασης ψηφιακών φίλτρων FIR.",
+        "Προσδιορίζει τη μεθοδολογία βέλτιστης σχεδίασης ψηφιακών φίλτρων μέσω του ορισμού και της επίλυσης κατάλληλου μαθηματικού προβλήματος σχεδίασης.",
+        "Σχεδιάζει αναλογικά φίλτρα Butterworth με βάση συγκεκριμενες προδιαγραφές.",
+        "Σχεδιάζει ψηφιακά φίλτρα IIR (βαθυπερατά, υψιπερατά, ζωνοπερατά, κι αποκοπής) με τις μεθόδους της αμετάβλητης κρουστικής απόκρισης και του διγραμμικού μετασχηματισμού.",
+        "Αναγνωρίζει την καταλληλότητα της χρησιμοποίησης των διαφόρων μεθόδων σχεδίασης ψηφιακών φίλτρων σε διάφορες εφαρμογές της επεξεργασίας ψηφιακών σημάτων."
+      ]
+    ],
+    "skills": [
+      "Λήψη αποφάσεων",
+      "Αυτόνομη εργασία",
+      "Ομαδική εργασία",
+      "Παραγωγή νέων ερευνητικών ιδεών",
+      "Σεβασμός στη διαφορετικότητα και στην πολυπολιτισμικότητα"
+    ],
+    "delivery": "Στην τάξη και στο εργαστήριο (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας e-class. Ειδικότερα: Περιγραφή Μαθήματος, Παροχή Υλικού, Ανακοινώσεις, Ημερολόγιο, Ανάθεση και Κατάθεση Εργασιών, Συζητήσεις για Εργασίες, Ερωτηματολόγια, Εξωτερικοί Σύνδεσμοι)",
+      "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
+      "Ζωντανή μετάδοση διαλέξεων κατά το δοκούν",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων"
+    ],
+    "assessment_notes": [
+      "Οι φοιτητές αξιολογούνται με δύο (2) υποχρεωτικές ατομικές εργασίες, μια (1) εξέταση εργαστηρίου και μια (1) τελική γραπτή εξέταση. Η γραπτή εξέταση καλύπτει το θεωρητικό τμήμα της ύλης, ενώ οι εργασίες βασίζονται στον προγραμματισμό εφαρμογών κατανόησης της θεωρίας. Η εξέταση του εργαστηρίου βασίζεται στο προγραμματιστικό υλικό του κι αποσκοπεί στην επιβεβαίωση βασικών δεξιοτήτων των φοιτητών πάνω στον προγραμματισμό της επεξεργασίας ψηφικού σήματος. Οι εργασίες κι η εξέταση του εργαστηρίου αξιολογούνται με διαβαθμισμένα κριτήρια και ανακοινώνονται στους φοιτητές. Δίδεται η δυνατότητα παραπόνων και αναβαθμολόγησης."
+    ],
+    "bibliography": [
+      "Σ. Θεοδωρίδης, Κ. Μπερμπερίδης, Λ. Κοφίδης, Εισαγωγή στη Θεωρία Σημάτων & Συστημάτων, Εκδόσεις Τυπωθήτω - Γιώργος Δάρδανος, 2005. (ΕΥΔΟΞΟΣ)",
+      "Ν. Καλουπτσίδης, Σήματα, Συστήματα και Αλγόριθμοι, Εκδόσεις Δίαυλος, 1994. (ΕΥΔΟΞΟΣ)",
+      "A. V. Oppenheim, R. W. Schafer, J.R. Buck, Discrete-time Signal Processing, Prentice-Hall, 1999.",
+      "J. Proakis and D. Manolakis, Digital Signal Processing: Principles, Algorithms and Applications, Pearson, 4η έκδοση, 2007.",
+      "Γ. Καφεντζής, Επεξεργασία Σήματος Συνεχούς & Διακριτού Χρόνου: Μια Πρώτη Εισαγωγή, Εκδόσεις Gutenberg, 2019."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course focuses on discrete-time signals, the main methods for transforming and analysing them, and the basic techniques for processing them. The first part of the course covers the basic concepts of discrete-time signals, linear time-invariant systems, convolution, the Z transform and its properties, the definition of the system transfer function, bounded-input bounded-output stability, the Fourier transform of discrete signals, the sampling theorem and the Nyquist criterion, the discrete Fourier transform and its properties, circular convolution, and the fast Fourier transform. The second part of the course studies the main structures for implementing a transfer function (direct, cascade and parallel implementation structures), the design of FIR filters, linear phase and window sequences, the design of IIR filters, the impulse invariance transformation, the bilinear transformation, Butterworth filters, analog-to-digital converters and digital-to-analog converters. The theory and exercises of the course include examples of applications of digital signal analysis and processing methods in audio, image and communication systems."
+    ],
+    "outcomes": [
+      "To educate students in the methods of analysis of digital signals and systems, as well as in the theoretical and programming design of digital filters.",
+      "Upon successful completion of the course, students will be able to:",
+      [
+        "Define and carry out linear and circular convolution of sequences of samples of digital signals.",
+        "Distinguish between digital and analog signals and their properties, as well as between the various kinds of systems (linear, linear time-invariant, bounded-input bounded-output).",
+        "Compute the Fourier transforms (discrete-time and discrete) and the Z transform of digital signals, as well as the inverse transforms.",
+        "Recognise the sampling of analog signals and the Nyquist criterion.",
+        "Develop structures for implementing transfer functions of linear time-invariant systems.",
+        "Design linear-phase digital filters and FIR filters (low-pass, high-pass, band-pass, band-stop, and multiband) with the windowing method, using various windows.",
+        "Select the appropriate window for the FIR digital filter design method.",
+        "Determine the methodology for the optimal design of digital filters by defining and solving a suitable mathematical design problem.",
+        "Design analog Butterworth filters based on given specifications.",
+        "Design IIR digital filters (low-pass, high-pass, band-pass and band-stop) with the impulse invariance and bilinear transformation methods.",
+        "Recognise the suitability of the various digital filter design methods for different applications of digital signal processing."
+      ]
+    ],
+    "skills": [
+      "Decision making",
+      "Working independently",
+      "Team work",
+      "Production of new research ideas",
+      "Respect for difference and multiculturalism"
+    ],
+    "delivery": "In class and in the laboratory (face-to-face)",
+    "technology": [
+      "Support of the learning process through the e-class electronic platform. In particular: course description, provision of material, announcements, calendar, assignment and submission of coursework, discussions on assignments, questionnaires, external links",
+      "Communication by email",
+      "Live streaming of lectures at the instructor's discretion",
+      "Recorded lectures can be watched"
+    ],
+    "assessment_notes": [
+      "Students are assessed by two (2) compulsory individual assignments, one (1) laboratory examination and one (1) final written examination. The written examination covers the theoretical part of the material, while the assignments are based on programming applications for understanding the theory. The laboratory examination is based on its programming material and aims to confirm students' basic skills in programming digital signal processing. The assignments and the laboratory examination are assessed with graded criteria that are announced to the students. Complaints and regrading are possible."
+    ],
+    "bibliography": [
+      "Σ. Θεοδωρίδης, Κ. Μπερμπερίδης, Λ. Κοφίδης, Εισαγωγή στη Θεωρία Σημάτων & Συστημάτων, Εκδόσεις Τυπωθήτω - Γιώργος Δάρδανος, 2005. (ΕΥΔΟΞΟΣ)",
+      "Ν. Καλουπτσίδης, Σήματα, Συστήματα και Αλγόριθμοι, Εκδόσεις Δίαυλος, 1994. (ΕΥΔΟΞΟΣ)",
+      "A. V. Oppenheim, R. W. Schafer, J.R. Buck, Discrete-time Signal Processing, Prentice-Hall, 1999.",
+      "J. Proakis and D. Manolakis, Digital Signal Processing: Principles, Algorithms and Applications, Pearson, 4th edition, 2007.",
+      "Γ. Καφεντζής, Επεξεργασία Σήματος Συνεχούς & Διακριτού Χρόνου: Μια Πρώτη Εισαγωγή, Εκδόσεις Gutenberg, 2019."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%9A32-%CE%A8%CE%B7%CF%86%CE%B9%CE%B1%CE%BA%CE%AE%20%CE%95%CF%80%CE%B5%CE%BE%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%20%CE%A3%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82.pdf"
+  },
+  "notes": [
+    "assessment: the individual assignments are given as 20%+20%=40%",
+    "workload: the assignments row is given as 24+24=48",
+    "source: the e-class URL in the PDF has a Greek iota in \"DΙ444\""
+  ]
+}

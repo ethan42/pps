@@ -1,0 +1,193 @@
+{
+  "code": "ΓΠ03",
+  "kind": [
+    "general"
+  ],
+  "language": [
+    "el"
+  ],
+  "erasmus": false,
+  "url": "https://eclass.uoa.gr/courses/D82/",
+  "workload": [
+    {
+      "activity": {
+        "el": "Διαλέξεις",
+        "en": "Lectures"
+      },
+      "hours": 26
+    },
+    {
+      "activity": {
+        "el": "Εργασία",
+        "en": "Individual Work"
+      },
+      "hours": 10
+    },
+    {
+      "activity": {
+        "el": "Αυτοτελής Μελέτη",
+        "en": "Independent Study"
+      },
+      "hours": 14
+    }
+  ],
+  "assessment": [],
+  "el": {
+    "content": [
+      "Το μάθημα παρουσιάζει τις σημαντικότερες πτυχές της ευρωπαϊκής οικονομικής και πολιτικής ολοκλήρωσης και καλύπτει τα παρακάτω θέματα:",
+      [
+        "Μεθοδολογία προσέγγισης του Ενωσιακού φαινομένου.",
+        "Οικονομική Ολοκλήρωση και Πολιτική Ενοποίηση.",
+        "Βασικές θεωρίες για την πολιτική Ενοποίηση. Ομοσπονδισμός, Λειτουργισμός – Νεολειτουργισμός, αλληλεξάρτηση - Θεωρία διεθνών καθεστώτων, Διακυβερνητισμός κλπ.",
+        "Η Έννομη Τάξη της Ευρωπαϊκής Ένωσης.",
+        "Ευρωπαϊκή Ενοποίηση, ιστορικό πλαίσιο δημιουργίας. Θεσμική συγκρότηση.",
+        "Λειτουργία των βασικών θεσμών της Ευρωπαϊκής Ένωσης και διαδικασίες διαμόρφωσης πολιτικής και λήψης αποφάσεων στην ΕΕ.",
+        "Βασικές Πολιτικές της Ευρωπαϊκής Ένωσης (οικονομική πολιτική, έρευνας, απασχόλησης και ένταξης στην αγορά εργασίας, εκπαίδευσης, επαγγελματικής κατάρτισης και δια βίου μάθησης.",
+        "Διαθρωτικά ταμεία, χρηματοδοτήσεις και προγράμματα της Ευρωπαϊκής Ένωσης."
+      ]
+    ],
+    "outcomes": [
+      "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
+      [
+        "Αναγνωρίζει και κατανοεί τις έννοιες της ευρωπαϊκής οικονομικής ολοκλήρωσης.",
+        "Διακρίνει τις έννοιες της οικονομικής ολοκλήρωσης και πολιτικής ενοποίησης.",
+        "Διακρίνει τους υπερεθνικούς θεσμούς και τις αρμοδιότητές τους.",
+        "Αναφέρει τις βασικές πολιτικές της Ευρωπαϊκής Ένωσης.",
+        "Αξιολογεί τα οφέλη και τα προβλήματα εμβάθυνσης και διεύρυνσης της Ευρωπαϊκής Ένωσης.",
+        "Αντλεί πληροφορίες για τα Ευρωπαϊκά προγράμματα, τα Ταμεία και τα χρηματοδοτικά εργαλεία της Ευρωπαϊκής Ένωσης.",
+        "Καταρτίζει και υποβάλει προτάσεις έργων για χρηματοδότηση.",
+        "Αντιλαμβάνεται την επίδραση και επίπτωση των πολιτικών της Ευρωπαϊκής Ένωσης σε εθνικό επίπεδο."
+      ]
+    ],
+    "skills": [
+      "Αναζήτηση, ανάλυση και σύνθεση δεδομένων και πληροφοριών",
+      "Προσαρμογή σε νέες καταστάσεις",
+      "Εργασία σε διεθνές περιβάλλον",
+      "Λήψη αποφάσεων",
+      "Σχεδιασμός και υποβολή προτάσεων έργων και προγραμμάτων για χρηματοδότηση",
+      "Προαγωγή της ελεύθερης, δημιουργικής και επαγωγικής σκέψης",
+      "Ανάπτυξη κριτικής και αυτοκριτικής σκέψης"
+    ],
+    "delivery": "Στην τάξη (Πρόσωπο με πρόσωπο)",
+    "technology": [
+      "Χρήση Τ.Π.Ε. στη Διδασκαλία.",
+      "Υποστήριξη μαθησιακής διαδικασίας μέσω της ιστοσελίδας του μαθήματος. Ηλεκτρονικό εκπαιδευτικό υλικό.",
+      "Websites σχετικά με τις πολιτικές της Ευρωπαϊκής Ένωσης τα χρηματοδοτικά εργαλεία και προγράμματα."
+    ],
+    "assessment_notes": [
+      "Γλώσσα Αξιολόγησης: Ελληνικά",
+      "Γραπτή τελική εξέταση η οποία περιλαμβάνει:",
+      [
+        "Ερωτήσεις πολλαπλής επιλογής",
+        "Ερωτήσεις Σύντομης ανάπτυξης",
+        "Ερωτήσεις σωστού – λάθους",
+        "Ερωτήσεις ιεράρχησης"
+      ],
+      "Ο τρόπος και τα κριτήρια αξιολόγησης είναι προσβάσιμα από τους φοιτητές στην ιστοσελίδα του μαθήματος."
+    ],
+    "bibliography": [
+      "Μαραβέγιας, Ν. & Τσινισιζέλης, Μ. Η Νέα Ευρωπαϊκή Ένωση, Οργάνωση και Πολιτικές, 50 χρόνια. Εκδόσεις Θεμέλιο 2007.",
+      "Γιώτη - Παπαδάκη, Ο. «Ευρωπαϊκή Πολιτική Ολοκλήρωση και Πολιτικές Αλληλεγγύης». Εκδόσεις Κριτική 2004.",
+      "Ιωακειμίδης, Π.Κ,. Ευρωπαϊκή Πολιτική Ένωση. Εκδόσεις Θεμέλιο, 1995.",
+      "Λάβδας, Κ.Α. Δημιουργία και εξέλιξη της Ευρωπαϊκής Κοινότητας. ΕΑΠ, 2003.",
+      "Ελληνική Πανεπιστημιακή Ένωση Ευρωπαϊκών Σπουδών. Εισαγωγή στις Ευρωπαϊκές Σπουδές Τόμος Α: Εκδόσεις Σιδέρης, 2001.",
+      "Μούσης, Ν,. Από την Ευρωπαϊκή Κοινότητα στην Ευρωπαϊκή Ένωση-Θεσμοί και Πολιτικές. Εκδόσεις Παπαζήσης, 2000.",
+      "Ανδρικοπούλου, Ε. & Καυκαλάς, Γρ. (επιμ.). Ο νέος ευρωπαϊκός χώρος. Η διεύρυνση και η γεωγραφία της ευρωπαϊκής ανάπτυξης, Αθήνα, Θεμέλιο, 2000.",
+      "Σημειώσεις - διαφάνειες μαθήματος"
+    ],
+    "journals": [
+      "Journal of European Studies.",
+      "European Union Politics.",
+      "Journal of European Integration.",
+      "European Journal of Political Research.",
+      "European Political Science."
+    ]
+  },
+  "en": {
+    "content": [
+      "The course presents the most important aspects of European economic and political integration and covers the following topics: Basic concepts and methodology for approaching the EU phenomenon. Economic integration and political unification. Basic theories on political consolidation (federation, neo-functioning, interdependence, theory of international regimes, intergovernment), critical evaluation of these theories. The legal order of the European Union, primary and secondary law. Institutional constitution, development and evolution of the institutional system. Policy-making and decision-making processes. Basic policies (economic policy, research, employment and integration into the labor market, education, vocational training and lifelong learning). European Union Structural Funds, Finances and Programs."
+    ],
+    "outcomes": [
+      "Upon successful completion of the course the student will be able to:",
+      [
+        "Recognize and specify the concepts of international and European economic integration.",
+        "Distinguish the concepts of economic integration and political unification.",
+        "Identify national and supranational institutions.",
+        "Distinguish their institutions and responsibilities, as well as the procedures on the basis of which union rules are produced.",
+        "Mention the key policies of the European Union.",
+        "Evaluate the benefits and problems of deepening and enlarging the European Union.",
+        "Draw information on EU programs and funding.",
+        "Βe concerned about the impact and the impact of European Union policies at national level."
+      ]
+    ],
+    "delivery": "In Class (Face to Face)",
+    "technology": [
+      "Use ICT in Teaching.",
+      "Support the learning process through the course's website. Notes and educational material, etc.",
+      "Useful links from Greek and European websites related to European Union policies, financial tools and programs."
+    ],
+    "teaching": [
+      "Lectures include teaching techniques such as: questions and answers, discussion, brainstorming, case study which concern proposals for funding from European Union programs."
+    ],
+    "bibliography": [
+      "Maravegias, N. & Tsinisizelis, M. The New European Union, Organization and Policies, 50 years. Themelio Publications, 2007.",
+      "Gioti - Papadaki, O. \"European Political Integration and Solidarity Policies\". Kritiki Publications 2004.",
+      "Ioakeimidis, P.K. European Political Union. Themelio Publications, 1995.",
+      "Ioakeimidis, P.K. European Political Union. Theory, Negotiation, Institutions and Policies, Athens, Themelio publications, 1993.",
+      "Lavdas, Κ.Α. Creation and evolution of the European Community. EAP, 2003.",
+      "Hellenic University Association of European Studies. Introduction to European Studies Volume A: Sideris Publications, 2001.",
+      "Moussis, N ,. From the European Community to the European Union - Institutions and Policies. Papazisis Publications, 2000.",
+      "Andrikopoulou, E. & Kafkalas, Gr. The new European area. Enlargement and the geography of European growth, Athens, Themelio Publications, 2000.",
+      "Course notes.",
+      "Useful links",
+      "European Union",
+      "European Parliament",
+      "European Commission",
+      "Legislation",
+      "European Community agencies",
+      "European Regional Development Fund",
+      "European social fund",
+      "European Social Fund - Actions in Greece",
+      "Employment, Social Affairs and Equal Opportunities",
+      "Agriculture and Rural Development",
+      "Europe Direct Information Network",
+      "European Commission - Aid and loans",
+      "European Commission - Delegation in Greece",
+      "General Secretariat for Research and Technology gsrt.gr"
+    ],
+    "assessment_notes": [
+      "Students are assessed through a written examination that includes multiple choice questions and evaluation of theory data as well as a work."
+    ],
+    "skills": [
+      "Search, analysis and synthesis of data and information",
+      "Adaptation to new situations",
+      "Working in an international environment",
+      "Decision-making",
+      "Design and submission of project and programme proposals for funding",
+      "Promotion of free, creative and inductive thinking",
+      "Development of critical and self-critical thinking"
+    ],
+    "journals": [
+      "Journal of European Studies.",
+      "European Union Politics.",
+      "Journal of European Integration.",
+      "European Journal of Political Research.",
+      "European Political Science."
+    ]
+  },
+  "source": {
+    "el": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%93%CE%A003-%CE%94%CE%BF%CE%BC%CE%AE%20%CE%BA%CE%B1%CE%B9%20%CE%98%CE%B5%CF%83%CE%BC%CE%BF%CE%AF%20%CF%84%CE%B7%CF%82%20%CE%95%CF%85%CF%81%CF%89%CF%80%CE%B1%CF%8A%CE%BA%CE%AE%CF%82%20%CE%88%CE%BD%CF%89%CF%83%CE%B7%CF%82.pdf",
+    "en": "https://di.uoa.gr/sites/default/files/undergraduate_courses_files/DIT_PPS_%CE%93%CE%A003-StructureAndInstitutionsOfTheEuropeanUnion.pdf"
+  },
+  "notes": [
+    "assessment: the Greek PDF gives no percentages",
+    "en: skills translated",
+    "en: journals translated"
+  ],
+  "differences": [
+    "workload: individual work 10 h and independent study 14 h in Greek, 12 h and 12 h in English",
+    "assessment: Greek describes only a written final exam (no percentages); English gives written exam 70% and works 30%",
+    "bibliography: English lists an extra Ioakeimidis book (1993) and a list of useful links; journals only in Greek",
+    "teaching: the description of lecture techniques appears only in English"
+  ]
+}
