@@ -100,6 +100,19 @@ def main() -> int:
                 and not any(n.startswith("assessment") for n in outline.get("notes", [])):
             errors.append(f"outlines/{path.name}: assessment adds up to {sum(percents):g}%; fix it or explain it in notes")
 
+    # --- permanent IDs: one per course, never shared ---
+    ids = load(DATA / "course_ids.json")
+    validate_against(Draft202012Validator(load(SCHEMA / "course_ids.schema.json")), ids, "course_ids.json", errors)
+    for key in ("id", "code"):
+        values = [row.get(key) for row in ids if row.get(key)]
+        for value in sorted({v for v in values if values.count(v) > 1}):
+            errors.append(f"course_ids.json: {value} is there twice")
+    known = {row.get("code") for row in ids} - {None}
+    for code in sorted(set(code_to_file) - known):
+        errors.append(f"course_ids.json: {code} has no ID; add it with the next free number, or update its row if only the code changed")
+    for code in sorted(known - set(code_to_file)):
+        errors.append(f"course_ids.json: {code} has no course file; if the course was dropped, set its code to null and keep the row")
+
     # --- people: every instructor of our own courses must resolve to one person ---
     people_validator = Draft202012Validator(load(SCHEMA / "people.schema.json"))
     people = load(DATA / "people.json")
