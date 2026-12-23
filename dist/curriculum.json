@@ -1839,6 +1839,9 @@
           "type": "required"
         }
       ],
+      "specialization_roles": {
+        "S6": "basic"
+      },
       "instructors": [
         "Εντεταλμένος Διδάσκων"
       ]
@@ -2042,6 +2045,9 @@
           "type": "recommended"
         }
       ],
+      "specialization_roles": {
+        "S6": "basic"
+      },
       "instructors": [
         "Ι. Μαδεμλής"
       ]
