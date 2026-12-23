@@ -48,7 +48,7 @@
       "Επίλυση γραμμικών συστημάτων, ανηγμένη κλιμακωτή μορφή πίνακα, γραμμική ανεξαρτησία, πράξεις μεταξύ πινάκων (πολλαπλασιασμός, πρόσθεση), γραμμικέ απεικονίσεις και σχέση με πολλαπλασιασμό πινάκων, ιδιότητες και ορισμός οριζουσών, αντίστροφος πίνακας, διανυσματικοί χώροι και βάση διανυσματικών χώρων, μηδενοχώρος πίνακα, διαγωνιοποίηση και χαρακτηριστικό πολυώνυμο."
     ],
     "outcomes": [
-      "Να εισάγει τους φοιτητές σε βασικά θέματα ηλεκτρονικής καλύπτοντας της σχετικές περιοχές τόσο θεωρητικά όσο και πρακτικά.",
+      "Να εισάγει τους φοιτητές σε βασικά θέματα γραμμικής άλγεβρας, καλύπτοντας τις σχετικές περιοχές τόσο θεωρητικά όσο και πρακτικά.",
       "Με την επιτυχή ολοκλήρωση του μαθήματος ο φοιτητής/φοιτήτρια θα είναι σε θέση να:",
       [
         "επιλύει γραμμικά συστήματα με τη μέθοδο της απαλοιφής Γκάους",
@@ -88,7 +88,7 @@
       "Solution of linear systems, reduced row echelon form of a matrix, linear independence, matrix operations (multiplication, addition), linear mappings and their relation to matrix multiplication, properties and definition of determinants, inverse matrix, vector spaces and bases of vector spaces, null space of a matrix, diagonalisation and characteristic polynomial."
     ],
     "outcomes": [
-      "To introduce students to basic topics of electronics, covering the relevant areas both theoretically and practically.",
+      "To introduce students to basic topics of linear algebra, covering the relevant areas both theoretically and practically.",
       "Upon successful completion of the course, students will be able to:",
       [
         "solve linear systems using Gaussian elimination",
@@ -128,7 +128,7 @@
   },
   "notes": [
     "outcomes: the PDF keeps the form's instruction text before the outcomes; it was left out",
-    "outcomes: the first sentence speaks of electronics, apparently copied from another course",
+    "outcomes: the first sentence spoke of electronics, copied from Κ19; corrected here and in the PDF on 2026-12-23",
     "workload: individual assignments are listed with 0 hours"
   ]
 }
