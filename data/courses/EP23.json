@@ -20,6 +20,9 @@
       "type": "recommended"
     }
   ],
+  "specialization_roles": {
+    "S6": "basic"
+  },
   "instructors": [
     "Ι. Μαδεμλής"
   ]
