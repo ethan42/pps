@@ -20,5 +20,7 @@
       "type": "required"
     }
   ],
-  "offered_this_year": false
+  "instructors": [
+    "Εντεταλμένος Διδάσκων"
+  ]
 }

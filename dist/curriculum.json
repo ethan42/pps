@@ -120,24 +120,29 @@
     {
       "id": "chalikias",
       "name": {
-        "el": "Χαλικιάς Γ."
+        "el": "Χαλικιάς Γεώργιος",
+        "en": "Chalikias Georgios"
       },
       "named_as": [
         "Γ. Χαλικιάς",
         "ΧΑΛΙΚΙΑΣ"
       ],
-      "profile_url": null
+      "profile_url": "https://di.uoa.gr/staff/chalikias-georgios",
+      "website_id": 3329
     },
     {
       "id": "cheliotis",
       "name": {
-        "el": "Χελιώτης"
+        "el": "Χελιώτης Δημήτρης",
+        "en": "Cheliotis Dimitris"
       },
       "named_as": [
+        "Δ. Χελιώτης",
         "ΧΕΛΙΩΤΗΣ",
         "Χελιώτης"
       ],
-      "profile_url": null
+      "profile_url": "https://di.uoa.gr/staff/cheliotis-dimitris",
+      "website_id": 3330
     },
     {
       "id": "cotronis",
@@ -479,13 +484,15 @@
     {
       "id": "mandilara",
       "name": {
-        "el": "Μανδηλαρά Α."
+        "el": "Μανδηλαρά Αικατερίνη",
+        "en": "Mandilara Aikaterini"
       },
       "named_as": [
         "Α. Μανδηλαρά",
         "Μανδηλαρά"
       ],
-      "profile_url": null
+      "profile_url": "https://di.uoa.gr/staff/mandilara-aikaterini",
+      "website_id": 3332
     },
     {
       "id": "mathio",
@@ -804,13 +811,15 @@
     {
       "id": "tympas",
       "name": {
-        "el": "Τύμπας Α."
+        "el": "Τύμπας Αριστοτέλης",
+        "en": "Tympas Aristotle"
       },
       "named_as": [
         "Α. Τύμπας",
         "ΤΥΜΠΑΣ(ΜΥΘΕ)"
       ],
-      "profile_url": null
+      "profile_url": "https://di.uoa.gr/staff/tympas-aristotle",
+      "website_id": 3331
     },
     {
       "id": "vasilisnak",
@@ -1929,7 +1938,7 @@
     {
       "code": "ΕΠ22δ",
       "title": {
-        "el": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κβαντικής Πληροφορίας και Υπολογιστική"
+        "el": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κβαντική Πληροφορία και Υπολογιστική"
       },
       "category": "optional",
       "hours": {
@@ -1950,7 +1959,7 @@
     {
       "code": "ΕΠ22ε",
       "title": {
-        "el": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κβαντικής Μηχανικής Μάθησης"
+        "el": "Ειδικά Θέματα Επικοινωνιών & Επεξεργασίας Σήματος: Κβαντική Μηχανική Μάθηση"
       },
       "category": "optional",
       "hours": {
@@ -2152,7 +2161,7 @@
       ],
       "direction": null,
       "instructors": [
-        "Χελιώτης"
+        "Δ. Χελιώτης"
       ]
     },
     {
@@ -2271,7 +2280,7 @@
     {
       "code": "Κ08",
       "title": {
-        "el": "Δομές Δεδομένων και Τεχν. Προγραμματισμού"
+        "el": "Δομές Δεδομένων και Τεχνικές Προγραμματισμού"
       },
       "category": "compulsory",
       "hours": {
@@ -3007,6 +3016,7 @@
         }
       ],
       "specialization_roles": {
+        "S3": "basic",
         "S4": "mandatory"
       },
       "instructors": [
@@ -3044,7 +3054,8 @@
         }
       ],
       "specialization_roles": {
-        "S3": "mandatory"
+        "S3": "mandatory",
+        "S4": "basic"
       },
       "instructors": [
         "Ι. Σμαραγδάκης"
@@ -3457,7 +3468,9 @@
           "type": "required"
         }
       ],
-      "offered_this_year": false
+      "instructors": [
+        "Εντεταλμένος Διδάσκων"
+      ]
     },
     {
       "code": "ΘΠ09",
@@ -3544,7 +3557,9 @@
       "specialization_roles": {
         "S1": "basic"
       },
-      "offered_this_year": false
+      "instructors": [
+        "Εντεταλμένος Διδάσκων"
+      ]
     },
     {
       "code": "ΘΠ12",

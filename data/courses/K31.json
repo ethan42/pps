@@ -29,7 +29,8 @@
     }
   ],
   "specialization_roles": {
-    "S3": "mandatory"
+    "S3": "mandatory",
+    "S4": "basic"
   },
   "instructors": [
     "Ι. Σμαραγδάκης"
