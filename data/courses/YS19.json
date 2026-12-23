@@ -21,7 +21,8 @@
     }
   ],
   "specialization_roles": {
-    "S2": "basic"
+    "S2": "basic",
+    "S3": "basic"
   },
   "instructors": [
     "Ε. Κουμπαράκης"
