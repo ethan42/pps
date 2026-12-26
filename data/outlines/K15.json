@@ -136,7 +136,7 @@
       "Υποστήριξη μαθησιακής διαδικασίας μέσω της ηλεκτρονικής πλατφόρμας eclass. Ειδικότερα: Περιγραφή μαθήματος, Παροχή υλικού, Διαφάνειες, Ανακοινώσεις, Μηνύματα, Ανάθεση/ Κατάθεση δραστηριοτήτων εργαστηρίου, Ανατροφοδότηση δραστηριοτήτων, Ανάθεση/Κατάθεση εργασιών, Συζητήσεις για εργασία και δραστηριότητες εργαστηρίου και θεωρίας.",
       "Επικοινωνία μέσω ηλεκτρονικού ταχυδρομείου",
       "Ζωντανή μετάδοση διαλέξεων",
-      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων http://opencources.uoa.gr/courses/DI12/",
+      "Δυνατότητα παρακολούθησης καταγεγραμμένων διαλέξεων https://opencourses.uoa.gr/courses/DI12/",
       "Χρήση του λογισμικού της Matlab/Octave."
     ],
     "teaching": [
@@ -213,7 +213,7 @@
       "Support of the learning process through the eclass platform. In particular: course description, provision of material, slides, announcements, messages, assignment/submission of laboratory activities, feedback on activities, assignment/submission of coursework, discussions on coursework and on laboratory and theory activities.",
       "Communication by email",
       "Live streaming of lectures",
-      "Access to recorded lectures http://opencources.uoa.gr/courses/DI12/",
+      "Access to recorded lectures https://opencourses.uoa.gr/courses/DI12/",
       "Use of the Matlab/Octave software."
     ],
     "teaching": [
