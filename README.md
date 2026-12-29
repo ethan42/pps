@@ -22,7 +22,7 @@ data/                       Source of truth — hand-editable JSON
   specializations/S1..S6.json
   courses/<CODE>.json       One file per course → clean, line-level diffs
   outlines/<CODE>.json      What each course teaches and how (the ΕΘΑΕΕ form)
-  course_ids.json           A permanent ID per course, with its older codes
+  course_ids.json           A permanent ID per course, with its older and my-uni codes
   people.json               Teaching staff, each linked to a di.uoa.gr profile
 sources/2026-27/            What each source says today, unedited
   assignments.json          Division spreadsheets: who teaches what (no workloads)
@@ -104,6 +104,18 @@ years, use the `id` (`DIT-0001`), which never changes and is never reused.
   the old code to `previous_codes` with its last year.
 - **New course:** add a row with the next free number.
 - **Dropped course:** set its `code` to `null`. Never delete a row.
+
+### my-uni codes
+
+`my_uni` in the same file links each course to my-uni.uoa.gr:
+
+- `code` (Κωδικός) is the official code of our own courses. When it changes in
+  my-uni, update it here.
+- `class_code` (Τάξεις) and `internal_code` (Εσωτ. Κωδ.) are there only where they
+  differ from `code`.
+- Other departments control the codes of their courses, so those are a best effort
+  and may be shared or out of date.
+- `ΕΠ22`, `ΘΠ16` and `ΥΣ16` stand for groups of special topics, so they have none.
 
 ## Course outlines
 

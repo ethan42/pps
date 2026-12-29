@@ -999,7 +999,12 @@
       },
       "instructors": [
         "Ε. Νισταζάκης"
-      ]
+      ],
+      "my_uni": {
+        "code": "10ΕΚ201",
+        "class_code": "15101198",
+        "internal_code": "15101198"
+      }
     },
     {
       "id": "DIT-0002",
@@ -1015,7 +1020,11 @@
       },
       "instructors": [
         "Ε. Δεληγιάννη"
-      ]
+      ],
+      "my_uni": {
+        "code": "12401",
+        "internal_code": "15101123"
+      }
     },
     {
       "id": "DIT-0003",
@@ -1031,7 +1040,12 @@
       },
       "instructors": [
         "Ζ. Ζαφειρακόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "12439",
+        "class_code": "15101140",
+        "internal_code": "15101140"
+      }
     },
     {
       "id": "DIT-0004",
@@ -1047,7 +1061,11 @@
       },
       "instructors": [
         "Σ. Τρεβεζάς"
-      ]
+      ],
+      "my_uni": {
+        "code": "12541",
+        "internal_code": "15101179"
+      }
     },
     {
       "id": "DIT-0005",
@@ -1063,7 +1081,12 @@
       },
       "instructors": [
         "Α. Μπουρνέτας"
-      ]
+      ],
+      "my_uni": {
+        "code": "12559",
+        "class_code": "15101134",
+        "internal_code": "15101134"
+      }
     },
     {
       "id": "DIT-0006",
@@ -1080,7 +1103,12 @@
       "instructors": [
         "Λ. Μελιγκοτσίδου",
         "Φ. Σιάννης"
-      ]
+      ],
+      "my_uni": {
+        "code": "12654",
+        "class_code": "15101329",
+        "internal_code": "15101329"
+      }
     },
     {
       "id": "DIT-0007",
@@ -1098,7 +1126,12 @@
         "Ι. Τρουγκάκος",
         "Δ. Στραβοπόδης",
         "Μ. Αντωνέλου"
-      ]
+      ],
+      "my_uni": {
+        "code": "13Β008",
+        "class_code": "15101182",
+        "internal_code": "15101182"
+      }
     },
     {
       "id": "DIT-0008",
@@ -1117,7 +1150,12 @@
         "Ε. Βαλάκος",
         "Π. Παφίλης",
         "Α. Παρμακέλης"
-      ]
+      ],
+      "my_uni": {
+        "code": "13Β015",
+        "class_code": "15101145",
+        "internal_code": "15101145"
+      }
     },
     {
       "id": "DIT-0009",
@@ -1134,7 +1172,12 @@
       "instructors": [
         "B. Οικονομίδου",
         "Ι. Τρουγκάκος"
-      ]
+      ],
+      "my_uni": {
+        "code": "13Β041",
+        "class_code": "15101199",
+        "internal_code": "15101199"
+      }
     },
     {
       "id": "DIT-0010",
@@ -1150,7 +1193,12 @@
       },
       "instructors": [
         "Γ. Γιαννόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "40ΥΕ2095",
+        "class_code": "15101053",
+        "internal_code": "15101053"
+      }
     },
     {
       "id": "DIT-0011",
@@ -1166,7 +1214,12 @@
       },
       "instructors": [
         "Χρ. Πιέρρος"
-      ]
+      ],
+      "my_uni": {
+        "code": "41ECO101",
+        "class_code": "15101183",
+        "internal_code": "15101183"
+      }
     },
     {
       "id": "DIT-0012",
@@ -1182,7 +1235,12 @@
       },
       "instructors": [
         "Σ."
-      ]
+      ],
+      "my_uni": {
+        "code": "41FIN467",
+        "class_code": "15101186",
+        "internal_code": "15101186"
+      }
     },
     {
       "id": "DIT-0013",
@@ -1198,7 +1256,12 @@
       },
       "instructors": [
         "Α. Λιβιεράτος (το χειμερινό εξάμηνο θα"
-      ]
+      ],
+      "my_uni": {
+        "code": "44M309",
+        "class_code": "15101335",
+        "internal_code": "15101335"
+      }
     },
     {
       "id": "DIT-0014",
@@ -1214,7 +1277,12 @@
       },
       "instructors": [
         "Ε. Χατζηβασιλείου"
-      ]
+      ],
+      "my_uni": {
+        "code": "61ΙΙ84",
+        "class_code": "15101007",
+        "internal_code": "15101007"
+      }
     },
     {
       "id": "DIT-0015",
@@ -1230,7 +1298,12 @@
       },
       "instructors": [
         "Π. Κυνηγός"
-      ]
+      ],
+      "my_uni": {
+        "code": "74ΤΕΚ012",
+        "class_code": "15101366",
+        "internal_code": "15101366"
+      }
     },
     {
       "id": "DIT-0016",
@@ -1246,7 +1319,11 @@
       },
       "instructors": [
         "A. Ανδρεοπούλου"
-      ]
+      ],
+      "my_uni": {
+        "code": "69ΜΟ90",
+        "internal_code": "15100109"
+      }
     },
     {
       "id": "DIT-0017",
@@ -1262,7 +1339,12 @@
       },
       "instructors": [
         "Α. Ανδρεοπούλου"
-      ]
+      ],
+      "my_uni": {
+        "code": "69Μ232",
+        "class_code": "15101347",
+        "internal_code": "15101347"
+      }
     },
     {
       "id": "DIT-0018",
@@ -1278,7 +1360,12 @@
       },
       "instructors": [
         "Δ. Φωτεινός"
-      ]
+      ],
+      "my_uni": {
+        "code": "74ΤΕΚ001",
+        "class_code": "15101188",
+        "internal_code": "15101188"
+      }
     },
     {
       "id": "DIT-0019",
@@ -1294,7 +1381,12 @@
       },
       "instructors": [
         "Φ. Αντωνίου"
-      ]
+      ],
+      "my_uni": {
+        "code": "74ΤΕΚ003",
+        "class_code": "15101323",
+        "internal_code": "15101323"
+      }
     },
     {
       "id": "DIT-0020",
@@ -1310,7 +1402,12 @@
       },
       "instructors": [
         "Δ. Φωτεινός"
-      ]
+      ],
+      "my_uni": {
+        "code": "74ΤΕΚ009",
+        "class_code": "15101190",
+        "internal_code": "15101190"
+      }
     },
     {
       "id": "DIT-0021",
@@ -1326,7 +1423,12 @@
       },
       "instructors": [
         "Μ. Φουντοπούλου"
-      ]
+      ],
+      "my_uni": {
+        "code": "74ΤΕΚ014",
+        "class_code": "15101202",
+        "internal_code": "15101202"
+      }
     },
     {
       "id": "DIT-0022",
@@ -1342,7 +1444,11 @@
       },
       "instructors": [
         "Μ. Γριζιώτη"
-      ]
+      ],
+      "my_uni": {
+        "code": "74ΤΕΚ216",
+        "internal_code": "15100170"
+      }
     },
     {
       "id": "DIT-0023",
@@ -1358,7 +1464,11 @@
       },
       "instructors": [
         "Φ. Αντωνίου"
-      ]
+      ],
+      "my_uni": {
+        "code": "74ΤΕΚ228",
+        "class_code": "15103134"
+      }
     },
     {
       "id": "DIT-0024",
@@ -1374,7 +1484,12 @@
       },
       "instructors": [
         "Δ. Φωτεινός"
-      ]
+      ],
+      "my_uni": {
+        "code": "74ΤΕΚ621",
+        "class_code": "15101327",
+        "internal_code": "15101327"
+      }
     },
     {
       "id": "DIT-0025",
@@ -1390,7 +1505,12 @@
       },
       "instructors": [
         "Δ. Φωτεινός"
-      ]
+      ],
+      "my_uni": {
+        "code": "74ΤΕΚ622",
+        "class_code": "15101328",
+        "internal_code": "15101328"
+      }
     },
     {
       "id": "DIT-0026",
@@ -1406,7 +1526,12 @@
       },
       "instructors": [
         "A."
-      ]
+      ],
+      "my_uni": {
+        "code": "82517",
+        "class_code": "15103115",
+        "internal_code": "15103115"
+      }
     },
     {
       "id": "DIT-0027",
@@ -1423,7 +1548,12 @@
       "instructors": [
         "Α. Τύμπας",
         "Γ. Φέρμελη"
-      ]
+      ],
+      "my_uni": {
+        "code": "86Ε31",
+        "class_code": "15101124",
+        "internal_code": "15101124"
+      }
     },
     {
       "id": "DIT-0028",
@@ -1439,7 +1569,12 @@
       },
       "instructors": [
         "Ε. Σκαλιώρα"
-      ]
+      ],
+      "my_uni": {
+        "code": "86ΥΕΦ15",
+        "class_code": "15101084",
+        "internal_code": "15101084"
+      }
     },
     {
       "id": "DIT-0029",
@@ -1455,7 +1590,12 @@
       },
       "instructors": [
         "Μ. Σιάλαρος"
-      ]
+      ],
+      "my_uni": {
+        "code": "86Υ06",
+        "class_code": "15101131",
+        "internal_code": "15101131"
+      }
     },
     {
       "id": "DIT-0030",
@@ -1471,7 +1611,12 @@
       },
       "instructors": [
         "Β. Κιντή"
-      ]
+      ],
+      "my_uni": {
+        "code": "86Υ16",
+        "class_code": "15101346",
+        "internal_code": "15101346"
+      }
     },
     {
       "id": "DIT-0031",
@@ -1487,7 +1632,12 @@
       },
       "instructors": [
         "Ε. Αραποστάθης"
-      ]
+      ],
+      "my_uni": {
+        "code": "86Υ21",
+        "class_code": "15100513",
+        "internal_code": "15100513"
+      }
     },
     {
       "id": "DIT-0032",
@@ -1503,7 +1653,12 @@
       },
       "instructors": [
         "Ε. Αραποστάθης"
-      ]
+      ],
+      "my_uni": {
+        "code": "86Υ21",
+        "class_code": "15101309",
+        "internal_code": "15101309"
+      }
     },
     {
       "id": "DIT-0033",
@@ -1519,7 +1674,12 @@
       },
       "instructors": [
         "Εντεταλμένος Διδάσκοντας"
-      ]
+      ],
+      "my_uni": {
+        "code": "86ΥΙ12",
+        "class_code": "15101143",
+        "internal_code": "15101143"
+      }
     },
     {
       "id": "DIT-0034",
@@ -1535,7 +1695,12 @@
       },
       "instructors": [
         "Α. Βλαντώνη"
-      ]
+      ],
+      "my_uni": {
+        "code": "86ΥΙ06",
+        "class_code": "15101316",
+        "internal_code": "15101316"
+      }
     },
     {
       "id": "DIT-0035",
@@ -1565,7 +1730,10 @@
       },
       "instructors": [
         "Θ. Νίκας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100411"
+      }
     },
     {
       "id": "DIT-0036",
@@ -1595,7 +1763,10 @@
       },
       "instructors": [
         "Χρ. Τσίνος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100137"
+      }
     },
     {
       "id": "DIT-0037",
@@ -1625,7 +1796,10 @@
       },
       "instructors": [
         "Α. Τσίπουρας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100129"
+      }
     },
     {
       "id": "DIT-0038",
@@ -1656,7 +1830,10 @@
       },
       "instructors": [
         "Χρ. Τσίνος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100434"
+      }
     },
     {
       "id": "DIT-0039",
@@ -1689,7 +1866,10 @@
       "instructors": [
         "Ι. Παναγάκης",
         "Ν. Περδικοπάνης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100206"
+      }
     },
     {
       "id": "DIT-0040",
@@ -1713,7 +1893,10 @@
       },
       "instructors": [
         "Ι. Μαδεμλής"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100067"
+      }
     },
     {
       "id": "DIT-0041",
@@ -1742,7 +1925,10 @@
         "S4": "basic",
         "S6": "basic"
       },
-      "offered_this_year": false
+      "offered_this_year": false,
+      "my_uni": {
+        "code": "15100303"
+      }
     },
     {
       "id": "DIT-0042",
@@ -1769,7 +1955,10 @@
       ],
       "instructors": [
         "Γ. Κανέλλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100436"
+      }
     },
     {
       "id": "DIT-0043",
@@ -1799,7 +1988,10 @@
       },
       "instructors": [
         "Γ. Αλεξανδρόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100203"
+      }
     },
     {
       "id": "DIT-0044",
@@ -1830,7 +2022,10 @@
       },
       "instructors": [
         "Γ. Κανέλλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100207"
+      }
     },
     {
       "id": "DIT-0045",
@@ -1860,7 +2055,10 @@
       },
       "instructors": [
         "Ν. Πασσάς"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100154"
+      }
     },
     {
       "id": "DIT-0046",
@@ -1890,7 +2088,10 @@
       },
       "instructors": [
         "Εντεταλμένος Διδάσκων"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100068"
+      }
     },
     {
       "id": "DIT-0047",
@@ -1920,7 +2121,10 @@
       },
       "instructors": [
         "Κ. Χριστοδουλόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100213"
+      }
     },
     {
       "id": "DIT-0048",
@@ -1944,7 +2148,10 @@
       },
       "instructors": [
         "Εντεταλμένος Διδάσκων"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100424"
+      }
     },
     {
       "id": "DIT-0049",
@@ -1986,7 +2193,10 @@
       "instructors": [
         "Π. Μπαλαούρας",
         "Ν. Πασσάς"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100812"
+      }
     },
     {
       "id": "DIT-0051",
@@ -2008,7 +2218,10 @@
       "notes": "Special-topics course: the guide gives hours only for the ΕΠ22 family, and ECTS as 4/6.",
       "instructors": [
         "Α. Μανδηλαρά"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100815"
+      }
     },
     {
       "id": "DIT-0052",
@@ -2030,7 +2243,10 @@
       "notes": "Special-topics course: the guide gives hours only for the ΕΠ22 family, and ECTS as 4/6.",
       "instructors": [
         "Α. Μανδηλαρά"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100473"
+      }
     },
     {
       "id": "DIT-0053",
@@ -2052,7 +2268,10 @@
       "notes": "Special-topics course: the guide gives hours only for the ΕΠ22 family, and ECTS as 4/6.",
       "instructors": [
         "Α. Τσίπουρας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100416"
+      }
     },
     {
       "id": "DIT-0054",
@@ -2075,7 +2294,10 @@
       "instructors": [
         "Ι. Παναγάκης",
         "Ν. Περδικοπάνης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100817"
+      }
     },
     {
       "id": "DIT-0055",
@@ -2105,7 +2327,10 @@
       },
       "instructors": [
         "Ι. Μαδεμλής"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100495"
+      }
     },
     {
       "id": "DIT-0056",
@@ -2124,7 +2349,10 @@
         8
       ],
       "direction": null,
-      "offered_this_year": false
+      "offered_this_year": false,
+      "my_uni": {
+        "code": "15101185"
+      }
     },
     {
       "id": "DIT-0057",
@@ -2145,7 +2373,10 @@
       "direction": null,
       "instructors": [
         "Γ. Αλεξανδρόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100810"
+      }
     },
     {
       "id": "DIT-0058",
@@ -2166,7 +2397,10 @@
       "direction": null,
       "instructors": [
         "Ι. Τολίδης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100413"
+      }
     },
     {
       "id": "DIT-0059",
@@ -2187,7 +2421,10 @@
       "direction": null,
       "instructors": [
         "Ι. Τολίδης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100454"
+      }
     },
     {
       "id": "DIT-0060",
@@ -2208,7 +2445,10 @@
       "direction": null,
       "instructors": [
         "Α. Τσαλγατίδου"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100083"
+      }
     },
     {
       "id": "DIT-0061",
@@ -2229,7 +2469,10 @@
       "direction": null,
       "instructors": [
         "Δ. Χελιώτης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100001"
+      }
     },
     {
       "id": "DIT-0062",
@@ -2251,7 +2494,10 @@
       "instructors": [
         "Α. Πασχάλης",
         "Δ. Βασιλόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100430"
+      }
     },
     {
       "id": "DIT-0063",
@@ -2273,7 +2519,10 @@
       "instructors": [
         "Α. Πασχάλης",
         "Δ. Βασιλόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100482"
+      }
     },
     {
       "id": "DIT-0064",
@@ -2294,7 +2543,10 @@
       "direction": null,
       "instructors": [
         "Β. Νάκος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100114"
+      }
     },
     {
       "id": "DIT-0065",
@@ -2320,7 +2572,10 @@
         "Μ. Κυριακάκος",
         "Ν. Περδικοπάνης",
         "Κ. Παναγίδη"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100084"
+      }
     },
     {
       "id": "DIT-0066",
@@ -2347,7 +2602,10 @@
       ],
       "instructors": [
         "Γ. Χαλικιάς"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100006"
+      }
     },
     {
       "id": "DIT-0067",
@@ -2377,7 +2635,10 @@
         "Κ. Χατζηκοκολάκης",
         "Σ. Πασκαλής",
         "Μ. Κυριακάκος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100088"
+      }
     },
     {
       "id": "DIT-0068",
@@ -2399,7 +2660,10 @@
       "instructors": [
         "Π. Χάιδος",
         "Ι. Χαμόδρακας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100010"
+      }
     },
     {
       "id": "DIT-0069",
@@ -2428,7 +2692,10 @@
         "Ι. Καράλη",
         "Α. Κολοβού",
         "Ν. Περδικοπάνης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100429"
+      }
     },
     {
       "id": "DIT-0070",
@@ -2456,7 +2723,10 @@
       "instructors": [
         "Κ. Μαργέλλος",
         "Α. Λυγίζου"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100126"
+      }
     },
     {
       "id": "DIT-0071",
@@ -2477,7 +2747,10 @@
       "direction": null,
       "instructors": [
         "Ε. Φλωριάς"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100483"
+      }
     },
     {
       "id": "DIT-0072",
@@ -2499,7 +2772,10 @@
       "instructors": [
         "Δ. Συβρίδης",
         "Α. Τσίπουρας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100481"
+      }
     },
     {
       "id": "DIT-0073",
@@ -2520,7 +2796,10 @@
       "direction": null,
       "instructors": [
         "Δ. Αχλιόπτας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100431"
+      }
     },
     {
       "id": "DIT-0074",
@@ -2547,7 +2826,10 @@
       ],
       "instructors": [
         "Δ. Γκιζόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100202"
+      }
     },
     {
       "id": "DIT-0075",
@@ -2581,7 +2863,10 @@
       },
       "instructors": [
         "Μ. Λουκά"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100402"
+      }
     },
     {
       "id": "DIT-0076",
@@ -2609,7 +2894,10 @@
       "instructors": [
         "Ι. Σταυρακάκης",
         "Α. Βάιος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100405"
+      }
     },
     {
       "id": "DIT-0077",
@@ -2632,7 +2920,10 @@
       "instructors": [
         "Ι. Σταυρακάκης",
         "Α. Βάιος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100484"
+      }
     },
     {
       "id": "DIT-0078",
@@ -2664,7 +2955,10 @@
       "instructors": [
         "Α. Γιαννοπούλου",
         "Ο. Φουρτουνέλλη"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100090"
+      }
     },
     {
       "id": "DIT-0079",
@@ -2696,7 +2990,10 @@
       "instructors": [
         "Α. Δελής",
         "Κ. Παναγίδη"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100406"
+      }
     },
     {
       "id": "DIT-0080",
@@ -2727,7 +3024,10 @@
       "instructors": [
         "Δ. Συβρίδης",
         "Θ. Νίκας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100013"
+      }
     },
     {
       "id": "DIT-0081",
@@ -2751,7 +3051,10 @@
       },
       "instructors": [
         "Θ. Νίκας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100455"
+      }
     },
     {
       "id": "DIT-0082",
@@ -2782,7 +3085,10 @@
       "instructors": [
         "Σ. Κολλιόπουλος",
         "Ο. Φουρτουνέλλη"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100464"
+      }
     },
     {
       "id": "DIT-0083",
@@ -2806,7 +3112,10 @@
       },
       "instructors": [
         "Μ. Λουκά"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100463"
+      }
     },
     {
       "id": "DIT-0084",
@@ -2834,7 +3143,10 @@
       "instructors": [
         "Χρ. Τσίνος",
         "Α. Λυγίζου"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100472"
+      }
     },
     {
       "id": "DIT-0085",
@@ -2867,7 +3179,10 @@
         "Ε. Ατλιδάκης",
         "Ε. Χατζηευθυμιάδης",
         "Σ. Πασκαλής"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100408"
+      }
     },
     {
       "id": "DIT-0086",
@@ -2900,7 +3215,10 @@
         "Ε. Ατλιδάκης",
         "Ι. Ιωαννίδης",
         "Σ. Πασκαλής"
-      ]
+      ],
+      "my_uni": {
+        "code": "1510414A"
+      }
     },
     {
       "id": "DIT-0087",
@@ -2932,7 +3250,10 @@
       "instructors": [
         "Α. Αλωνιστιώτη",
         "Π. Μπαλαούρας"
-      ]
+      ],
+      "my_uni": {
+        "code": "1510414B"
+      }
     },
     {
       "id": "DIT-0088",
@@ -2963,7 +3284,10 @@
       ],
       "instructors": [
         "Η. Μανωλάκος"
-      ]
+      ],
+      "my_uni": {
+        "code": "1510414Δ"
+      }
     },
     {
       "id": "DIT-0089",
@@ -2995,7 +3319,10 @@
       "instructors": [
         "Ι. Εμίρης",
         "Ι. Χαμόδρακας"
-      ]
+      ],
+      "my_uni": {
+        "code": "1510414Γ"
+      }
     },
     {
       "id": "DIT-0090",
@@ -3028,7 +3355,10 @@
         "Ι. Ρουσσοπούλου",
         "Α. Ντούλας",
         "Ν. Περδικοπάνης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100204"
+      }
     },
     {
       "id": "DIT-0091",
@@ -3058,7 +3388,10 @@
       },
       "instructors": [
         "Π. Ροντογιάννης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100428"
+      }
     },
     {
       "id": "DIT-0092",
@@ -3089,7 +3422,10 @@
         "Α. Κολοβού",
         "Μ. Κυριακάκος",
         "Κ. Παναγίδη"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100471"
+      }
     },
     {
       "id": "DIT-0093",
@@ -3120,7 +3456,10 @@
       },
       "instructors": [
         "Δ. Γκιζόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100098"
+      }
     },
     {
       "id": "DIT-0094",
@@ -3159,7 +3498,10 @@
       },
       "instructors": [
         "Ι. Σμαραγδάκης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100091"
+      }
     },
     {
       "id": "DIT-0095",
@@ -3190,7 +3532,10 @@
       "instructors": [
         "Κ. Μαργέλλος",
         "Α. Λυγίζου"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100412"
+      }
     },
     {
       "id": "DIT-0096",
@@ -3220,7 +3565,10 @@
       },
       "instructors": [
         "Κ. Χριστοδουλόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100439"
+      }
     },
     {
       "id": "DIT-0097",
@@ -3250,7 +3598,10 @@
       },
       "instructors": [
         "Α. Αλωνιστιώτη"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100423"
+      }
     },
     {
       "id": "DIT-0098",
@@ -3280,7 +3631,10 @@
       },
       "instructors": [
         "Γ. Αλεξανδρόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100432"
+      }
     },
     {
       "id": "DIT-0099",
@@ -3301,7 +3655,10 @@
         8
       ],
       "direction": null,
-      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted."
+      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted.",
+      "my_uni": {
+        "code": "15100222"
+      }
     },
     {
       "id": "DIT-0100",
@@ -3322,7 +3679,10 @@
         8
       ],
       "direction": null,
-      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted."
+      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted.",
+      "my_uni": {
+        "code": "15100441"
+      }
     },
     {
       "id": "DIT-0101",
@@ -3343,7 +3703,10 @@
         8
       ],
       "direction": null,
-      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted."
+      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted.",
+      "my_uni": {
+        "code": "15100063"
+      }
     },
     {
       "id": "DIT-0102",
@@ -3364,7 +3727,10 @@
         8
       ],
       "direction": null,
-      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted."
+      "notes": "Annual course. The code was assigned in December 2026 and is printed in the 2026-27 guide; it holds until the my-uni codes are adopted.",
+      "my_uni": {
+        "code": "15100074"
+      }
     },
     {
       "id": "DIT-0103",
@@ -3380,7 +3746,11 @@
       },
       "instructors": [
         "Θ. Παναγιωταρόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "ΨΧ140",
+        "internal_code": "15101016"
+      }
     },
     {
       "id": "DIT-0104",
@@ -3411,7 +3781,10 @@
       },
       "instructors": [
         "Π. Ροντογιάννης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100409"
+      }
     },
     {
       "id": "DIT-0105",
@@ -3443,7 +3816,10 @@
       "instructors": [
         "Θ. Θεοχάρης",
         "Μ. Κυριακάκος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100163"
+      }
     },
     {
       "id": "DIT-0106",
@@ -3473,7 +3849,10 @@
       },
       "instructors": [
         "Μ. Λουκά"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100092"
+      }
     },
     {
       "id": "DIT-0107",
@@ -3504,7 +3883,10 @@
       },
       "instructors": [
         "Β. Καρακώστας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100415"
+      }
     },
     {
       "id": "DIT-0108",
@@ -3534,7 +3916,10 @@
       },
       "instructors": [
         "Π. Χάιδος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100419"
+      }
     },
     {
       "id": "DIT-0109",
@@ -3559,7 +3944,10 @@
           "type": "required"
         }
       ],
-      "offered_this_year": false
+      "offered_this_year": false,
+      "my_uni": {
+        "code": "15100097"
+      }
     },
     {
       "id": "DIT-0110",
@@ -3586,7 +3974,10 @@
       ],
       "instructors": [
         "Εντεταλμένος Διδάσκων"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100480"
+      }
     },
     {
       "id": "DIT-0111",
@@ -3618,7 +4009,10 @@
       },
       "instructors": [
         "Ο. Φουρτουνέλλη"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100046"
+      }
     },
     {
       "id": "DIT-0112",
@@ -3648,7 +4042,10 @@
       },
       "instructors": [
         "Σ. Κολλιόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100143"
+      }
     },
     {
       "id": "DIT-0113",
@@ -3678,7 +4075,10 @@
       },
       "instructors": [
         "Εντεταλμένος Διδάσκων"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100148"
+      }
     },
     {
       "id": "DIT-0114",
@@ -3708,7 +4108,10 @@
       },
       "instructors": [
         "Β. Νάκος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100470"
+      }
     },
     {
       "id": "DIT-0115",
@@ -3733,7 +4136,10 @@
           "type": "required"
         }
       ],
-      "offered_this_year": false
+      "offered_this_year": false,
+      "my_uni": {
+        "code": "15100422"
+      }
     },
     {
       "id": "DIT-0116",
@@ -3777,7 +4183,10 @@
       },
       "instructors": [
         "Δ. Αχλιόπτας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100811"
+      }
     },
     {
       "id": "DIT-0118",
@@ -3809,7 +4218,10 @@
           "code": "ΘΠ16δ",
           "until": "2025-2026"
         }
-      ]
+      ],
+      "my_uni": {
+        "code": "15100803"
+      }
     },
     {
       "id": "DIT-0119",
@@ -3837,7 +4249,10 @@
       "instructors": [
         "Ν. Μισυρλής",
         "Φ. Τζαφέρης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100494"
+      }
     },
     {
       "id": "DIT-0120",
@@ -3864,7 +4279,10 @@
       ],
       "instructors": [
         "Μ. Λουκά"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100808"
+      }
     },
     {
       "id": "DIT-0121",
@@ -3894,7 +4312,10 @@
       },
       "instructors": [
         "Α. Γιαννοπούλου"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100804"
+      }
     },
     {
       "id": "DIT-0122",
@@ -3919,7 +4340,10 @@
       },
       "instructors": [
         "Π. Ροντογιάννης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100809"
+      }
     },
     {
       "id": "DIT-0123",
@@ -3942,7 +4366,10 @@
         "S1": "basic",
         "S2": "basic"
       },
-      "offered_this_year": false
+      "offered_this_year": false,
+      "my_uni": {
+        "code": "15100814"
+      }
     },
     {
       "id": "DIT-0124",
@@ -3963,7 +4390,10 @@
       "direction": null,
       "instructors": [
         "Εντεταλμένος Διδάσκων"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100338"
+      }
     },
     {
       "id": "DIT-0125",
@@ -3994,7 +4424,10 @@
       },
       "instructors": [
         "Ε. Κουμπαράκης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100065"
+      }
     },
     {
       "id": "DIT-0126",
@@ -4029,7 +4462,10 @@
       "instructors": [
         "Α. Πασχάλης",
         "Δ. Βασιλόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100433"
+      }
     },
     {
       "id": "DIT-0127",
@@ -4059,7 +4495,10 @@
       },
       "instructors": [
         "Α. Τσαλγατίδου"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100138"
+      }
     },
     {
       "id": "DIT-0128",
@@ -4089,7 +4528,10 @@
       },
       "instructors": [
         "Π. Σταματόπουλος"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100141"
+      }
     },
     {
       "id": "DIT-0129",
@@ -4117,7 +4559,10 @@
       "specialization_roles": {
         "S3": "basic"
       },
-      "offered_this_year": false
+      "offered_this_year": false,
+      "my_uni": {
+        "code": "15100438"
+      }
     },
     {
       "id": "DIT-0130",
@@ -4149,7 +4594,10 @@
       "instructors": [
         "Μ. Ρούσσου",
         "Α. Κολοβού"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100301"
+      }
     },
     {
       "id": "DIT-0131",
@@ -4180,7 +4628,10 @@
       "instructors": [
         "Ε. Ατλιδάκης",
         "Α. Αυγερινός"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100168"
+      }
     },
     {
       "id": "DIT-0132",
@@ -4202,7 +4653,10 @@
       "instructors": [
         "Α. Γόγουλου",
         "Λ. Χαλάτση"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100450"
+      }
     },
     {
       "id": "DIT-0133",
@@ -4233,7 +4687,10 @@
       "instructors": [
         "Δ. Γουνόπουλος",
         "Α. Κολοβού"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100492"
+      }
     },
     {
       "id": "DIT-0134",
@@ -4254,7 +4711,10 @@
       "direction": null,
       "instructors": [
         "Ι. Τολίδης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100440"
+      }
     },
     {
       "id": "DIT-0135",
@@ -4284,7 +4744,10 @@
       },
       "instructors": [
         "Α. Αυγερινός"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100309"
+      }
     },
     {
       "id": "DIT-0136",
@@ -4315,7 +4778,10 @@
       },
       "instructors": [
         "Ι. Χαμόδρακας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100420"
+      }
     },
     {
       "id": "DIT-0137",
@@ -4337,7 +4803,10 @@
       "instructors": [
         "Α. Γόγουλου",
         "Λ. Χαλάτση"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100122"
+      }
     },
     {
       "id": "DIT-0138",
@@ -4379,7 +4848,10 @@
       "instructors": [
         "Δ. Γκιζόπουλος",
         "Β. Καρακώστας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100813"
+      }
     },
     {
       "id": "DIT-0140",
@@ -4401,7 +4873,10 @@
       "notes": "Special-topics course: the guide gives hours only for the ΥΣ16 family, and ECTS as 4/6.",
       "instructors": [
         "Ε. Ατλιδάκης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100300"
+      }
     },
     {
       "id": "DIT-0141",
@@ -4485,7 +4960,10 @@
           "type": "required"
         }
       ],
-      "offered_this_year": false
+      "offered_this_year": false,
+      "my_uni": {
+        "code": "15100390"
+      }
     },
     {
       "id": "DIT-0144",
@@ -4516,7 +4994,10 @@
       },
       "instructors": [
         "Ε. Χατζηευθυμιάδης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100456"
+      }
     },
     {
       "id": "DIT-0145",
@@ -4547,7 +5028,10 @@
       },
       "instructors": [
         "Ε. Κουμπαράκης"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100442"
+      }
     },
     {
       "id": "DIT-0146",
@@ -4568,7 +5052,10 @@
       "direction": null,
       "instructors": [
         "Α. Τύμπας"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100418"
+      }
     },
     {
       "id": "DIT-0147",
@@ -4600,7 +5087,10 @@
       "instructors": [
         "Α. Γόγουλου",
         "Λ. Χαλάτση"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100518"
+      }
     },
     {
       "id": "DIT-0148",
@@ -4619,7 +5109,10 @@
         7
       ],
       "direction": null,
-      "offered_this_year": false
+      "offered_this_year": false,
+      "my_uni": {
+        "code": "15100517"
+      }
     },
     {
       "id": "DIT-0149",
@@ -4640,7 +5133,10 @@
       "direction": null,
       "instructors": [
         "Α. Γόγουλου"
-      ]
+      ],
+      "my_uni": {
+        "code": "15100227"
+      }
     }
   ]
 }
