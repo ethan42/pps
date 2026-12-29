@@ -113,6 +113,21 @@ def main() -> int:
     for code in sorted(known - set(code_to_file)):
         errors.append(f"course_ids.json: {code} has no course file; if the course was dropped, set its code to null and keep the row")
 
+    # --- my-uni codes: unique for our own courses; other departments control theirs ---
+    placeholders = {"ΕΠ22", "ΘΠ16", "ΥΣ16"}  # families of special topics, not courses
+    seen: dict[str, str] = {}
+    for row in ids:
+        code = row.get("code")
+        if code not in courses or courses[code]["category"] == "free" or code in placeholders:
+            continue
+        official = row.get("my_uni", {}).get("code")
+        if official and official in seen:
+            errors.append(f"course_ids.json: {code} and {seen[official]} have the same my-uni code {official}")
+        elif official:
+            seen[official] = code
+        elif courses[code].get("offered_this_year", True):
+            warnings.append(f"{code}: offered this year, but has no my-uni code yet")
+
     # --- people: every instructor of our own courses must resolve to one person ---
     people_validator = Draft202012Validator(load(SCHEMA / "people.schema.json"))
     people = load(DATA / "people.json")
