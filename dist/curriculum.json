@@ -2265,13 +2265,7 @@
         8
       ],
       "direction": null,
-      "prerequisites": [
-        {
-          "code": "Κ12",
-          "type": "recommended"
-        }
-      ],
-      "notes": "Special-topics course: the guide gives hours only for the ΕΠ22 family, and ECTS as 4/6. The prerequisite is from the course's own outline (PDF), which does not say if it is required.",
+      "notes": "Special-topics course: the guide gives hours only for the ΕΠ22 family, and ECTS as 4/6.",
       "instructors": [
         "Α. Τσίπουρας"
       ],
@@ -2296,12 +2290,6 @@
         7
       ],
       "direction": null,
-      "prerequisites": [
-        {
-          "code": "ΕΠ08",
-          "type": "recommended"
-        }
-      ],
       "notes": "Special-topics course: the guide gives hours only for the ΕΠ22 family, and ECTS as 4/6.",
       "instructors": [
         "Ι. Παναγάκης",
@@ -4856,16 +4844,6 @@
         8
       ],
       "direction": null,
-      "prerequisites": [
-        {
-          "code": "Κ22",
-          "type": "recommended"
-        },
-        {
-          "code": "Κ30",
-          "type": "recommended"
-        }
-      ],
       "notes": "Special-topics course: the guide gives hours only for the ΥΣ16 family, and ECTS as 4/6.",
       "instructors": [
         "Δ. Γκιζόπουλος",
