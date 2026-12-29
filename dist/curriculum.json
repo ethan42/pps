@@ -3942,9 +3942,7 @@
         "S1": "basic",
         "S2": "basic"
       },
-      "instructors": [
-        "Εντεταλμένος Διδάσκων"
-      ]
+      "offered_this_year": false
     },
     {
       "id": "DIT-0124",
