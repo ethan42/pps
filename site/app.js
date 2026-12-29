@@ -476,7 +476,7 @@ const T = (el, en) => (LANG === "el" ? el : en);
 const TERM = {
   winter: () => T("Χειμερινό", "Winter"),
   spring: () => T("Εαρινό", "Spring"),
-  annual: () => T("Ετήσιο", "Annual"),
+  annual: () => T("Χειμερινό και εαρινό", "Winter and spring"),
 };
 
 function openDrawer(code) {

@@ -53,7 +53,7 @@
     },
     "term": {
       "type": "string",
-      "description": "Offering term, used for free electives (ΕΛ) which are listed per term.",
+      "description": "Offering term, used for free electives (ΕΛ) which are listed per term; annual = listed in both.",
       "enum": ["winter", "spring", "annual"]
     },
     "department": {
