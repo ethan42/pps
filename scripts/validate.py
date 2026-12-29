@@ -4,9 +4,8 @@
 Usage:  python scripts/validate.py
 
 Exit code is non-zero only on ERRORS (schema violations, duplicate codes,
-referential-integrity breaks within the dataset). Dangling prerequisite
-references to courses that are not yet present are reported as WARNINGS, so the
-dataset can be built up incrementally without failing CI.
+referential-integrity breaks within the dataset, prerequisites that don't exist
+or aren't in an earlier semester).
 """
 from __future__ import annotations
 
@@ -67,9 +66,14 @@ def main() -> int:
 
     # --- referential integrity ---
     for code, course in courses.items():
-        for prereq in course.get("prerequisites", []):
-            if prereq["code"] not in courses:
-                warnings.append(f"{code}: prerequisite {prereq['code']} not found in dataset")
+        prereqs = [prereq["code"] for prereq in course.get("prerequisites", [])]
+        for other in sorted({p for p in prereqs if prereqs.count(p) > 1}):
+            errors.append(f"{code}: prerequisite {other} is listed twice")
+        for other in prereqs:
+            if other not in courses:
+                errors.append(f"{code}: prerequisite {other} not found in dataset")
+            elif min(courses[other].get("semester") or [0]) >= min(course.get("semester") or [99]):
+                errors.append(f"{code}: prerequisite {other} is not in an earlier semester")
         for sid in course.get("specialization_roles", {}):
             if sid not in spec_ids:
                 errors.append(f"{code}: references unknown specialization {sid}")
